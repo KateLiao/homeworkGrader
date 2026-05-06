@@ -1,0 +1,257 @@
+{
+  "blocks": [
+    {
+      "label": "paragraph_title",
+      "text": "四、解答题：（本题共4小题，共43分.其中17题9分，18题12分，19题8分，20题14分）",
+      "bbox": [
+        128,
+        123,
+        657,
+        27
+      ],
+      "block_order": 1
+    },
+    {
+      "label": "text",
+      "text": "17. “校园手机”现象越来越受到社会的关注，为了了解学生和家长对中学生带手机的态度，某记者随机调查了城区若干名学生和家长的看法，调查结果分为：赞成、无所谓、反对，并将调查结果绘制成如下不完整的统计表和统计图：",
+      "bbox": [
+        127,
+        158,
+        743,
+        95
+      ],
+      "block_order": 2
+    },
+    {
+      "label": "text",
+      "text": "学生及家长对中学生带手机的态度统计表（一个学生有2位家长）",
+      "bbox": [
+        128,
+        262,
+        466,
+        26
+      ],
+      "block_order": 3
+    },
+    {
+      "label": "table",
+      "text": "<table><tr><td>对象人数态度</td><td>赞成</td><td>无所谓</td><td>反对</td></tr><tr><td>学生</td><td>80</td><td>30</td><td>90</td></tr><tr><td>家长</td><td>40</td><td>80</td><td>A</td></tr></table>",
+      "bbox": [
+        128,
+        291,
+        665,
+        107
+      ],
+      "block_order": null
+    },
+    {
+      "label": "text",
+      "text": "根据以上图表信息，解答下列问题：",
+      "bbox": [
+        126,
+        405,
+        254,
+        21
+      ],
+      "block_order": 4
+    },
+    {
+      "label": "text",
+      "text": "(1)统计表中的 $ A=\\underline{280} $",
+      "bbox": [
+        126,
+        434,
+        187,
+        28
+      ],
+      "block_order": 5
+    },
+    {
+      "label": "text",
+      "text": "(2)统计图中表示家长“赞成”的圆心角的度数为36度；",
+      "bbox": [
+        123,
+        466,
+        425,
+        31
+      ],
+      "block_order": 6
+    },
+    {
+      "label": "seal",
+      "text": "反对\n赞成\n无所\n谓20%",
+      "bbox": [
+        746,
+        409,
+        117,
+        117
+      ],
+      "block_order": 7
+    },
+    {
+      "label": "text",
+      "text": "(3)从这次接受调查的学生中，随机抽查一个，恰好是持“反对”态度的学生的概率是",
+      "bbox": [
+        120,
+        508,
+        614,
+        23
+      ],
+      "block_order": 8
+    },
+    {
+      "label": "text",
+      "text": "多少？",
+      "bbox": [
+        121,
+        545,
+        48,
+        20
+      ],
+      "block_order": 9
+    },
+    {
+      "label": "formula",
+      "text": " $$ P_{(反对)}=\\frac{90}{200}=\\frac{9}{20} $$ ",
+      "bbox": [
+        259,
+        529,
+        191,
+        38
+      ],
+      "block_order": 10
+    },
+    {
+      "label": "text",
+      "text": "∴此概率是 $ \\frac{9}{20} $",
+      "bbox": [
+        259,
+        569,
+        154,
+        36
+      ],
+      "block_order": 11
+    },
+    {
+      "label": "text",
+      "text": "18. 小明和小红玩一个随机数游戏，游戏规则如下：由摇骰子随机选出一个数，设其为x，完成运算 $ x^{2}-7x+6 $，若所得结果为3的倍数，则小明赢；若所得结果为2的倍数，则小红赢。",
+      "bbox": [
+        110,
+        646,
+        780,
+        61
+      ],
+      "block_order": 12
+    },
+    {
+      "label": "text",
+      "text": "(1)此游戏是否公平？请说明理由：",
+      "bbox": [
+        108,
+        720,
+        259,
+        24
+      ],
+      "block_order": 13
+    },
+    {
+      "label": "text",
+      "text": "(2) 求在这个游戏中，小明和小红同时获胜的概率：",
+      "bbox": [
+        103,
+        755,
+        378,
+        25
+      ],
+      "block_order": 14
+    },
+    {
+      "label": "text",
+      "text": "(3) 求所得结果是正数的概率.",
+      "bbox": [
+        102,
+        794,
+        226,
+        24
+      ],
+      "block_order": 15
+    },
+    {
+      "label": "text",
+      "text": "19. 如图，点E，F分别在AB，CD上， $ AF \\perp CE $于点O， $ \\angle 1 = \\angle B $， $ \\angle A + \\angle 2 = 90^\\circ $.求证： $ AB \\parallel CD $.请填空.",
+      "bbox": [
+        82,
+        986,
+        815,
+        27
+      ],
+      "block_order": 16
+    },
+    {
+      "label": "text",
+      "text": "证明：∵AF⊥CE(已知)，",
+      "bbox": [
+        77,
+        1031,
+        203,
+        24
+      ],
+      "block_order": 17
+    },
+    {
+      "label": "text",
+      "text": " $ \\therefore \\angle AOE = 90^\\circ $ (垂直的定义).",
+      "bbox": [
+        72,
+        1072,
+        239,
+        25
+      ],
+      "block_order": 18
+    },
+    {
+      "label": "text",
+      "text": "又∵∠1=∠B(已知),",
+      "bbox": [
+        69,
+        1114,
+        173,
+        26
+      ],
+      "block_order": 19
+    },
+    {
+      "label": "text",
+      "text": " $ \\therefore CE//BF(\\underline{\\text{同位角相等}})) $.",
+      "bbox": [
+        64,
+        1147,
+        338,
+        38
+      ],
+      "block_order": 20
+    },
+    {
+      "label": "text",
+      "text": " $ \\therefore \\angle AFB = \\angle AOE $ (两直线平行，同位角相等)，",
+      "bbox": [
+        61,
+        1193,
+        396,
+        35
+      ],
+      "block_order": 21
+    },
+    {
+      "label": "image",
+      "text": "",
+      "bbox": [
+        660,
+        1031,
+        224,
+        138
+      ],
+      "block_order": null
+    }
+  ]
+}

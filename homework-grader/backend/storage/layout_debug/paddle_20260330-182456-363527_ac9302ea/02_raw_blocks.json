@@ -1,0 +1,147 @@
+{
+  "blocks": [
+    {
+      "label": "paragraph_title",
+      "text": "第 7 周周测",
+      "bbox": [
+        993,
+        295,
+        272,
+        63
+      ],
+      "block_order": 1
+    },
+    {
+      "label": "paragraph_title",
+      "text": "一、选择题：（本题共10小题，每小题3分，共30分）",
+      "bbox": [
+        308,
+        396,
+        1184,
+        84
+      ],
+      "block_order": 2
+    },
+    {
+      "label": "text",
+      "text": "1. 下列运算正确的是( )\nA.  $ (a^{2})^{3} = a^{5} $\nB.  $ a^{8} \\div a^{2} = a^{4} (a \\neq 0) $\nC.  $ a^{3} \\cdot a^{5} = a^{8} $\nD.  $ (2a)^{-1} = \\frac{2}{a} (a \\neq 0) $",
+      "bbox": [
+        299,
+        492,
+        1494,
+        318
+      ],
+      "block_order": 3
+    },
+    {
+      "label": "text",
+      "text": "2. 下列算式能用平方差公式计算的是( )\n\nA.  $ (2a + b)(2b - a) $\n\nB.  $ (2x + 1)(-2x - 1) $\n\nC.  $ (n + m)(m - n) $\n\nD.  $ (3x - y)(-3x + y) $",
+      "bbox": [
+        280,
+        827,
+        1519,
+        312
+      ],
+      "block_order": 4
+    },
+    {
+      "label": "text",
+      "text": "3. 下列各式中，为完全平方式的是(C).\nA.  $ x^{2}-2x-1 $ B.  $ x^{2}-x+1 $ C.  $ x^{2}-x+\\frac{1}{4} $ D.  $ x^{2}-mx+m^{2} $",
+      "bbox": [
+        272,
+        1162,
+        1860,
+        209
+      ],
+      "block_order": 5
+    },
+    {
+      "label": "text",
+      "text": "4. 已知  $ a + b = 4 $,  $ ab = \\frac{15}{4} $, 则  $ a - b $ 的值等于 ( )\nA. 8\nB.  $ \\pm 7 $\nC. 1\nD.  $ \\pm 1 $",
+      "bbox": [
+        258,
+        1429,
+        1649,
+        217
+      ],
+      "block_order": 6
+    },
+    {
+      "label": "text",
+      "text": "5. 如图，下列推理正确的有(B)\n①因为$\\angle1=\\angle2$，所以$b//c$（同位角相等，两直线平行）；\n②因为$\\angle3=\\angle4$，所以$a//c$（内错角相等，两直线平行）；\n③因为$\\angle4+\\angle5=180^{\\circ}$，所以$b//c$（同旁内角互补，两直线平行）.\nA. 0个 B. 1个 C. 2个 D. 3个",
+      "bbox": [
+        231,
+        1677,
+        1537,
+        545
+      ],
+      "block_order": 7
+    },
+    {
+      "label": "text",
+      "text": "6. 如图，在Rt△ABC中，∠C = 90°，∠BAF = 148°，AF//BE. 若BE平分∠ABC，则∠BAC = ( )\n\nA. 20°\n\nB. 22°\n\nC. 24°\n\nD. 26°",
+      "bbox": [
+        224,
+        2229,
+        2208,
+        231
+      ],
+      "block_order": 8
+    },
+    {
+      "label": "image",
+      "text": "",
+      "bbox": [
+        216,
+        2490,
+        485,
+        443
+      ],
+      "block_order": null
+    },
+    {
+      "label": "figure_title",
+      "text": "(第5题)",
+      "bbox": [
+        299,
+        3007,
+        220,
+        63
+      ],
+      "block_order": null
+    },
+    {
+      "label": "image",
+      "text": "",
+      "bbox": [
+        2106,
+        2506,
+        507,
+        390
+      ],
+      "block_order": null
+    },
+    {
+      "label": "text",
+      "text": "(第6题)",
+      "bbox": [
+        1696,
+        2978,
+        196,
+        60
+      ],
+      "block_order": 9
+    },
+    {
+      "label": "text",
+      "text": "7. 从数学的观点看，对以下成语或诗句中的事件判断正确的是(C)\nA. 诗句“清明时节雨纷纷”是必然事件\nB. 诗句“离离原上草，一岁一枯荣”是不可能事件\nC. 成语“守株待兔”是随机事件\nD. 成语“水中捞月”是随机事件",
+      "bbox": [
+        187,
+        3094,
+        1644,
+        640
+      ],
+      "block_order": 10
+    }
+  ]
+}

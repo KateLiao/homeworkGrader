@@ -1,0 +1,623 @@
+{
+  "generated_at": 1774350721,
+  "mode": "tree",
+  "cascade_labels": {
+    "level0": "知识领域",
+    "level1": "模块",
+    "level2": "知识点组"
+  },
+  "books": [
+    {
+      "book_id": "chemistry_node_1",
+      "book_name": "物质的化学变化",
+      "grade": null,
+      "volume": null,
+      "chapters": [
+        {
+          "chapter_id": "chemistry_node_2",
+          "title": "走进化学",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "chemistry_node_5",
+              "title": "化学研究对象",
+              "level": 2
+            },
+            {
+              "chapter_id": "chemistry_node_6",
+              "title": "化学发展史",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "chemistry_node_8",
+          "title": "物质的变化和性质",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "chemistry_node_9",
+              "title": "化学变化和物理变化",
+              "level": 2
+            },
+            {
+              "chapter_id": "chemistry_node_12",
+              "title": "化学性质和物理性质",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "chemistry_node_19",
+          "title": "化学反应及质量守恒定律",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "chemistry_node_20",
+              "title": "四种基本反应类型",
+              "level": 2
+            },
+            {
+              "chapter_id": "chemistry_node_27",
+              "title": "氧化反应",
+              "level": 2
+            },
+            {
+              "chapter_id": "chemistry_node_14",
+              "title": "催化剂",
+              "level": 2
+            },
+            {
+              "chapter_id": "chemistry_node_478",
+              "title": "燃烧和灭火",
+              "level": 2
+            },
+            {
+              "chapter_id": "chemistry_node_33",
+              "title": "质量守恒定律",
+              "level": 2
+            },
+            {
+              "chapter_id": "chemistry_node_42",
+              "title": "化学方程式",
+              "level": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_id": "chemistry_node_65",
+      "book_name": "物质的组成与结构",
+      "grade": null,
+      "volume": null,
+      "chapters": [
+        {
+          "chapter_id": "chemistry_node_74",
+          "title": "构成物质的微粒",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "chemistry_node_75",
+              "title": "分子",
+              "level": 2
+            },
+            {
+              "chapter_id": "chemistry_node_83",
+              "title": "原子",
+              "level": 2
+            },
+            {
+              "chapter_id": "chemistry_node_99",
+              "title": "离子",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "chemistry_node_105",
+          "title": "化学元素",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "chemistry_node_107",
+              "title": "元素",
+              "level": 2
+            },
+            {
+              "chapter_id": "chemistry_node_113",
+              "title": "常见元素名称及符号",
+              "level": 2
+            },
+            {
+              "chapter_id": "chemistry_node_118",
+              "title": "元素周期表简介",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "chemistry_node_125",
+          "title": "物质组成的表示",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "chemistry_node_126",
+              "title": "化学式与化合价",
+              "level": 2
+            },
+            {
+              "chapter_id": "chemistry_node_147",
+              "title": "物质的量",
+              "level": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_id": "chemistry_node_152",
+      "book_name": "物质的性质与应用",
+      "grade": null,
+      "volume": null,
+      "chapters": [
+        {
+          "chapter_id": "chemistry_node_68",
+          "title": "化学物质的多样性",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "chemistry_node_70",
+              "title": "纯净物和混合物的判断",
+              "level": 2
+            },
+            {
+              "chapter_id": "chemistry_node_71",
+              "title": "单质和化合物的判断",
+              "level": 2
+            },
+            {
+              "chapter_id": "chemistry_node_73",
+              "title": "有机物定义和常见的有机物",
+              "level": 2
+            },
+            {
+              "chapter_id": "chemistry_node_52464",
+              "title": "无机物的分类",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "chemistry_node_153",
+          "title": "空气",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "chemistry_node_155",
+              "title": "空气的组成",
+              "level": 2
+            },
+            {
+              "chapter_id": "chemistry_node_164",
+              "title": "空气的应用",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "chemistry_node_168",
+          "title": "氧气",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "chemistry_node_169",
+              "title": "氧气的性质",
+              "level": 2
+            },
+            {
+              "chapter_id": "chemistry_node_186",
+              "title": "氧气的制取",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "chemistry_node_195",
+          "title": "碳和碳的氧化物",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "chemistry_node_197",
+              "title": "碳的单质",
+              "level": 2
+            },
+            {
+              "chapter_id": "chemistry_node_205",
+              "title": "碳单质的化学性质",
+              "level": 2
+            },
+            {
+              "chapter_id": "chemistry_node_211",
+              "title": "二氧化碳和一氧化碳",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "chemistry_node_246",
+          "title": "金属和金属矿物",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "chemistry_node_247",
+              "title": "金属材料",
+              "level": 2
+            },
+            {
+              "chapter_id": "chemistry_node_258",
+              "title": "金属的化学性质",
+              "level": 2
+            },
+            {
+              "chapter_id": "chemistry_node_276",
+              "title": "金属资源的利用和保护",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "chemistry_node_293",
+          "title": "水",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "chemistry_node_294",
+              "title": "水的净化",
+              "level": 2
+            },
+            {
+              "chapter_id": "chemistry_node_303",
+              "title": "水的组成",
+              "level": 2
+            },
+            {
+              "chapter_id": "chemistry_node_513",
+              "title": "水资源",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "chemistry_node_318",
+          "title": "溶液",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "chemistry_node_319",
+              "title": "溶液的形成",
+              "level": 2
+            },
+            {
+              "chapter_id": "chemistry_node_336",
+              "title": "溶解度",
+              "level": 2
+            },
+            {
+              "chapter_id": "chemistry_node_347",
+              "title": "溶液的浓度",
+              "level": 2
+            },
+            {
+              "chapter_id": "chemistry_node_357",
+              "title": "有关溶液的计算",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "chemistry_node_362",
+          "title": "生活中常见化合物",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "chemistry_node_363",
+              "title": "酸和碱",
+              "level": 2
+            },
+            {
+              "chapter_id": "chemistry_node_394",
+              "title": "中和反应",
+              "level": 2
+            },
+            {
+              "chapter_id": "chemistry_node_405",
+              "title": "盐和化肥",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "chemistry_node_425",
+          "title": "几种简单的有机物",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "chemistry_node_426",
+              "title": "甲烷",
+              "level": 2
+            },
+            {
+              "chapter_id": "chemistry_node_427",
+              "title": "乙醇",
+              "level": 2
+            },
+            {
+              "chapter_id": "chemistry_node_428",
+              "title": "乙酸",
+              "level": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_id": "chemistry_node_429",
+      "book_name": "化学与社会",
+      "grade": null,
+      "volume": null,
+      "chapters": [
+        {
+          "chapter_id": "chemistry_node_430",
+          "title": "化学物质与健康",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "chemistry_node_431",
+              "title": "基本营养物质",
+              "level": 2
+            },
+            {
+              "chapter_id": "chemistry_node_448",
+              "title": "元素与人体健康",
+              "level": 2
+            },
+            {
+              "chapter_id": "chemistry_node_457",
+              "title": "对人体健康危害的物质",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "chemistry_node_460",
+          "title": "化学合成材料",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "chemistry_node_461",
+              "title": "有机化合物",
+              "level": 2
+            },
+            {
+              "chapter_id": "chemistry_node_464",
+              "title": "合成材料",
+              "level": 2
+            },
+            {
+              "chapter_id": "chemistry_node_471",
+              "title": "新型材料",
+              "level": 2
+            },
+            {
+              "chapter_id": "chemistry_node_474",
+              "title": "无机非金属材料",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "chemistry_node_477",
+          "title": "化学与能源的开发利用",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "chemistry_node_493",
+              "title": "燃料的合理利用与开发",
+              "level": 2
+            },
+            {
+              "chapter_id": "chemistry_node_516",
+              "title": "海洋资源",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "chemistry_node_529",
+          "title": "化学与环境",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "chemistry_node_530",
+              "title": "绿色化学",
+              "level": 2
+            },
+            {
+              "chapter_id": "chemistry_node_531",
+              "title": "空气污染及其保护",
+              "level": 2
+            },
+            {
+              "chapter_id": "chemistry_node_532",
+              "title": "土壤污染",
+              "level": 2
+            },
+            {
+              "chapter_id": "chemistry_node_533",
+              "title": "水体的污染及保护",
+              "level": 2
+            },
+            {
+              "chapter_id": "chemistry_node_534",
+              "title": "“三废”处理",
+              "level": 2
+            },
+            {
+              "chapter_id": "chemistry_node_535",
+              "title": "合理使用化肥与农药",
+              "level": 2
+            },
+            {
+              "chapter_id": "chemistry_node_74578",
+              "title": "垃圾分类（上海）",
+              "level": 2
+            },
+            {
+              "chapter_id": "chemistry_node_74579",
+              "title": "垃圾分类（北京）",
+              "level": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_id": "chemistry_node_536",
+      "book_name": "科学探究与化学实验",
+      "grade": null,
+      "volume": null,
+      "chapters": [
+        {
+          "chapter_id": "chemistry_node_537",
+          "title": "实验基础",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "chemistry_node_538",
+              "title": "怎样进行化学实验",
+              "level": 2
+            },
+            {
+              "chapter_id": "chemistry_node_551",
+              "title": "常用化学实验仪器",
+              "level": 2
+            },
+            {
+              "chapter_id": "chemistry_node_569",
+              "title": "基本实验操作",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "chemistry_node_580",
+          "title": "物质的鉴别、推断与分离、提纯",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "chemistry_node_582",
+              "title": "物质的分离、提纯",
+              "level": 2
+            },
+            {
+              "chapter_id": "chemistry_node_587",
+              "title": "物质的鉴别与推断",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "chemistry_node_596",
+          "title": "气体制取和净化",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "chemistry_node_598",
+              "title": "气体制取",
+              "level": 2
+            },
+            {
+              "chapter_id": "chemistry_node_604",
+              "title": "气体收集、净化及处理",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "chemistry_node_602",
+          "title": "气体制备综合考查",
+          "level": 1,
+          "children": []
+        },
+        {
+          "chapter_id": "chemistry_node_608",
+          "title": "实验探究与设计",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "chemistry_node_609",
+              "title": "实验和探究常考模块",
+              "level": 2
+            },
+            {
+              "chapter_id": "chemistry_node_612",
+              "title": "实验探究的方法",
+              "level": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_id": "chemistry_node_69656",
+      "book_name": "物化综合试题",
+      "grade": null,
+      "volume": null,
+      "chapters": [
+        {
+          "chapter_id": "chemistry_node_69657",
+          "title": "节约能源与绿色化学（理综）",
+          "level": 1,
+          "children": []
+        },
+        {
+          "chapter_id": "chemistry_node_69658",
+          "title": "生活常识与科学应用（理综）",
+          "level": 1,
+          "children": []
+        },
+        {
+          "chapter_id": "chemistry_node_69659",
+          "title": "物理变化与化学变化（理综）",
+          "level": 1,
+          "children": []
+        },
+        {
+          "chapter_id": "chemistry_node_69660",
+          "title": "实验操作与注意事项（理综）",
+          "level": 1,
+          "children": []
+        },
+        {
+          "chapter_id": "chemistry_node_69661",
+          "title": "分子动理论（理综）",
+          "level": 1,
+          "children": []
+        },
+        {
+          "chapter_id": "chemistry_node_69662",
+          "title": "物质的分类（理综）",
+          "level": 1,
+          "children": []
+        },
+        {
+          "chapter_id": "chemistry_node_69663",
+          "title": "观索现象与总结规律（理综）",
+          "level": 1,
+          "children": []
+        }
+      ]
+    }
+  ]
+}

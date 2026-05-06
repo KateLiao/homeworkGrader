@@ -1,0 +1,1898 @@
+[
+  {
+    "from_kp_id": "30116",
+    "from_kp_name": "系动词",
+    "to_kp_id": "30118",
+    "to_kp_name": "助动词",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "70138",
+    "from_kp_name": "could",
+    "to_kp_id": "70153",
+    "to_kp_name": "should",
+    "confidence": 0.8409,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.73"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "70138",
+    "from_kp_name": "could",
+    "to_kp_id": "70161",
+    "to_kp_name": "would",
+    "confidence": 0.87,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "70153",
+    "from_kp_name": "should",
+    "to_kp_id": "70161",
+    "to_kp_name": "would",
+    "confidence": 0.8409,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.73"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30189",
+    "from_kp_name": "形容词的用法",
+    "to_kp_id": "86496",
+    "to_kp_name": "形容词的位置",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30189",
+    "from_kp_name": "形容词的用法",
+    "to_kp_id": "70116",
+    "to_kp_name": "形容词的最高级",
+    "confidence": 0.7962,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "86496",
+    "from_kp_name": "形容词的位置",
+    "to_kp_id": "70116",
+    "to_kp_name": "形容词的最高级",
+    "confidence": 0.7962,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30176",
+    "from_kp_name": "形容词原级",
+    "to_kp_id": "30175",
+    "to_kp_name": "形容词比较级",
+    "confidence": 0.8409,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.73"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30176",
+    "from_kp_name": "形容词原级",
+    "to_kp_id": "70116",
+    "to_kp_name": "形容词的最高级",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30175",
+    "from_kp_name": "形容词比较级",
+    "to_kp_id": "70116",
+    "to_kp_name": "形容词的最高级",
+    "confidence": 0.7962,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "70114",
+    "from_kp_name": "形容词比较级变化规则",
+    "to_kp_id": "30177",
+    "to_kp_name": "形容词比较级的用法",
+    "confidence": 0.8026,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.63"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "70114",
+    "from_kp_name": "形容词比较级变化规则",
+    "to_kp_id": "70115",
+    "to_kp_name": "形容词比较级的修饰词",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30177",
+    "from_kp_name": "形容词比较级的用法",
+    "to_kp_id": "70115",
+    "to_kp_name": "形容词比较级的修饰词",
+    "confidence": 0.8447,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.74"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "70117",
+    "from_kp_name": "形容词最高级变化规则",
+    "to_kp_id": "30178",
+    "to_kp_name": "形容词最高级用法",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "70121",
+    "from_kp_name": "副词的分类",
+    "to_kp_id": "70123",
+    "to_kp_name": "副词的位置",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "70121",
+    "from_kp_name": "副词的分类",
+    "to_kp_id": "70126",
+    "to_kp_name": "副词的用法",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "70123",
+    "from_kp_name": "副词的位置",
+    "to_kp_id": "70126",
+    "to_kp_name": "副词的用法",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30180",
+    "from_kp_name": "副词原级",
+    "to_kp_id": "30181",
+    "to_kp_name": "副词的比较级",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30180",
+    "from_kp_name": "副词原级",
+    "to_kp_id": "30182",
+    "to_kp_name": "副词的最高级",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30181",
+    "from_kp_name": "副词的比较级",
+    "to_kp_id": "30182",
+    "to_kp_name": "副词的最高级",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30159",
+    "from_kp_name": "普通不定代词",
+    "to_kp_id": "30161",
+    "to_kp_name": "复合不定代词",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30199",
+    "from_kp_name": "基数词",
+    "to_kp_id": "30200",
+    "to_kp_name": "序数词",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30208",
+    "from_kp_name": "不定冠词",
+    "to_kp_id": "30209",
+    "to_kp_name": "定冠词",
+    "confidence": 0.8929,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30209",
+    "from_kp_name": "定冠词",
+    "to_kp_id": "30210",
+    "to_kp_name": "零冠词",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "86521",
+    "from_kp_name": "表示惊奇",
+    "to_kp_id": "86524",
+    "to_kp_name": "表示惊醒",
+    "confidence": 0.85,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.75"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "86525",
+    "from_kp_name": "表示欢呼",
+    "to_kp_id": "86527",
+    "to_kp_name": "表示打招呼",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30248",
+    "from_kp_name": "what引导的感叹句",
+    "to_kp_id": "30249",
+    "to_kp_name": "how引导的感叹句",
+    "confidence": 0.8447,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.74"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30260",
+    "from_kp_name": "主 + 谓",
+    "to_kp_id": "30259",
+    "to_kp_name": "主 + 谓 + 宾",
+    "confidence": 0.85,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.75"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30260",
+    "from_kp_name": "主 + 谓",
+    "to_kp_id": "30258",
+    "to_kp_name": "主 + 谓 + 宾 + 宾",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30256",
+    "from_kp_name": "主 + 系 + 表",
+    "to_kp_id": "30259",
+    "to_kp_name": "主 + 谓 + 宾",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30259",
+    "from_kp_name": "主 + 谓 + 宾",
+    "to_kp_id": "30258",
+    "to_kp_name": "主 + 谓 + 宾 + 宾",
+    "confidence": 0.8833,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.83"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30259",
+    "from_kp_name": "主 + 谓 + 宾",
+    "to_kp_id": "30257",
+    "to_kp_name": "主 + 谓 + 宾 + 宾补",
+    "confidence": 0.8577,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.77"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30258",
+    "from_kp_name": "主 + 谓 + 宾 + 宾",
+    "to_kp_id": "30257",
+    "to_kp_name": "主 + 谓 + 宾 + 宾补",
+    "confidence": 0.9,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.93"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30226",
+    "from_kp_name": "一般现在时",
+    "to_kp_id": "30228",
+    "to_kp_name": "一般过去时",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30226",
+    "from_kp_name": "一般现在时",
+    "to_kp_id": "30230",
+    "to_kp_name": "一般将来时",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30226",
+    "from_kp_name": "一般现在时",
+    "to_kp_id": "30227",
+    "to_kp_name": "现在进行时",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30226",
+    "from_kp_name": "一般现在时",
+    "to_kp_id": "30232",
+    "to_kp_name": "现在完成时",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30228",
+    "from_kp_name": "一般过去时",
+    "to_kp_id": "30230",
+    "to_kp_name": "一般将来时",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30228",
+    "from_kp_name": "一般过去时",
+    "to_kp_id": "30229",
+    "to_kp_name": "过去进行时",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30228",
+    "from_kp_name": "一般过去时",
+    "to_kp_id": "30233",
+    "to_kp_name": "过去完成时",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30228",
+    "from_kp_name": "一般过去时",
+    "to_kp_id": "30231",
+    "to_kp_name": "过去将来时",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30230",
+    "from_kp_name": "一般将来时",
+    "to_kp_id": "30231",
+    "to_kp_name": "过去将来时",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30230",
+    "from_kp_name": "一般将来时",
+    "to_kp_id": "69919",
+    "to_kp_name": "将来进行时",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30230",
+    "from_kp_name": "一般将来时",
+    "to_kp_id": "69920",
+    "to_kp_name": "将来完成时",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30227",
+    "from_kp_name": "现在进行时",
+    "to_kp_id": "30229",
+    "to_kp_name": "过去进行时",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30227",
+    "from_kp_name": "现在进行时",
+    "to_kp_id": "30232",
+    "to_kp_name": "现在完成时",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30227",
+    "from_kp_name": "现在进行时",
+    "to_kp_id": "69919",
+    "to_kp_name": "将来进行时",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30227",
+    "from_kp_name": "现在进行时",
+    "to_kp_id": "30234",
+    "to_kp_name": "现在完成进行时",
+    "confidence": 0.8833,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.83"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30229",
+    "from_kp_name": "过去进行时",
+    "to_kp_id": "30233",
+    "to_kp_name": "过去完成时",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30229",
+    "from_kp_name": "过去进行时",
+    "to_kp_id": "30231",
+    "to_kp_name": "过去将来时",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30229",
+    "from_kp_name": "过去进行时",
+    "to_kp_id": "69919",
+    "to_kp_name": "将来进行时",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30232",
+    "from_kp_name": "现在完成时",
+    "to_kp_id": "30233",
+    "to_kp_name": "过去完成时",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30232",
+    "from_kp_name": "现在完成时",
+    "to_kp_id": "69920",
+    "to_kp_name": "将来完成时",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30232",
+    "from_kp_name": "现在完成时",
+    "to_kp_id": "30234",
+    "to_kp_name": "现在完成进行时",
+    "confidence": 0.8833,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.83"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30233",
+    "from_kp_name": "过去完成时",
+    "to_kp_id": "30231",
+    "to_kp_name": "过去将来时",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30233",
+    "from_kp_name": "过去完成时",
+    "to_kp_id": "69920",
+    "to_kp_name": "将来完成时",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30231",
+    "from_kp_name": "过去将来时",
+    "to_kp_id": "69919",
+    "to_kp_name": "将来进行时",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30231",
+    "from_kp_name": "过去将来时",
+    "to_kp_id": "69920",
+    "to_kp_name": "将来完成时",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "69919",
+    "from_kp_name": "将来进行时",
+    "to_kp_id": "69920",
+    "to_kp_name": "将来完成时",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30215",
+    "from_kp_name": "一般现在时的被动语态",
+    "to_kp_id": "30216",
+    "to_kp_name": "一般过去时的被动语态",
+    "confidence": 0.87,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30215",
+    "from_kp_name": "一般现在时的被动语态",
+    "to_kp_id": "30217",
+    "to_kp_name": "一般将来时的被动语态",
+    "confidence": 0.87,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30215",
+    "from_kp_name": "一般现在时的被动语态",
+    "to_kp_id": "30218",
+    "to_kp_name": "过去将来时的被动语态",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30215",
+    "from_kp_name": "一般现在时的被动语态",
+    "to_kp_id": "30219",
+    "to_kp_name": "现在进行时的被动语态",
+    "confidence": 0.87,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30215",
+    "from_kp_name": "一般现在时的被动语态",
+    "to_kp_id": "30220",
+    "to_kp_name": "过去进行时的被动语态",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30215",
+    "from_kp_name": "一般现在时的被动语态",
+    "to_kp_id": "30221",
+    "to_kp_name": "现在完成时的被动语态",
+    "confidence": 0.87,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30216",
+    "from_kp_name": "一般过去时的被动语态",
+    "to_kp_id": "30217",
+    "to_kp_name": "一般将来时的被动语态",
+    "confidence": 0.87,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30216",
+    "from_kp_name": "一般过去时的被动语态",
+    "to_kp_id": "30218",
+    "to_kp_name": "过去将来时的被动语态",
+    "confidence": 0.87,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30216",
+    "from_kp_name": "一般过去时的被动语态",
+    "to_kp_id": "30219",
+    "to_kp_name": "现在进行时的被动语态",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30216",
+    "from_kp_name": "一般过去时的被动语态",
+    "to_kp_id": "30220",
+    "to_kp_name": "过去进行时的被动语态",
+    "confidence": 0.87,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30216",
+    "from_kp_name": "一般过去时的被动语态",
+    "to_kp_id": "30221",
+    "to_kp_name": "现在完成时的被动语态",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30217",
+    "from_kp_name": "一般将来时的被动语态",
+    "to_kp_id": "30218",
+    "to_kp_name": "过去将来时的被动语态",
+    "confidence": 0.87,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30217",
+    "from_kp_name": "一般将来时的被动语态",
+    "to_kp_id": "30219",
+    "to_kp_name": "现在进行时的被动语态",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30217",
+    "from_kp_name": "一般将来时的被动语态",
+    "to_kp_id": "30220",
+    "to_kp_name": "过去进行时的被动语态",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30217",
+    "from_kp_name": "一般将来时的被动语态",
+    "to_kp_id": "30221",
+    "to_kp_name": "现在完成时的被动语态",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30218",
+    "from_kp_name": "过去将来时的被动语态",
+    "to_kp_id": "30219",
+    "to_kp_name": "现在进行时的被动语态",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30218",
+    "from_kp_name": "过去将来时的被动语态",
+    "to_kp_id": "30220",
+    "to_kp_name": "过去进行时的被动语态",
+    "confidence": 0.87,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30218",
+    "from_kp_name": "过去将来时的被动语态",
+    "to_kp_id": "30221",
+    "to_kp_name": "现在完成时的被动语态",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30219",
+    "from_kp_name": "现在进行时的被动语态",
+    "to_kp_id": "30220",
+    "to_kp_name": "过去进行时的被动语态",
+    "confidence": 0.87,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30219",
+    "from_kp_name": "现在进行时的被动语态",
+    "to_kp_id": "30221",
+    "to_kp_name": "现在完成时的被动语态",
+    "confidence": 0.87,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30220",
+    "from_kp_name": "过去进行时的被动语态",
+    "to_kp_id": "30221",
+    "to_kp_name": "现在完成时的被动语态",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "70169",
+    "from_kp_name": "动词不定式的结构",
+    "to_kp_id": "70175",
+    "to_kp_name": "动词不定式的用法",
+    "confidence": 0.85,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.75"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "70183",
+    "from_kp_name": "动名词的结构",
+    "to_kp_id": "70189",
+    "to_kp_name": "动名词的用法",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "70190",
+    "from_kp_name": "现在分词的结构",
+    "to_kp_id": "70195",
+    "to_kp_name": "现在分词的用法",
+    "confidence": 0.8357,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.71"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30293",
+    "from_kp_name": "含and并列复合句",
+    "to_kp_id": "30294",
+    "to_kp_name": "含but并列复合句",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30293",
+    "from_kp_name": "含and并列复合句",
+    "to_kp_id": "30295",
+    "to_kp_name": "含so并列复合句",
+    "confidence": 0.8324,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.71"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30293",
+    "from_kp_name": "含and并列复合句",
+    "to_kp_id": "30296",
+    "to_kp_name": "含or并列复合句",
+    "confidence": 0.8324,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.71"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30294",
+    "from_kp_name": "含but并列复合句",
+    "to_kp_id": "30295",
+    "to_kp_name": "含so并列复合句",
+    "confidence": 0.8324,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.71"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30294",
+    "from_kp_name": "含but并列复合句",
+    "to_kp_id": "30296",
+    "to_kp_name": "含or并列复合句",
+    "confidence": 0.8324,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.71"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30295",
+    "from_kp_name": "含so并列复合句",
+    "to_kp_id": "30296",
+    "to_kp_name": "含or并列复合句",
+    "confidence": 0.9,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.88"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30272",
+    "from_kp_name": "宾语从句",
+    "to_kp_id": "30282",
+    "to_kp_name": "状语从句",
+    "confidence": 0.85,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.75"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30272",
+    "from_kp_name": "宾语从句",
+    "to_kp_id": "30276",
+    "to_kp_name": "定语从句",
+    "confidence": 0.85,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.75"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30272",
+    "from_kp_name": "宾语从句",
+    "to_kp_id": "70107",
+    "to_kp_name": "主语从句",
+    "confidence": 0.85,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.75"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30272",
+    "from_kp_name": "宾语从句",
+    "to_kp_id": "70108",
+    "to_kp_name": "表语从句",
+    "confidence": 0.85,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.75"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30272",
+    "from_kp_name": "宾语从句",
+    "to_kp_id": "70109",
+    "to_kp_name": "同位语从句",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30282",
+    "from_kp_name": "状语从句",
+    "to_kp_id": "30276",
+    "to_kp_name": "定语从句",
+    "confidence": 0.85,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.75"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30282",
+    "from_kp_name": "状语从句",
+    "to_kp_id": "70107",
+    "to_kp_name": "主语从句",
+    "confidence": 0.85,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.75"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30282",
+    "from_kp_name": "状语从句",
+    "to_kp_id": "70108",
+    "to_kp_name": "表语从句",
+    "confidence": 0.85,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.75"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30282",
+    "from_kp_name": "状语从句",
+    "to_kp_id": "70109",
+    "to_kp_name": "同位语从句",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30276",
+    "from_kp_name": "定语从句",
+    "to_kp_id": "70107",
+    "to_kp_name": "主语从句",
+    "confidence": 0.85,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.75"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30276",
+    "from_kp_name": "定语从句",
+    "to_kp_id": "70108",
+    "to_kp_name": "表语从句",
+    "confidence": 0.85,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.75"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30276",
+    "from_kp_name": "定语从句",
+    "to_kp_id": "70109",
+    "to_kp_name": "同位语从句",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "70107",
+    "from_kp_name": "主语从句",
+    "to_kp_id": "70108",
+    "to_kp_name": "表语从句",
+    "confidence": 0.85,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.75"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "70107",
+    "from_kp_name": "主语从句",
+    "to_kp_id": "70109",
+    "to_kp_name": "同位语从句",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "70108",
+    "from_kp_name": "表语从句",
+    "to_kp_id": "70109",
+    "to_kp_name": "同位语从句",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "65757",
+    "from_kp_name": "宾语从句的引导词",
+    "to_kp_id": "70243",
+    "to_kp_name": "宾语从句的语序",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "65757",
+    "from_kp_name": "宾语从句的引导词",
+    "to_kp_id": "70244",
+    "to_kp_name": "宾语从句的否定转移",
+    "confidence": 0.7853,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.59"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "65757",
+    "from_kp_name": "宾语从句的引导词",
+    "to_kp_id": "86538",
+    "to_kp_name": "宾语从句的简化",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "70239",
+    "from_kp_name": "宾语从句时态",
+    "to_kp_id": "70243",
+    "to_kp_name": "宾语从句的语序",
+    "confidence": 0.7962,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "70239",
+    "from_kp_name": "宾语从句时态",
+    "to_kp_id": "86538",
+    "to_kp_name": "宾语从句的简化",
+    "confidence": 0.7962,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "70243",
+    "from_kp_name": "宾语从句的语序",
+    "to_kp_id": "70244",
+    "to_kp_name": "宾语从句的否定转移",
+    "confidence": 0.8,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "70243",
+    "from_kp_name": "宾语从句的语序",
+    "to_kp_id": "86538",
+    "to_kp_name": "宾语从句的简化",
+    "confidence": 0.8357,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.71"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "70244",
+    "from_kp_name": "宾语从句的否定转移",
+    "to_kp_id": "86538",
+    "to_kp_name": "宾语从句的简化",
+    "confidence": 0.8,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30283",
+    "from_kp_name": "时间状语从句",
+    "to_kp_id": "30287",
+    "to_kp_name": "条件状语从句",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30283",
+    "from_kp_name": "时间状语从句",
+    "to_kp_id": "30288",
+    "to_kp_name": "让步状语从句",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30283",
+    "from_kp_name": "时间状语从句",
+    "to_kp_id": "30284",
+    "to_kp_name": "原因状语从句",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30283",
+    "from_kp_name": "时间状语从句",
+    "to_kp_id": "30285",
+    "to_kp_name": "目的状语从句",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30283",
+    "from_kp_name": "时间状语从句",
+    "to_kp_id": "30286",
+    "to_kp_name": "结果状语从句",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30283",
+    "from_kp_name": "时间状语从句",
+    "to_kp_id": "30289",
+    "to_kp_name": "方式状语从句",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30283",
+    "from_kp_name": "时间状语从句",
+    "to_kp_id": "70278",
+    "to_kp_name": "地点状语从句",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30287",
+    "from_kp_name": "条件状语从句",
+    "to_kp_id": "30288",
+    "to_kp_name": "让步状语从句",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30287",
+    "from_kp_name": "条件状语从句",
+    "to_kp_id": "30284",
+    "to_kp_name": "原因状语从句",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30287",
+    "from_kp_name": "条件状语从句",
+    "to_kp_id": "30285",
+    "to_kp_name": "目的状语从句",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30287",
+    "from_kp_name": "条件状语从句",
+    "to_kp_id": "30286",
+    "to_kp_name": "结果状语从句",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30287",
+    "from_kp_name": "条件状语从句",
+    "to_kp_id": "30289",
+    "to_kp_name": "方式状语从句",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30287",
+    "from_kp_name": "条件状语从句",
+    "to_kp_id": "70278",
+    "to_kp_name": "地点状语从句",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30287",
+    "from_kp_name": "条件状语从句",
+    "to_kp_id": "30290",
+    "to_kp_name": "比较状语从句",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30288",
+    "from_kp_name": "让步状语从句",
+    "to_kp_id": "30284",
+    "to_kp_name": "原因状语从句",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30288",
+    "from_kp_name": "让步状语从句",
+    "to_kp_id": "30285",
+    "to_kp_name": "目的状语从句",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30288",
+    "from_kp_name": "让步状语从句",
+    "to_kp_id": "30286",
+    "to_kp_name": "结果状语从句",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30288",
+    "from_kp_name": "让步状语从句",
+    "to_kp_id": "30289",
+    "to_kp_name": "方式状语从句",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30288",
+    "from_kp_name": "让步状语从句",
+    "to_kp_id": "70278",
+    "to_kp_name": "地点状语从句",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30288",
+    "from_kp_name": "让步状语从句",
+    "to_kp_id": "30290",
+    "to_kp_name": "比较状语从句",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30284",
+    "from_kp_name": "原因状语从句",
+    "to_kp_id": "30285",
+    "to_kp_name": "目的状语从句",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30284",
+    "from_kp_name": "原因状语从句",
+    "to_kp_id": "30286",
+    "to_kp_name": "结果状语从句",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30284",
+    "from_kp_name": "原因状语从句",
+    "to_kp_id": "30289",
+    "to_kp_name": "方式状语从句",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30284",
+    "from_kp_name": "原因状语从句",
+    "to_kp_id": "70278",
+    "to_kp_name": "地点状语从句",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30284",
+    "from_kp_name": "原因状语从句",
+    "to_kp_id": "30290",
+    "to_kp_name": "比较状语从句",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30285",
+    "from_kp_name": "目的状语从句",
+    "to_kp_id": "30286",
+    "to_kp_name": "结果状语从句",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30285",
+    "from_kp_name": "目的状语从句",
+    "to_kp_id": "30289",
+    "to_kp_name": "方式状语从句",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30285",
+    "from_kp_name": "目的状语从句",
+    "to_kp_id": "70278",
+    "to_kp_name": "地点状语从句",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30285",
+    "from_kp_name": "目的状语从句",
+    "to_kp_id": "30290",
+    "to_kp_name": "比较状语从句",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30286",
+    "from_kp_name": "结果状语从句",
+    "to_kp_id": "30289",
+    "to_kp_name": "方式状语从句",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30286",
+    "from_kp_name": "结果状语从句",
+    "to_kp_id": "70278",
+    "to_kp_name": "地点状语从句",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30286",
+    "from_kp_name": "结果状语从句",
+    "to_kp_id": "30290",
+    "to_kp_name": "比较状语从句",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30289",
+    "from_kp_name": "方式状语从句",
+    "to_kp_id": "70278",
+    "to_kp_name": "地点状语从句",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30289",
+    "from_kp_name": "方式状语从句",
+    "to_kp_id": "30290",
+    "to_kp_name": "比较状语从句",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "70278",
+    "from_kp_name": "地点状语从句",
+    "to_kp_id": "30290",
+    "to_kp_name": "比较状语从句",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30279",
+    "from_kp_name": "限制性定语从句",
+    "to_kp_id": "30280",
+    "to_kp_name": "非限制性定语从句",
+    "confidence": 0.9,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.93"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30310",
+    "from_kp_name": "就近原则",
+    "to_kp_id": "30311",
+    "to_kp_name": "就远原则",
+    "confidence": 0.85,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.75"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "70438",
+    "from_kp_name": "虚拟语气在宾语从句中的应用",
+    "to_kp_id": "70439",
+    "to_kp_name": "虚拟语气在表语从句中的应用",
+    "confidence": 0.9,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.92"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "70438",
+    "from_kp_name": "虚拟语气在宾语从句中的应用",
+    "to_kp_id": "70440",
+    "to_kp_name": "虚拟语气在定语从句中的应用",
+    "confidence": 0.9,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.92"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "70438",
+    "from_kp_name": "虚拟语气在宾语从句中的应用",
+    "to_kp_id": "70441",
+    "to_kp_name": "虚拟语气在状语从句中的应用",
+    "confidence": 0.9,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.92"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "70439",
+    "from_kp_name": "虚拟语气在表语从句中的应用",
+    "to_kp_id": "70440",
+    "to_kp_name": "虚拟语气在定语从句中的应用",
+    "confidence": 0.9,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.92"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "70439",
+    "from_kp_name": "虚拟语气在表语从句中的应用",
+    "to_kp_id": "70441",
+    "to_kp_name": "虚拟语气在状语从句中的应用",
+    "confidence": 0.9,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.92"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "70440",
+    "from_kp_name": "虚拟语气在定语从句中的应用",
+    "to_kp_id": "70441",
+    "to_kp_name": "虚拟语气在状语从句中的应用",
+    "confidence": 0.9,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.92"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30329",
+    "from_kp_name": "日常活动",
+    "to_kp_id": "30366",
+    "to_kp_name": "节假日活动",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "30339",
+    "from_kp_name": "学校",
+    "to_kp_id": "80942",
+    "to_kp_name": "学校活动",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "70335",
+    "from_kp_name": "社会服务",
+    "to_kp_id": "30449",
+    "to_kp_name": "社会",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  }
+]

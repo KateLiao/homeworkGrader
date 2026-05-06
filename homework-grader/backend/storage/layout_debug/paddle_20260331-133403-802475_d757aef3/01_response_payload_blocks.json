@@ -1,0 +1,460 @@
+{
+  "blocks": [
+    {
+      "label": "paragraph_title",
+      "text": "四、解答题：（本题共4小题，共43分.其中17题9分，18题12分，19题8分，20题14分）",
+      "bbox_xyxy": [
+        128,
+        123,
+        785,
+        150
+      ],
+      "bbox": [
+        128,
+        123,
+        657,
+        27
+      ],
+      "block_order": 1,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "text",
+      "text": "17. “校园手机”现象越来越受到社会的关注，为了了解学生和家长对中学生带手机的态度，某记者随机调查了城区若干名学生和家长的看法，调查结果分为：赞成、无所谓、反对，并将调查结果绘制成如下不完整的统计表和统计图：",
+      "bbox_xyxy": [
+        127,
+        158,
+        870,
+        253
+      ],
+      "bbox": [
+        127,
+        158,
+        743,
+        95
+      ],
+      "block_order": 2,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "text",
+      "text": "学生及家长对中学生带手机的态度统计表（一个学生有2位家长）",
+      "bbox_xyxy": [
+        128,
+        262,
+        594,
+        288
+      ],
+      "bbox": [
+        128,
+        262,
+        466,
+        26
+      ],
+      "block_order": 3,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "table",
+      "text": "<table><tr><td>对象人数态度</td><td>赞成</td><td>无所谓</td><td>反对</td></tr><tr><td>学生</td><td>80</td><td>30</td><td>90</td></tr><tr><td>家长</td><td>40</td><td>80</td><td>A</td></tr></table>",
+      "bbox_xyxy": [
+        128,
+        291,
+        793,
+        398
+      ],
+      "bbox": [
+        128,
+        291,
+        665,
+        107
+      ],
+      "block_order": null,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "text",
+      "text": "根据以上图表信息，解答下列问题：",
+      "bbox_xyxy": [
+        126,
+        405,
+        380,
+        426
+      ],
+      "bbox": [
+        126,
+        405,
+        254,
+        21
+      ],
+      "block_order": 4,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "text",
+      "text": "(1)统计表中的 $ A=\\underline{280} $",
+      "bbox_xyxy": [
+        126,
+        434,
+        313,
+        462
+      ],
+      "bbox": [
+        126,
+        434,
+        187,
+        28
+      ],
+      "block_order": 5,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "text",
+      "text": "(2)统计图中表示家长“赞成”的圆心角的度数为36度；",
+      "bbox_xyxy": [
+        123,
+        466,
+        548,
+        497
+      ],
+      "bbox": [
+        123,
+        466,
+        425,
+        31
+      ],
+      "block_order": 6,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "seal",
+      "text": "反对\n赞成\n无所\n谓20%",
+      "bbox_xyxy": [
+        746,
+        409,
+        863,
+        526
+      ],
+      "bbox": [
+        746,
+        409,
+        117,
+        117
+      ],
+      "block_order": 7,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "text",
+      "text": "(3)从这次接受调查的学生中，随机抽查一个，恰好是持“反对”态度的学生的概率是",
+      "bbox_xyxy": [
+        120,
+        508,
+        734,
+        531
+      ],
+      "bbox": [
+        120,
+        508,
+        614,
+        23
+      ],
+      "block_order": 8,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "text",
+      "text": "多少？",
+      "bbox_xyxy": [
+        121,
+        545,
+        169,
+        565
+      ],
+      "bbox": [
+        121,
+        545,
+        48,
+        20
+      ],
+      "block_order": 9,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "display_formula",
+      "text": " $$ P_{(反对)}=\\frac{90}{200}=\\frac{9}{20} $$ ",
+      "bbox_xyxy": [
+        259,
+        529,
+        450,
+        567
+      ],
+      "bbox": [
+        259,
+        529,
+        191,
+        38
+      ],
+      "block_order": 10,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "text",
+      "text": "∴此概率是 $ \\frac{9}{20} $",
+      "bbox_xyxy": [
+        259,
+        569,
+        413,
+        605
+      ],
+      "bbox": [
+        259,
+        569,
+        154,
+        36
+      ],
+      "block_order": 11,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "text",
+      "text": "18. 小明和小红玩一个随机数游戏，游戏规则如下：由摇骰子随机选出一个数，设其为x，完成运算 $ x^{2}-7x+6 $，若所得结果为3的倍数，则小明赢；若所得结果为2的倍数，则小红赢。",
+      "bbox_xyxy": [
+        110,
+        646,
+        890,
+        707
+      ],
+      "bbox": [
+        110,
+        646,
+        780,
+        61
+      ],
+      "block_order": 12,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "text",
+      "text": "(1)此游戏是否公平？请说明理由：",
+      "bbox_xyxy": [
+        108,
+        720,
+        367,
+        744
+      ],
+      "bbox": [
+        108,
+        720,
+        259,
+        24
+      ],
+      "block_order": 13,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "text",
+      "text": "(2) 求在这个游戏中，小明和小红同时获胜的概率：",
+      "bbox_xyxy": [
+        103,
+        755,
+        481,
+        780
+      ],
+      "bbox": [
+        103,
+        755,
+        378,
+        25
+      ],
+      "block_order": 14,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "text",
+      "text": "(3) 求所得结果是正数的概率.",
+      "bbox_xyxy": [
+        102,
+        794,
+        328,
+        818
+      ],
+      "bbox": [
+        102,
+        794,
+        226,
+        24
+      ],
+      "block_order": 15,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "text",
+      "text": "19. 如图，点E，F分别在AB，CD上， $ AF \\perp CE $于点O， $ \\angle 1 = \\angle B $， $ \\angle A + \\angle 2 = 90^\\circ $.求证： $ AB \\parallel CD $.请填空.",
+      "bbox_xyxy": [
+        82,
+        986,
+        897,
+        1013
+      ],
+      "bbox": [
+        82,
+        986,
+        815,
+        27
+      ],
+      "block_order": 16,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "text",
+      "text": "证明：∵AF⊥CE(已知)，",
+      "bbox_xyxy": [
+        77,
+        1031,
+        280,
+        1055
+      ],
+      "bbox": [
+        77,
+        1031,
+        203,
+        24
+      ],
+      "block_order": 17,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "text",
+      "text": " $ \\therefore \\angle AOE = 90^\\circ $ (垂直的定义).",
+      "bbox_xyxy": [
+        72,
+        1072,
+        311,
+        1097
+      ],
+      "bbox": [
+        72,
+        1072,
+        239,
+        25
+      ],
+      "block_order": 18,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "text",
+      "text": "又∵∠1=∠B(已知),",
+      "bbox_xyxy": [
+        69,
+        1114,
+        242,
+        1140
+      ],
+      "bbox": [
+        69,
+        1114,
+        173,
+        26
+      ],
+      "block_order": 19,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "text",
+      "text": " $ \\therefore CE//BF(\\underline{\\text{同位角相等}})) $.",
+      "bbox_xyxy": [
+        64,
+        1147,
+        402,
+        1185
+      ],
+      "bbox": [
+        64,
+        1147,
+        338,
+        38
+      ],
+      "block_order": 20,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "text",
+      "text": " $ \\therefore \\angle AFB = \\angle AOE $ (两直线平行，同位角相等)，",
+      "bbox_xyxy": [
+        61,
+        1193,
+        457,
+        1228
+      ],
+      "bbox": [
+        61,
+        1193,
+        396,
+        35
+      ],
+      "block_order": 21,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "image",
+      "text": "",
+      "bbox_xyxy": [
+        660,
+        1031,
+        884,
+        1169
+      ],
+      "bbox": [
+        660,
+        1031,
+        224,
+        138
+      ],
+      "block_order": null,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "number",
+      "text": "第3页，共5页",
+      "bbox_xyxy": [
+        450,
+        1277,
+        562,
+        1300
+      ],
+      "bbox": [
+        450,
+        1277,
+        112,
+        23
+      ],
+      "block_order": null,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    }
+  ]
+}

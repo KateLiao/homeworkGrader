@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "default_subject": "biology",
+  "subjects": [
+    "biology",
+    "chemistry",
+    "chinese",
+    "english",
+    "geography",
+    "history",
+    "math",
+    "physics",
+    "politics"
+  ]
+}

@@ -1,0 +1,384 @@
+{
+  "blocks": [
+    {
+      "label": "doc_title",
+      "text": "期中模拟练习 1",
+      "bbox_xyxy": [
+        339,
+        71,
+        530,
+        108
+      ],
+      "bbox": [
+        339,
+        71,
+        191,
+        37
+      ],
+      "block_order": 1,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "paragraph_title",
+      "text": "一、选择题（本题共10小题，每小题3分，共30分）",
+      "bbox_xyxy": [
+        76,
+        121,
+        548,
+        159
+      ],
+      "bbox": [
+        76,
+        121,
+        472,
+        38
+      ],
+      "block_order": 2,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "text",
+      "text": "1. 下列运算中，正确的是 (D)\nA.  $ b^{3} \\cdot b^{3} = 2b^{3} $ B.  $ a^{12} \\div a^{3} = a^{4} $ C.  $ a^{2} + a^{3} = a^{5} $ D.  $ (a^{5})^{2} = a^{10} $\n2. 歼-20是我国自主研发的第五代战斗机，具备高隐身性、高机动性等特点，它是我国空军崛起的关键，堪称我国航空工业史上最伟大的战斗机。它的报大航速约为每小时3427000m。数据3427000用科学记数法表示为（B）\nA.  $ 0.3427 \\times 10^{7} $ B.  $ 3.427 \\times 10^{6} $ C.  $ 34.27 \\times 10^{5} $ D.  $ 342.7 \\times 10^{3} $\n3. 如图，直线 AB 和 CD 相交于点 O，OE ⊥ CD。若  $ \\angle AOC = 34^{\\circ} $，则  $ \\angle BOE $ 的大小为（D）\nA.  $ 136^{\\circ} $ B.  $ 134^{\\circ} $ C.  $ 126^{\\circ} $ D.  $ 124^{\\circ} $\n4. 下列说法正确的是 (D)\nA. “我市明天下雨的概率为0.6”，意味着我市明天有60%的时间下雨\nB. 任意投掷一枚硬币1000次，出现正面向上的次数不一定是500次\nC. 从一副完整的扑克牌中随机抽取一张牌恰好是红桃K，这是必然事件\nD. “某彩票中奖概率是0.0001”，表示买10000张这种彩票一定会有1张中奖",
+      "bbox_xyxy": [
+        78,
+        151,
+        711,
+        247
+      ],
+      "bbox": [
+        78,
+        151,
+        633,
+        96
+      ],
+      "block_order": 3,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "text",
+      "text": "",
+      "bbox_xyxy": [
+        79,
+        231,
+        948,
+        344
+      ],
+      "bbox": [
+        79,
+        231,
+        869,
+        113
+      ],
+      "block_order": 4,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "text",
+      "text": "",
+      "bbox_xyxy": [
+        81,
+        334,
+        785,
+        417
+      ],
+      "bbox": [
+        81,
+        334,
+        704,
+        83
+      ],
+      "block_order": 5,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "text",
+      "text": "",
+      "bbox_xyxy": [
+        83,
+        416,
+        702,
+        611
+      ],
+      "bbox": [
+        83,
+        416,
+        619,
+        195
+      ],
+      "block_order": 6,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "image",
+      "text": "",
+      "bbox_xyxy": [
+        779,
+        330,
+        944,
+        473
+      ],
+      "bbox": [
+        779,
+        330,
+        165,
+        143
+      ],
+      "block_order": null,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "figure_title",
+      "text": "第 3 题",
+      "bbox_xyxy": [
+        829,
+        487,
+        886,
+        510
+      ],
+      "bbox": [
+        829,
+        487,
+        57,
+        23
+      ],
+      "block_order": null,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "text",
+      "text": "5. 下列运算中，不能用平方差公式运算的是（B）\nA.  $ (-b-c)(-b+c) $\nB.  $ -(x+y)(-x-y) $\nC.  $ (x+y)(x-y) $\nD.  $ (x+y)(2x-2y) $",
+      "bbox_xyxy": [
+        83,
+        603,
+        638,
+        728
+      ],
+      "bbox": [
+        83,
+        603,
+        555,
+        125
+      ],
+      "block_order": 7,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "text",
+      "text": "6. 如图，已知  $ l_{1} \\parallel l_{2} $， $ AB \\parallel CD $， $ CE \\perp l_{2} $ 于点 E， $ FG \\perp l_{2} $ 于点 G，则下列说法中，错误的是（ ）\n\nA.  $ CE \\parallel FG $\n\nB.  $ \\angle CFG + \\angle EGF = 180^\\circ $\n\nC. A，B 两点间的距离就是线段 AB 的长度\n\nD. 点 C 到直线  $ l_{2} $ 的距离就是线段 CD 的长度",
+      "bbox_xyxy": [
+        79,
+        724,
+        944,
+        865
+      ],
+      "bbox": [
+        79,
+        724,
+        865,
+        141
+      ],
+      "block_order": 8,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "image",
+      "text": "",
+      "bbox_xyxy": [
+        219,
+        868,
+        459,
+        1007
+      ],
+      "bbox": [
+        219,
+        868,
+        240,
+        139
+      ],
+      "block_order": null,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "figure_title",
+      "text": "第6题",
+      "bbox_xyxy": [
+        303,
+        1018,
+        365,
+        1042
+      ],
+      "bbox": [
+        303,
+        1018,
+        62,
+        24
+      ],
+      "block_order": null,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "image",
+      "text": "",
+      "bbox_xyxy": [
+        636,
+        874,
+        876,
+        985
+      ],
+      "bbox": [
+        636,
+        874,
+        240,
+        111
+      ],
+      "block_order": null,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "figure_title",
+      "text": "第7题",
+      "bbox_xyxy": [
+        732,
+        1007,
+        793,
+        1032
+      ],
+      "bbox": [
+        732,
+        1007,
+        61,
+        25
+      ],
+      "block_order": null,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "text",
+      "text": "7. 将一副三角板按如图所示方式摆放在一张对边平行的长方形纸片上，其中含 $ 30^{\\circ} $角的直角三角板的斜边与纸片一边贴合，含 $ 45^{\\circ} $角的直角三角板的一个顶点与含 $ 30^{\\circ} $角的直角三角板的直角顶点重合，且两个直角三角板的一条直角边贴合，而含 $ 45^{\\circ} $角的直角三角板的另一个顶点恰好落在纸片的另一边上，那么 $ \\angle1 $的度数是(A)\nA.  $ 10^{\\circ} $ B.  $ 15^{\\circ} $ C.  $ 30^{\\circ} $ D.  $ 45^{\\circ} $",
+      "bbox_xyxy": [
+        43,
+        1047,
+        1019,
+        1231
+      ],
+      "bbox": [
+        43,
+        1047,
+        976,
+        184
+      ],
+      "block_order": 9,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "text",
+      "text": "8. 如图，大正方形与小正方形的面积之差是 8，则阴影部分的面积是 (B)\nA. 8 B. 4 C. 2 D. 1",
+      "bbox_xyxy": [
+        27,
+        1229,
+        699,
+        1323
+      ],
+      "bbox": [
+        27,
+        1229,
+        672,
+        94
+      ],
+      "block_order": 10,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "text",
+      "text": "9. 已知 $ (x-2021)(x-2025)=15 $，则 $ (x-2022)(x-2024) $的值是(B)",
+      "bbox_xyxy": [
+        20,
+        1330,
+        658,
+        1382
+      ],
+      "bbox": [
+        20,
+        1330,
+        638,
+        52
+      ],
+      "block_order": 11,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "image",
+      "text": "",
+      "bbox_xyxy": [
+        813,
+        1175,
+        1021,
+        1316
+      ],
+      "bbox": [
+        813,
+        1175,
+        208,
+        141
+      ],
+      "block_order": null,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "number",
+      "text": "第1页，共4页",
+      "bbox_xyxy": [
+        479,
+        1392,
+        603,
+        1418
+      ],
+      "bbox": [
+        479,
+        1392,
+        124,
+        26
+      ],
+      "block_order": null,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "figure_title",
+      "text": "第 8 题",
+      "bbox_xyxy": [
+        866,
+        1334,
+        932,
+        1361
+      ],
+      "bbox": [
+        866,
+        1334,
+        66,
+        27
+      ],
+      "block_order": null,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    }
+  ]
+}

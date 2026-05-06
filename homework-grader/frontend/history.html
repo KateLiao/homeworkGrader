@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>历史记录 — AI作业批改</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- 导航栏 -->
+<nav class="navbar">
+  <a class="logo" href="index.html">
+    <span class="logo-icon">📝</span>
+    AI作业批改
+  </a>
+  <div class="nav-links">
+    <a href="index.html">上传试卷</a>
+    <a href="history.html" class="active">历史记录</a>
+  </div>
+</nav>
+
+<div class="container">
+  <div style="display:flex; align-items:center; gap:12px; margin-bottom:24px;">
+    <h1 style="font-size:22px; font-weight:700; flex:1;">历史批改记录</h1>
+    <button class="btn btn-ghost" onclick="loadTasks()" style="font-size:14px;">🔄 刷新</button>
+  </div>
+
+  <div class="card">
+    <div id="taskListContent">
+      <div style="text-align:center; padding:32px;">
+        <div class="spinner" style="width:32px;height:32px;margin:0 auto 12px;"></div>
+        <p style="color:var(--text-muted);">加载中...</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="toast-wrap" id="toastWrap"></div>
+
+<script>
+  const API_BASE = location.origin;
+
+  window.addEventListener('DOMContentLoaded', loadTasks);
+
+  async function loadTasks() {
+    try {
+      const resp = await fetch(`${API_BASE}/tasks`);
+      const data = await resp.json();
+      renderTasks(data.tasks || []);
+    } catch(e) {
+      document.getElementById('taskListContent').innerHTML =
+        `<div class="empty-state">
+           <div class="empty-icon">⚠️</div>
+           <p>加载失败：${e.message}</p>
+           <p style="font-size:13px; margin-top:8px;">请确认当前页面同源后端服务已启动</p>
+         </div>`;
+    }
+  }
+
+  function renderTasks(tasks) {
+    const el = document.getElementById('taskListContent');
+    if (tasks.length === 0) {
+      el.innerHTML = `
+        <div class="empty-state">
+          <div class="empty-icon">📭</div>
+          <p>暂无历史记录</p>
+          <a href="index.html" class="btn btn-primary" style="margin-top:16px;">去上传试卷</a>
+        </div>`;
+      return;
+    }
+
+    el.innerHTML = `
+      <ul class="task-list">
+        ${tasks.map(t => renderTaskItem(t)).join('')}
+      </ul>`;
+  }
+
+  function renderTaskItem(t) {
+    const statusBadge = t.status === 'done'
+      ? '<span class="badge badge-success">✅ 完成</span>'
+      : t.status === 'processing'
+      ? '<span class="badge badge-info">⏳ 处理中</span>'
+      : '<span class="badge badge-error">❌ 失败</span>';
+
+    const date = new Date(t.created_at);
+    const dateStr = isNaN(date.getTime()) ? t.created_at
+      : `${date.getMonth()+1}/${date.getDate()} ${date.getHours()}:${String(date.getMinutes()).padStart(2,'0')}`;
+
+    const openReport = t.status === 'done'
+      ? `onclick="window.location.href='report.html?task_id=${t.task_id}'"`
+      : '';
+
+    return `
+      <li class="task-item">
+        <div class="task-item-main" ${openReport} style="${t.status==='done'?'cursor:pointer;':''}">
+          ${statusBadge}
+          <span class="task-id">${t.task_id}</span>
+          <span class="task-meta">${t.source_image_count || 0} 张图</span>
+          <span class="task-meta">${t.question_count || 0} 题</span>
+          <span class="task-meta">${dateStr}</span>
+          ${t.status === 'done'
+            ? '<span style="color:var(--primary); font-size:13px;">查看报告 →</span>'
+            : ''}
+        </div>
+        <button class="btn btn-ghost btn-danger" onclick="deleteTask('${t.task_id}')">删除</button>
+      </li>`;
+  }
+
+  async function deleteTask(taskId) {
+    if (!window.confirm(`确定删除任务 ${taskId} 吗？`)) return;
+    try {
+      const resp = await fetch(`${API_BASE}/tasks/${taskId}`, { method: 'DELETE' });
+      if (!resp.ok) {
+        const err = await resp.json();
+        throw new Error(err.detail || '删除失败');
+      }
+      showToast('删除成功', 'success');
+      loadTasks();
+    } catch (e) {
+      showToast('删除失败：' + e.message, 'error');
+    }
+  }
+
+  function showToast(msg, type = 'info') {
+    const wrap = document.getElementById('toastWrap');
+    const el = document.createElement('div');
+    el.className = `toast ${type}`;
+    el.textContent = msg;
+    wrap.appendChild(el);
+    setTimeout(() => el.remove(), 4000);
+  }
+</script>
+
+</body>
+</html>

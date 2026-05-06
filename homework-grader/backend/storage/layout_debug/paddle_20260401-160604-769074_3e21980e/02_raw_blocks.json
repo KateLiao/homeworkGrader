@@ -1,0 +1,224 @@
+{
+  "blocks": [
+    {
+      "label": "paragraph_title",
+      "text": "第 1 节 长度与时间的测量",
+      "bbox": [
+        1001,
+        429,
+        792,
+        85
+      ],
+      "block_order": 1
+    },
+    {
+      "label": "image",
+      "text": "",
+      "bbox": [
+        398,
+        569,
+        146,
+        139
+      ],
+      "block_order": null
+    },
+    {
+      "label": "paragraph_title",
+      "text": "题型分组基础练",
+      "bbox": [
+        566,
+        609,
+        371,
+        71
+      ],
+      "block_order": 2
+    },
+    {
+      "label": "paragraph_title",
+      "text": "一、长度的单位",
+      "bbox": [
+        372,
+        752,
+        333,
+        58
+      ],
+      "block_order": 3
+    },
+    {
+      "label": "text",
+      "text": "1. 在下面的测量数据后面填上恰当的单位:",
+      "bbox": [
+        457,
+        842,
+        876,
+        63
+      ],
+      "block_order": 4
+    },
+    {
+      "label": "text",
+      "text": "(1) 一支 2B 铅笔的长度大约是 180 $ \\underline{\\text{mm}} $；",
+      "bbox": [
+        469,
+        938,
+        861,
+        62
+      ],
+      "block_order": 5
+    },
+    {
+      "label": "text",
+      "text": "(2) 乒乓球的直径约为 0.04\\_\\_m；",
+      "bbox": [
+        465,
+        1035,
+        778,
+        60
+      ],
+      "block_order": 6
+    },
+    {
+      "label": "text",
+      "text": "（3）食指指甲的宽度约为0.1 $ \\underline{m} $。",
+      "bbox": [
+        459,
+        1129,
+        773,
+        63
+      ],
+      "block_order": 7
+    },
+    {
+      "label": "text",
+      "text": "2. 一张纸的厚度约 70μm =  $ \\underline{7 \\times 10^{-5}} $ m；学生常用直尺长为 20cm =  $ \\underline{2 \\times 10^{7}} $ nm。",
+      "bbox": [
+        433,
+        1203,
+        1514,
+        94
+      ],
+      "block_order": 8
+    },
+    {
+      "label": "text",
+      "text": "3. 小娟走路的步长约为 40 $ \\underline{cm} $（填适当单位），她从篮球场的一端走到另一端共 70 步，由此可估算篮球场的长度为 $ \\underline{28} $ $ \\underline{m} $。",
+      "bbox": [
+        339,
+        1322,
+        2120,
+        183
+      ],
+      "block_order": 9
+    },
+    {
+      "label": "text",
+      "text": "4. 如图所示，2022年4月16日，神舟十三号载人飞船返回舱成功着陆。根据图片提供的信息，下列对返回舱的高度估计更接近实际的是（B）",
+      "bbox": [
+        338,
+        1528,
+        2127,
+        184
+      ],
+      "block_order": 10
+    },
+    {
+      "label": "image",
+      "text": "",
+      "bbox": [
+        862,
+        1746,
+        614,
+        393
+      ],
+      "block_order": null
+    },
+    {
+      "label": "text",
+      "text": "A. 1.5m B. 2.5m C. 5.5m D. 6.5m",
+      "bbox": [
+        427,
+        2170,
+        1007,
+        62
+      ],
+      "block_order": 11
+    },
+    {
+      "label": "text",
+      "text": "5. 下列单位换算的写法中正确的是（D）\nA.  $ 15.16\\mathrm{cm}=15.16\\times10^{-2}\\mathrm{cm}=0.1516\\mathrm{m} $\nB.  $ 15.16\\mathrm{cm}=15.16\\mathrm{cm}\\times10^{-2}\\mathrm{m}=0.1516\\mathrm{m} $\nC.  $ 15.16\\mathrm{cm}=15.16\\div10^{-2}\\mathrm{m}=0.1516\\mathrm{m} $\nD.  $ 15.16\\mathrm{cm}=15.16\\times10^{-2}\\mathrm{m}=0.1516\\mathrm{m} $",
+      "bbox": [
+        400,
+        2264,
+        945,
+        513
+      ],
+      "block_order": 12
+    },
+    {
+      "label": "paragraph_title",
+      "text": "二、长度的测量",
+      "bbox": [
+        294,
+        2816,
+        360,
+        68
+      ],
+      "block_order": 13
+    },
+    {
+      "label": "text",
+      "text": "6. 刻度尺的使用方法：",
+      "bbox": [
+        375,
+        2931,
+        507,
+        66
+      ],
+      "block_order": 14
+    },
+    {
+      "label": "text",
+      "text": "(1) 使用前先看量程、分度值、零刻度线。",
+      "bbox": [
+        385,
+        3015,
+        1218,
+        105
+      ],
+      "block_order": 15
+    },
+    {
+      "label": "text",
+      "text": "(2) 读数时 $ \\underline{\\text{视线}} $要与尺面垂直；",
+      "bbox": [
+        380,
+        3151,
+        806,
+        86
+      ],
+      "block_order": 16
+    },
+    {
+      "label": "text",
+      "text": "(3) 记录测量结果时要记上 $ \\underline{\\text{数值}} $和 $ \\underline{\\text{单位}} $。",
+      "bbox": [
+        366,
+        3259,
+        1149,
+        101
+      ],
+      "block_order": 17
+    },
+    {
+      "label": "text",
+      "text": "7. 如图所示，小明用刻度尺测量铅笔的长度，其中正确的是（B）",
+      "bbox": [
+        324,
+        3392,
+        1575,
+        94
+      ],
+      "block_order": 18
+    }
+  ]
+}

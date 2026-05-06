@@ -1,0 +1,975 @@
+[
+  {
+    "chapter_id": "biology_node_2776",
+    "book_id": "biology_node_2773",
+    "section_title": "生物的特征",
+    "full_path_title": "生物与生物学 / 生物的特征",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_2777",
+    "book_id": "biology_node_2773",
+    "section_title": "生物学研究的主要内容及意义",
+    "full_path_title": "生物与生物学 / 生物学研究的主要内容及意义",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_2775",
+    "book_id": "biology_node_2773",
+    "section_title": "生物与生物学",
+    "full_path_title": "生物与生物学",
+    "level": 1
+  },
+  {
+    "chapter_id": "biology_node_2779",
+    "book_id": "biology_node_2773",
+    "section_title": "科学研究的基本方法",
+    "full_path_title": "生物学的基本研究方法 / 科学研究的基本方法",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_2780",
+    "book_id": "biology_node_2773",
+    "section_title": "科学探究的基本过程",
+    "full_path_title": "生物学的基本研究方法 / 科学探究的基本过程",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_2778",
+    "book_id": "biology_node_2773",
+    "section_title": "生物学的基本研究方法",
+    "full_path_title": "生物学的基本研究方法",
+    "level": 1
+  },
+  {
+    "chapter_id": "biology_node_2773",
+    "book_id": "biology_node_2773",
+    "section_title": "走进生命世界",
+    "full_path_title": "走进生命世界",
+    "level": 0
+  },
+  {
+    "chapter_id": "biology_node_2784",
+    "book_id": "biology_node_2781",
+    "section_title": "调查的基本方法",
+    "full_path_title": "调查周边环境中的生物 / 调查的基本方法",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_2785",
+    "book_id": "biology_node_2781",
+    "section_title": "生物的归类",
+    "full_path_title": "调查周边环境中的生物 / 生物的归类",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_2783",
+    "book_id": "biology_node_2781",
+    "section_title": "调查周边环境中的生物",
+    "full_path_title": "调查周边环境中的生物",
+    "level": 1
+  },
+  {
+    "chapter_id": "biology_node_105008",
+    "book_id": "biology_node_2781",
+    "section_title": "观察周边环境中的生物",
+    "full_path_title": "观察周边环境中的生物",
+    "level": 1
+  },
+  {
+    "chapter_id": "biology_node_2787",
+    "book_id": "biology_node_2781",
+    "section_title": "生物生存的环境及其归类",
+    "full_path_title": "了解生物圈 / 生物生存的环境及其归类",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_2789",
+    "book_id": "biology_node_2781",
+    "section_title": "生物与环境的关系",
+    "full_path_title": "了解生物圈 / 生物与环境的关系",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_2799",
+    "book_id": "biology_node_2781",
+    "section_title": "生物与环境组成生态系统",
+    "full_path_title": "了解生物圈 / 生物与环境组成生态系统",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_2810",
+    "book_id": "biology_node_2781",
+    "section_title": "生物圈是人类与其他生物的共同家园",
+    "full_path_title": "了解生物圈 / 生物圈是人类与其他生物的共同家园",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_2786",
+    "book_id": "biology_node_2781",
+    "section_title": "了解生物圈",
+    "full_path_title": "了解生物圈",
+    "level": 1
+  },
+  {
+    "chapter_id": "biology_node_2781",
+    "book_id": "biology_node_2781",
+    "section_title": "生物和生物圈",
+    "full_path_title": "生物和生物圈",
+    "level": 0
+  },
+  {
+    "chapter_id": "biology_node_2817",
+    "book_id": "biology_node_2815",
+    "section_title": "中学生物学实验的常用工具",
+    "full_path_title": "细胞是生物体结构和功能的基本单位 / 中学生物学实验的常用工具",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_2824",
+    "book_id": "biology_node_2815",
+    "section_title": "动物细胞和植物细胞",
+    "full_path_title": "细胞是生物体结构和功能的基本单位 / 动物细胞和植物细胞",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_2834",
+    "book_id": "biology_node_2815",
+    "section_title": "细胞的生活",
+    "full_path_title": "细胞是生物体结构和功能的基本单位 / 细胞的生活",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_2816",
+    "book_id": "biology_node_2815",
+    "section_title": "细胞是生物体结构和功能的基本单位",
+    "full_path_title": "细胞是生物体结构和功能的基本单位",
+    "level": 1
+  },
+  {
+    "chapter_id": "biology_node_2838",
+    "book_id": "biology_node_2815",
+    "section_title": "细胞通过分裂产生新细胞",
+    "full_path_title": "细胞怎样构成生物体 / 细胞通过分裂产生新细胞",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_2840",
+    "book_id": "biology_node_2815",
+    "section_title": "多细胞生物体的结构层次",
+    "full_path_title": "细胞怎样构成生物体 / 多细胞生物体的结构层次",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_2850",
+    "book_id": "biology_node_2815",
+    "section_title": "单个细胞构成生物体",
+    "full_path_title": "细胞怎样构成生物体 / 单个细胞构成生物体",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_105009",
+    "book_id": "biology_node_2815",
+    "section_title": "制作细胞模型",
+    "full_path_title": "细胞怎样构成生物体 / 制作细胞模型",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_2837",
+    "book_id": "biology_node_2815",
+    "section_title": "细胞怎样构成生物体",
+    "full_path_title": "细胞怎样构成生物体",
+    "level": 1
+  },
+  {
+    "chapter_id": "biology_node_2815",
+    "book_id": "biology_node_2815",
+    "section_title": "生物体的结构层次",
+    "full_path_title": "生物体的结构层次",
+    "level": 0
+  },
+  {
+    "chapter_id": "biology_node_2856",
+    "book_id": "biology_node_2854",
+    "section_title": "藻类、苔藓、蕨类植物",
+    "full_path_title": "生物圈中有哪些绿色植物 / 藻类、苔藓、蕨类植物",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_2860",
+    "book_id": "biology_node_2854",
+    "section_title": "种子植物",
+    "full_path_title": "生物圈中有哪些绿色植物 / 种子植物",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_2855",
+    "book_id": "biology_node_2854",
+    "section_title": "生物圈中有哪些绿色植物",
+    "full_path_title": "生物圈中有哪些绿色植物",
+    "level": 1
+  },
+  {
+    "chapter_id": "biology_node_2865",
+    "book_id": "biology_node_2854",
+    "section_title": "种子的萌发",
+    "full_path_title": "绿色开花植物的一生 / 种子的萌发",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_2873",
+    "book_id": "biology_node_2854",
+    "section_title": "植株的生长",
+    "full_path_title": "绿色开花植物的一生 / 植株的生长",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_2882",
+    "book_id": "biology_node_2854",
+    "section_title": "开花和结果",
+    "full_path_title": "绿色开花植物的一生 / 开花和结果",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_2864",
+    "book_id": "biology_node_2854",
+    "section_title": "绿色开花植物的一生",
+    "full_path_title": "绿色开花植物的一生",
+    "level": 1
+  },
+  {
+    "chapter_id": "biology_node_2890",
+    "book_id": "biology_node_2854",
+    "section_title": "绿色植物的生活需要无机盐",
+    "full_path_title": "绿色植物的生活需要水和无机盐 / 绿色植物的生活需要无机盐",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_2892",
+    "book_id": "biology_node_2854",
+    "section_title": "植物对水分的吸收和运输",
+    "full_path_title": "绿色植物的生活需要水和无机盐 / 植物对水分的吸收和运输",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_2898",
+    "book_id": "biology_node_2854",
+    "section_title": "植物的蒸腾作用",
+    "full_path_title": "绿色植物的生活需要水和无机盐 / 植物的蒸腾作用",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_2889",
+    "book_id": "biology_node_2854",
+    "section_title": "绿色植物的生活需要水和无机盐",
+    "full_path_title": "绿色植物的生活需要水和无机盐",
+    "level": 1
+  },
+  {
+    "chapter_id": "biology_node_2904",
+    "book_id": "biology_node_2854",
+    "section_title": "绿叶在光下制造有机物的实验",
+    "full_path_title": "绿色植物是生物圈中有机物的制造者 / 绿叶在光下制造有机物的实验",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_2905",
+    "book_id": "biology_node_2854",
+    "section_title": "绿叶通过光合作用制造有机物",
+    "full_path_title": "绿色植物是生物圈中有机物的制造者 / 绿叶通过光合作用制造有机物",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_2902",
+    "book_id": "biology_node_2854",
+    "section_title": "绿色植物是生物圈中有机物的制造者",
+    "full_path_title": "绿色植物是生物圈中有机物的制造者",
+    "level": 1
+  },
+  {
+    "chapter_id": "biology_node_2907",
+    "book_id": "biology_node_2854",
+    "section_title": "绿色植物的光合作用",
+    "full_path_title": "绿色植物的光合作用和呼吸作用 / 绿色植物的光合作用",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_2914",
+    "book_id": "biology_node_2854",
+    "section_title": "绿色植物的呼吸作用",
+    "full_path_title": "绿色植物的光合作用和呼吸作用 / 绿色植物的呼吸作用",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_2906",
+    "book_id": "biology_node_2854",
+    "section_title": "绿色植物的光合作用和呼吸作用",
+    "full_path_title": "绿色植物的光合作用和呼吸作用",
+    "level": 1
+  },
+  {
+    "chapter_id": "biology_node_2923",
+    "book_id": "biology_node_2854",
+    "section_title": "光合作用制造的有机物的用途",
+    "full_path_title": "绿色植物在生物圈中的作用 / 光合作用制造的有机物的用途",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_2924",
+    "book_id": "biology_node_2854",
+    "section_title": "绿色植物在维持生物圈的碳---氧平衡中的作用",
+    "full_path_title": "绿色植物在生物圈中的作用 / 绿色植物在维持生物圈的碳---氧平衡中的作用",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_2925",
+    "book_id": "biology_node_2854",
+    "section_title": "生物圈中的水循环",
+    "full_path_title": "绿色植物在生物圈中的作用 / 生物圈中的水循环",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_2926",
+    "book_id": "biology_node_2854",
+    "section_title": "绿色植物在生物圈中的其他作用",
+    "full_path_title": "绿色植物在生物圈中的作用 / 绿色植物在生物圈中的其他作用",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_2921",
+    "book_id": "biology_node_2854",
+    "section_title": "绿色植物在生物圈中的作用",
+    "full_path_title": "绿色植物在生物圈中的作用",
+    "level": 1
+  },
+  {
+    "chapter_id": "biology_node_2931",
+    "book_id": "biology_node_2854",
+    "section_title": "我国主要的植被类型",
+    "full_path_title": "我国的植被类型及现状 / 我国主要的植被类型",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_2932",
+    "book_id": "biology_node_2854",
+    "section_title": "我国植被面临的主要问题",
+    "full_path_title": "我国的植被类型及现状 / 我国植被面临的主要问题",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_2933",
+    "book_id": "biology_node_2854",
+    "section_title": "保护植被，从我做起",
+    "full_path_title": "我国的植被类型及现状 / 保护植被，从我做起",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_2930",
+    "book_id": "biology_node_2854",
+    "section_title": "我国的植被类型及现状",
+    "full_path_title": "我国的植被类型及现状",
+    "level": 1
+  },
+  {
+    "chapter_id": "biology_node_2854",
+    "book_id": "biology_node_2854",
+    "section_title": "生物圈中的绿色植物",
+    "full_path_title": "生物圈中的绿色植物",
+    "level": 0
+  },
+  {
+    "chapter_id": "biology_node_2936",
+    "book_id": "biology_node_2934",
+    "section_title": "人的起源和进化",
+    "full_path_title": "人的由来 / 人的起源和进化",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_2940",
+    "book_id": "biology_node_2934",
+    "section_title": "人的生殖和发育",
+    "full_path_title": "人的由来 / 人的生殖和发育",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_2935",
+    "book_id": "biology_node_2934",
+    "section_title": "人的由来",
+    "full_path_title": "人的由来",
+    "level": 1
+  },
+  {
+    "chapter_id": "biology_node_2951",
+    "book_id": "biology_node_2934",
+    "section_title": "食物中的营养物质",
+    "full_path_title": "人体的营养 / 食物中的营养物质",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_2956",
+    "book_id": "biology_node_2934",
+    "section_title": "消化和吸收",
+    "full_path_title": "人体的营养 / 消化和吸收",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_2964",
+    "book_id": "biology_node_2934",
+    "section_title": "合理营养与食品安全",
+    "full_path_title": "人体的营养 / 合理营养与食品安全",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_2950",
+    "book_id": "biology_node_2934",
+    "section_title": "人体的营养",
+    "full_path_title": "人体的营养",
+    "level": 1
+  },
+  {
+    "chapter_id": "biology_node_2972",
+    "book_id": "biology_node_2934",
+    "section_title": "呼吸系统",
+    "full_path_title": "人体内物质的运输 / 呼吸系统",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_2977",
+    "book_id": "biology_node_2934",
+    "section_title": "气体的交换与运输",
+    "full_path_title": "人体内物质的运输 / 气体的交换与运输",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_2983",
+    "book_id": "biology_node_2934",
+    "section_title": "流动的组织---血液",
+    "full_path_title": "人体内物质的运输 / 流动的组织---血液",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_2989",
+    "book_id": "biology_node_2934",
+    "section_title": "血流的管道---血管",
+    "full_path_title": "人体内物质的运输 / 血流的管道---血管",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_2994",
+    "book_id": "biology_node_2934",
+    "section_title": "输送血液的泵---心脏",
+    "full_path_title": "人体内物质的运输 / 输送血液的泵---心脏",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_3003",
+    "book_id": "biology_node_2934",
+    "section_title": "心脏和血管的保护",
+    "full_path_title": "人体内物质的运输 / 心脏和血管的保护",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_3007",
+    "book_id": "biology_node_2934",
+    "section_title": "输血与血型",
+    "full_path_title": "人体内物质的运输 / 输血与血型",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_2971",
+    "book_id": "biology_node_2934",
+    "section_title": "人体内物质的运输",
+    "full_path_title": "人体内物质的运输",
+    "level": 1
+  },
+  {
+    "chapter_id": "biology_node_3013",
+    "book_id": "biology_node_2934",
+    "section_title": "泌尿系统",
+    "full_path_title": "人体内的废物排入环境 / 泌尿系统",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_3016",
+    "book_id": "biology_node_2934",
+    "section_title": "人体内废物的排出",
+    "full_path_title": "人体内的废物排入环境 / 人体内废物的排出",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_3012",
+    "book_id": "biology_node_2934",
+    "section_title": "人体内的废物排入环境",
+    "full_path_title": "人体内的废物排入环境",
+    "level": 1
+  },
+  {
+    "chapter_id": "biology_node_3023",
+    "book_id": "biology_node_2934",
+    "section_title": "人体对外界环境的感知",
+    "full_path_title": "人体生命活动的调节 / 人体对外界环境的感知",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_3033",
+    "book_id": "biology_node_2934",
+    "section_title": "人体的神经调节",
+    "full_path_title": "人体生命活动的调节 / 人体的神经调节",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_3044",
+    "book_id": "biology_node_2934",
+    "section_title": "人体的激素调节",
+    "full_path_title": "人体生命活动的调节 / 人体的激素调节",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_3022",
+    "book_id": "biology_node_2934",
+    "section_title": "人体生命活动的调节",
+    "full_path_title": "人体生命活动的调节",
+    "level": 1
+  },
+  {
+    "chapter_id": "biology_node_3054",
+    "book_id": "biology_node_2934",
+    "section_title": "人类活动对生态环境的影响",
+    "full_path_title": "人类活动对生物圈的影响 / 人类活动对生态环境的影响",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_3058",
+    "book_id": "biology_node_2934",
+    "section_title": "环境污染对生物的影响",
+    "full_path_title": "人类活动对生物圈的影响 / 环境污染对生物的影响",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_52594",
+    "book_id": "biology_node_2934",
+    "section_title": "保护生态环境的计划和措施",
+    "full_path_title": "人类活动对生物圈的影响 / 保护生态环境的计划和措施",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_3053",
+    "book_id": "biology_node_2934",
+    "section_title": "人类活动对生物圈的影响",
+    "full_path_title": "人类活动对生物圈的影响",
+    "level": 1
+  },
+  {
+    "chapter_id": "biology_node_2934",
+    "book_id": "biology_node_2934",
+    "section_title": "生物圈中的人",
+    "full_path_title": "生物圈中的人",
+    "level": 0
+  },
+  {
+    "chapter_id": "biology_node_3069",
+    "book_id": "biology_node_3067",
+    "section_title": "无脊椎动物类群",
+    "full_path_title": "多种多样的动物类群 / 无脊椎动物类群",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_3076",
+    "book_id": "biology_node_3067",
+    "section_title": "脊椎动物类群",
+    "full_path_title": "多种多样的动物类群 / 脊椎动物类群",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_3090",
+    "book_id": "biology_node_3067",
+    "section_title": "动物在生物圈中的作用",
+    "full_path_title": "多种多样的动物类群 / 动物在生物圈中的作用",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_3068",
+    "book_id": "biology_node_3067",
+    "section_title": "多种多样的动物类群",
+    "full_path_title": "多种多样的动物类群",
+    "level": 1
+  },
+  {
+    "chapter_id": "biology_node_3097",
+    "book_id": "biology_node_3067",
+    "section_title": "细菌和真菌",
+    "full_path_title": "分布广泛的微生物 / 细菌和真菌",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_3116",
+    "book_id": "biology_node_3067",
+    "section_title": "放线菌",
+    "full_path_title": "分布广泛的微生物 / 放线菌",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_3118",
+    "book_id": "biology_node_3067",
+    "section_title": "蓝细菌",
+    "full_path_title": "分布广泛的微生物 / 蓝细菌",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_3120",
+    "book_id": "biology_node_3067",
+    "section_title": "病毒",
+    "full_path_title": "分布广泛的微生物 / 病毒",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_3096",
+    "book_id": "biology_node_3067",
+    "section_title": "分布广泛的微生物",
+    "full_path_title": "分布广泛的微生物",
+    "level": 1
+  },
+  {
+    "chapter_id": "biology_node_3067",
+    "book_id": "biology_node_3067",
+    "section_title": "生物圈中的其他生物",
+    "full_path_title": "生物圈中的其他生物",
+    "level": 0
+  },
+  {
+    "chapter_id": "biology_node_3127",
+    "book_id": "biology_node_3125",
+    "section_title": "脊椎动物运动系统的组成",
+    "full_path_title": "动物的运动 / 脊椎动物运动系统的组成",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_3136",
+    "book_id": "biology_node_3125",
+    "section_title": "运动的完成、方式及意义",
+    "full_path_title": "动物的运动 / 运动的完成、方式及意义",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_3126",
+    "book_id": "biology_node_3125",
+    "section_title": "动物的运动",
+    "full_path_title": "动物的运动",
+    "level": 1
+  },
+  {
+    "chapter_id": "biology_node_3142",
+    "book_id": "biology_node_3125",
+    "section_title": "动物行为的类型与特点",
+    "full_path_title": "动物的行为 / 动物行为的类型与特点",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_3143",
+    "book_id": "biology_node_3125",
+    "section_title": "区分先天性行为和学习行为",
+    "full_path_title": "动物的行为 / 区分先天性行为和学习行为",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_3144",
+    "book_id": "biology_node_3125",
+    "section_title": "研究动物的行为",
+    "full_path_title": "动物的行为 / 研究动物的行为",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_3146",
+    "book_id": "biology_node_3125",
+    "section_title": "社会行为的特征和意义",
+    "full_path_title": "动物的行为 / 社会行为的特征和意义",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_3139",
+    "book_id": "biology_node_3125",
+    "section_title": "动物的行为",
+    "full_path_title": "动物的行为",
+    "level": 1
+  },
+  {
+    "chapter_id": "biology_node_3125",
+    "book_id": "biology_node_3125",
+    "section_title": "动物的运动和行为",
+    "full_path_title": "动物的运动和行为",
+    "level": 0
+  },
+  {
+    "chapter_id": "biology_node_3150",
+    "book_id": "biology_node_3148",
+    "section_title": "尝试对生物进行分类",
+    "full_path_title": "根据生物的特征进行分类 / 尝试对生物进行分类",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_3154",
+    "book_id": "biology_node_3148",
+    "section_title": "从种到界",
+    "full_path_title": "根据生物的特征进行分类 / 从种到界",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_3149",
+    "book_id": "biology_node_3148",
+    "section_title": "根据生物的特征进行分类",
+    "full_path_title": "根据生物的特征进行分类",
+    "level": 1
+  },
+  {
+    "chapter_id": "biology_node_3162",
+    "book_id": "biology_node_3148",
+    "section_title": "认识生物的多样性",
+    "full_path_title": "认识和保护生物的多样性 / 认识生物的多样性",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_106997",
+    "book_id": "biology_node_3148",
+    "section_title": "我国的珍惜动植物资源",
+    "full_path_title": "认识和保护生物的多样性 / 我国的珍惜动植物资源",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_3166",
+    "book_id": "biology_node_3148",
+    "section_title": "保护生物的多样性",
+    "full_path_title": "认识和保护生物的多样性 / 保护生物的多样性",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_3160",
+    "book_id": "biology_node_3148",
+    "section_title": "认识和保护生物的多样性",
+    "full_path_title": "认识和保护生物的多样性",
+    "level": 1
+  },
+  {
+    "chapter_id": "biology_node_3148",
+    "book_id": "biology_node_3148",
+    "section_title": "生物的多样性的认识及其保护",
+    "full_path_title": "生物的多样性的认识及其保护",
+    "level": 0
+  },
+  {
+    "chapter_id": "biology_node_3171",
+    "book_id": "biology_node_3169",
+    "section_title": "植物的生殖",
+    "full_path_title": "生物的生殖和发育 / 植物的生殖",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_3174",
+    "book_id": "biology_node_3169",
+    "section_title": "昆虫的生殖和发育",
+    "full_path_title": "生物的生殖和发育 / 昆虫的生殖和发育",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_3181",
+    "book_id": "biology_node_3169",
+    "section_title": "两栖动物的生殖和发育",
+    "full_path_title": "生物的生殖和发育 / 两栖动物的生殖和发育",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_3184",
+    "book_id": "biology_node_3169",
+    "section_title": "鸟的生殖和发育",
+    "full_path_title": "生物的生殖和发育 / 鸟的生殖和发育",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_3170",
+    "book_id": "biology_node_3169",
+    "section_title": "生物的生殖和发育",
+    "full_path_title": "生物的生殖和发育",
+    "level": 1
+  },
+  {
+    "chapter_id": "biology_node_3188",
+    "book_id": "biology_node_3169",
+    "section_title": "DNA是主要的遗传物质",
+    "full_path_title": "生物的遗传和变异 / DNA是主要的遗传物质",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_3192",
+    "book_id": "biology_node_3169",
+    "section_title": "生物的性状和遗传",
+    "full_path_title": "生物的遗传和变异 / 生物的性状和遗传",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_3202",
+    "book_id": "biology_node_3169",
+    "section_title": "人的性别决定",
+    "full_path_title": "生物的遗传和变异 / 人的性别决定",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_3205",
+    "book_id": "biology_node_3169",
+    "section_title": "遗传病和优生优育",
+    "full_path_title": "生物的遗传和变异 / 遗传病和优生优育",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_3209",
+    "book_id": "biology_node_3169",
+    "section_title": "生物的变异",
+    "full_path_title": "生物的遗传和变异 / 生物的变异",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_3187",
+    "book_id": "biology_node_3169",
+    "section_title": "生物的遗传和变异",
+    "full_path_title": "生物的遗传和变异",
+    "level": 1
+  },
+  {
+    "chapter_id": "biology_node_3214",
+    "book_id": "biology_node_3169",
+    "section_title": "地球上生命的起源",
+    "full_path_title": "生命的起源和生物的进化 / 地球上生命的起源",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_3217",
+    "book_id": "biology_node_3169",
+    "section_title": "生物进化的历程",
+    "full_path_title": "生命的起源和生物的进化 / 生物进化的历程",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_3221",
+    "book_id": "biology_node_3169",
+    "section_title": "生物进化的原因",
+    "full_path_title": "生命的起源和生物的进化 / 生物进化的原因",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_3213",
+    "book_id": "biology_node_3169",
+    "section_title": "生命的起源和生物的进化",
+    "full_path_title": "生命的起源和生物的进化",
+    "level": 1
+  },
+  {
+    "chapter_id": "biology_node_3169",
+    "book_id": "biology_node_3169",
+    "section_title": "生物圈中生命的延续和发展",
+    "full_path_title": "生物圈中生命的延续和发展",
+    "level": 0
+  },
+  {
+    "chapter_id": "biology_node_3229",
+    "book_id": "biology_node_3227",
+    "section_title": "基因工程和转基因技术",
+    "full_path_title": "现代生物技术的应用 / 基因工程和转基因技术",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_3230",
+    "book_id": "biology_node_3227",
+    "section_title": "细胞工程和克隆技术",
+    "full_path_title": "现代生物技术的应用 / 细胞工程和克隆技术",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_3228",
+    "book_id": "biology_node_3227",
+    "section_title": "现代生物技术的应用",
+    "full_path_title": "现代生物技术的应用",
+    "level": 1
+  },
+  {
+    "chapter_id": "biology_node_3232",
+    "book_id": "biology_node_3227",
+    "section_title": "生物技术的安全性问题",
+    "full_path_title": "生物技术的安全性问题",
+    "level": 1
+  },
+  {
+    "chapter_id": "biology_node_3227",
+    "book_id": "biology_node_3227",
+    "section_title": "现代生物技术",
+    "full_path_title": "现代生物技术",
+    "level": 0
+  },
+  {
+    "chapter_id": "biology_node_3235",
+    "book_id": "biology_node_3233",
+    "section_title": "传染病及其预防",
+    "full_path_title": "传染病和免疫 / 传染病及其预防",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_3240",
+    "book_id": "biology_node_3233",
+    "section_title": "免疫与计划免疫",
+    "full_path_title": "传染病和免疫 / 免疫与计划免疫",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_3234",
+    "book_id": "biology_node_3233",
+    "section_title": "传染病和免疫",
+    "full_path_title": "传染病和免疫",
+    "level": 1
+  },
+  {
+    "chapter_id": "biology_node_3247",
+    "book_id": "biology_node_3233",
+    "section_title": "安全用药",
+    "full_path_title": "用药与急救 / 安全用药",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_3251",
+    "book_id": "biology_node_3233",
+    "section_title": "急救",
+    "full_path_title": "用药与急救 / 急救",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_3246",
+    "book_id": "biology_node_3233",
+    "section_title": "用药与急救",
+    "full_path_title": "用药与急救",
+    "level": 1
+  },
+  {
+    "chapter_id": "biology_node_3258",
+    "book_id": "biology_node_3233",
+    "section_title": "评价自己的健康状况",
+    "full_path_title": "了解自己，增进健康 / 评价自己的健康状况",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_3261",
+    "book_id": "biology_node_3233",
+    "section_title": "选择健康的生活方式",
+    "full_path_title": "了解自己，增进健康 / 选择健康的生活方式",
+    "level": 2
+  },
+  {
+    "chapter_id": "biology_node_3257",
+    "book_id": "biology_node_3233",
+    "section_title": "了解自己，增进健康",
+    "full_path_title": "了解自己，增进健康",
+    "level": 1
+  },
+  {
+    "chapter_id": "biology_node_3233",
+    "book_id": "biology_node_3233",
+    "section_title": "健康地生活",
+    "full_path_title": "健康地生活",
+    "level": 0
+  }
+]

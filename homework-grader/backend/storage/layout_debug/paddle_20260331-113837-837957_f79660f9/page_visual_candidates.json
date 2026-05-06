@@ -1,0 +1,88 @@
+{
+  "visual_candidates": [
+    {
+      "candidate_id": "visual_1",
+      "page_index": 0,
+      "label": "image",
+      "bbox": [
+        412,
+        1851,
+        440,
+        435
+      ],
+      "block_order": null,
+      "reading_index": null,
+      "figure_title_question_no": null,
+      "caption_text": "13. 把一转盘先分成两个半圆，再把其中一个半圆等分成三等份，并标上数字如图所示，任意转动转盘，当转盘停止时，指针落在奇数区域的概率是 $ \\underline{\\text{1/6}} $。",
+      "context_before_texts": [
+        "11. 若 2a - 3b + c - 2 = 0，则16^a ÷ 64^b × 4^c =  $ \\underline{16} $.",
+        "12. 有 4 张背面相同，正面分别印有 0, -5,  $ \\pi $, 2.5 的卡片，现将这 4 张卡片背面朝上，从中随机抽取 1 张，恰好抽到正面印有整数的卡片的概率为  $ \\frac{1}{2} $.",
+        "13. 把一转盘先分成两个半圆，再把其中一个半圆等分成三等份，并标上数字如图所示，任意转动转盘，当转盘停止时，指针落在奇数区域的概率是 $ \\underline{\\text{1/6}} $。"
+      ],
+      "context_after_texts": [
+        "14. 如图, 在$\\triangle ABC$中, $\\angle ACB = 95^{\\circ}$, $\\angle B = 35^{\\circ}$, 点D在边AB上, 将$\\triangle BCD$沿CD折叠, 点B落在点B'处, 若B'D//AC, 则$\\angle BDC = \\underline{\\text{110°}}$.",
+        "15. 如图，已知直线AB，CD被直线EF所截，AB/∥CD，点P是平面内位于直线EF右侧的一个动点(点P不在直线AB，CD上).设∠BGP=α，∠DHP=β，在点P的运动过程中，∠P的度数可能是 $ \\underline{\\text{α+β}} $____.(结果用含α，β的式子表示)",
+        "16. (1) 计算:  $ (2x - 1)^{2} - 2(x + 2)(x - 2) $."
+      ],
+      "nearby_text_markdown": "11. 若 2a - 3b + c - 2 = 0，则16^a ÷ 64^b × 4^c =  $ \\underline{16} $.\n\n12. 有 4 张背面相同，正面分别印有 0, -5,  $ \\pi $, 2.5 的卡片，现将这 4 张卡片背面朝上，从中随机抽取 1 张，恰好抽到正面印有整数的卡片的概率为  $ \\frac{1}{2} $.\n\n13. 把一转盘先分成两个半圆，再把其中一个半圆等分成三等份，并标上数字如图所示，任意转动转盘，当转盘停止时，指针落在奇数区域的概率是 $ \\underline{\\text{1/6}} $。\n\n13. 把一转盘先分成两个半圆，再把其中一个半圆等分成三等份，并标上数字如图所示，任意转动转盘，当转盘停止时，指针落在奇数区域的概率是 $ \\underline{\\text{1/6}} $。\n\n14. 如图, 在$\\triangle ABC$中, $\\angle ACB = 95^{\\circ}$, $\\angle B = 35^{\\circ}$, 点D在边AB上, 将$\\triangle BCD$沿CD折叠, 点B落在点B'处, 若B'D//AC, 则$\\angle BDC = \\underline{\\text{110°}}$.\n\n15. 如图，已知直线AB，CD被直线EF所截，AB/∥CD，点P是平面内位于直线EF右侧的一个动点(点P不在直线AB，CD上).设∠BGP=α，∠DHP=β，在点P的运动过程中，∠P的度数可能是 $ \\underline{\\text{α+β}} $____.(结果用含α，β的式子表示)\n\n16. (1) 计算:  $ (2x - 1)^{2} - 2(x + 2)(x - 2) $.",
+      "question_no_hint": 13,
+      "image_base64_length": 83188
+    },
+    {
+      "candidate_id": "visual_2",
+      "page_index": 0,
+      "label": "image",
+      "bbox": [
+        1899,
+        1855,
+        459,
+        418
+      ],
+      "block_order": null,
+      "reading_index": null,
+      "figure_title_question_no": null,
+      "caption_text": "13. 把一转盘先分成两个半圆，再把其中一个半圆等分成三等份，并标上数字如图所示，任意转动转盘，当转盘停止时，指针落在奇数区域的概率是 $ \\underline{\\text{1/6}} $。",
+      "context_before_texts": [
+        "11. 若 2a - 3b + c - 2 = 0，则16^a ÷ 64^b × 4^c =  $ \\underline{16} $.",
+        "12. 有 4 张背面相同，正面分别印有 0, -5,  $ \\pi $, 2.5 的卡片，现将这 4 张卡片背面朝上，从中随机抽取 1 张，恰好抽到正面印有整数的卡片的概率为  $ \\frac{1}{2} $.",
+        "13. 把一转盘先分成两个半圆，再把其中一个半圆等分成三等份，并标上数字如图所示，任意转动转盘，当转盘停止时，指针落在奇数区域的概率是 $ \\underline{\\text{1/6}} $。"
+      ],
+      "context_after_texts": [
+        "14. 如图, 在$\\triangle ABC$中, $\\angle ACB = 95^{\\circ}$, $\\angle B = 35^{\\circ}$, 点D在边AB上, 将$\\triangle BCD$沿CD折叠, 点B落在点B'处, 若B'D//AC, 则$\\angle BDC = \\underline{\\text{110°}}$.",
+        "15. 如图，已知直线AB，CD被直线EF所截，AB/∥CD，点P是平面内位于直线EF右侧的一个动点(点P不在直线AB，CD上).设∠BGP=α，∠DHP=β，在点P的运动过程中，∠P的度数可能是 $ \\underline{\\text{α+β}} $____.(结果用含α，β的式子表示)",
+        "16. (1) 计算:  $ (2x - 1)^{2} - 2(x + 2)(x - 2) $."
+      ],
+      "nearby_text_markdown": "11. 若 2a - 3b + c - 2 = 0，则16^a ÷ 64^b × 4^c =  $ \\underline{16} $.\n\n12. 有 4 张背面相同，正面分别印有 0, -5,  $ \\pi $, 2.5 的卡片，现将这 4 张卡片背面朝上，从中随机抽取 1 张，恰好抽到正面印有整数的卡片的概率为  $ \\frac{1}{2} $.\n\n13. 把一转盘先分成两个半圆，再把其中一个半圆等分成三等份，并标上数字如图所示，任意转动转盘，当转盘停止时，指针落在奇数区域的概率是 $ \\underline{\\text{1/6}} $。\n\n13. 把一转盘先分成两个半圆，再把其中一个半圆等分成三等份，并标上数字如图所示，任意转动转盘，当转盘停止时，指针落在奇数区域的概率是 $ \\underline{\\text{1/6}} $。\n\n14. 如图, 在$\\triangle ABC$中, $\\angle ACB = 95^{\\circ}$, $\\angle B = 35^{\\circ}$, 点D在边AB上, 将$\\triangle BCD$沿CD折叠, 点B落在点B'处, 若B'D//AC, 则$\\angle BDC = \\underline{\\text{110°}}$.\n\n15. 如图，已知直线AB，CD被直线EF所截，AB/∥CD，点P是平面内位于直线EF右侧的一个动点(点P不在直线AB，CD上).设∠BGP=α，∠DHP=β，在点P的运动过程中，∠P的度数可能是 $ \\underline{\\text{α+β}} $____.(结果用含α，β的式子表示)\n\n16. (1) 计算:  $ (2x - 1)^{2} - 2(x + 2)(x - 2) $.",
+      "question_no_hint": 15,
+      "image_base64_length": 79848
+    },
+    {
+      "candidate_id": "visual_3",
+      "page_index": 0,
+      "label": "image",
+      "bbox": [
+        1214,
+        1870,
+        376,
+        386
+      ],
+      "block_order": null,
+      "reading_index": null,
+      "figure_title_question_no": null,
+      "caption_text": "13. 把一转盘先分成两个半圆，再把其中一个半圆等分成三等份，并标上数字如图所示，任意转动转盘，当转盘停止时，指针落在奇数区域的概率是 $ \\underline{\\text{1/6}} $。",
+      "context_before_texts": [
+        "11. 若 2a - 3b + c - 2 = 0，则16^a ÷ 64^b × 4^c =  $ \\underline{16} $.",
+        "12. 有 4 张背面相同，正面分别印有 0, -5,  $ \\pi $, 2.5 的卡片，现将这 4 张卡片背面朝上，从中随机抽取 1 张，恰好抽到正面印有整数的卡片的概率为  $ \\frac{1}{2} $.",
+        "13. 把一转盘先分成两个半圆，再把其中一个半圆等分成三等份，并标上数字如图所示，任意转动转盘，当转盘停止时，指针落在奇数区域的概率是 $ \\underline{\\text{1/6}} $。"
+      ],
+      "context_after_texts": [
+        "14. 如图, 在$\\triangle ABC$中, $\\angle ACB = 95^{\\circ}$, $\\angle B = 35^{\\circ}$, 点D在边AB上, 将$\\triangle BCD$沿CD折叠, 点B落在点B'处, 若B'D//AC, 则$\\angle BDC = \\underline{\\text{110°}}$.",
+        "15. 如图，已知直线AB，CD被直线EF所截，AB/∥CD，点P是平面内位于直线EF右侧的一个动点(点P不在直线AB，CD上).设∠BGP=α，∠DHP=β，在点P的运动过程中，∠P的度数可能是 $ \\underline{\\text{α+β}} $____.(结果用含α，β的式子表示)",
+        "16. (1) 计算:  $ (2x - 1)^{2} - 2(x + 2)(x - 2) $."
+      ],
+      "nearby_text_markdown": "11. 若 2a - 3b + c - 2 = 0，则16^a ÷ 64^b × 4^c =  $ \\underline{16} $.\n\n12. 有 4 张背面相同，正面分别印有 0, -5,  $ \\pi $, 2.5 的卡片，现将这 4 张卡片背面朝上，从中随机抽取 1 张，恰好抽到正面印有整数的卡片的概率为  $ \\frac{1}{2} $.\n\n13. 把一转盘先分成两个半圆，再把其中一个半圆等分成三等份，并标上数字如图所示，任意转动转盘，当转盘停止时，指针落在奇数区域的概率是 $ \\underline{\\text{1/6}} $。\n\n13. 把一转盘先分成两个半圆，再把其中一个半圆等分成三等份，并标上数字如图所示，任意转动转盘，当转盘停止时，指针落在奇数区域的概率是 $ \\underline{\\text{1/6}} $。\n\n14. 如图, 在$\\triangle ABC$中, $\\angle ACB = 95^{\\circ}$, $\\angle B = 35^{\\circ}$, 点D在边AB上, 将$\\triangle BCD$沿CD折叠, 点B落在点B'处, 若B'D//AC, 则$\\angle BDC = \\underline{\\text{110°}}$.\n\n15. 如图，已知直线AB，CD被直线EF所截，AB/∥CD，点P是平面内位于直线EF右侧的一个动点(点P不在直线AB，CD上).设∠BGP=α，∠DHP=β，在点P的运动过程中，∠P的度数可能是 $ \\underline{\\text{α+β}} $____.(结果用含α，β的式子表示)\n\n16. (1) 计算:  $ (2x - 1)^{2} - 2(x + 2)(x - 2) $.",
+      "question_no_hint": 14,
+      "image_base64_length": 67712
+    }
+  ]
+}

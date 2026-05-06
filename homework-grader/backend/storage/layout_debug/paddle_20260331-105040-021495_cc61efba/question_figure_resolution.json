@@ -1,0 +1,16 @@
+{
+  "p4_q2": {
+    "triggered": false,
+    "trigger_reasons": [
+      "题干命中figure提示"
+    ],
+    "candidate_count": 0,
+    "prefiltered_candidates": [],
+    "matched": false,
+    "candidate_id": "",
+    "confidence": 0.0,
+    "reason": "",
+    "needs_stitch": false,
+    "reocr_performed": false
+  }
+}

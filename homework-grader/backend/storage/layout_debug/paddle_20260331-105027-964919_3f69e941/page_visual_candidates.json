@@ -1,0 +1,56 @@
+{
+  "visual_candidates": [
+    {
+      "candidate_id": "visual_1",
+      "page_index": 0,
+      "label": "image",
+      "bbox": [
+        216,
+        2490,
+        485,
+        443
+      ],
+      "block_order": null,
+      "reading_index": null,
+      "caption_text": "7. 从数学的观点看，对以下成语或诗句中的事件判断正确的是(C)\nA. 诗句“清明时节雨纷纷”是必然事件\nB. 诗句“离离原上草，一岁一枯荣”是不可能事件\nC. 成语“守株待兔”是随机事件\nD. 成语“水中捞月”是随机事件",
+      "context_before_texts": [
+        "4. 已知  $ a + b = 4 $,  $ ab = \\frac{15}{4} $, 则  $ a - b $ 的值等于 ( )\nA. 8\nB.  $ \\pm 7 $\nC. 1\nD.  $ \\pm 1 $",
+        "5. 如图，下列推理正确的有(B)\n①因为$\\angle1=\\angle2$，所以$b//c$（同位角相等，两直线平行）；\n②因为$\\angle3=\\angle4$，所以$a//c$（内错角相等，两直线平行）；\n③因为$\\angle4+\\angle5=180^{\\circ}$，所以$b//c$（同旁内角互补，两直线平行）.\nA. 0个 B. 1个 C. 2个 D. 3个",
+        "6. 如图，在Rt△ABC中，∠C = 90°，∠BAF = 148°，AF//BE. 若BE平分∠ABC，则∠BAC = ( )\n\nA. 20°\n\nB. 22°\n\nC. 24°\n\nD. 26°"
+      ],
+      "context_after_texts": [
+        "(第6题)",
+        "7. 从数学的观点看，对以下成语或诗句中的事件判断正确的是(C)\nA. 诗句“清明时节雨纷纷”是必然事件\nB. 诗句“离离原上草，一岁一枯荣”是不可能事件\nC. 成语“守株待兔”是随机事件\nD. 成语“水中捞月”是随机事件"
+      ],
+      "nearby_text_markdown": "4. 已知  $ a + b = 4 $,  $ ab = \\frac{15}{4} $, 则  $ a - b $ 的值等于 ( )\nA. 8\nB.  $ \\pm 7 $\nC. 1\nD.  $ \\pm 1 $\n\n5. 如图，下列推理正确的有(B)\n①因为$\\angle1=\\angle2$，所以$b//c$（同位角相等，两直线平行）；\n②因为$\\angle3=\\angle4$，所以$a//c$（内错角相等，两直线平行）；\n③因为$\\angle4+\\angle5=180^{\\circ}$，所以$b//c$（同旁内角互补，两直线平行）.\nA. 0个 B. 1个 C. 2个 D. 3个\n\n6. 如图，在Rt△ABC中，∠C = 90°，∠BAF = 148°，AF//BE. 若BE平分∠ABC，则∠BAC = ( )\n\nA. 20°\n\nB. 22°\n\nC. 24°\n\nD. 26°\n\n7. 从数学的观点看，对以下成语或诗句中的事件判断正确的是(C)\nA. 诗句“清明时节雨纷纷”是必然事件\nB. 诗句“离离原上草，一岁一枯荣”是不可能事件\nC. 成语“守株待兔”是随机事件\nD. 成语“水中捞月”是随机事件\n\n(第6题)\n\n7. 从数学的观点看，对以下成语或诗句中的事件判断正确的是(C)\nA. 诗句“清明时节雨纷纷”是必然事件\nB. 诗句“离离原上草，一岁一枯荣”是不可能事件\nC. 成语“守株待兔”是随机事件\nD. 成语“水中捞月”是随机事件",
+      "question_no_hint": 7,
+      "image_base64_length": 100408
+    },
+    {
+      "candidate_id": "visual_2",
+      "page_index": 0,
+      "label": "image",
+      "bbox": [
+        2106,
+        2506,
+        507,
+        390
+      ],
+      "block_order": null,
+      "reading_index": null,
+      "caption_text": "6. 如图，在Rt△ABC中，∠C = 90°，∠BAF = 148°，AF//BE. 若BE平分∠ABC，则∠BAC = ( )\n\nA. 20°\n\nB. 22°\n\nC. 24°\n\nD. 26°",
+      "context_before_texts": [
+        "4. 已知  $ a + b = 4 $,  $ ab = \\frac{15}{4} $, 则  $ a - b $ 的值等于 ( )\nA. 8\nB.  $ \\pm 7 $\nC. 1\nD.  $ \\pm 1 $",
+        "5. 如图，下列推理正确的有(B)\n①因为$\\angle1=\\angle2$，所以$b//c$（同位角相等，两直线平行）；\n②因为$\\angle3=\\angle4$，所以$a//c$（内错角相等，两直线平行）；\n③因为$\\angle4+\\angle5=180^{\\circ}$，所以$b//c$（同旁内角互补，两直线平行）.\nA. 0个 B. 1个 C. 2个 D. 3个",
+        "6. 如图，在Rt△ABC中，∠C = 90°，∠BAF = 148°，AF//BE. 若BE平分∠ABC，则∠BAC = ( )\n\nA. 20°\n\nB. 22°\n\nC. 24°\n\nD. 26°"
+      ],
+      "context_after_texts": [
+        "(第6题)",
+        "7. 从数学的观点看，对以下成语或诗句中的事件判断正确的是(C)\nA. 诗句“清明时节雨纷纷”是必然事件\nB. 诗句“离离原上草，一岁一枯荣”是不可能事件\nC. 成语“守株待兔”是随机事件\nD. 成语“水中捞月”是随机事件"
+      ],
+      "nearby_text_markdown": "4. 已知  $ a + b = 4 $,  $ ab = \\frac{15}{4} $, 则  $ a - b $ 的值等于 ( )\nA. 8\nB.  $ \\pm 7 $\nC. 1\nD.  $ \\pm 1 $\n\n5. 如图，下列推理正确的有(B)\n①因为$\\angle1=\\angle2$，所以$b//c$（同位角相等，两直线平行）；\n②因为$\\angle3=\\angle4$，所以$a//c$（内错角相等，两直线平行）；\n③因为$\\angle4+\\angle5=180^{\\circ}$，所以$b//c$（同旁内角互补，两直线平行）.\nA. 0个 B. 1个 C. 2个 D. 3个\n\n6. 如图，在Rt△ABC中，∠C = 90°，∠BAF = 148°，AF//BE. 若BE平分∠ABC，则∠BAC = ( )\n\nA. 20°\n\nB. 22°\n\nC. 24°\n\nD. 26°\n\n6. 如图，在Rt△ABC中，∠C = 90°，∠BAF = 148°，AF//BE. 若BE平分∠ABC，则∠BAC = ( )\n\nA. 20°\n\nB. 22°\n\nC. 24°\n\nD. 26°\n\n(第6题)\n\n7. 从数学的观点看，对以下成语或诗句中的事件判断正确的是(C)\nA. 诗句“清明时节雨纷纷”是必然事件\nB. 诗句“离离原上草，一岁一枯荣”是不可能事件\nC. 成语“守株待兔”是随机事件\nD. 成语“水中捞月”是随机事件",
+      "question_no_hint": 6,
+      "image_base64_length": 90180
+    }
+  ]
+}

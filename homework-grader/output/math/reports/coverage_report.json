@@ -1,0 +1,14 @@
+{
+  "node_total": 1695,
+  "node_type_counts": {
+    "NODE": 124,
+    "KNOWLEDGE_POINT": 518,
+    "TESTING_POINT": 1053
+  },
+  "knowledge_point_total": 518,
+  "mapped_knowledge_point_count": 518,
+  "mapping_coverage_ratio": 1.0,
+  "cascade_books": 11,
+  "cascade_chapters": 61,
+  "prereq_final_edge_count": 100
+}

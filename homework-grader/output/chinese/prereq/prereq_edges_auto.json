@@ -1,0 +1,282 @@
+[
+  {
+    "from_kp_id": "52418",
+    "from_kp_name": "事物说明文",
+    "to_kp_id": "52417",
+    "to_kp_name": "事理说明文",
+    "confidence": 0.52,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "68380",
+    "from_kp_name": "现代汉语实词",
+    "to_kp_id": "68387",
+    "to_kp_name": "现代汉语虚词",
+    "confidence": 0.525,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.83"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "68397",
+    "from_kp_name": "单句的类型",
+    "to_kp_id": "51523",
+    "to_kp_name": "复句的类型",
+    "confidence": 0.52,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "51609",
+    "from_kp_name": "孔子(前551-前479)",
+    "to_kp_id": "51613",
+    "to_kp_name": "孙子(约前551-前479)",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "53851",
+    "from_kp_name": "文学常识综合",
+    "to_kp_id": "52052",
+    "to_kp_name": "文化常识综合",
+    "confidence": 0.975,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.83"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "52418",
+    "from_kp_name": "事物说明文",
+    "to_kp_id": "79847",
+    "to_kp_name": "说明文类别",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "52417",
+    "from_kp_name": "事理说明文",
+    "to_kp_id": "79847",
+    "to_kp_name": "说明文类别",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "79858",
+    "from_kp_name": "立论文",
+    "to_kp_id": "79859",
+    "to_kp_name": "驳论文",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "79858",
+    "from_kp_name": "立论文",
+    "to_kp_id": "52420",
+    "to_kp_name": "政论文",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "79859",
+    "from_kp_name": "驳论文",
+    "to_kp_id": "52420",
+    "to_kp_name": "政论文",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "68397",
+    "from_kp_name": "单句的类型",
+    "to_kp_id": "51516",
+    "to_kp_name": "单句的成分",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "51615",
+    "from_kp_name": "孟子(前372-前289)",
+    "to_kp_id": "51617",
+    "to_kp_name": "荀子(前313-前238)",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "51616",
+    "from_kp_name": "庄子(约前369-前286)",
+    "to_kp_id": "51620",
+    "to_kp_name": "列子(约前649-前606)",
+    "confidence": 0.8045,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.64"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "51650",
+    "from_kp_name": "刘勰(465-520)",
+    "to_kp_id": "66795",
+    "to_kp_name": "吴均（469～520）",
+    "confidence": 0.7853,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.59"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "51666",
+    "from_kp_name": "王维(701-761)",
+    "to_kp_id": "51667",
+    "to_kp_name": "李白(701-762)",
+    "confidence": 0.8,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "51670",
+    "from_kp_name": "杜甫(712-770)",
+    "to_kp_id": "51671",
+    "to_kp_name": "岑参(715-770)",
+    "confidence": 0.8,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "51678",
+    "from_kp_name": "柳宗元(773-819)",
+    "to_kp_id": "51680",
+    "to_kp_name": "元稹(779-831)",
+    "confidence": 0.7853,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.59"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "51680",
+    "from_kp_name": "元稹(779-831)",
+    "to_kp_id": "51681",
+    "to_kp_name": "贾岛(779-843)",
+    "confidence": 0.8,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "51701",
+    "from_kp_name": "司马光(1019-1086)",
+    "to_kp_id": "51702",
+    "to_kp_name": "王安石(1021-1086)",
+    "confidence": 0.8045,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.64"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "51703",
+    "from_kp_name": "沈括(1031-1095)",
+    "to_kp_id": "51704",
+    "to_kp_name": "苏轼(1037-1101)",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "51704",
+    "from_kp_name": "苏轼(1037-1101)",
+    "to_kp_id": "51705",
+    "to_kp_name": "苏辙(1039-1112)",
+    "confidence": 0.83,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.70"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "51726",
+    "from_kp_name": "张养浩(1270-1329)",
+    "to_kp_id": "51728",
+    "to_kp_name": "张可久(约1270-1348)",
+    "confidence": 0.7935,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.61"
+    ],
+    "status": "review_needed"
+  }
+]

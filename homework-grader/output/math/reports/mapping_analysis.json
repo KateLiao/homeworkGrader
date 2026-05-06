@@ -1,0 +1,169 @@
+{
+  "summary": {
+    "all_kp": 518,
+    "mapped_kp": 51,
+    "unmapped_kp": 467,
+    "coverage": 0.0985
+  },
+  "domain_breakdown": [
+    {
+      "domain": "向量的运算",
+      "total": 3,
+      "mapped": 0,
+      "unmapped": 3,
+      "unmapped_ratio": 1.0
+    },
+    {
+      "domain": "观察、猜想与证明",
+      "total": 3,
+      "mapped": 0,
+      "unmapped": 3,
+      "unmapped_ratio": 1.0
+    },
+    {
+      "domain": "UNKNOWN",
+      "total": 1,
+      "mapped": 0,
+      "unmapped": 1,
+      "unmapped_ratio": 1.0
+    },
+    {
+      "domain": "数学竞赛",
+      "total": 55,
+      "mapped": 3,
+      "unmapped": 52,
+      "unmapped_ratio": 0.9455
+    },
+    {
+      "domain": "数与式",
+      "total": 103,
+      "mapped": 6,
+      "unmapped": 97,
+      "unmapped_ratio": 0.9417
+    },
+    {
+      "domain": "函数",
+      "total": 43,
+      "mapped": 4,
+      "unmapped": 39,
+      "unmapped_ratio": 0.907
+    },
+    {
+      "domain": "统计与概率",
+      "total": 38,
+      "mapped": 4,
+      "unmapped": 34,
+      "unmapped_ratio": 0.8947
+    },
+    {
+      "domain": "图形的变化",
+      "total": 65,
+      "mapped": 7,
+      "unmapped": 58,
+      "unmapped_ratio": 0.8923
+    },
+    {
+      "domain": "方程与不等式",
+      "total": 50,
+      "mapped": 6,
+      "unmapped": 44,
+      "unmapped_ratio": 0.88
+    },
+    {
+      "domain": "图形的性质",
+      "total": 130,
+      "mapped": 17,
+      "unmapped": 113,
+      "unmapped_ratio": 0.8692
+    },
+    {
+      "domain": "五四制小学衔接",
+      "total": 27,
+      "mapped": 4,
+      "unmapped": 23,
+      "unmapped_ratio": 0.8519
+    }
+  ],
+  "unmapped_name_prefix_top20": [
+    {
+      "prefix": "二次",
+      "count": 18
+    },
+    {
+      "prefix": "三角",
+      "count": 17
+    },
+    {
+      "prefix": "分式",
+      "count": 14
+    },
+    {
+      "prefix": "分数",
+      "count": 10
+    },
+    {
+      "prefix": "有理",
+      "count": 10
+    },
+    {
+      "prefix": "一元",
+      "count": 10
+    },
+    {
+      "prefix": "平行",
+      "count": 9
+    },
+    {
+      "prefix": "实数",
+      "count": 8
+    },
+    {
+      "prefix": "解一",
+      "count": 8
+    },
+    {
+      "prefix": "整式",
+      "count": 7
+    },
+    {
+      "prefix": "一次",
+      "count": 7
+    },
+    {
+      "prefix": "相似",
+      "count": 6
+    },
+    {
+      "prefix": "二元",
+      "count": 6
+    },
+    {
+      "prefix": "坐标",
+      "count": 6
+    },
+    {
+      "prefix": "旋转",
+      "count": 5
+    },
+    {
+      "prefix": "反比",
+      "count": 5
+    },
+    {
+      "prefix": "统计",
+      "count": 5
+    },
+    {
+      "prefix": "角的",
+      "count": 4
+    },
+    {
+      "prefix": "最简",
+      "count": 4
+    },
+    {
+      "prefix": "圆的",
+      "count": 4
+    }
+  ]
+}

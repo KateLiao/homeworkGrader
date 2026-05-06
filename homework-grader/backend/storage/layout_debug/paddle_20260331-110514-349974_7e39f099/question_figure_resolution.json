@@ -1,0 +1,218 @@
+{
+  "p1_q3": {
+    "triggered": false,
+    "trigger_reasons": [
+      "当前题块未挂接 image/table",
+      "视觉提取未识别到配图"
+    ],
+    "candidate_count": 0,
+    "prefiltered_candidates": [],
+    "matched": false,
+    "candidate_id": "",
+    "confidence": 0.0,
+    "reason": "",
+    "needs_stitch": false,
+    "reocr_performed": false
+  },
+  "p1_q2": {
+    "triggered": false,
+    "trigger_reasons": [
+      "当前题块未挂接 image/table",
+      "视觉提取未识别到配图"
+    ],
+    "candidate_count": 0,
+    "prefiltered_candidates": [],
+    "matched": false,
+    "candidate_id": "",
+    "confidence": 0.0,
+    "reason": "",
+    "needs_stitch": false,
+    "reocr_performed": false
+  },
+  "p1_q1": {
+    "triggered": false,
+    "trigger_reasons": [
+      "当前题块未挂接 image/table",
+      "视觉提取未识别到配图"
+    ],
+    "candidate_count": 0,
+    "prefiltered_candidates": [],
+    "matched": false,
+    "candidate_id": "",
+    "confidence": 0.0,
+    "reason": "",
+    "needs_stitch": false,
+    "reocr_performed": false
+  },
+  "p1_q4": {
+    "triggered": false,
+    "trigger_reasons": [
+      "当前题块未挂接 image/table",
+      "视觉提取未识别到配图"
+    ],
+    "candidate_count": 0,
+    "prefiltered_candidates": [],
+    "matched": false,
+    "candidate_id": "",
+    "confidence": 0.0,
+    "reason": "",
+    "needs_stitch": false,
+    "reocr_performed": false
+  },
+  "p1_q5": {
+    "triggered": false,
+    "trigger_reasons": [
+      "当前题块未挂接 image/table",
+      "视觉提取未识别到配图"
+    ],
+    "candidate_count": 0,
+    "prefiltered_candidates": [],
+    "matched": false,
+    "candidate_id": "",
+    "confidence": 0.0,
+    "reason": "",
+    "needs_stitch": false,
+    "reocr_performed": false
+  },
+  "p1_q6": {
+    "triggered": false,
+    "trigger_reasons": [
+      "题干命中figure提示"
+    ],
+    "candidate_count": 0,
+    "prefiltered_candidates": [],
+    "matched": false,
+    "candidate_id": "",
+    "confidence": 0.0,
+    "reason": "",
+    "needs_stitch": false,
+    "reocr_performed": false
+  },
+  "p1_q7": {
+    "triggered": true,
+    "trigger_reasons": [
+      "题干命中figure提示",
+      "当前题块未挂接 image/table",
+      "OCR 报告有配图但版式未挂接 image/table，以版式为准仍尝试补配"
+    ],
+    "candidate_count": 3,
+    "prefiltered_candidates": [
+      {
+        "candidate_id": "visual_3",
+        "page_index": 0,
+        "label": "image",
+        "bbox": [
+          1214,
+          1870,
+          376,
+          386
+        ],
+        "question_no_hint": 13,
+        "prefilter_score": 175.171
+      },
+      {
+        "candidate_id": "visual_2",
+        "page_index": 0,
+        "label": "image",
+        "bbox": [
+          1899,
+          1855,
+          459,
+          418
+        ],
+        "question_no_hint": 13,
+        "prefilter_score": 170.233
+      },
+      {
+        "candidate_id": "visual_1",
+        "page_index": 0,
+        "label": "image",
+        "bbox": [
+          412,
+          1851,
+          440,
+          435
+        ],
+        "question_no_hint": 13,
+        "prefilter_score": 166.857
+      }
+    ],
+    "matched": true,
+    "candidate_id": "visual_3",
+    "confidence": 0.95,
+    "reason": "题干明确提到'如图'且描述三角形折叠问题（△ABC中，点D在AB上，将△BCD沿CD折叠，B→B'，B'D∥AC），候选图visual_3展示的正是该几何构型：含△ABC、点D在AB上、虚线表示折叠前的B位置、实线B'及B'D∥AC关系，字母标记（A,B,C,D,B'）与题干完全一致；而visual_1是转盘概率图，visual_2是平行线截角图（对应题15），均不匹配题14。",
+    "needs_stitch": false,
+    "reocr_performed": false
+  },
+  "p1_q8": {
+    "triggered": true,
+    "trigger_reasons": [
+      "题干命中figure提示",
+      "当前题块未挂接 image/table",
+      "OCR 报告有配图但版式未挂接 image/table，以版式为准仍尝试补配"
+    ],
+    "candidate_count": 3,
+    "prefiltered_candidates": [
+      {
+        "candidate_id": "visual_3",
+        "page_index": 0,
+        "label": "image",
+        "bbox": [
+          1214,
+          1870,
+          376,
+          386
+        ],
+        "question_no_hint": 13,
+        "prefilter_score": 200.298
+      },
+      {
+        "candidate_id": "visual_2",
+        "page_index": 0,
+        "label": "image",
+        "bbox": [
+          1899,
+          1855,
+          459,
+          418
+        ],
+        "question_no_hint": 13,
+        "prefilter_score": 194.916
+      },
+      {
+        "candidate_id": "visual_1",
+        "page_index": 0,
+        "label": "image",
+        "bbox": [
+          412,
+          1851,
+          440,
+          435
+        ],
+        "question_no_hint": 13,
+        "prefilter_score": 191.873
+      }
+    ],
+    "matched": true,
+    "candidate_id": "visual_2",
+    "confidence": 0.95,
+    "reason": "题干提到直线AB、CD被EF所截，AB∥CD，点P在EF右侧，且涉及∠BGP=α、∠DHP=β；候选图visual_2中清晰显示AB与CD为两条平行线，EF为截线，交点分别为G、H，点P位于EF右侧构成△PGH，字母标记G、H、P与题干完全一致，几何结构匹配度极高。",
+    "needs_stitch": false,
+    "reocr_performed": false
+  },
+  "p1_q9": {
+    "triggered": false,
+    "trigger_reasons": [
+      "当前题块未挂接 image/table",
+      "视觉提取未识别到配图"
+    ],
+    "candidate_count": 0,
+    "prefiltered_candidates": [],
+    "matched": false,
+    "candidate_id": "",
+    "confidence": 0.0,
+    "reason": "",
+    "needs_stitch": false,
+    "reocr_performed": false
+  }
+}

@@ -1,0 +1,362 @@
+[
+  {
+    "candidate_id": "q1",
+    "bbox": [
+      415,
+      300,
+      2166,
+      311
+    ],
+    "is_continuation_candidate": false,
+    "anchor_text": "8. 从一定高度抛一个瓶盖 100 次，落地后盖面朝下的有 55 次，则下列说法中错误的是( B )\nA. 盖面朝下的次数是 55\nB. 盖面朝下的频率是 0.55\nC. 盖面朝下的概率不一定是 0.55\nD. 同样的试验做 200 次，落地后盖面朝下的一定有 110 次",
+    "question_no": 8,
+    "anchor_type": "strong",
+    "reading_index": 0.0,
+    "layout_blocks": [
+      {
+        "label": "text",
+        "text": "8. 从一定高度抛一个瓶盖 100 次，落地后盖面朝下的有 55 次，则下列说法中错误的是( B )\nA. 盖面朝下的次数是 55\nB. 盖面朝下的频率是 0.55\nC. 盖面朝下的概率不一定是 0.55\nD. 同样的试验做 200 次，落地后盖面朝下的一定有 110 次",
+        "bbox": [
+          415,
+          300,
+          2166,
+          311
+        ],
+        "block_order": 1,
+        "reading_index": 0.0
+      }
+    ]
+  },
+  {
+    "candidate_id": "q2",
+    "bbox": [
+      408,
+      607,
+      2234,
+      346
+    ],
+    "is_continuation_candidate": false,
+    "anchor_text": "9. 一个不透明袋子中装有 4 个白球，3 个红球，2 个绿球，1 个黑球，每个球除颜色外都相同。从中随机摸出 1 个球，则下列事件发生的概率为  $ \\frac{3}{10} $ 的是（B）\nA. 摸出白球 B. 摸出红球 C. 摸出绿球 D. 摸出黑球",
+    "question_no": 9,
+    "anchor_type": "strong",
+    "reading_index": 1.0,
+    "layout_blocks": [
+      {
+        "label": "text",
+        "text": "9. 一个不透明袋子中装有 4 个白球，3 个红球，2 个绿球，1 个黑球，每个球除颜色外都相同。从中随机摸出 1 个球，则下列事件发生的概率为  $ \\frac{3}{10} $ 的是（B）\nA. 摸出白球 B. 摸出红球 C. 摸出绿球 D. 摸出黑球",
+        "bbox": [
+          408,
+          607,
+          2234,
+          346
+        ],
+        "block_order": 2,
+        "reading_index": 1.0
+      }
+    ]
+  },
+  {
+    "candidate_id": "q3",
+    "bbox": [
+      408,
+      961,
+      1634,
+      299
+    ],
+    "is_continuation_candidate": false,
+    "anchor_text": "10. 数  $ N = 2^{12} \\times 5^{9} $ 是一个(B)\nA. 10 位数 B. 11 位数 C. 12 位数 D. 13 位数",
+    "question_no": 10,
+    "anchor_type": "strong",
+    "reading_index": 2.0,
+    "layout_blocks": [
+      {
+        "label": "text",
+        "text": "10. 数  $ N = 2^{12} \\times 5^{9} $ 是一个(B)\nA. 10 位数 B. 11 位数 C. 12 位数 D. 13 位数",
+        "bbox": [
+          408,
+          961,
+          1634,
+          197
+        ],
+        "block_order": 3,
+        "reading_index": 2.0
+      },
+      {
+        "label": "paragraph_title",
+        "text": "二、填空题：(本题共5小题，每小题3分，共15分)",
+        "bbox": [
+          413,
+          1180,
+          1121,
+          80
+        ],
+        "block_order": 4,
+        "reading_index": 3.0
+      }
+    ]
+  },
+  {
+    "candidate_id": "q4",
+    "bbox": [
+      407,
+      1257,
+      1139,
+      113
+    ],
+    "is_continuation_candidate": false,
+    "anchor_text": "11. 若 2a - 3b + c - 2 = 0，则16^a ÷ 64^b × 4^c =  $ \\underline{16} $.",
+    "question_no": 11,
+    "anchor_type": "strong",
+    "reading_index": 4.0,
+    "layout_blocks": [
+      {
+        "label": "text",
+        "text": "11. 若 2a - 3b + c - 2 = 0，则16^a ÷ 64^b × 4^c =  $ \\underline{16} $.",
+        "bbox": [
+          407,
+          1257,
+          1139,
+          113
+        ],
+        "block_order": 5,
+        "reading_index": 4.0
+      }
+    ]
+  },
+  {
+    "candidate_id": "q5",
+    "bbox": [
+      399,
+      1373,
+      2251,
+      206
+    ],
+    "is_continuation_candidate": false,
+    "anchor_text": "12. 有 4 张背面相同，正面分别印有 0, -5,  $ \\pi $, 2.5 的卡片，现将这 4 张卡片背面朝上，从中随机抽取 1 张，恰好抽到正面印有整数的卡片的概率为  $ \\frac{1}{2} $.",
+    "question_no": 12,
+    "anchor_type": "strong",
+    "reading_index": 5.0,
+    "layout_blocks": [
+      {
+        "label": "text",
+        "text": "12. 有 4 张背面相同，正面分别印有 0, -5,  $ \\pi $, 2.5 的卡片，现将这 4 张卡片背面朝上，从中随机抽取 1 张，恰好抽到正面印有整数的卡片的概率为  $ \\frac{1}{2} $.",
+        "bbox": [
+          399,
+          1373,
+          2251,
+          206
+        ],
+        "block_order": 6,
+        "reading_index": 5.0
+      }
+    ]
+  },
+  {
+    "candidate_id": "q6",
+    "bbox": [
+      397,
+      1588,
+      2285,
+      809
+    ],
+    "is_continuation_candidate": false,
+    "anchor_text": "13. 把一转盘先分成两个半圆，再把其中一个半圆等分成三等份，并标上数字如图所示，任意转动转盘，当转盘停止时，指针落在奇数区域的概率是 $ \\underline{\\text{1/6}} $。",
+    "question_no": 13,
+    "anchor_type": "strong",
+    "reading_index": 6.0,
+    "layout_blocks": [
+      {
+        "label": "text",
+        "text": "13. 把一转盘先分成两个半圆，再把其中一个半圆等分成三等份，并标上数字如图所示，任意转动转盘，当转盘停止时，指针落在奇数区域的概率是 $ \\underline{\\text{1/6}} $。",
+        "bbox": [
+          397,
+          1588,
+          2285,
+          206
+        ],
+        "block_order": 7,
+        "reading_index": 6.0
+      },
+      {
+        "label": "image",
+        "text": "",
+        "bbox": [
+          412,
+          1851,
+          440,
+          435
+        ],
+        "block_order": null,
+        "reading_index": 6.5
+      },
+      {
+        "label": "figure_title",
+        "text": "(第 13 题)",
+        "bbox": [
+          450,
+          2338,
+          215,
+          59
+        ],
+        "block_order": null,
+        "reading_index": 6.51
+      }
+    ]
+  },
+  {
+    "candidate_id": "q7",
+    "bbox": [
+      326,
+      1870,
+      2432,
+      768
+    ],
+    "is_continuation_candidate": false,
+    "anchor_text": "14. 如图, 在$\\triangle ABC$中, $\\angle ACB = 95^{\\circ}$, $\\angle B = 35^{\\circ}$, 点D在边AB上, 将$\\triangle BCD$沿CD折叠, 点B落在点B'处, 若B'D//AC, 则$\\angle BDC = \\underline{\\text{110°}}$.",
+    "question_no": 14,
+    "anchor_type": "strong",
+    "reading_index": 7.0,
+    "layout_blocks": [
+      {
+        "label": "text",
+        "text": "14. 如图, 在$\\triangle ABC$中, $\\angle ACB = 95^{\\circ}$, $\\angle B = 35^{\\circ}$, 点D在边AB上, 将$\\triangle BCD$沿CD折叠, 点B落在点B'处, 若B'D//AC, 则$\\angle BDC = \\underline{\\text{110°}}$.",
+        "bbox": [
+          326,
+          2435,
+          2432,
+          203
+        ],
+        "block_order": 8,
+        "reading_index": 7.0
+      },
+      {
+        "label": "image",
+        "text": "",
+        "bbox": [
+          1214,
+          1870,
+          376,
+          386
+        ],
+        "block_order": null,
+        "reading_index": 7.5
+      },
+      {
+        "label": "figure_title",
+        "text": "(第 14 题)",
+        "bbox": [
+          1221,
+          2330,
+          208,
+          59
+        ],
+        "block_order": null,
+        "reading_index": 7.51
+      }
+    ]
+  },
+  {
+    "candidate_id": "q8",
+    "bbox": [
+      281,
+      1855,
+      2482,
+      1146
+    ],
+    "is_continuation_candidate": false,
+    "anchor_text": "15. 如图，已知直线AB，CD被直线EF所截，AB/∥CD，点P是平面内位于直线EF右侧的一个动点(点P不在直线AB，CD上).设∠BGP=α，∠DHP=β，在点P的运动过程中，∠P的度数可能是 $ \\underline{\\text{α+β}} $____.(结果用含α，β的式子表示)",
+    "question_no": 15,
+    "anchor_type": "strong",
+    "reading_index": 8.0,
+    "layout_blocks": [
+      {
+        "label": "text",
+        "text": "15. 如图，已知直线AB，CD被直线EF所截，AB/∥CD，点P是平面内位于直线EF右侧的一个动点(点P不在直线AB，CD上).设∠BGP=α，∠DHP=β，在点P的运动过程中，∠P的度数可能是 $ \\underline{\\text{α+β}} $____.(结果用含α，β的式子表示)",
+        "bbox": [
+          281,
+          2668,
+          2482,
+          333
+        ],
+        "block_order": 9,
+        "reading_index": 8.0
+      },
+      {
+        "label": "image",
+        "text": "",
+        "bbox": [
+          1899,
+          1855,
+          459,
+          418
+        ],
+        "block_order": null,
+        "reading_index": 8.5
+      },
+      {
+        "label": "figure_title",
+        "text": "(第 15 题)",
+        "bbox": [
+          2019,
+          2326,
+          210,
+          60
+        ],
+        "block_order": null,
+        "reading_index": 8.51
+      }
+    ]
+  },
+  {
+    "candidate_id": "q9",
+    "bbox": [
+      254,
+      3166,
+      2625,
+      456
+    ],
+    "is_continuation_candidate": false,
+    "anchor_text": "16. (1) 计算:  $ (2x - 1)^{2} - 2(x + 2)(x - 2) $.",
+    "question_no": 16,
+    "anchor_type": "strong",
+    "reading_index": 9.0,
+    "layout_blocks": [
+      {
+        "label": "text",
+        "text": "16. (1) 计算:  $ (2x - 1)^{2} - 2(x + 2)(x - 2) $.",
+        "bbox": [
+          254,
+          3166,
+          1058,
+          84
+        ],
+        "block_order": 11,
+        "reading_index": 9.0
+      },
+      {
+        "label": "text",
+        "text": "解: 原式 =  $ 4x^{2} - 4x + 1 - 2(x^{2} - 4) $\n\n $ = 4x^{2} - 4x + 1 - 2x^{2} + 8 $\n\n $ = 2x^{2} - 4x + 8 $\n(2) 解方程:  $ (x-3)(x-2)=(x+9)(x+1)+4. $",
+        "bbox": [
+          350,
+          3245,
+          1002,
+          377
+        ],
+        "block_order": 12,
+        "reading_index": 10.0
+      },
+      {
+        "label": "text",
+        "text": "$x^{2}-2x-3x+6=x^{2}+x+9x+9+4$",
+        "bbox": [
+          1671,
+          3255,
+          1208,
+          110
+        ],
+        "block_order": 15,
+        "reading_index": 11.0
+      }
+    ]
+  }
+]

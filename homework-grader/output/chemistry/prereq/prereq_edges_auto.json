@@ -1,0 +1,288 @@
+[
+  {
+    "from_kp_id": "155",
+    "from_kp_name": "空气的组成",
+    "to_kp_id": "164",
+    "to_kp_name": "空气的应用",
+    "confidence": 0.94,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.60"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "539",
+    "from_kp_name": "实验安全问题及处理",
+    "to_kp_id": "52507",
+    "to_kp_name": "科学探究的基本环节的辨析",
+    "confidence": 0.85,
+    "source": "rule",
+    "evidence": [
+      "operation_to_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "539",
+    "from_kp_name": "实验安全问题及处理",
+    "to_kp_id": "542",
+    "to_kp_name": "探究蜡烛及其燃烧",
+    "confidence": 0.8676,
+    "source": "rule",
+    "evidence": [
+      "operation_to_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "539",
+    "from_kp_name": "实验安全问题及处理",
+    "to_kp_id": "545",
+    "to_kp_name": "探究人体吸入空气和呼出气体",
+    "confidence": 0.85,
+    "source": "rule",
+    "evidence": [
+      "operation_to_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "540",
+    "from_kp_name": "化学实验室安全规则",
+    "to_kp_id": "52507",
+    "to_kp_name": "科学探究的基本环节的辨析",
+    "confidence": 0.8643,
+    "source": "rule",
+    "evidence": [
+      "operation_to_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "540",
+    "from_kp_name": "化学实验室安全规则",
+    "to_kp_id": "542",
+    "to_kp_name": "探究蜡烛及其燃烧",
+    "confidence": 0.85,
+    "source": "rule",
+    "evidence": [
+      "operation_to_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "540",
+    "from_kp_name": "化学实验室安全规则",
+    "to_kp_id": "545",
+    "to_kp_name": "探究人体吸入空气和呼出气体",
+    "confidence": 0.85,
+    "source": "rule",
+    "evidence": [
+      "operation_to_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "22",
+    "from_kp_name": "分解反应",
+    "to_kp_id": "23",
+    "to_kp_name": "复分解反应",
+    "confidence": 0.9,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.89"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "34",
+    "from_kp_name": "质量守恒定律分析",
+    "to_kp_id": "38",
+    "to_kp_name": "质量守恒定律的应用",
+    "confidence": 0.8324,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.71"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "187",
+    "from_kp_name": "工业制取氧气",
+    "to_kp_id": "188",
+    "to_kp_name": "实验室制取氧气",
+    "confidence": 0.7962,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "212",
+    "from_kp_name": "二氧化碳的制取",
+    "to_kp_id": "224",
+    "to_kp_name": "二氧化碳",
+    "confidence": 0.8409,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.73"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "224",
+    "from_kp_name": "二氧化碳",
+    "to_kp_id": "234",
+    "to_kp_name": "一氧化碳",
+    "confidence": 0.85,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.75"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "259",
+    "from_kp_name": "金属与氧气反应",
+    "to_kp_id": "260",
+    "to_kp_name": "金属与酸反应",
+    "confidence": 0.8577,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.77"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "259",
+    "from_kp_name": "金属与氧气反应",
+    "to_kp_id": "263",
+    "to_kp_name": "金属与盐溶液反应",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "260",
+    "from_kp_name": "金属与酸反应",
+    "to_kp_id": "263",
+    "to_kp_name": "金属与盐溶液反应",
+    "confidence": 0.8357,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.71"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "348",
+    "from_kp_name": "溶质的质量分数",
+    "to_kp_id": "352",
+    "to_kp_name": "配制一定溶质质量分数的溶液",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "364",
+    "from_kp_name": "常见酸主要性质及用途",
+    "to_kp_id": "377",
+    "to_kp_name": "常见碱主要性质及用途",
+    "confidence": 0.9,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.90"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "373",
+    "from_kp_name": "酸的化学性质",
+    "to_kp_id": "387",
+    "to_kp_name": "碱的化学性质",
+    "confidence": 0.8833,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.83"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "395",
+    "from_kp_name": "中和反应原理",
+    "to_kp_id": "398",
+    "to_kp_name": "中和反应的应用",
+    "confidence": 0.7962,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "449",
+    "from_kp_name": "人体内的常量元素",
+    "to_kp_id": "451",
+    "to_kp_name": "人体内的微量元素",
+    "confidence": 0.9,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.88"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "588",
+    "from_kp_name": "物质的鉴别",
+    "to_kp_id": "592",
+    "to_kp_name": "物质的推断",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "74853",
+    "from_kp_name": "实验的设计与操作",
+    "to_kp_id": "74856",
+    "to_kp_name": "实验的设计与评价",
+    "confidence": 0.85,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.75"
+    ],
+    "status": "review_needed"
+  }
+]

@@ -1,0 +1,6 @@
+﻿kp_id,kp_name,chapter_id,book_id,grade,volume,section_title,full_path_title,score,source,reason
+3643,方程,8_math_volume1_bnu_new_c5-5,8_math_volume1_bnu_new,8,上册,*5 三元一次方程组,第五章 二元一次方程组 / *5 三元一次方程组,0.7455,auto_match,substring
+77930,比,9_math_volume1_bnu_c4-1,9_math_volume1_bnu,9,上册,1 成比例线段,第四章 图形的相似 / 1 成比例线段,0.7143,auto_match,substring
+77930,比,9_math_volume1_bnu_c6-1,9_math_volume1_bnu,9,上册,1 反比例函数,第六章 反比例函数 / 1 反比例函数,0.7143,auto_match,substring
+77930,比,9_math_volume1_bnu_c6,9_math_volume1_bnu,9,上册,第六章 反比例函数,第六章 反比例函数,0.6889,auto_match,substring
+74369,圆,9_math_volume2_bnu_c3-2,9_math_volume2_bnu,9,下册,2 圆的对称性,第三章 圆 / 2 圆的对称性,0.7143,auto_match,substring

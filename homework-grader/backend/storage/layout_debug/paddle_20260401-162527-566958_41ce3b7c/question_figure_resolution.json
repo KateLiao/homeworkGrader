@@ -1,0 +1,200 @@
+{
+  "p1_q1": {
+    "triggered": false,
+    "trigger_reasons": [
+      "视觉提取未识别到配图"
+    ],
+    "candidate_count": 0,
+    "prefiltered_candidates": [],
+    "matched": false,
+    "candidate_id": "",
+    "confidence": 0.0,
+    "reason": "",
+    "needs_stitch": false,
+    "reocr_performed": false
+  },
+  "p1_q3": {
+    "triggered": false,
+    "trigger_reasons": [
+      "当前题块未挂接 image/table",
+      "视觉提取未识别到配图"
+    ],
+    "candidate_count": 0,
+    "prefiltered_candidates": [],
+    "matched": false,
+    "candidate_id": "",
+    "confidence": 0.0,
+    "reason": "",
+    "needs_stitch": false,
+    "reocr_performed": false
+  },
+  "p1_q2": {
+    "triggered": false,
+    "trigger_reasons": [
+      "当前题块未挂接 image/table",
+      "视觉提取未识别到配图"
+    ],
+    "candidate_count": 0,
+    "prefiltered_candidates": [],
+    "matched": false,
+    "candidate_id": "",
+    "confidence": 0.0,
+    "reason": "",
+    "needs_stitch": false,
+    "reocr_performed": false
+  },
+  "p1_q4": {
+    "triggered": false,
+    "trigger_reasons": [
+      "当前题块未挂接 image/table",
+      "视觉提取未识别到配图"
+    ],
+    "candidate_count": 0,
+    "prefiltered_candidates": [],
+    "matched": false,
+    "candidate_id": "",
+    "confidence": 0.0,
+    "reason": "",
+    "needs_stitch": false,
+    "reocr_performed": false
+  },
+  "p1_q5": {
+    "triggered": false,
+    "trigger_reasons": [
+      "题干命中figure提示"
+    ],
+    "candidate_count": 0,
+    "prefiltered_candidates": [],
+    "matched": false,
+    "candidate_id": "",
+    "confidence": 0.0,
+    "reason": "",
+    "needs_stitch": false,
+    "reocr_performed": false
+  },
+  "p1_q6": {
+    "triggered": false,
+    "trigger_reasons": [
+      "当前题块未挂接 image/table",
+      "视觉提取未识别到配图"
+    ],
+    "candidate_count": 0,
+    "prefiltered_candidates": [],
+    "matched": false,
+    "candidate_id": "",
+    "confidence": 0.0,
+    "reason": "",
+    "needs_stitch": false,
+    "reocr_performed": false
+  },
+  "p1_q7": {
+    "triggered": false,
+    "trigger_reasons": [
+      "当前题块未挂接 image/table",
+      "视觉提取未识别到配图"
+    ],
+    "candidate_count": 0,
+    "prefiltered_candidates": [],
+    "matched": false,
+    "candidate_id": "",
+    "confidence": 0.0,
+    "reason": "",
+    "needs_stitch": false,
+    "reocr_performed": false
+  },
+  "p1_q8": {
+    "triggered": true,
+    "trigger_reasons": [
+      "题干命中figure提示",
+      "当前题块未挂接 image/table",
+      "OCR 报告有配图但版式未挂接 image/table，以版式为准仍尝试补配"
+    ],
+    "candidate_count": 6,
+    "prefiltered_candidates": [
+      {
+        "candidate_id": "visual_2",
+        "page_index": 0,
+        "label": "image",
+        "bbox": [
+          862,
+          1746,
+          614,
+          393
+        ],
+        "question_no_hint": 4,
+        "prefilter_score": 65.361
+      },
+      {
+        "candidate_id": "visual_1",
+        "page_index": 0,
+        "label": "image",
+        "bbox": [
+          398,
+          569,
+          146,
+          139
+        ],
+        "question_no_hint": 1,
+        "prefilter_score": 50.883
+      },
+      {
+        "candidate_id": "visual_1",
+        "page_index": 1,
+        "label": "image",
+        "bbox": [
+          1850,
+          357,
+          405,
+          219
+        ],
+        "question_no_hint": 9,
+        "prefilter_score": 32.0
+      },
+      {
+        "candidate_id": "visual_2",
+        "page_index": 1,
+        "label": "image",
+        "bbox": [
+          1412,
+          370,
+          392,
+          210
+        ],
+        "question_no_hint": 9,
+        "prefilter_score": 32.0
+      },
+      {
+        "candidate_id": "visual_3",
+        "page_index": 1,
+        "label": "image",
+        "bbox": [
+          954,
+          385,
+          405,
+          199
+        ],
+        "question_no_hint": 8,
+        "prefilter_score": 32.0
+      },
+      {
+        "candidate_id": "visual_4",
+        "page_index": 1,
+        "label": "image",
+        "bbox": [
+          515,
+          483,
+          379,
+          117
+        ],
+        "question_no_hint": 8,
+        "prefilter_score": 32.0
+      }
+    ],
+    "matched": true,
+    "candidate_id": "visual_3",
+    "confidence": 0.92,
+    "reason": "题干为第7题‘小明用刻度尺测量铅笔的长度，其中正确的是’，而候选 visual_3 展示了铅笔与刻度尺的错误读数方式（视线斜视），与题干语义高度一致；其图中铅笔左端对齐0刻度、右端在4cm处、视线从斜上方观察，正是常见错误选项（如A）的典型图示；且该图出现在题号8附近，但题干明确说‘如图所示’，而当前题目图片中仅显示文字无图，需依赖外部图；其余候选中：visual_1（书本图标）无关；visual_2（返回舱）属题4；visual_1/visual_2 page1 的图是题9的正确读数（视线垂直），但题7问‘其中正确的是’，应含多个选项图对比，而 visual_3 是唯一展示错误读数视角的图，符合选择题中‘正确 vs 错误’对比逻辑；结合题干末尾括号内已填‘B’，暗示图中应有A/B两种读法，visual_3 极可能是A选项图（斜视），与B（垂直）形成对比。",
+    "needs_stitch": true,
+    "reocr_performed": true
+  }
+}

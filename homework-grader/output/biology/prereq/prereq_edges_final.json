@@ -1,0 +1,422 @@
+[
+  {
+    "from_kp_id": "2800",
+    "from_kp_name": "生态系统的概念",
+    "to_kp_id": "2804",
+    "to_kp_name": "生态系统中能量流动的过程及特点",
+    "confidence": 0.9182,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "2800",
+    "from_kp_name": "生态系统的概念",
+    "to_kp_id": "2805",
+    "to_kp_name": "生态系统中物质循环的含义及特点",
+    "confidence": 0.9182,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "2801",
+    "from_kp_name": "生态系统的组成成分及各成分的功能",
+    "to_kp_id": "2804",
+    "to_kp_name": "生态系统中能量流动的过程及特点",
+    "confidence": 0.9081,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "2801",
+    "from_kp_name": "生态系统的组成成分及各成分的功能",
+    "to_kp_id": "2805",
+    "to_kp_name": "生态系统中物质循环的含义及特点",
+    "confidence": 0.9081,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "2801",
+    "from_kp_name": "生态系统的组成成分及各成分的功能",
+    "to_kp_id": "2808",
+    "to_kp_name": "生态系统具有一定的自动调节能力",
+    "confidence": 0.9081,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "2812",
+    "from_kp_name": "生态系统的类型",
+    "to_kp_id": "2814",
+    "to_kp_name": "保护生态系统与人类对环境的影响",
+    "confidence": 0.9182,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "2851",
+    "from_kp_name": "单细胞生物的结构和生活",
+    "to_kp_id": "2852",
+    "to_kp_name": "观察草履虫并探究其趋性",
+    "confidence": 0.85,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "2866",
+    "from_kp_name": "种子的结构及各部分的功能",
+    "to_kp_id": "2869",
+    "to_kp_name": "种子萌发的环境条件及探究实验",
+    "confidence": 0.8962,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "2883",
+    "from_kp_name": "花的类型、结构及各部分的功能",
+    "to_kp_id": "2887",
+    "to_kp_name": "探究果实发育过程中体积的变化",
+    "confidence": 0.8607,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "2915",
+    "from_kp_name": "呼吸作用的概念",
+    "to_kp_id": "2916",
+    "to_kp_name": "植物呼吸作用消耗氧气的探究",
+    "confidence": 0.925,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "2915",
+    "from_kp_name": "呼吸作用的概念",
+    "to_kp_id": "2917",
+    "to_kp_name": "植物呼吸作用产生二氧化碳的探究",
+    "confidence": 0.9182,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "2915",
+    "from_kp_name": "呼吸作用的概念",
+    "to_kp_id": "2918",
+    "to_kp_name": "植物呼吸作用释放能量的探究",
+    "confidence": 0.925,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "2915",
+    "from_kp_name": "呼吸作用的概念",
+    "to_kp_id": "2920",
+    "to_kp_name": "呼吸作用原理在生产、生活中的应用",
+    "confidence": 0.9152,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "2916",
+    "from_kp_name": "植物呼吸作用消耗氧气的探究",
+    "to_kp_id": "2920",
+    "to_kp_name": "呼吸作用原理在生产、生活中的应用",
+    "confidence": 0.9017,
+    "source": "rule",
+    "evidence": [
+      "operation_to_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "2917",
+    "from_kp_name": "植物呼吸作用产生二氧化碳的探究",
+    "to_kp_id": "2920",
+    "to_kp_name": "呼吸作用原理在生产、生活中的应用",
+    "confidence": 0.9177,
+    "source": "rule",
+    "evidence": [
+      "operation_to_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "2918",
+    "from_kp_name": "植物呼吸作用释放能量的探究",
+    "to_kp_id": "2920",
+    "to_kp_name": "呼吸作用原理在生产、生活中的应用",
+    "confidence": 0.9017,
+    "source": "rule",
+    "evidence": [
+      "operation_to_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "2957",
+    "from_kp_name": "消化系统的组成",
+    "to_kp_id": "2958",
+    "to_kp_name": "探究馒头在口腔中的变化",
+    "confidence": 0.8667,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3024",
+    "from_kp_name": "眼球的结构与视觉的形成",
+    "to_kp_id": "3027",
+    "to_kp_name": "眼球成像的实验",
+    "confidence": 0.9,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3034",
+    "from_kp_name": "神经系统的组成及各部分的功能",
+    "to_kp_id": "3037",
+    "to_kp_name": "膝跳反射实验",
+    "confidence": 0.85,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3035",
+    "from_kp_name": "神经元的结构及功能",
+    "to_kp_id": "3037",
+    "to_kp_name": "膝跳反射实验",
+    "confidence": 0.85,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3103",
+    "from_kp_name": "细菌的形态和结构",
+    "to_kp_id": "52595",
+    "to_kp_name": "观察酵母菌和霉菌",
+    "confidence": 0.8875,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3105",
+    "from_kp_name": "真菌的种类和结构",
+    "to_kp_id": "52595",
+    "to_kp_name": "观察酵母菌和霉菌",
+    "confidence": 0.8875,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3193",
+    "from_kp_name": "遗传的概念及实例",
+    "to_kp_id": "3195",
+    "to_kp_name": "基因控制生物的性状及相关实验",
+    "confidence": 0.8909,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3193",
+    "from_kp_name": "遗传的概念及实例",
+    "to_kp_id": "3198",
+    "to_kp_name": "孟德尔杂交实验的过程及解释",
+    "confidence": 0.8786,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3194",
+    "from_kp_name": "生物的性状与相对性状的概念",
+    "to_kp_id": "3195",
+    "to_kp_name": "基因控制生物的性状及相关实验",
+    "confidence": 0.9167,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3194",
+    "from_kp_name": "生物的性状与相对性状的概念",
+    "to_kp_id": "3198",
+    "to_kp_name": "孟德尔杂交实验的过程及解释",
+    "confidence": 0.8615,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3210",
+    "from_kp_name": "变异的概念及实例",
+    "to_kp_id": "3212",
+    "to_kp_name": "遗传变异在育种中的应用",
+    "confidence": 0.8974,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3211",
+    "from_kp_name": "生物变异的类型和原因",
+    "to_kp_id": "3212",
+    "to_kp_name": "遗传变异在育种中的应用",
+    "confidence": 0.8929,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  }
+]

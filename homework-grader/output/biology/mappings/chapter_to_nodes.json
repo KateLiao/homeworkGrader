@@ -1,0 +1,8724 @@
+{
+  "generated_at": 1774350721,
+  "mode": "tree",
+  "chapters": [
+    {
+      "book_id": "biology_node_2773",
+      "book_name": "走进生命世界",
+      "chapter_id": "biology_node_2776",
+      "section_title": "生物的特征",
+      "full_path_title": "生物与生物学 / 生物的特征",
+      "level": 2,
+      "parent_chapter_id": "biology_node_2775",
+      "source": "tree",
+      "main_kp_ids": [
+        "2776"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "2776",
+          "name": "生物的特征"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "2776"
+      ]
+    },
+    {
+      "book_id": "biology_node_2773",
+      "book_name": "走进生命世界",
+      "chapter_id": "biology_node_2777",
+      "section_title": "生物学研究的主要内容及意义",
+      "full_path_title": "生物与生物学 / 生物学研究的主要内容及意义",
+      "level": 2,
+      "parent_chapter_id": "biology_node_2775",
+      "source": "tree",
+      "main_kp_ids": [
+        "2777"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "2777",
+          "name": "生物学研究的主要内容及意义"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "2777"
+      ]
+    },
+    {
+      "book_id": "biology_node_2773",
+      "book_name": "走进生命世界",
+      "chapter_id": "biology_node_2775",
+      "section_title": "生物与生物学",
+      "full_path_title": "生物与生物学",
+      "level": 1,
+      "parent_chapter_id": "biology_node_2773",
+      "source": "tree",
+      "main_kp_ids": [
+        "2777",
+        "2776"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "2777",
+          "name": "生物学研究的主要内容及意义"
+        },
+        {
+          "id": "2776",
+          "name": "生物的特征"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "2775",
+        "2777",
+        "2776"
+      ]
+    },
+    {
+      "book_id": "biology_node_2773",
+      "book_name": "走进生命世界",
+      "chapter_id": "biology_node_2779",
+      "section_title": "科学研究的基本方法",
+      "full_path_title": "生物学的基本研究方法 / 科学研究的基本方法",
+      "level": 2,
+      "parent_chapter_id": "biology_node_2778",
+      "source": "tree",
+      "main_kp_ids": [
+        "2779"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "2779",
+          "name": "科学研究的基本方法"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "2779"
+      ]
+    },
+    {
+      "book_id": "biology_node_2773",
+      "book_name": "走进生命世界",
+      "chapter_id": "biology_node_2780",
+      "section_title": "科学探究的基本过程",
+      "full_path_title": "生物学的基本研究方法 / 科学探究的基本过程",
+      "level": 2,
+      "parent_chapter_id": "biology_node_2778",
+      "source": "tree",
+      "main_kp_ids": [
+        "2780"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "2780",
+          "name": "科学探究的基本过程"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "2780"
+      ]
+    },
+    {
+      "book_id": "biology_node_2773",
+      "book_name": "走进生命世界",
+      "chapter_id": "biology_node_2778",
+      "section_title": "生物学的基本研究方法",
+      "full_path_title": "生物学的基本研究方法",
+      "level": 1,
+      "parent_chapter_id": "biology_node_2773",
+      "source": "tree",
+      "main_kp_ids": [
+        "2780",
+        "2779"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "2780",
+          "name": "科学探究的基本过程"
+        },
+        {
+          "id": "2779",
+          "name": "科学研究的基本方法"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "2778",
+        "2780",
+        "2779"
+      ]
+    },
+    {
+      "book_id": "biology_node_2773",
+      "book_name": "走进生命世界",
+      "chapter_id": "biology_node_2773",
+      "section_title": "走进生命世界",
+      "full_path_title": "走进生命世界",
+      "level": 0,
+      "parent_chapter_id": "",
+      "source": "tree",
+      "main_kp_ids": [
+        "2780",
+        "2779",
+        "2777",
+        "2776"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "2780",
+          "name": "科学探究的基本过程"
+        },
+        {
+          "id": "2779",
+          "name": "科学研究的基本方法"
+        },
+        {
+          "id": "2777",
+          "name": "生物学研究的主要内容及意义"
+        },
+        {
+          "id": "2776",
+          "name": "生物的特征"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "2773",
+        "2778",
+        "2780",
+        "2779",
+        "2775",
+        "2777",
+        "2776"
+      ]
+    },
+    {
+      "book_id": "biology_node_2781",
+      "book_name": "生物和生物圈",
+      "chapter_id": "biology_node_2784",
+      "section_title": "调查的基本方法",
+      "full_path_title": "调查周边环境中的生物 / 调查的基本方法",
+      "level": 2,
+      "parent_chapter_id": "biology_node_2783",
+      "source": "tree",
+      "main_kp_ids": [
+        "2784"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "2784",
+          "name": "调查的基本方法"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "2784"
+      ]
+    },
+    {
+      "book_id": "biology_node_2781",
+      "book_name": "生物和生物圈",
+      "chapter_id": "biology_node_2785",
+      "section_title": "生物的归类",
+      "full_path_title": "调查周边环境中的生物 / 生物的归类",
+      "level": 2,
+      "parent_chapter_id": "biology_node_2783",
+      "source": "tree",
+      "main_kp_ids": [
+        "2785"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "2785",
+          "name": "生物的归类"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "2785"
+      ]
+    },
+    {
+      "book_id": "biology_node_2781",
+      "book_name": "生物和生物圈",
+      "chapter_id": "biology_node_2783",
+      "section_title": "调查周边环境中的生物",
+      "full_path_title": "调查周边环境中的生物",
+      "level": 1,
+      "parent_chapter_id": "biology_node_2781",
+      "source": "tree",
+      "main_kp_ids": [
+        "2785",
+        "2784"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "2785",
+          "name": "生物的归类"
+        },
+        {
+          "id": "2784",
+          "name": "调查的基本方法"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "2783",
+        "2785",
+        "2784"
+      ]
+    },
+    {
+      "book_id": "biology_node_2781",
+      "book_name": "生物和生物圈",
+      "chapter_id": "biology_node_105008",
+      "section_title": "观察周边环境中的生物",
+      "full_path_title": "观察周边环境中的生物",
+      "level": 1,
+      "parent_chapter_id": "biology_node_2781",
+      "source": "tree",
+      "main_kp_ids": [
+        "105008"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "105008",
+          "name": "观察周边环境中的生物"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "105008"
+      ]
+    },
+    {
+      "book_id": "biology_node_2781",
+      "book_name": "生物和生物圈",
+      "chapter_id": "biology_node_2787",
+      "section_title": "生物生存的环境及其归类",
+      "full_path_title": "了解生物圈 / 生物生存的环境及其归类",
+      "level": 2,
+      "parent_chapter_id": "biology_node_2786",
+      "source": "tree",
+      "main_kp_ids": [
+        "2787"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "2787",
+          "name": "生物生存的环境及其归类"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "2787"
+      ]
+    },
+    {
+      "book_id": "biology_node_2781",
+      "book_name": "生物和生物圈",
+      "chapter_id": "biology_node_2789",
+      "section_title": "生物与环境的关系",
+      "full_path_title": "了解生物圈 / 生物与环境的关系",
+      "level": 2,
+      "parent_chapter_id": "biology_node_2786",
+      "source": "tree",
+      "main_kp_ids": [
+        "2797",
+        "2796",
+        "2795",
+        "2794",
+        "2793",
+        "2792",
+        "2791",
+        "2790"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "2797",
+          "name": "探究植物对空气湿度的影响"
+        },
+        {
+          "id": "2796",
+          "name": "生物对环境的影响"
+        },
+        {
+          "id": "2795",
+          "name": "保护色、警戒色和拟态"
+        },
+        {
+          "id": "2794",
+          "name": "生物对环境的适应"
+        },
+        {
+          "id": "2793",
+          "name": "生物与生物之间有密切的联系"
+        },
+        {
+          "id": "2792",
+          "name": "生物因素对生物的影响"
+        },
+        {
+          "id": "2791",
+          "name": "探究光对鼠妇分布的影响"
+        },
+        {
+          "id": "2790",
+          "name": "非生物因素对生物的影响"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "2789",
+        "2797",
+        "2796",
+        "2795",
+        "2794",
+        "2793",
+        "2792",
+        "2791",
+        "2790"
+      ]
+    },
+    {
+      "book_id": "biology_node_2781",
+      "book_name": "生物和生物圈",
+      "chapter_id": "biology_node_2799",
+      "section_title": "生物与环境组成生态系统",
+      "full_path_title": "了解生物圈 / 生物与环境组成生态系统",
+      "level": 2,
+      "parent_chapter_id": "biology_node_2786",
+      "source": "tree",
+      "main_kp_ids": [
+        "2809",
+        "2808",
+        "2805",
+        "2804",
+        "2803",
+        "2802",
+        "2801",
+        "2800"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "2809",
+          "name": "建设生态家园"
+        },
+        {
+          "id": "2808",
+          "name": "生态系统具有一定的自动调节能力"
+        },
+        {
+          "id": "2805",
+          "name": "生态系统中物质循环的含义及特点"
+        },
+        {
+          "id": "2804",
+          "name": "生态系统中能量流动的过程及特点"
+        },
+        {
+          "id": "2803",
+          "name": "有毒物质通过食物链积累"
+        },
+        {
+          "id": "2802",
+          "name": "食物链和食物网"
+        },
+        {
+          "id": "2801",
+          "name": "生态系统的组成成分及各成分的功能"
+        },
+        {
+          "id": "2800",
+          "name": "生态系统的概念"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "2799",
+        "2809",
+        "2808",
+        "2805",
+        "2804",
+        "2803",
+        "2802",
+        "2801",
+        "2800"
+      ]
+    },
+    {
+      "book_id": "biology_node_2781",
+      "book_name": "生物和生物圈",
+      "chapter_id": "biology_node_2810",
+      "section_title": "生物圈是人类与其他生物的共同家园",
+      "full_path_title": "了解生物圈 / 生物圈是人类与其他生物的共同家园",
+      "level": 2,
+      "parent_chapter_id": "biology_node_2786",
+      "source": "tree",
+      "main_kp_ids": [
+        "2814",
+        "2813",
+        "2812",
+        "2811"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "2814",
+          "name": "保护生态系统与人类对环境的影响"
+        },
+        {
+          "id": "2813",
+          "name": "生物圈是一个统一的整体"
+        },
+        {
+          "id": "2812",
+          "name": "生态系统的类型"
+        },
+        {
+          "id": "2811",
+          "name": "生物圈的范围"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "2810",
+        "2814",
+        "2813",
+        "2812",
+        "2811"
+      ]
+    },
+    {
+      "book_id": "biology_node_2781",
+      "book_name": "生物和生物圈",
+      "chapter_id": "biology_node_2786",
+      "section_title": "了解生物圈",
+      "full_path_title": "了解生物圈",
+      "level": 1,
+      "parent_chapter_id": "biology_node_2781",
+      "source": "tree",
+      "main_kp_ids": [
+        "2814",
+        "2813",
+        "2812",
+        "2811",
+        "2809",
+        "2808",
+        "2805",
+        "2804",
+        "2803",
+        "2802",
+        "2801",
+        "2800",
+        "2797",
+        "2796",
+        "2795",
+        "2794",
+        "2793",
+        "2792",
+        "2791",
+        "2790",
+        "2787"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "2814",
+          "name": "保护生态系统与人类对环境的影响"
+        },
+        {
+          "id": "2813",
+          "name": "生物圈是一个统一的整体"
+        },
+        {
+          "id": "2812",
+          "name": "生态系统的类型"
+        },
+        {
+          "id": "2811",
+          "name": "生物圈的范围"
+        },
+        {
+          "id": "2809",
+          "name": "建设生态家园"
+        },
+        {
+          "id": "2808",
+          "name": "生态系统具有一定的自动调节能力"
+        },
+        {
+          "id": "2805",
+          "name": "生态系统中物质循环的含义及特点"
+        },
+        {
+          "id": "2804",
+          "name": "生态系统中能量流动的过程及特点"
+        },
+        {
+          "id": "2803",
+          "name": "有毒物质通过食物链积累"
+        },
+        {
+          "id": "2802",
+          "name": "食物链和食物网"
+        },
+        {
+          "id": "2801",
+          "name": "生态系统的组成成分及各成分的功能"
+        },
+        {
+          "id": "2800",
+          "name": "生态系统的概念"
+        },
+        {
+          "id": "2797",
+          "name": "探究植物对空气湿度的影响"
+        },
+        {
+          "id": "2796",
+          "name": "生物对环境的影响"
+        },
+        {
+          "id": "2795",
+          "name": "保护色、警戒色和拟态"
+        },
+        {
+          "id": "2794",
+          "name": "生物对环境的适应"
+        },
+        {
+          "id": "2793",
+          "name": "生物与生物之间有密切的联系"
+        },
+        {
+          "id": "2792",
+          "name": "生物因素对生物的影响"
+        },
+        {
+          "id": "2791",
+          "name": "探究光对鼠妇分布的影响"
+        },
+        {
+          "id": "2790",
+          "name": "非生物因素对生物的影响"
+        },
+        {
+          "id": "2787",
+          "name": "生物生存的环境及其归类"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "2786",
+        "2810",
+        "2814",
+        "2813",
+        "2812",
+        "2811",
+        "2799",
+        "2809",
+        "2808",
+        "2805",
+        "2804",
+        "2803",
+        "2802",
+        "2801",
+        "2800",
+        "2789",
+        "2797",
+        "2796",
+        "2795",
+        "2794",
+        "2793",
+        "2792",
+        "2791",
+        "2790",
+        "2787"
+      ]
+    },
+    {
+      "book_id": "biology_node_2781",
+      "book_name": "生物和生物圈",
+      "chapter_id": "biology_node_2781",
+      "section_title": "生物和生物圈",
+      "full_path_title": "生物和生物圈",
+      "level": 0,
+      "parent_chapter_id": "",
+      "source": "tree",
+      "main_kp_ids": [
+        "2814",
+        "2813",
+        "2812",
+        "2811",
+        "2809",
+        "2808",
+        "2805",
+        "2804",
+        "2803",
+        "2802",
+        "2801",
+        "2800",
+        "2797",
+        "2796",
+        "2795",
+        "2794",
+        "2793",
+        "2792",
+        "2791",
+        "2790",
+        "2787",
+        "105008",
+        "2785",
+        "2784"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "2814",
+          "name": "保护生态系统与人类对环境的影响"
+        },
+        {
+          "id": "2813",
+          "name": "生物圈是一个统一的整体"
+        },
+        {
+          "id": "2812",
+          "name": "生态系统的类型"
+        },
+        {
+          "id": "2811",
+          "name": "生物圈的范围"
+        },
+        {
+          "id": "2809",
+          "name": "建设生态家园"
+        },
+        {
+          "id": "2808",
+          "name": "生态系统具有一定的自动调节能力"
+        },
+        {
+          "id": "2805",
+          "name": "生态系统中物质循环的含义及特点"
+        },
+        {
+          "id": "2804",
+          "name": "生态系统中能量流动的过程及特点"
+        },
+        {
+          "id": "2803",
+          "name": "有毒物质通过食物链积累"
+        },
+        {
+          "id": "2802",
+          "name": "食物链和食物网"
+        },
+        {
+          "id": "2801",
+          "name": "生态系统的组成成分及各成分的功能"
+        },
+        {
+          "id": "2800",
+          "name": "生态系统的概念"
+        },
+        {
+          "id": "2797",
+          "name": "探究植物对空气湿度的影响"
+        },
+        {
+          "id": "2796",
+          "name": "生物对环境的影响"
+        },
+        {
+          "id": "2795",
+          "name": "保护色、警戒色和拟态"
+        },
+        {
+          "id": "2794",
+          "name": "生物对环境的适应"
+        },
+        {
+          "id": "2793",
+          "name": "生物与生物之间有密切的联系"
+        },
+        {
+          "id": "2792",
+          "name": "生物因素对生物的影响"
+        },
+        {
+          "id": "2791",
+          "name": "探究光对鼠妇分布的影响"
+        },
+        {
+          "id": "2790",
+          "name": "非生物因素对生物的影响"
+        },
+        {
+          "id": "2787",
+          "name": "生物生存的环境及其归类"
+        },
+        {
+          "id": "105008",
+          "name": "观察周边环境中的生物"
+        },
+        {
+          "id": "2785",
+          "name": "生物的归类"
+        },
+        {
+          "id": "2784",
+          "name": "调查的基本方法"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "2781",
+        "2786",
+        "2810",
+        "2814",
+        "2813",
+        "2812",
+        "2811",
+        "2799",
+        "2809",
+        "2808",
+        "2805",
+        "2804",
+        "2803",
+        "2802",
+        "2801",
+        "2800",
+        "2789",
+        "2797",
+        "2796",
+        "2795",
+        "2794",
+        "2793",
+        "2792",
+        "2791",
+        "2790",
+        "2787",
+        "105008",
+        "2783",
+        "2785",
+        "2784"
+      ]
+    },
+    {
+      "book_id": "biology_node_2815",
+      "book_name": "生物体的结构层次",
+      "chapter_id": "biology_node_2817",
+      "section_title": "中学生物学实验的常用工具",
+      "full_path_title": "细胞是生物体结构和功能的基本单位 / 中学生物学实验的常用工具",
+      "level": 2,
+      "parent_chapter_id": "biology_node_2816",
+      "source": "tree",
+      "main_kp_ids": [
+        "2820",
+        "2819",
+        "2818"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [
+        "2823",
+        "2822",
+        "2821"
+      ],
+      "main_kp": [
+        {
+          "id": "2820",
+          "name": "光学显微镜的使用步骤及注意事项"
+        },
+        {
+          "id": "2819",
+          "name": "光学显微镜的结构和各部分的功能"
+        },
+        {
+          "id": "2818",
+          "name": "生物实验中常用工具及正确操作方法"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [
+        {
+          "id": "2823",
+          "name": "显微镜的成像特点及应用"
+        },
+        {
+          "id": "2822",
+          "name": "显微镜的镜头及其放大倍数"
+        },
+        {
+          "id": "2821",
+          "name": "学生使用显微镜常见问题及解决办法"
+        }
+      ],
+      "all_node_ids": [
+        "2817",
+        "2823",
+        "2822",
+        "2821",
+        "2820",
+        "2819",
+        "2818"
+      ]
+    },
+    {
+      "book_id": "biology_node_2815",
+      "book_name": "生物体的结构层次",
+      "chapter_id": "biology_node_2824",
+      "section_title": "动物细胞和植物细胞",
+      "full_path_title": "细胞是生物体结构和功能的基本单位 / 动物细胞和植物细胞",
+      "level": 2,
+      "parent_chapter_id": "biology_node_2816",
+      "source": "tree",
+      "main_kp_ids": [
+        "2832",
+        "52584",
+        "79877",
+        "52583",
+        "2831",
+        "2830",
+        "2829",
+        "2828",
+        "2827",
+        "2826",
+        "2825"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [
+        "2833"
+      ],
+      "main_kp": [
+        {
+          "id": "2832",
+          "name": "细胞核的功能"
+        },
+        {
+          "id": "52584",
+          "name": "叶绿体和线粒体"
+        },
+        {
+          "id": "79877",
+          "name": "液泡"
+        },
+        {
+          "id": "52583",
+          "name": "细胞质的功能"
+        },
+        {
+          "id": "2831",
+          "name": "细胞膜的功能"
+        },
+        {
+          "id": "2830",
+          "name": "细胞壁及其功能"
+        },
+        {
+          "id": "2829",
+          "name": "动物细胞的基本结构"
+        },
+        {
+          "id": "2828",
+          "name": "植物细胞的基本结构"
+        },
+        {
+          "id": "2827",
+          "name": "生物图的画法及注意事项"
+        },
+        {
+          "id": "2826",
+          "name": "观察人的口腔上皮细胞"
+        },
+        {
+          "id": "2825",
+          "name": "制作并观察植物细胞临时装片"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [
+        {
+          "id": "2833",
+          "name": "动植物细胞的异同"
+        }
+      ],
+      "all_node_ids": [
+        "2824",
+        "2833",
+        "2832",
+        "52584",
+        "79877",
+        "52583",
+        "2831",
+        "2830",
+        "2829",
+        "2828",
+        "2827",
+        "2826",
+        "2825"
+      ]
+    },
+    {
+      "book_id": "biology_node_2815",
+      "book_name": "生物体的结构层次",
+      "chapter_id": "biology_node_2834",
+      "section_title": "细胞的生活",
+      "full_path_title": "细胞是生物体结构和功能的基本单位 / 细胞的生活",
+      "level": 2,
+      "parent_chapter_id": "biology_node_2816",
+      "source": "tree",
+      "main_kp_ids": [
+        "52586",
+        "52585",
+        "2836",
+        "2835"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "52586",
+          "name": "细胞核是控制中心"
+        },
+        {
+          "id": "52585",
+          "name": "细胞膜能够控制物质的进出"
+        },
+        {
+          "id": "2836",
+          "name": "细胞生活需要的能量"
+        },
+        {
+          "id": "2835",
+          "name": "细胞生活需要的物质"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "2834",
+        "52586",
+        "52585",
+        "2836",
+        "2835"
+      ]
+    },
+    {
+      "book_id": "biology_node_2815",
+      "book_name": "生物体的结构层次",
+      "chapter_id": "biology_node_2816",
+      "section_title": "细胞是生物体结构和功能的基本单位",
+      "full_path_title": "细胞是生物体结构和功能的基本单位",
+      "level": 1,
+      "parent_chapter_id": "biology_node_2815",
+      "source": "tree",
+      "main_kp_ids": [
+        "52586",
+        "52585",
+        "2836",
+        "2835",
+        "2832",
+        "52584",
+        "79877",
+        "52583",
+        "2831",
+        "2830",
+        "2829",
+        "2828",
+        "2827",
+        "2826",
+        "2825",
+        "2820",
+        "2819",
+        "2818"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [
+        "2833",
+        "2823",
+        "2822",
+        "2821"
+      ],
+      "main_kp": [
+        {
+          "id": "52586",
+          "name": "细胞核是控制中心"
+        },
+        {
+          "id": "52585",
+          "name": "细胞膜能够控制物质的进出"
+        },
+        {
+          "id": "2836",
+          "name": "细胞生活需要的能量"
+        },
+        {
+          "id": "2835",
+          "name": "细胞生活需要的物质"
+        },
+        {
+          "id": "2832",
+          "name": "细胞核的功能"
+        },
+        {
+          "id": "52584",
+          "name": "叶绿体和线粒体"
+        },
+        {
+          "id": "79877",
+          "name": "液泡"
+        },
+        {
+          "id": "52583",
+          "name": "细胞质的功能"
+        },
+        {
+          "id": "2831",
+          "name": "细胞膜的功能"
+        },
+        {
+          "id": "2830",
+          "name": "细胞壁及其功能"
+        },
+        {
+          "id": "2829",
+          "name": "动物细胞的基本结构"
+        },
+        {
+          "id": "2828",
+          "name": "植物细胞的基本结构"
+        },
+        {
+          "id": "2827",
+          "name": "生物图的画法及注意事项"
+        },
+        {
+          "id": "2826",
+          "name": "观察人的口腔上皮细胞"
+        },
+        {
+          "id": "2825",
+          "name": "制作并观察植物细胞临时装片"
+        },
+        {
+          "id": "2820",
+          "name": "光学显微镜的使用步骤及注意事项"
+        },
+        {
+          "id": "2819",
+          "name": "光学显微镜的结构和各部分的功能"
+        },
+        {
+          "id": "2818",
+          "name": "生物实验中常用工具及正确操作方法"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [
+        {
+          "id": "2833",
+          "name": "动植物细胞的异同"
+        },
+        {
+          "id": "2823",
+          "name": "显微镜的成像特点及应用"
+        },
+        {
+          "id": "2822",
+          "name": "显微镜的镜头及其放大倍数"
+        },
+        {
+          "id": "2821",
+          "name": "学生使用显微镜常见问题及解决办法"
+        }
+      ],
+      "all_node_ids": [
+        "2816",
+        "2834",
+        "52586",
+        "52585",
+        "2836",
+        "2835",
+        "2824",
+        "2833",
+        "2832",
+        "52584",
+        "79877",
+        "52583",
+        "2831",
+        "2830",
+        "2829",
+        "2828",
+        "2827",
+        "2826",
+        "2825",
+        "2817",
+        "2823",
+        "2822",
+        "2821",
+        "2820",
+        "2819",
+        "2818"
+      ]
+    },
+    {
+      "book_id": "biology_node_2815",
+      "book_name": "生物体的结构层次",
+      "chapter_id": "biology_node_2838",
+      "section_title": "细胞通过分裂产生新细胞",
+      "full_path_title": "细胞怎样构成生物体 / 细胞通过分裂产生新细胞",
+      "level": 2,
+      "parent_chapter_id": "biology_node_2837",
+      "source": "tree",
+      "main_kp_ids": [
+        "53663",
+        "53662"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "53663",
+          "name": "细胞的分裂"
+        },
+        {
+          "id": "53662",
+          "name": "细胞的生长"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "2838",
+        "53663",
+        "53662"
+      ]
+    },
+    {
+      "book_id": "biology_node_2815",
+      "book_name": "生物体的结构层次",
+      "chapter_id": "biology_node_2840",
+      "section_title": "多细胞生物体的结构层次",
+      "full_path_title": "细胞怎样构成生物体 / 多细胞生物体的结构层次",
+      "level": 2,
+      "parent_chapter_id": "biology_node_2837",
+      "source": "tree",
+      "main_kp_ids": [
+        "2848",
+        "2847",
+        "2846",
+        "2845",
+        "2844",
+        "2843",
+        "2842",
+        "2841"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [
+        "2849"
+      ],
+      "main_kp": [
+        {
+          "id": "2848",
+          "name": "植物体的结构层次"
+        },
+        {
+          "id": "2847",
+          "name": "绿色开花植物的六大器官"
+        },
+        {
+          "id": "2846",
+          "name": "植物基本组织的类型及功能"
+        },
+        {
+          "id": "2845",
+          "name": "人和高等动物的结构层次"
+        },
+        {
+          "id": "2844",
+          "name": "动物系统的形成"
+        },
+        {
+          "id": "2843",
+          "name": "动物器官的形成"
+        },
+        {
+          "id": "2842",
+          "name": "人体基本组织的类型"
+        },
+        {
+          "id": "2841",
+          "name": "细胞分化"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [
+        {
+          "id": "2849",
+          "name": "动植物体结构层次的异同"
+        }
+      ],
+      "all_node_ids": [
+        "2840",
+        "2849",
+        "2848",
+        "2847",
+        "2846",
+        "2845",
+        "2844",
+        "2843",
+        "2842",
+        "2841"
+      ]
+    },
+    {
+      "book_id": "biology_node_2815",
+      "book_name": "生物体的结构层次",
+      "chapter_id": "biology_node_2850",
+      "section_title": "单个细胞构成生物体",
+      "full_path_title": "细胞怎样构成生物体 / 单个细胞构成生物体",
+      "level": 2,
+      "parent_chapter_id": "biology_node_2837",
+      "source": "tree",
+      "main_kp_ids": [
+        "2853",
+        "2852",
+        "2851"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "2853",
+          "name": "单细胞生物的常见种类及与人类的关系"
+        },
+        {
+          "id": "2852",
+          "name": "观察草履虫并探究其趋性"
+        },
+        {
+          "id": "2851",
+          "name": "单细胞生物的结构和生活"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "2850",
+        "2853",
+        "2852",
+        "2851"
+      ]
+    },
+    {
+      "book_id": "biology_node_2815",
+      "book_name": "生物体的结构层次",
+      "chapter_id": "biology_node_105009",
+      "section_title": "制作细胞模型",
+      "full_path_title": "细胞怎样构成生物体 / 制作细胞模型",
+      "level": 2,
+      "parent_chapter_id": "biology_node_2837",
+      "source": "tree",
+      "main_kp_ids": [
+        "105009"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "105009",
+          "name": "制作细胞模型"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "105009"
+      ]
+    },
+    {
+      "book_id": "biology_node_2815",
+      "book_name": "生物体的结构层次",
+      "chapter_id": "biology_node_2837",
+      "section_title": "细胞怎样构成生物体",
+      "full_path_title": "细胞怎样构成生物体",
+      "level": 1,
+      "parent_chapter_id": "biology_node_2815",
+      "source": "tree",
+      "main_kp_ids": [
+        "105009",
+        "2853",
+        "2852",
+        "2851",
+        "2848",
+        "2847",
+        "2846",
+        "2845",
+        "2844",
+        "2843",
+        "2842",
+        "2841",
+        "53663",
+        "53662"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [
+        "2849"
+      ],
+      "main_kp": [
+        {
+          "id": "105009",
+          "name": "制作细胞模型"
+        },
+        {
+          "id": "2853",
+          "name": "单细胞生物的常见种类及与人类的关系"
+        },
+        {
+          "id": "2852",
+          "name": "观察草履虫并探究其趋性"
+        },
+        {
+          "id": "2851",
+          "name": "单细胞生物的结构和生活"
+        },
+        {
+          "id": "2848",
+          "name": "植物体的结构层次"
+        },
+        {
+          "id": "2847",
+          "name": "绿色开花植物的六大器官"
+        },
+        {
+          "id": "2846",
+          "name": "植物基本组织的类型及功能"
+        },
+        {
+          "id": "2845",
+          "name": "人和高等动物的结构层次"
+        },
+        {
+          "id": "2844",
+          "name": "动物系统的形成"
+        },
+        {
+          "id": "2843",
+          "name": "动物器官的形成"
+        },
+        {
+          "id": "2842",
+          "name": "人体基本组织的类型"
+        },
+        {
+          "id": "2841",
+          "name": "细胞分化"
+        },
+        {
+          "id": "53663",
+          "name": "细胞的分裂"
+        },
+        {
+          "id": "53662",
+          "name": "细胞的生长"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [
+        {
+          "id": "2849",
+          "name": "动植物体结构层次的异同"
+        }
+      ],
+      "all_node_ids": [
+        "2837",
+        "105009",
+        "2850",
+        "2853",
+        "2852",
+        "2851",
+        "2840",
+        "2849",
+        "2848",
+        "2847",
+        "2846",
+        "2845",
+        "2844",
+        "2843",
+        "2842",
+        "2841",
+        "2838",
+        "53663",
+        "53662"
+      ]
+    },
+    {
+      "book_id": "biology_node_2815",
+      "book_name": "生物体的结构层次",
+      "chapter_id": "biology_node_2815",
+      "section_title": "生物体的结构层次",
+      "full_path_title": "生物体的结构层次",
+      "level": 0,
+      "parent_chapter_id": "",
+      "source": "tree",
+      "main_kp_ids": [
+        "105009",
+        "2853",
+        "2852",
+        "2851",
+        "2848",
+        "2847",
+        "2846",
+        "2845",
+        "2844",
+        "2843",
+        "2842",
+        "2841",
+        "53663",
+        "53662",
+        "52586",
+        "52585",
+        "2836",
+        "2835",
+        "2832",
+        "52584",
+        "79877",
+        "52583",
+        "2831",
+        "2830",
+        "2829",
+        "2828",
+        "2827",
+        "2826",
+        "2825",
+        "2820",
+        "2819",
+        "2818"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [
+        "2849",
+        "2833",
+        "2823",
+        "2822",
+        "2821"
+      ],
+      "main_kp": [
+        {
+          "id": "105009",
+          "name": "制作细胞模型"
+        },
+        {
+          "id": "2853",
+          "name": "单细胞生物的常见种类及与人类的关系"
+        },
+        {
+          "id": "2852",
+          "name": "观察草履虫并探究其趋性"
+        },
+        {
+          "id": "2851",
+          "name": "单细胞生物的结构和生活"
+        },
+        {
+          "id": "2848",
+          "name": "植物体的结构层次"
+        },
+        {
+          "id": "2847",
+          "name": "绿色开花植物的六大器官"
+        },
+        {
+          "id": "2846",
+          "name": "植物基本组织的类型及功能"
+        },
+        {
+          "id": "2845",
+          "name": "人和高等动物的结构层次"
+        },
+        {
+          "id": "2844",
+          "name": "动物系统的形成"
+        },
+        {
+          "id": "2843",
+          "name": "动物器官的形成"
+        },
+        {
+          "id": "2842",
+          "name": "人体基本组织的类型"
+        },
+        {
+          "id": "2841",
+          "name": "细胞分化"
+        },
+        {
+          "id": "53663",
+          "name": "细胞的分裂"
+        },
+        {
+          "id": "53662",
+          "name": "细胞的生长"
+        },
+        {
+          "id": "52586",
+          "name": "细胞核是控制中心"
+        },
+        {
+          "id": "52585",
+          "name": "细胞膜能够控制物质的进出"
+        },
+        {
+          "id": "2836",
+          "name": "细胞生活需要的能量"
+        },
+        {
+          "id": "2835",
+          "name": "细胞生活需要的物质"
+        },
+        {
+          "id": "2832",
+          "name": "细胞核的功能"
+        },
+        {
+          "id": "52584",
+          "name": "叶绿体和线粒体"
+        },
+        {
+          "id": "79877",
+          "name": "液泡"
+        },
+        {
+          "id": "52583",
+          "name": "细胞质的功能"
+        },
+        {
+          "id": "2831",
+          "name": "细胞膜的功能"
+        },
+        {
+          "id": "2830",
+          "name": "细胞壁及其功能"
+        },
+        {
+          "id": "2829",
+          "name": "动物细胞的基本结构"
+        },
+        {
+          "id": "2828",
+          "name": "植物细胞的基本结构"
+        },
+        {
+          "id": "2827",
+          "name": "生物图的画法及注意事项"
+        },
+        {
+          "id": "2826",
+          "name": "观察人的口腔上皮细胞"
+        },
+        {
+          "id": "2825",
+          "name": "制作并观察植物细胞临时装片"
+        },
+        {
+          "id": "2820",
+          "name": "光学显微镜的使用步骤及注意事项"
+        },
+        {
+          "id": "2819",
+          "name": "光学显微镜的结构和各部分的功能"
+        },
+        {
+          "id": "2818",
+          "name": "生物实验中常用工具及正确操作方法"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [
+        {
+          "id": "2849",
+          "name": "动植物体结构层次的异同"
+        },
+        {
+          "id": "2833",
+          "name": "动植物细胞的异同"
+        },
+        {
+          "id": "2823",
+          "name": "显微镜的成像特点及应用"
+        },
+        {
+          "id": "2822",
+          "name": "显微镜的镜头及其放大倍数"
+        },
+        {
+          "id": "2821",
+          "name": "学生使用显微镜常见问题及解决办法"
+        }
+      ],
+      "all_node_ids": [
+        "2815",
+        "2837",
+        "105009",
+        "2850",
+        "2853",
+        "2852",
+        "2851",
+        "2840",
+        "2849",
+        "2848",
+        "2847",
+        "2846",
+        "2845",
+        "2844",
+        "2843",
+        "2842",
+        "2841",
+        "2838",
+        "53663",
+        "53662",
+        "2816",
+        "2834",
+        "52586",
+        "52585",
+        "2836",
+        "2835",
+        "2824",
+        "2833",
+        "2832",
+        "52584",
+        "79877",
+        "52583",
+        "2831",
+        "2830",
+        "2829",
+        "2828",
+        "2827",
+        "2826",
+        "2825",
+        "2817",
+        "2823",
+        "2822",
+        "2821",
+        "2820",
+        "2819",
+        "2818"
+      ]
+    },
+    {
+      "book_id": "biology_node_2854",
+      "book_name": "生物圈中的绿色植物",
+      "chapter_id": "biology_node_2856",
+      "section_title": "藻类、苔藓、蕨类植物",
+      "full_path_title": "生物圈中有哪些绿色植物 / 藻类、苔藓、蕨类植物",
+      "level": 2,
+      "parent_chapter_id": "biology_node_2855",
+      "source": "tree",
+      "main_kp_ids": [
+        "2859",
+        "2858",
+        "2857"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "2859",
+          "name": "蕨类植物"
+        },
+        {
+          "id": "2858",
+          "name": "苔藓植物"
+        },
+        {
+          "id": "2857",
+          "name": "藻类"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "2856",
+        "2859",
+        "2858",
+        "2857"
+      ]
+    },
+    {
+      "book_id": "biology_node_2854",
+      "book_name": "生物圈中的绿色植物",
+      "chapter_id": "biology_node_2860",
+      "section_title": "种子植物",
+      "full_path_title": "生物圈中有哪些绿色植物 / 种子植物",
+      "level": 2,
+      "parent_chapter_id": "biology_node_2855",
+      "source": "tree",
+      "main_kp_ids": [
+        "2862",
+        "2861"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [
+        "2863"
+      ],
+      "main_kp": [
+        {
+          "id": "2862",
+          "name": "被子植物"
+        },
+        {
+          "id": "2861",
+          "name": "裸子植物"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [
+        {
+          "id": "2863",
+          "name": "被子植物和裸子植物的比较"
+        }
+      ],
+      "all_node_ids": [
+        "2860",
+        "2863",
+        "2862",
+        "2861"
+      ]
+    },
+    {
+      "book_id": "biology_node_2854",
+      "book_name": "生物圈中的绿色植物",
+      "chapter_id": "biology_node_2855",
+      "section_title": "生物圈中有哪些绿色植物",
+      "full_path_title": "生物圈中有哪些绿色植物",
+      "level": 1,
+      "parent_chapter_id": "biology_node_2854",
+      "source": "tree",
+      "main_kp_ids": [
+        "2862",
+        "2861",
+        "2859",
+        "2858",
+        "2857"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [
+        "2863"
+      ],
+      "main_kp": [
+        {
+          "id": "2862",
+          "name": "被子植物"
+        },
+        {
+          "id": "2861",
+          "name": "裸子植物"
+        },
+        {
+          "id": "2859",
+          "name": "蕨类植物"
+        },
+        {
+          "id": "2858",
+          "name": "苔藓植物"
+        },
+        {
+          "id": "2857",
+          "name": "藻类"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [
+        {
+          "id": "2863",
+          "name": "被子植物和裸子植物的比较"
+        }
+      ],
+      "all_node_ids": [
+        "2855",
+        "2860",
+        "2863",
+        "2862",
+        "2861",
+        "2856",
+        "2859",
+        "2858",
+        "2857"
+      ]
+    },
+    {
+      "book_id": "biology_node_2854",
+      "book_name": "生物圈中的绿色植物",
+      "chapter_id": "biology_node_2865",
+      "section_title": "种子的萌发",
+      "full_path_title": "绿色开花植物的一生 / 种子的萌发",
+      "level": 2,
+      "parent_chapter_id": "biology_node_2864",
+      "source": "tree",
+      "main_kp_ids": [
+        "2872",
+        "2871",
+        "2870",
+        "2869",
+        "2867",
+        "2866"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "2872",
+          "name": "测定种子的发芽率"
+        },
+        {
+          "id": "2871",
+          "name": "种子萌发的过程"
+        },
+        {
+          "id": "2870",
+          "name": "种子萌发的自身条件与休眠"
+        },
+        {
+          "id": "2869",
+          "name": "种子萌发的环境条件及探究实验"
+        },
+        {
+          "id": "2867",
+          "name": "双子叶植物与单子叶植物"
+        },
+        {
+          "id": "2866",
+          "name": "种子的结构及各部分的功能"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "2865",
+        "2872",
+        "2871",
+        "2870",
+        "2869",
+        "2867",
+        "2866"
+      ]
+    },
+    {
+      "book_id": "biology_node_2854",
+      "book_name": "生物圈中的绿色植物",
+      "chapter_id": "biology_node_2873",
+      "section_title": "植株的生长",
+      "full_path_title": "绿色开花植物的一生 / 植株的生长",
+      "level": 2,
+      "parent_chapter_id": "biology_node_2864",
+      "source": "tree",
+      "main_kp_ids": [
+        "2881",
+        "2880",
+        "79879",
+        "2879",
+        "2878",
+        "2877",
+        "2876",
+        "79878",
+        "2875",
+        "52589",
+        "2874"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "2881",
+          "name": "气孔"
+        },
+        {
+          "id": "2880",
+          "name": "叶片的结构和功能"
+        },
+        {
+          "id": "79879",
+          "name": "制作叶片临时装片"
+        },
+        {
+          "id": "2879",
+          "name": "叶的组成和分类"
+        },
+        {
+          "id": "2878",
+          "name": "茎的结构与生长"
+        },
+        {
+          "id": "2877",
+          "name": "叶芽的结构"
+        },
+        {
+          "id": "2876",
+          "name": "芽发育成枝条"
+        },
+        {
+          "id": "79878",
+          "name": "芽的分类"
+        },
+        {
+          "id": "2875",
+          "name": "幼根的生长"
+        },
+        {
+          "id": "52589",
+          "name": "根尖的结构"
+        },
+        {
+          "id": "2874",
+          "name": "根的类型"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "2873",
+        "2881",
+        "2880",
+        "79879",
+        "2879",
+        "2878",
+        "2877",
+        "2876",
+        "79878",
+        "2875",
+        "52589",
+        "2874"
+      ]
+    },
+    {
+      "book_id": "biology_node_2854",
+      "book_name": "生物圈中的绿色植物",
+      "chapter_id": "biology_node_2882",
+      "section_title": "开花和结果",
+      "full_path_title": "绿色开花植物的一生 / 开花和结果",
+      "level": 2,
+      "parent_chapter_id": "biology_node_2864",
+      "source": "tree",
+      "main_kp_ids": [
+        "2887",
+        "2886",
+        "2885",
+        "2884",
+        "2883"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "2887",
+          "name": "探究果实发育过程中体积的变化"
+        },
+        {
+          "id": "2886",
+          "name": "果实和种子的形成"
+        },
+        {
+          "id": "2885",
+          "name": "（双）受精及其过程"
+        },
+        {
+          "id": "2884",
+          "name": "传粉及其方式"
+        },
+        {
+          "id": "2883",
+          "name": "花的类型、结构及各部分的功能"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "2882",
+        "2887",
+        "2886",
+        "2885",
+        "2884",
+        "2883"
+      ]
+    },
+    {
+      "book_id": "biology_node_2854",
+      "book_name": "生物圈中的绿色植物",
+      "chapter_id": "biology_node_2864",
+      "section_title": "绿色开花植物的一生",
+      "full_path_title": "绿色开花植物的一生",
+      "level": 1,
+      "parent_chapter_id": "biology_node_2854",
+      "source": "tree",
+      "main_kp_ids": [
+        "2887",
+        "2886",
+        "2885",
+        "2884",
+        "2883",
+        "2881",
+        "2880",
+        "79879",
+        "2879",
+        "2878",
+        "2877",
+        "2876",
+        "79878",
+        "2875",
+        "52589",
+        "2874",
+        "2872",
+        "2871",
+        "2870",
+        "2869",
+        "2867",
+        "2866"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "2887",
+          "name": "探究果实发育过程中体积的变化"
+        },
+        {
+          "id": "2886",
+          "name": "果实和种子的形成"
+        },
+        {
+          "id": "2885",
+          "name": "（双）受精及其过程"
+        },
+        {
+          "id": "2884",
+          "name": "传粉及其方式"
+        },
+        {
+          "id": "2883",
+          "name": "花的类型、结构及各部分的功能"
+        },
+        {
+          "id": "2881",
+          "name": "气孔"
+        },
+        {
+          "id": "2880",
+          "name": "叶片的结构和功能"
+        },
+        {
+          "id": "79879",
+          "name": "制作叶片临时装片"
+        },
+        {
+          "id": "2879",
+          "name": "叶的组成和分类"
+        },
+        {
+          "id": "2878",
+          "name": "茎的结构与生长"
+        },
+        {
+          "id": "2877",
+          "name": "叶芽的结构"
+        },
+        {
+          "id": "2876",
+          "name": "芽发育成枝条"
+        },
+        {
+          "id": "79878",
+          "name": "芽的分类"
+        },
+        {
+          "id": "2875",
+          "name": "幼根的生长"
+        },
+        {
+          "id": "52589",
+          "name": "根尖的结构"
+        },
+        {
+          "id": "2874",
+          "name": "根的类型"
+        },
+        {
+          "id": "2872",
+          "name": "测定种子的发芽率"
+        },
+        {
+          "id": "2871",
+          "name": "种子萌发的过程"
+        },
+        {
+          "id": "2870",
+          "name": "种子萌发的自身条件与休眠"
+        },
+        {
+          "id": "2869",
+          "name": "种子萌发的环境条件及探究实验"
+        },
+        {
+          "id": "2867",
+          "name": "双子叶植物与单子叶植物"
+        },
+        {
+          "id": "2866",
+          "name": "种子的结构及各部分的功能"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "2864",
+        "2882",
+        "2887",
+        "2886",
+        "2885",
+        "2884",
+        "2883",
+        "2873",
+        "2881",
+        "2880",
+        "79879",
+        "2879",
+        "2878",
+        "2877",
+        "2876",
+        "79878",
+        "2875",
+        "52589",
+        "2874",
+        "2865",
+        "2872",
+        "2871",
+        "2870",
+        "2869",
+        "2867",
+        "2866"
+      ]
+    },
+    {
+      "book_id": "biology_node_2854",
+      "book_name": "生物圈中的绿色植物",
+      "chapter_id": "biology_node_2890",
+      "section_title": "绿色植物的生活需要无机盐",
+      "full_path_title": "绿色植物的生活需要水和无机盐 / 绿色植物的生活需要无机盐",
+      "level": 2,
+      "parent_chapter_id": "biology_node_2889",
+      "source": "tree",
+      "main_kp_ids": [
+        "2890"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "2890",
+          "name": "绿色植物的生活需要无机盐"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "2890"
+      ]
+    },
+    {
+      "book_id": "biology_node_2854",
+      "book_name": "生物圈中的绿色植物",
+      "chapter_id": "biology_node_2892",
+      "section_title": "植物对水分的吸收和运输",
+      "full_path_title": "绿色植物的生活需要水和无机盐 / 植物对水分的吸收和运输",
+      "level": 2,
+      "parent_chapter_id": "biology_node_2889",
+      "source": "tree",
+      "main_kp_ids": [
+        "2897",
+        "2896",
+        "2895",
+        "2894",
+        "2893"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "2897",
+          "name": "植物对水分和无机盐的运输"
+        },
+        {
+          "id": "2896",
+          "name": "导管的特点及功能"
+        },
+        {
+          "id": "2895",
+          "name": "合理施肥及合理灌溉"
+        },
+        {
+          "id": "2894",
+          "name": "植物细胞的吸水和失水"
+        },
+        {
+          "id": "2893",
+          "name": "植物对水分的吸收"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "2892",
+        "2897",
+        "2896",
+        "2895",
+        "2894",
+        "2893"
+      ]
+    },
+    {
+      "book_id": "biology_node_2854",
+      "book_name": "生物圈中的绿色植物",
+      "chapter_id": "biology_node_2898",
+      "section_title": "植物的蒸腾作用",
+      "full_path_title": "绿色植物的生活需要水和无机盐 / 植物的蒸腾作用",
+      "level": 2,
+      "parent_chapter_id": "biology_node_2889",
+      "source": "tree",
+      "main_kp_ids": [
+        "2900",
+        "2899"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [
+        "2901"
+      ],
+      "main_kp": [
+        {
+          "id": "2900",
+          "name": "测定植物的蒸腾作用"
+        },
+        {
+          "id": "2899",
+          "name": "蒸腾作用的过程及其对植物生活的意义"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [
+        {
+          "id": "2901",
+          "name": "蒸腾作用在农业生产中的应用"
+        }
+      ],
+      "all_node_ids": [
+        "2898",
+        "2901",
+        "2900",
+        "2899"
+      ]
+    },
+    {
+      "book_id": "biology_node_2854",
+      "book_name": "生物圈中的绿色植物",
+      "chapter_id": "biology_node_2889",
+      "section_title": "绿色植物的生活需要水和无机盐",
+      "full_path_title": "绿色植物的生活需要水和无机盐",
+      "level": 1,
+      "parent_chapter_id": "biology_node_2854",
+      "source": "tree",
+      "main_kp_ids": [
+        "2900",
+        "2899",
+        "2897",
+        "2896",
+        "2895",
+        "2894",
+        "2893",
+        "2890"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [
+        "2901"
+      ],
+      "main_kp": [
+        {
+          "id": "2900",
+          "name": "测定植物的蒸腾作用"
+        },
+        {
+          "id": "2899",
+          "name": "蒸腾作用的过程及其对植物生活的意义"
+        },
+        {
+          "id": "2897",
+          "name": "植物对水分和无机盐的运输"
+        },
+        {
+          "id": "2896",
+          "name": "导管的特点及功能"
+        },
+        {
+          "id": "2895",
+          "name": "合理施肥及合理灌溉"
+        },
+        {
+          "id": "2894",
+          "name": "植物细胞的吸水和失水"
+        },
+        {
+          "id": "2893",
+          "name": "植物对水分的吸收"
+        },
+        {
+          "id": "2890",
+          "name": "绿色植物的生活需要无机盐"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [
+        {
+          "id": "2901",
+          "name": "蒸腾作用在农业生产中的应用"
+        }
+      ],
+      "all_node_ids": [
+        "2889",
+        "2898",
+        "2901",
+        "2900",
+        "2899",
+        "2892",
+        "2897",
+        "2896",
+        "2895",
+        "2894",
+        "2893",
+        "2890"
+      ]
+    },
+    {
+      "book_id": "biology_node_2854",
+      "book_name": "生物圈中的绿色植物",
+      "chapter_id": "biology_node_2904",
+      "section_title": "绿叶在光下制造有机物的实验",
+      "full_path_title": "绿色植物是生物圈中有机物的制造者 / 绿叶在光下制造有机物的实验",
+      "level": 2,
+      "parent_chapter_id": "biology_node_2902",
+      "source": "tree",
+      "main_kp_ids": [
+        "2904"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "2904",
+          "name": "绿叶在光下制造有机物的实验"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "2904"
+      ]
+    },
+    {
+      "book_id": "biology_node_2854",
+      "book_name": "生物圈中的绿色植物",
+      "chapter_id": "biology_node_2905",
+      "section_title": "绿叶通过光合作用制造有机物",
+      "full_path_title": "绿色植物是生物圈中有机物的制造者 / 绿叶通过光合作用制造有机物",
+      "level": 2,
+      "parent_chapter_id": "biology_node_2902",
+      "source": "tree",
+      "main_kp_ids": [
+        "2905"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "2905",
+          "name": "绿叶通过光合作用制造有机物"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "2905"
+      ]
+    },
+    {
+      "book_id": "biology_node_2854",
+      "book_name": "生物圈中的绿色植物",
+      "chapter_id": "biology_node_2902",
+      "section_title": "绿色植物是生物圈中有机物的制造者",
+      "full_path_title": "绿色植物是生物圈中有机物的制造者",
+      "level": 1,
+      "parent_chapter_id": "biology_node_2854",
+      "source": "tree",
+      "main_kp_ids": [
+        "2905",
+        "2904"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "2905",
+          "name": "绿叶通过光合作用制造有机物"
+        },
+        {
+          "id": "2904",
+          "name": "绿叶在光下制造有机物的实验"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "2902",
+        "2905",
+        "2904"
+      ]
+    },
+    {
+      "book_id": "biology_node_2854",
+      "book_name": "生物圈中的绿色植物",
+      "chapter_id": "biology_node_2907",
+      "section_title": "绿色植物的光合作用",
+      "full_path_title": "绿色植物的光合作用和呼吸作用 / 绿色植物的光合作用",
+      "level": 2,
+      "parent_chapter_id": "biology_node_2906",
+      "source": "tree",
+      "main_kp_ids": [
+        "2911",
+        "2910",
+        "2909",
+        "2908"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [
+        "2912"
+      ],
+      "main_kp": [
+        {
+          "id": "2911",
+          "name": "筛管的特点和功能"
+        },
+        {
+          "id": "2910",
+          "name": "光合作用还能产生氧气"
+        },
+        {
+          "id": "2909",
+          "name": "光合作用利用二氧化碳作为原料"
+        },
+        {
+          "id": "2908",
+          "name": "光合作用的概念及实质"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [
+        {
+          "id": "2912",
+          "name": "光合作用原理在农业生产中的应用"
+        }
+      ],
+      "all_node_ids": [
+        "2907",
+        "2912",
+        "2911",
+        "2910",
+        "2909",
+        "2908"
+      ]
+    },
+    {
+      "book_id": "biology_node_2854",
+      "book_name": "生物圈中的绿色植物",
+      "chapter_id": "biology_node_2914",
+      "section_title": "绿色植物的呼吸作用",
+      "full_path_title": "绿色植物的光合作用和呼吸作用 / 绿色植物的呼吸作用",
+      "level": 2,
+      "parent_chapter_id": "biology_node_2906",
+      "source": "tree",
+      "main_kp_ids": [
+        "2920",
+        "2919",
+        "2918",
+        "2917",
+        "2916",
+        "2915"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "2920",
+          "name": "呼吸作用原理在生产、生活中的应用"
+        },
+        {
+          "id": "2919",
+          "name": "生物体对呼吸作用释放能量的利用"
+        },
+        {
+          "id": "2918",
+          "name": "植物呼吸作用释放能量的探究"
+        },
+        {
+          "id": "2917",
+          "name": "植物呼吸作用产生二氧化碳的探究"
+        },
+        {
+          "id": "2916",
+          "name": "植物呼吸作用消耗氧气的探究"
+        },
+        {
+          "id": "2915",
+          "name": "呼吸作用的概念"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "2914",
+        "2920",
+        "2919",
+        "2918",
+        "2917",
+        "2916",
+        "2915"
+      ]
+    },
+    {
+      "book_id": "biology_node_2854",
+      "book_name": "生物圈中的绿色植物",
+      "chapter_id": "biology_node_2906",
+      "section_title": "绿色植物的光合作用和呼吸作用",
+      "full_path_title": "绿色植物的光合作用和呼吸作用",
+      "level": 1,
+      "parent_chapter_id": "biology_node_2854",
+      "source": "tree",
+      "main_kp_ids": [
+        "2920",
+        "2919",
+        "2918",
+        "2917",
+        "2916",
+        "2915",
+        "2911",
+        "2910",
+        "2909",
+        "2908"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [
+        "2912"
+      ],
+      "main_kp": [
+        {
+          "id": "2920",
+          "name": "呼吸作用原理在生产、生活中的应用"
+        },
+        {
+          "id": "2919",
+          "name": "生物体对呼吸作用释放能量的利用"
+        },
+        {
+          "id": "2918",
+          "name": "植物呼吸作用释放能量的探究"
+        },
+        {
+          "id": "2917",
+          "name": "植物呼吸作用产生二氧化碳的探究"
+        },
+        {
+          "id": "2916",
+          "name": "植物呼吸作用消耗氧气的探究"
+        },
+        {
+          "id": "2915",
+          "name": "呼吸作用的概念"
+        },
+        {
+          "id": "2911",
+          "name": "筛管的特点和功能"
+        },
+        {
+          "id": "2910",
+          "name": "光合作用还能产生氧气"
+        },
+        {
+          "id": "2909",
+          "name": "光合作用利用二氧化碳作为原料"
+        },
+        {
+          "id": "2908",
+          "name": "光合作用的概念及实质"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [
+        {
+          "id": "2912",
+          "name": "光合作用原理在农业生产中的应用"
+        }
+      ],
+      "all_node_ids": [
+        "2906",
+        "2914",
+        "2920",
+        "2919",
+        "2918",
+        "2917",
+        "2916",
+        "2915",
+        "2907",
+        "2912",
+        "2911",
+        "2910",
+        "2909",
+        "2908"
+      ]
+    },
+    {
+      "book_id": "biology_node_2854",
+      "book_name": "生物圈中的绿色植物",
+      "chapter_id": "biology_node_2923",
+      "section_title": "光合作用制造的有机物的用途",
+      "full_path_title": "绿色植物在生物圈中的作用 / 光合作用制造的有机物的用途",
+      "level": 2,
+      "parent_chapter_id": "biology_node_2921",
+      "source": "tree",
+      "main_kp_ids": [
+        "2923"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "2923",
+          "name": "光合作用制造的有机物的用途"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "2923"
+      ]
+    },
+    {
+      "book_id": "biology_node_2854",
+      "book_name": "生物圈中的绿色植物",
+      "chapter_id": "biology_node_2924",
+      "section_title": "绿色植物在维持生物圈的碳---氧平衡中的作用",
+      "full_path_title": "绿色植物在生物圈中的作用 / 绿色植物在维持生物圈的碳---氧平衡中的作用",
+      "level": 2,
+      "parent_chapter_id": "biology_node_2921",
+      "source": "tree",
+      "main_kp_ids": [
+        "2924"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "2924",
+          "name": "绿色植物在维持生物圈的碳---氧平衡中的作用"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "2924"
+      ]
+    },
+    {
+      "book_id": "biology_node_2854",
+      "book_name": "生物圈中的绿色植物",
+      "chapter_id": "biology_node_2925",
+      "section_title": "生物圈中的水循环",
+      "full_path_title": "绿色植物在生物圈中的作用 / 生物圈中的水循环",
+      "level": 2,
+      "parent_chapter_id": "biology_node_2921",
+      "source": "tree",
+      "main_kp_ids": [
+        "2925"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "2925",
+          "name": "生物圈中的水循环"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "2925"
+      ]
+    },
+    {
+      "book_id": "biology_node_2854",
+      "book_name": "生物圈中的绿色植物",
+      "chapter_id": "biology_node_2926",
+      "section_title": "绿色植物在生物圈中的其他作用",
+      "full_path_title": "绿色植物在生物圈中的作用 / 绿色植物在生物圈中的其他作用",
+      "level": 2,
+      "parent_chapter_id": "biology_node_2921",
+      "source": "tree",
+      "main_kp_ids": [
+        "2926"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "2926",
+          "name": "绿色植物在生物圈中的其他作用"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "2926"
+      ]
+    },
+    {
+      "book_id": "biology_node_2854",
+      "book_name": "生物圈中的绿色植物",
+      "chapter_id": "biology_node_2921",
+      "section_title": "绿色植物在生物圈中的作用",
+      "full_path_title": "绿色植物在生物圈中的作用",
+      "level": 1,
+      "parent_chapter_id": "biology_node_2854",
+      "source": "tree",
+      "main_kp_ids": [
+        "2926",
+        "2925",
+        "2924",
+        "2923"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "2926",
+          "name": "绿色植物在生物圈中的其他作用"
+        },
+        {
+          "id": "2925",
+          "name": "生物圈中的水循环"
+        },
+        {
+          "id": "2924",
+          "name": "绿色植物在维持生物圈的碳---氧平衡中的作用"
+        },
+        {
+          "id": "2923",
+          "name": "光合作用制造的有机物的用途"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "2921",
+        "2926",
+        "2925",
+        "2924",
+        "2923"
+      ]
+    },
+    {
+      "book_id": "biology_node_2854",
+      "book_name": "生物圈中的绿色植物",
+      "chapter_id": "biology_node_2931",
+      "section_title": "我国主要的植被类型",
+      "full_path_title": "我国的植被类型及现状 / 我国主要的植被类型",
+      "level": 2,
+      "parent_chapter_id": "biology_node_2930",
+      "source": "tree",
+      "main_kp_ids": [
+        "2931"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "2931",
+          "name": "我国主要的植被类型"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "2931"
+      ]
+    },
+    {
+      "book_id": "biology_node_2854",
+      "book_name": "生物圈中的绿色植物",
+      "chapter_id": "biology_node_2932",
+      "section_title": "我国植被面临的主要问题",
+      "full_path_title": "我国的植被类型及现状 / 我国植被面临的主要问题",
+      "level": 2,
+      "parent_chapter_id": "biology_node_2930",
+      "source": "tree",
+      "main_kp_ids": [
+        "2932"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "2932",
+          "name": "我国植被面临的主要问题"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "2932"
+      ]
+    },
+    {
+      "book_id": "biology_node_2854",
+      "book_name": "生物圈中的绿色植物",
+      "chapter_id": "biology_node_2933",
+      "section_title": "保护植被，从我做起",
+      "full_path_title": "我国的植被类型及现状 / 保护植被，从我做起",
+      "level": 2,
+      "parent_chapter_id": "biology_node_2930",
+      "source": "tree",
+      "main_kp_ids": [
+        "2933"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "2933",
+          "name": "保护植被，从我做起"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "2933"
+      ]
+    },
+    {
+      "book_id": "biology_node_2854",
+      "book_name": "生物圈中的绿色植物",
+      "chapter_id": "biology_node_2930",
+      "section_title": "我国的植被类型及现状",
+      "full_path_title": "我国的植被类型及现状",
+      "level": 1,
+      "parent_chapter_id": "biology_node_2854",
+      "source": "tree",
+      "main_kp_ids": [
+        "2933",
+        "2932",
+        "2931"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "2933",
+          "name": "保护植被，从我做起"
+        },
+        {
+          "id": "2932",
+          "name": "我国植被面临的主要问题"
+        },
+        {
+          "id": "2931",
+          "name": "我国主要的植被类型"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "2930",
+        "2933",
+        "2932",
+        "2931"
+      ]
+    },
+    {
+      "book_id": "biology_node_2854",
+      "book_name": "生物圈中的绿色植物",
+      "chapter_id": "biology_node_2854",
+      "section_title": "生物圈中的绿色植物",
+      "full_path_title": "生物圈中的绿色植物",
+      "level": 0,
+      "parent_chapter_id": "",
+      "source": "tree",
+      "main_kp_ids": [
+        "2933",
+        "2932",
+        "2931",
+        "2926",
+        "2925",
+        "2924",
+        "2923",
+        "2920",
+        "2919",
+        "2918",
+        "2917",
+        "2916",
+        "2915",
+        "2911",
+        "2910",
+        "2909",
+        "2908",
+        "2905",
+        "2904",
+        "2900",
+        "2899",
+        "2897",
+        "2896",
+        "2895",
+        "2894",
+        "2893",
+        "2890",
+        "2887",
+        "2886",
+        "2885",
+        "2884",
+        "2883",
+        "2881",
+        "2880",
+        "79879",
+        "2879",
+        "2878",
+        "2877",
+        "2876",
+        "79878",
+        "2875",
+        "52589",
+        "2874",
+        "2872",
+        "2871",
+        "2870",
+        "2869",
+        "2867",
+        "2866",
+        "2862",
+        "2861",
+        "2859",
+        "2858",
+        "2857"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [
+        "2912",
+        "2901",
+        "2863"
+      ],
+      "main_kp": [
+        {
+          "id": "2933",
+          "name": "保护植被，从我做起"
+        },
+        {
+          "id": "2932",
+          "name": "我国植被面临的主要问题"
+        },
+        {
+          "id": "2931",
+          "name": "我国主要的植被类型"
+        },
+        {
+          "id": "2926",
+          "name": "绿色植物在生物圈中的其他作用"
+        },
+        {
+          "id": "2925",
+          "name": "生物圈中的水循环"
+        },
+        {
+          "id": "2924",
+          "name": "绿色植物在维持生物圈的碳---氧平衡中的作用"
+        },
+        {
+          "id": "2923",
+          "name": "光合作用制造的有机物的用途"
+        },
+        {
+          "id": "2920",
+          "name": "呼吸作用原理在生产、生活中的应用"
+        },
+        {
+          "id": "2919",
+          "name": "生物体对呼吸作用释放能量的利用"
+        },
+        {
+          "id": "2918",
+          "name": "植物呼吸作用释放能量的探究"
+        },
+        {
+          "id": "2917",
+          "name": "植物呼吸作用产生二氧化碳的探究"
+        },
+        {
+          "id": "2916",
+          "name": "植物呼吸作用消耗氧气的探究"
+        },
+        {
+          "id": "2915",
+          "name": "呼吸作用的概念"
+        },
+        {
+          "id": "2911",
+          "name": "筛管的特点和功能"
+        },
+        {
+          "id": "2910",
+          "name": "光合作用还能产生氧气"
+        },
+        {
+          "id": "2909",
+          "name": "光合作用利用二氧化碳作为原料"
+        },
+        {
+          "id": "2908",
+          "name": "光合作用的概念及实质"
+        },
+        {
+          "id": "2905",
+          "name": "绿叶通过光合作用制造有机物"
+        },
+        {
+          "id": "2904",
+          "name": "绿叶在光下制造有机物的实验"
+        },
+        {
+          "id": "2900",
+          "name": "测定植物的蒸腾作用"
+        },
+        {
+          "id": "2899",
+          "name": "蒸腾作用的过程及其对植物生活的意义"
+        },
+        {
+          "id": "2897",
+          "name": "植物对水分和无机盐的运输"
+        },
+        {
+          "id": "2896",
+          "name": "导管的特点及功能"
+        },
+        {
+          "id": "2895",
+          "name": "合理施肥及合理灌溉"
+        },
+        {
+          "id": "2894",
+          "name": "植物细胞的吸水和失水"
+        },
+        {
+          "id": "2893",
+          "name": "植物对水分的吸收"
+        },
+        {
+          "id": "2890",
+          "name": "绿色植物的生活需要无机盐"
+        },
+        {
+          "id": "2887",
+          "name": "探究果实发育过程中体积的变化"
+        },
+        {
+          "id": "2886",
+          "name": "果实和种子的形成"
+        },
+        {
+          "id": "2885",
+          "name": "（双）受精及其过程"
+        },
+        {
+          "id": "2884",
+          "name": "传粉及其方式"
+        },
+        {
+          "id": "2883",
+          "name": "花的类型、结构及各部分的功能"
+        },
+        {
+          "id": "2881",
+          "name": "气孔"
+        },
+        {
+          "id": "2880",
+          "name": "叶片的结构和功能"
+        },
+        {
+          "id": "79879",
+          "name": "制作叶片临时装片"
+        },
+        {
+          "id": "2879",
+          "name": "叶的组成和分类"
+        },
+        {
+          "id": "2878",
+          "name": "茎的结构与生长"
+        },
+        {
+          "id": "2877",
+          "name": "叶芽的结构"
+        },
+        {
+          "id": "2876",
+          "name": "芽发育成枝条"
+        },
+        {
+          "id": "79878",
+          "name": "芽的分类"
+        },
+        {
+          "id": "2875",
+          "name": "幼根的生长"
+        },
+        {
+          "id": "52589",
+          "name": "根尖的结构"
+        },
+        {
+          "id": "2874",
+          "name": "根的类型"
+        },
+        {
+          "id": "2872",
+          "name": "测定种子的发芽率"
+        },
+        {
+          "id": "2871",
+          "name": "种子萌发的过程"
+        },
+        {
+          "id": "2870",
+          "name": "种子萌发的自身条件与休眠"
+        },
+        {
+          "id": "2869",
+          "name": "种子萌发的环境条件及探究实验"
+        },
+        {
+          "id": "2867",
+          "name": "双子叶植物与单子叶植物"
+        },
+        {
+          "id": "2866",
+          "name": "种子的结构及各部分的功能"
+        },
+        {
+          "id": "2862",
+          "name": "被子植物"
+        },
+        {
+          "id": "2861",
+          "name": "裸子植物"
+        },
+        {
+          "id": "2859",
+          "name": "蕨类植物"
+        },
+        {
+          "id": "2858",
+          "name": "苔藓植物"
+        },
+        {
+          "id": "2857",
+          "name": "藻类"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [
+        {
+          "id": "2912",
+          "name": "光合作用原理在农业生产中的应用"
+        },
+        {
+          "id": "2901",
+          "name": "蒸腾作用在农业生产中的应用"
+        },
+        {
+          "id": "2863",
+          "name": "被子植物和裸子植物的比较"
+        }
+      ],
+      "all_node_ids": [
+        "2854",
+        "2930",
+        "2933",
+        "2932",
+        "2931",
+        "2921",
+        "2926",
+        "2925",
+        "2924",
+        "2923",
+        "2906",
+        "2914",
+        "2920",
+        "2919",
+        "2918",
+        "2917",
+        "2916",
+        "2915",
+        "2907",
+        "2912",
+        "2911",
+        "2910",
+        "2909",
+        "2908",
+        "2902",
+        "2905",
+        "2904",
+        "2889",
+        "2898",
+        "2901",
+        "2900",
+        "2899",
+        "2892",
+        "2897",
+        "2896",
+        "2895",
+        "2894",
+        "2893",
+        "2890",
+        "2864",
+        "2882",
+        "2887",
+        "2886",
+        "2885",
+        "2884",
+        "2883",
+        "2873",
+        "2881",
+        "2880",
+        "79879",
+        "2879",
+        "2878",
+        "2877",
+        "2876",
+        "79878",
+        "2875",
+        "52589",
+        "2874",
+        "2865",
+        "2872",
+        "2871",
+        "2870",
+        "2869",
+        "2867",
+        "2866",
+        "2855",
+        "2860",
+        "2863",
+        "2862",
+        "2861",
+        "2856",
+        "2859",
+        "2858",
+        "2857"
+      ]
+    },
+    {
+      "book_id": "biology_node_2934",
+      "book_name": "生物圈中的人",
+      "chapter_id": "biology_node_2936",
+      "section_title": "人的起源和进化",
+      "full_path_title": "人的由来 / 人的起源和进化",
+      "level": 2,
+      "parent_chapter_id": "biology_node_2935",
+      "source": "tree",
+      "main_kp_ids": [
+        "2939",
+        "2938",
+        "2937"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "2939",
+          "name": "人类和动物的亲缘关系"
+        },
+        {
+          "id": "2938",
+          "name": "人类的进化"
+        },
+        {
+          "id": "2937",
+          "name": "人类的起源"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "2936",
+        "2939",
+        "2938",
+        "2937"
+      ]
+    },
+    {
+      "book_id": "biology_node_2934",
+      "book_name": "生物圈中的人",
+      "chapter_id": "biology_node_2940",
+      "section_title": "人的生殖和发育",
+      "full_path_title": "人的由来 / 人的生殖和发育",
+      "level": 2,
+      "parent_chapter_id": "biology_node_2935",
+      "source": "tree",
+      "main_kp_ids": [
+        "2949",
+        "2946",
+        "52590",
+        "2945",
+        "2944",
+        "2943",
+        "2942",
+        "2941"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "2949",
+          "name": "青春期的心理变化"
+        },
+        {
+          "id": "2946",
+          "name": "青春期身体变化的特点"
+        },
+        {
+          "id": "52590",
+          "name": "青春期卫生"
+        },
+        {
+          "id": "2945",
+          "name": "试管婴儿"
+        },
+        {
+          "id": "2944",
+          "name": "胚胎发育、营养及分娩"
+        },
+        {
+          "id": "2943",
+          "name": "生殖细胞的产生及受精"
+        },
+        {
+          "id": "2942",
+          "name": "女性生殖系统组成及各器官功能"
+        },
+        {
+          "id": "2941",
+          "name": "男性生殖系统组成及各器官功能"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "2940",
+        "2949",
+        "2946",
+        "52590",
+        "2945",
+        "2944",
+        "2943",
+        "2942",
+        "2941"
+      ]
+    },
+    {
+      "book_id": "biology_node_2934",
+      "book_name": "生物圈中的人",
+      "chapter_id": "biology_node_2935",
+      "section_title": "人的由来",
+      "full_path_title": "人的由来",
+      "level": 1,
+      "parent_chapter_id": "biology_node_2934",
+      "source": "tree",
+      "main_kp_ids": [
+        "2949",
+        "2946",
+        "52590",
+        "2945",
+        "2944",
+        "2943",
+        "2942",
+        "2941",
+        "2939",
+        "2938",
+        "2937"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "2949",
+          "name": "青春期的心理变化"
+        },
+        {
+          "id": "2946",
+          "name": "青春期身体变化的特点"
+        },
+        {
+          "id": "52590",
+          "name": "青春期卫生"
+        },
+        {
+          "id": "2945",
+          "name": "试管婴儿"
+        },
+        {
+          "id": "2944",
+          "name": "胚胎发育、营养及分娩"
+        },
+        {
+          "id": "2943",
+          "name": "生殖细胞的产生及受精"
+        },
+        {
+          "id": "2942",
+          "name": "女性生殖系统组成及各器官功能"
+        },
+        {
+          "id": "2941",
+          "name": "男性生殖系统组成及各器官功能"
+        },
+        {
+          "id": "2939",
+          "name": "人类和动物的亲缘关系"
+        },
+        {
+          "id": "2938",
+          "name": "人类的进化"
+        },
+        {
+          "id": "2937",
+          "name": "人类的起源"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "2935",
+        "2940",
+        "2949",
+        "2946",
+        "52590",
+        "2945",
+        "2944",
+        "2943",
+        "2942",
+        "2941",
+        "2936",
+        "2939",
+        "2938",
+        "2937"
+      ]
+    },
+    {
+      "book_id": "biology_node_2934",
+      "book_name": "生物圈中的人",
+      "chapter_id": "biology_node_2951",
+      "section_title": "食物中的营养物质",
+      "full_path_title": "人体的营养 / 食物中的营养物质",
+      "level": 2,
+      "parent_chapter_id": "biology_node_2950",
+      "source": "tree",
+      "main_kp_ids": [
+        "2953",
+        "2952"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "2953",
+          "name": "测定某种食物中的能量"
+        },
+        {
+          "id": "2952",
+          "name": "人体需要的主要营养物质及作用"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "2951",
+        "2953",
+        "2952"
+      ]
+    },
+    {
+      "book_id": "biology_node_2934",
+      "book_name": "生物圈中的人",
+      "chapter_id": "biology_node_2956",
+      "section_title": "消化和吸收",
+      "full_path_title": "人体的营养 / 消化和吸收",
+      "level": 2,
+      "parent_chapter_id": "biology_node_2950",
+      "source": "tree",
+      "main_kp_ids": [
+        "2962",
+        "2961",
+        "2960",
+        "52591",
+        "2958",
+        "2957"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "2962",
+          "name": "营养物质的吸收及小肠的结构特点"
+        },
+        {
+          "id": "2961",
+          "name": "各种消化腺的位置和功能"
+        },
+        {
+          "id": "2960",
+          "name": "食物的消化过程"
+        },
+        {
+          "id": "52591",
+          "name": "消化道各器官的结构和功能"
+        },
+        {
+          "id": "2958",
+          "name": "探究馒头在口腔中的变化"
+        },
+        {
+          "id": "2957",
+          "name": "消化系统的组成"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "2956",
+        "2962",
+        "2961",
+        "2960",
+        "52591",
+        "2958",
+        "2957"
+      ]
+    },
+    {
+      "book_id": "biology_node_2934",
+      "book_name": "生物圈中的人",
+      "chapter_id": "biology_node_2964",
+      "section_title": "合理营养与食品安全",
+      "full_path_title": "人体的营养 / 合理营养与食品安全",
+      "level": 2,
+      "parent_chapter_id": "biology_node_2950",
+      "source": "tree",
+      "main_kp_ids": [
+        "2970",
+        "2968",
+        "2967"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "2970",
+          "name": "食品安全"
+        },
+        {
+          "id": "2968",
+          "name": "《中国居民膳食指南》的基本原则"
+        },
+        {
+          "id": "2967",
+          "name": "合理营养的含义及“平衡膳食宝塔”"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "2964",
+        "2970",
+        "2968",
+        "2967"
+      ]
+    },
+    {
+      "book_id": "biology_node_2934",
+      "book_name": "生物圈中的人",
+      "chapter_id": "biology_node_2950",
+      "section_title": "人体的营养",
+      "full_path_title": "人体的营养",
+      "level": 1,
+      "parent_chapter_id": "biology_node_2934",
+      "source": "tree",
+      "main_kp_ids": [
+        "2970",
+        "2968",
+        "2967",
+        "2962",
+        "2961",
+        "2960",
+        "52591",
+        "2958",
+        "2957",
+        "2953",
+        "2952"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "2970",
+          "name": "食品安全"
+        },
+        {
+          "id": "2968",
+          "name": "《中国居民膳食指南》的基本原则"
+        },
+        {
+          "id": "2967",
+          "name": "合理营养的含义及“平衡膳食宝塔”"
+        },
+        {
+          "id": "2962",
+          "name": "营养物质的吸收及小肠的结构特点"
+        },
+        {
+          "id": "2961",
+          "name": "各种消化腺的位置和功能"
+        },
+        {
+          "id": "2960",
+          "name": "食物的消化过程"
+        },
+        {
+          "id": "52591",
+          "name": "消化道各器官的结构和功能"
+        },
+        {
+          "id": "2958",
+          "name": "探究馒头在口腔中的变化"
+        },
+        {
+          "id": "2957",
+          "name": "消化系统的组成"
+        },
+        {
+          "id": "2953",
+          "name": "测定某种食物中的能量"
+        },
+        {
+          "id": "2952",
+          "name": "人体需要的主要营养物质及作用"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "2950",
+        "2964",
+        "2970",
+        "2968",
+        "2967",
+        "2956",
+        "2962",
+        "2961",
+        "2960",
+        "52591",
+        "2958",
+        "2957",
+        "2951",
+        "2953",
+        "2952"
+      ]
+    },
+    {
+      "book_id": "biology_node_2934",
+      "book_name": "生物圈中的人",
+      "chapter_id": "biology_node_2972",
+      "section_title": "呼吸系统",
+      "full_path_title": "人体内物质的运输 / 呼吸系统",
+      "level": 2,
+      "parent_chapter_id": "biology_node_2971",
+      "source": "tree",
+      "main_kp_ids": [
+        "2974",
+        "2973"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "2974",
+          "name": "呼吸道的结构和功能"
+        },
+        {
+          "id": "2973",
+          "name": "呼吸系统的组成"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "2972",
+        "2974",
+        "2973"
+      ]
+    },
+    {
+      "book_id": "biology_node_2934",
+      "book_name": "生物圈中的人",
+      "chapter_id": "biology_node_2977",
+      "section_title": "气体的交换与运输",
+      "full_path_title": "人体内物质的运输 / 气体的交换与运输",
+      "level": 2,
+      "parent_chapter_id": "biology_node_2971",
+      "source": "tree",
+      "main_kp_ids": [
+        "52592",
+        "2981",
+        "2979",
+        "2978"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [
+        "2982"
+      ],
+      "main_kp": [
+        {
+          "id": "52592",
+          "name": "模拟膈肌的运动"
+        },
+        {
+          "id": "2981",
+          "name": "组织细胞与血液的气体交换"
+        },
+        {
+          "id": "2979",
+          "name": "肺泡与血液的气体交换"
+        },
+        {
+          "id": "2978",
+          "name": "肺与外界的气体交换"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [
+        {
+          "id": "2982",
+          "name": "呼吸的总述"
+        }
+      ],
+      "all_node_ids": [
+        "2977",
+        "2982",
+        "52592",
+        "2981",
+        "2979",
+        "2978"
+      ]
+    },
+    {
+      "book_id": "biology_node_2934",
+      "book_name": "生物圈中的人",
+      "chapter_id": "biology_node_2983",
+      "section_title": "流动的组织---血液",
+      "full_path_title": "人体内物质的运输 / 流动的组织---血液",
+      "level": 2,
+      "parent_chapter_id": "biology_node_2971",
+      "source": "tree",
+      "main_kp_ids": [
+        "2986",
+        "2985",
+        "2984"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "2986",
+          "name": "观察人血的永久涂片"
+        },
+        {
+          "id": "2985",
+          "name": "血细胞的种类及功能"
+        },
+        {
+          "id": "2984",
+          "name": "血液的成分及功能"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "2983",
+        "2986",
+        "2985",
+        "2984"
+      ]
+    },
+    {
+      "book_id": "biology_node_2934",
+      "book_name": "生物圈中的人",
+      "chapter_id": "biology_node_2989",
+      "section_title": "血流的管道---血管",
+      "full_path_title": "人体内物质的运输 / 血流的管道---血管",
+      "level": 2,
+      "parent_chapter_id": "biology_node_2971",
+      "source": "tree",
+      "main_kp_ids": [
+        "2993",
+        "2992",
+        "2991",
+        "2990"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "2993",
+          "name": "观察小鱼尾鳍内血液的流动的实验"
+        },
+        {
+          "id": "2992",
+          "name": "毛细血管"
+        },
+        {
+          "id": "2991",
+          "name": "静脉"
+        },
+        {
+          "id": "2990",
+          "name": "动脉"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "2989",
+        "2993",
+        "2992",
+        "2991",
+        "2990"
+      ]
+    },
+    {
+      "book_id": "biology_node_2934",
+      "book_name": "生物圈中的人",
+      "chapter_id": "biology_node_2994",
+      "section_title": "输送血液的泵---心脏",
+      "full_path_title": "人体内物质的运输 / 输送血液的泵---心脏",
+      "level": 2,
+      "parent_chapter_id": "biology_node_2971",
+      "source": "tree",
+      "main_kp_ids": [
+        "3000",
+        "2999",
+        "2998",
+        "2997",
+        "2996",
+        "2995"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3000",
+          "name": "动脉血与静脉血"
+        },
+        {
+          "id": "2999",
+          "name": "血液循环"
+        },
+        {
+          "id": "2998",
+          "name": "心输出量"
+        },
+        {
+          "id": "2997",
+          "name": "心率、脉搏和血压"
+        },
+        {
+          "id": "2996",
+          "name": "心脏工作的过程"
+        },
+        {
+          "id": "2995",
+          "name": "心脏的位置、结构和功能"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "2994",
+        "3000",
+        "2999",
+        "2998",
+        "2997",
+        "2996",
+        "2995"
+      ]
+    },
+    {
+      "book_id": "biology_node_2934",
+      "book_name": "生物圈中的人",
+      "chapter_id": "biology_node_3003",
+      "section_title": "心脏和血管的保护",
+      "full_path_title": "人体内物质的运输 / 心脏和血管的保护",
+      "level": 2,
+      "parent_chapter_id": "biology_node_2971",
+      "source": "tree",
+      "main_kp_ids": [
+        "3006",
+        "3005",
+        "3004"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3006",
+          "name": "心血管疾病的常见种类及预防"
+        },
+        {
+          "id": "3005",
+          "name": "影响心血管健康的因素和保持心血管健康"
+        },
+        {
+          "id": "3004",
+          "name": "模拟动脉粥样硬化对血液流动的影响和心脏的锻炼"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3003",
+        "3006",
+        "3005",
+        "3004"
+      ]
+    },
+    {
+      "book_id": "biology_node_2934",
+      "book_name": "生物圈中的人",
+      "chapter_id": "biology_node_3007",
+      "section_title": "输血与血型",
+      "full_path_title": "人体内物质的运输 / 输血与血型",
+      "level": 2,
+      "parent_chapter_id": "biology_node_2971",
+      "source": "tree",
+      "main_kp_ids": [
+        "3011",
+        "3010",
+        "3009",
+        "3008"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3011",
+          "name": "无偿献血的原则及意义"
+        },
+        {
+          "id": "3010",
+          "name": "安全输血的原则"
+        },
+        {
+          "id": "3009",
+          "name": "血型"
+        },
+        {
+          "id": "3008",
+          "name": "血量与输血"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3007",
+        "3011",
+        "3010",
+        "3009",
+        "3008"
+      ]
+    },
+    {
+      "book_id": "biology_node_2934",
+      "book_name": "生物圈中的人",
+      "chapter_id": "biology_node_2971",
+      "section_title": "人体内物质的运输",
+      "full_path_title": "人体内物质的运输",
+      "level": 1,
+      "parent_chapter_id": "biology_node_2934",
+      "source": "tree",
+      "main_kp_ids": [
+        "3011",
+        "3010",
+        "3009",
+        "3008",
+        "3006",
+        "3005",
+        "3004",
+        "3000",
+        "2999",
+        "2998",
+        "2997",
+        "2996",
+        "2995",
+        "2993",
+        "2992",
+        "2991",
+        "2990",
+        "2986",
+        "2985",
+        "2984",
+        "52592",
+        "2981",
+        "2979",
+        "2978",
+        "2974",
+        "2973"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [
+        "2982"
+      ],
+      "main_kp": [
+        {
+          "id": "3011",
+          "name": "无偿献血的原则及意义"
+        },
+        {
+          "id": "3010",
+          "name": "安全输血的原则"
+        },
+        {
+          "id": "3009",
+          "name": "血型"
+        },
+        {
+          "id": "3008",
+          "name": "血量与输血"
+        },
+        {
+          "id": "3006",
+          "name": "心血管疾病的常见种类及预防"
+        },
+        {
+          "id": "3005",
+          "name": "影响心血管健康的因素和保持心血管健康"
+        },
+        {
+          "id": "3004",
+          "name": "模拟动脉粥样硬化对血液流动的影响和心脏的锻炼"
+        },
+        {
+          "id": "3000",
+          "name": "动脉血与静脉血"
+        },
+        {
+          "id": "2999",
+          "name": "血液循环"
+        },
+        {
+          "id": "2998",
+          "name": "心输出量"
+        },
+        {
+          "id": "2997",
+          "name": "心率、脉搏和血压"
+        },
+        {
+          "id": "2996",
+          "name": "心脏工作的过程"
+        },
+        {
+          "id": "2995",
+          "name": "心脏的位置、结构和功能"
+        },
+        {
+          "id": "2993",
+          "name": "观察小鱼尾鳍内血液的流动的实验"
+        },
+        {
+          "id": "2992",
+          "name": "毛细血管"
+        },
+        {
+          "id": "2991",
+          "name": "静脉"
+        },
+        {
+          "id": "2990",
+          "name": "动脉"
+        },
+        {
+          "id": "2986",
+          "name": "观察人血的永久涂片"
+        },
+        {
+          "id": "2985",
+          "name": "血细胞的种类及功能"
+        },
+        {
+          "id": "2984",
+          "name": "血液的成分及功能"
+        },
+        {
+          "id": "52592",
+          "name": "模拟膈肌的运动"
+        },
+        {
+          "id": "2981",
+          "name": "组织细胞与血液的气体交换"
+        },
+        {
+          "id": "2979",
+          "name": "肺泡与血液的气体交换"
+        },
+        {
+          "id": "2978",
+          "name": "肺与外界的气体交换"
+        },
+        {
+          "id": "2974",
+          "name": "呼吸道的结构和功能"
+        },
+        {
+          "id": "2973",
+          "name": "呼吸系统的组成"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [
+        {
+          "id": "2982",
+          "name": "呼吸的总述"
+        }
+      ],
+      "all_node_ids": [
+        "2971",
+        "3007",
+        "3011",
+        "3010",
+        "3009",
+        "3008",
+        "3003",
+        "3006",
+        "3005",
+        "3004",
+        "2994",
+        "3000",
+        "2999",
+        "2998",
+        "2997",
+        "2996",
+        "2995",
+        "2989",
+        "2993",
+        "2992",
+        "2991",
+        "2990",
+        "2983",
+        "2986",
+        "2985",
+        "2984",
+        "2977",
+        "2982",
+        "52592",
+        "2981",
+        "2979",
+        "2978",
+        "2972",
+        "2974",
+        "2973"
+      ]
+    },
+    {
+      "book_id": "biology_node_2934",
+      "book_name": "生物圈中的人",
+      "chapter_id": "biology_node_3013",
+      "section_title": "泌尿系统",
+      "full_path_title": "人体内的废物排入环境 / 泌尿系统",
+      "level": 2,
+      "parent_chapter_id": "biology_node_3012",
+      "source": "tree",
+      "main_kp_ids": [
+        "3015",
+        "3014"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3015",
+          "name": "肾脏的结构及功能"
+        },
+        {
+          "id": "3014",
+          "name": "泌尿系统的组成"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3013",
+        "3015",
+        "3014"
+      ]
+    },
+    {
+      "book_id": "biology_node_2934",
+      "book_name": "生物圈中的人",
+      "chapter_id": "biology_node_3016",
+      "section_title": "人体内废物的排出",
+      "full_path_title": "人体内的废物排入环境 / 人体内废物的排出",
+      "level": 2,
+      "parent_chapter_id": "biology_node_3012",
+      "source": "tree",
+      "main_kp_ids": [
+        "106998",
+        "3021",
+        "3018",
+        "3017"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [
+        "3019"
+      ],
+      "main_kp": [
+        {
+          "id": "106998",
+          "name": "汗液的形成与排出"
+        },
+        {
+          "id": "3021",
+          "name": "排泄的途径及意义"
+        },
+        {
+          "id": "3018",
+          "name": "尿液的排出过程及意义"
+        },
+        {
+          "id": "3017",
+          "name": "尿液的形成过程"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [
+        {
+          "id": "3019",
+          "name": "血浆、原尿、尿液的对比"
+        }
+      ],
+      "all_node_ids": [
+        "3016",
+        "106998",
+        "3021",
+        "3019",
+        "3018",
+        "3017"
+      ]
+    },
+    {
+      "book_id": "biology_node_2934",
+      "book_name": "生物圈中的人",
+      "chapter_id": "biology_node_3012",
+      "section_title": "人体内的废物排入环境",
+      "full_path_title": "人体内的废物排入环境",
+      "level": 1,
+      "parent_chapter_id": "biology_node_2934",
+      "source": "tree",
+      "main_kp_ids": [
+        "106998",
+        "3021",
+        "3018",
+        "3017",
+        "3015",
+        "3014"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [
+        "3019"
+      ],
+      "main_kp": [
+        {
+          "id": "106998",
+          "name": "汗液的形成与排出"
+        },
+        {
+          "id": "3021",
+          "name": "排泄的途径及意义"
+        },
+        {
+          "id": "3018",
+          "name": "尿液的排出过程及意义"
+        },
+        {
+          "id": "3017",
+          "name": "尿液的形成过程"
+        },
+        {
+          "id": "3015",
+          "name": "肾脏的结构及功能"
+        },
+        {
+          "id": "3014",
+          "name": "泌尿系统的组成"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [
+        {
+          "id": "3019",
+          "name": "血浆、原尿、尿液的对比"
+        }
+      ],
+      "all_node_ids": [
+        "3012",
+        "3016",
+        "106998",
+        "3021",
+        "3019",
+        "3018",
+        "3017",
+        "3013",
+        "3015",
+        "3014"
+      ]
+    },
+    {
+      "book_id": "biology_node_2934",
+      "book_name": "生物圈中的人",
+      "chapter_id": "biology_node_3023",
+      "section_title": "人体对外界环境的感知",
+      "full_path_title": "人体生命活动的调节 / 人体对外界环境的感知",
+      "level": 2,
+      "parent_chapter_id": "biology_node_3022",
+      "source": "tree",
+      "main_kp_ids": [
+        "3032",
+        "3031",
+        "3030",
+        "3029",
+        "3028",
+        "3027",
+        "3026",
+        "3025",
+        "3024"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3032",
+          "name": "其他感觉器官"
+        },
+        {
+          "id": "3031",
+          "name": "耳的卫生保健"
+        },
+        {
+          "id": "3030",
+          "name": "耳聋的类型及成因"
+        },
+        {
+          "id": "3029",
+          "name": "听觉的形成过程"
+        },
+        {
+          "id": "3028",
+          "name": "耳的基本结构和各部分的功能"
+        },
+        {
+          "id": "3027",
+          "name": "眼球成像的实验"
+        },
+        {
+          "id": "3026",
+          "name": "眼的卫生保健"
+        },
+        {
+          "id": "3025",
+          "name": "近视和远视的形成原因及矫正"
+        },
+        {
+          "id": "3024",
+          "name": "眼球的结构与视觉的形成"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3023",
+        "3032",
+        "3031",
+        "3030",
+        "3029",
+        "3028",
+        "3027",
+        "3026",
+        "3025",
+        "3024"
+      ]
+    },
+    {
+      "book_id": "biology_node_2934",
+      "book_name": "生物圈中的人",
+      "chapter_id": "biology_node_3033",
+      "section_title": "人体的神经调节",
+      "full_path_title": "人体生命活动的调节 / 人体的神经调节",
+      "level": 2,
+      "parent_chapter_id": "biology_node_3022",
+      "source": "tree",
+      "main_kp_ids": [
+        "3041",
+        "3039",
+        "3038",
+        "3037",
+        "3036",
+        "3035",
+        "3034"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3041",
+          "name": "测定反应速度"
+        },
+        {
+          "id": "3039",
+          "name": "反射的类型"
+        },
+        {
+          "id": "3038",
+          "name": "反射弧的组成及各部分的功能"
+        },
+        {
+          "id": "3037",
+          "name": "膝跳反射实验"
+        },
+        {
+          "id": "3036",
+          "name": "神经调节的基本方式---反射"
+        },
+        {
+          "id": "3035",
+          "name": "神经元的结构及功能"
+        },
+        {
+          "id": "3034",
+          "name": "神经系统的组成及各部分的功能"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3033",
+        "3041",
+        "3039",
+        "3038",
+        "3037",
+        "3036",
+        "3035",
+        "3034"
+      ]
+    },
+    {
+      "book_id": "biology_node_2934",
+      "book_name": "生物圈中的人",
+      "chapter_id": "biology_node_3044",
+      "section_title": "人体的激素调节",
+      "full_path_title": "人体生命活动的调节 / 人体的激素调节",
+      "level": 2,
+      "parent_chapter_id": "biology_node_3022",
+      "source": "tree",
+      "main_kp_ids": [
+        "3046",
+        "3045",
+        "52593"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3046",
+          "name": "激素的调节作用"
+        },
+        {
+          "id": "3045",
+          "name": "人体主要内分泌腺及其功能"
+        },
+        {
+          "id": "52593",
+          "name": "外分泌腺与内分泌腺"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3044",
+        "3046",
+        "3045",
+        "52593"
+      ]
+    },
+    {
+      "book_id": "biology_node_2934",
+      "book_name": "生物圈中的人",
+      "chapter_id": "biology_node_3022",
+      "section_title": "人体生命活动的调节",
+      "full_path_title": "人体生命活动的调节",
+      "level": 1,
+      "parent_chapter_id": "biology_node_2934",
+      "source": "tree",
+      "main_kp_ids": [
+        "3046",
+        "3045",
+        "52593",
+        "3041",
+        "3039",
+        "3038",
+        "3037",
+        "3036",
+        "3035",
+        "3034",
+        "3032",
+        "3031",
+        "3030",
+        "3029",
+        "3028",
+        "3027",
+        "3026",
+        "3025",
+        "3024"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3046",
+          "name": "激素的调节作用"
+        },
+        {
+          "id": "3045",
+          "name": "人体主要内分泌腺及其功能"
+        },
+        {
+          "id": "52593",
+          "name": "外分泌腺与内分泌腺"
+        },
+        {
+          "id": "3041",
+          "name": "测定反应速度"
+        },
+        {
+          "id": "3039",
+          "name": "反射的类型"
+        },
+        {
+          "id": "3038",
+          "name": "反射弧的组成及各部分的功能"
+        },
+        {
+          "id": "3037",
+          "name": "膝跳反射实验"
+        },
+        {
+          "id": "3036",
+          "name": "神经调节的基本方式---反射"
+        },
+        {
+          "id": "3035",
+          "name": "神经元的结构及功能"
+        },
+        {
+          "id": "3034",
+          "name": "神经系统的组成及各部分的功能"
+        },
+        {
+          "id": "3032",
+          "name": "其他感觉器官"
+        },
+        {
+          "id": "3031",
+          "name": "耳的卫生保健"
+        },
+        {
+          "id": "3030",
+          "name": "耳聋的类型及成因"
+        },
+        {
+          "id": "3029",
+          "name": "听觉的形成过程"
+        },
+        {
+          "id": "3028",
+          "name": "耳的基本结构和各部分的功能"
+        },
+        {
+          "id": "3027",
+          "name": "眼球成像的实验"
+        },
+        {
+          "id": "3026",
+          "name": "眼的卫生保健"
+        },
+        {
+          "id": "3025",
+          "name": "近视和远视的形成原因及矫正"
+        },
+        {
+          "id": "3024",
+          "name": "眼球的结构与视觉的形成"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3022",
+        "3044",
+        "3046",
+        "3045",
+        "52593",
+        "3033",
+        "3041",
+        "3039",
+        "3038",
+        "3037",
+        "3036",
+        "3035",
+        "3034",
+        "3023",
+        "3032",
+        "3031",
+        "3030",
+        "3029",
+        "3028",
+        "3027",
+        "3026",
+        "3025",
+        "3024"
+      ]
+    },
+    {
+      "book_id": "biology_node_2934",
+      "book_name": "生物圈中的人",
+      "chapter_id": "biology_node_3054",
+      "section_title": "人类活动对生态环境的影响",
+      "full_path_title": "人类活动对生物圈的影响 / 人类活动对生态环境的影响",
+      "level": 2,
+      "parent_chapter_id": "biology_node_3053",
+      "source": "tree",
+      "main_kp_ids": [
+        "3057",
+        "3056",
+        "3055"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [
+        "79880"
+      ],
+      "main_kp": [
+        {
+          "id": "3057",
+          "name": "人类活动影响生态环境的事例"
+        },
+        {
+          "id": "3056",
+          "name": "有效控制人口的措施及意义"
+        },
+        {
+          "id": "3055",
+          "name": "人口问题及人口增长对环境的影响"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [
+        {
+          "id": "79880",
+          "name": "垃圾分类"
+        }
+      ],
+      "all_node_ids": [
+        "3054",
+        "79880",
+        "3057",
+        "3056",
+        "3055"
+      ]
+    },
+    {
+      "book_id": "biology_node_2934",
+      "book_name": "生物圈中的人",
+      "chapter_id": "biology_node_3058",
+      "section_title": "环境污染对生物的影响",
+      "full_path_title": "人类活动对生物圈的影响 / 环境污染对生物的影响",
+      "level": 2,
+      "parent_chapter_id": "biology_node_3053",
+      "source": "tree",
+      "main_kp_ids": [
+        "3058"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3058",
+          "name": "环境污染对生物的影响"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3058"
+      ]
+    },
+    {
+      "book_id": "biology_node_2934",
+      "book_name": "生物圈中的人",
+      "chapter_id": "biology_node_52594",
+      "section_title": "保护生态环境的计划和措施",
+      "full_path_title": "人类活动对生物圈的影响 / 保护生态环境的计划和措施",
+      "level": 2,
+      "parent_chapter_id": "biology_node_3053",
+      "source": "tree",
+      "main_kp_ids": [
+        "52594"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "52594",
+          "name": "保护生态环境的计划和措施"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "52594"
+      ]
+    },
+    {
+      "book_id": "biology_node_2934",
+      "book_name": "生物圈中的人",
+      "chapter_id": "biology_node_3053",
+      "section_title": "人类活动对生物圈的影响",
+      "full_path_title": "人类活动对生物圈的影响",
+      "level": 1,
+      "parent_chapter_id": "biology_node_2934",
+      "source": "tree",
+      "main_kp_ids": [
+        "52594",
+        "3058",
+        "3057",
+        "3056",
+        "3055"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [
+        "79880"
+      ],
+      "main_kp": [
+        {
+          "id": "52594",
+          "name": "保护生态环境的计划和措施"
+        },
+        {
+          "id": "3058",
+          "name": "环境污染对生物的影响"
+        },
+        {
+          "id": "3057",
+          "name": "人类活动影响生态环境的事例"
+        },
+        {
+          "id": "3056",
+          "name": "有效控制人口的措施及意义"
+        },
+        {
+          "id": "3055",
+          "name": "人口问题及人口增长对环境的影响"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [
+        {
+          "id": "79880",
+          "name": "垃圾分类"
+        }
+      ],
+      "all_node_ids": [
+        "3053",
+        "52594",
+        "3058",
+        "3054",
+        "79880",
+        "3057",
+        "3056",
+        "3055"
+      ]
+    },
+    {
+      "book_id": "biology_node_2934",
+      "book_name": "生物圈中的人",
+      "chapter_id": "biology_node_2934",
+      "section_title": "生物圈中的人",
+      "full_path_title": "生物圈中的人",
+      "level": 0,
+      "parent_chapter_id": "",
+      "source": "tree",
+      "main_kp_ids": [
+        "52594",
+        "3058",
+        "3057",
+        "3056",
+        "3055",
+        "3046",
+        "3045",
+        "52593",
+        "3041",
+        "3039",
+        "3038",
+        "3037",
+        "3036",
+        "3035",
+        "3034",
+        "3032",
+        "3031",
+        "3030",
+        "3029",
+        "3028",
+        "3027",
+        "3026",
+        "3025",
+        "3024",
+        "106998",
+        "3021",
+        "3018",
+        "3017",
+        "3015",
+        "3014",
+        "3011",
+        "3010",
+        "3009",
+        "3008",
+        "3006",
+        "3005",
+        "3004",
+        "3000",
+        "2999",
+        "2998",
+        "2997",
+        "2996",
+        "2995",
+        "2993",
+        "2992",
+        "2991",
+        "2990",
+        "2986",
+        "2985",
+        "2984",
+        "52592",
+        "2981",
+        "2979",
+        "2978",
+        "2974",
+        "2973",
+        "2970",
+        "2968",
+        "2967",
+        "2962",
+        "2961",
+        "2960",
+        "52591",
+        "2958",
+        "2957",
+        "2953",
+        "2952",
+        "2949",
+        "2946",
+        "52590",
+        "2945",
+        "2944",
+        "2943",
+        "2942",
+        "2941",
+        "2939",
+        "2938",
+        "2937"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [
+        "79880",
+        "3019",
+        "2982"
+      ],
+      "main_kp": [
+        {
+          "id": "52594",
+          "name": "保护生态环境的计划和措施"
+        },
+        {
+          "id": "3058",
+          "name": "环境污染对生物的影响"
+        },
+        {
+          "id": "3057",
+          "name": "人类活动影响生态环境的事例"
+        },
+        {
+          "id": "3056",
+          "name": "有效控制人口的措施及意义"
+        },
+        {
+          "id": "3055",
+          "name": "人口问题及人口增长对环境的影响"
+        },
+        {
+          "id": "3046",
+          "name": "激素的调节作用"
+        },
+        {
+          "id": "3045",
+          "name": "人体主要内分泌腺及其功能"
+        },
+        {
+          "id": "52593",
+          "name": "外分泌腺与内分泌腺"
+        },
+        {
+          "id": "3041",
+          "name": "测定反应速度"
+        },
+        {
+          "id": "3039",
+          "name": "反射的类型"
+        },
+        {
+          "id": "3038",
+          "name": "反射弧的组成及各部分的功能"
+        },
+        {
+          "id": "3037",
+          "name": "膝跳反射实验"
+        },
+        {
+          "id": "3036",
+          "name": "神经调节的基本方式---反射"
+        },
+        {
+          "id": "3035",
+          "name": "神经元的结构及功能"
+        },
+        {
+          "id": "3034",
+          "name": "神经系统的组成及各部分的功能"
+        },
+        {
+          "id": "3032",
+          "name": "其他感觉器官"
+        },
+        {
+          "id": "3031",
+          "name": "耳的卫生保健"
+        },
+        {
+          "id": "3030",
+          "name": "耳聋的类型及成因"
+        },
+        {
+          "id": "3029",
+          "name": "听觉的形成过程"
+        },
+        {
+          "id": "3028",
+          "name": "耳的基本结构和各部分的功能"
+        },
+        {
+          "id": "3027",
+          "name": "眼球成像的实验"
+        },
+        {
+          "id": "3026",
+          "name": "眼的卫生保健"
+        },
+        {
+          "id": "3025",
+          "name": "近视和远视的形成原因及矫正"
+        },
+        {
+          "id": "3024",
+          "name": "眼球的结构与视觉的形成"
+        },
+        {
+          "id": "106998",
+          "name": "汗液的形成与排出"
+        },
+        {
+          "id": "3021",
+          "name": "排泄的途径及意义"
+        },
+        {
+          "id": "3018",
+          "name": "尿液的排出过程及意义"
+        },
+        {
+          "id": "3017",
+          "name": "尿液的形成过程"
+        },
+        {
+          "id": "3015",
+          "name": "肾脏的结构及功能"
+        },
+        {
+          "id": "3014",
+          "name": "泌尿系统的组成"
+        },
+        {
+          "id": "3011",
+          "name": "无偿献血的原则及意义"
+        },
+        {
+          "id": "3010",
+          "name": "安全输血的原则"
+        },
+        {
+          "id": "3009",
+          "name": "血型"
+        },
+        {
+          "id": "3008",
+          "name": "血量与输血"
+        },
+        {
+          "id": "3006",
+          "name": "心血管疾病的常见种类及预防"
+        },
+        {
+          "id": "3005",
+          "name": "影响心血管健康的因素和保持心血管健康"
+        },
+        {
+          "id": "3004",
+          "name": "模拟动脉粥样硬化对血液流动的影响和心脏的锻炼"
+        },
+        {
+          "id": "3000",
+          "name": "动脉血与静脉血"
+        },
+        {
+          "id": "2999",
+          "name": "血液循环"
+        },
+        {
+          "id": "2998",
+          "name": "心输出量"
+        },
+        {
+          "id": "2997",
+          "name": "心率、脉搏和血压"
+        },
+        {
+          "id": "2996",
+          "name": "心脏工作的过程"
+        },
+        {
+          "id": "2995",
+          "name": "心脏的位置、结构和功能"
+        },
+        {
+          "id": "2993",
+          "name": "观察小鱼尾鳍内血液的流动的实验"
+        },
+        {
+          "id": "2992",
+          "name": "毛细血管"
+        },
+        {
+          "id": "2991",
+          "name": "静脉"
+        },
+        {
+          "id": "2990",
+          "name": "动脉"
+        },
+        {
+          "id": "2986",
+          "name": "观察人血的永久涂片"
+        },
+        {
+          "id": "2985",
+          "name": "血细胞的种类及功能"
+        },
+        {
+          "id": "2984",
+          "name": "血液的成分及功能"
+        },
+        {
+          "id": "52592",
+          "name": "模拟膈肌的运动"
+        },
+        {
+          "id": "2981",
+          "name": "组织细胞与血液的气体交换"
+        },
+        {
+          "id": "2979",
+          "name": "肺泡与血液的气体交换"
+        },
+        {
+          "id": "2978",
+          "name": "肺与外界的气体交换"
+        },
+        {
+          "id": "2974",
+          "name": "呼吸道的结构和功能"
+        },
+        {
+          "id": "2973",
+          "name": "呼吸系统的组成"
+        },
+        {
+          "id": "2970",
+          "name": "食品安全"
+        },
+        {
+          "id": "2968",
+          "name": "《中国居民膳食指南》的基本原则"
+        },
+        {
+          "id": "2967",
+          "name": "合理营养的含义及“平衡膳食宝塔”"
+        },
+        {
+          "id": "2962",
+          "name": "营养物质的吸收及小肠的结构特点"
+        },
+        {
+          "id": "2961",
+          "name": "各种消化腺的位置和功能"
+        },
+        {
+          "id": "2960",
+          "name": "食物的消化过程"
+        },
+        {
+          "id": "52591",
+          "name": "消化道各器官的结构和功能"
+        },
+        {
+          "id": "2958",
+          "name": "探究馒头在口腔中的变化"
+        },
+        {
+          "id": "2957",
+          "name": "消化系统的组成"
+        },
+        {
+          "id": "2953",
+          "name": "测定某种食物中的能量"
+        },
+        {
+          "id": "2952",
+          "name": "人体需要的主要营养物质及作用"
+        },
+        {
+          "id": "2949",
+          "name": "青春期的心理变化"
+        },
+        {
+          "id": "2946",
+          "name": "青春期身体变化的特点"
+        },
+        {
+          "id": "52590",
+          "name": "青春期卫生"
+        },
+        {
+          "id": "2945",
+          "name": "试管婴儿"
+        },
+        {
+          "id": "2944",
+          "name": "胚胎发育、营养及分娩"
+        },
+        {
+          "id": "2943",
+          "name": "生殖细胞的产生及受精"
+        },
+        {
+          "id": "2942",
+          "name": "女性生殖系统组成及各器官功能"
+        },
+        {
+          "id": "2941",
+          "name": "男性生殖系统组成及各器官功能"
+        },
+        {
+          "id": "2939",
+          "name": "人类和动物的亲缘关系"
+        },
+        {
+          "id": "2938",
+          "name": "人类的进化"
+        },
+        {
+          "id": "2937",
+          "name": "人类的起源"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [
+        {
+          "id": "79880",
+          "name": "垃圾分类"
+        },
+        {
+          "id": "3019",
+          "name": "血浆、原尿、尿液的对比"
+        },
+        {
+          "id": "2982",
+          "name": "呼吸的总述"
+        }
+      ],
+      "all_node_ids": [
+        "2934",
+        "3053",
+        "52594",
+        "3058",
+        "3054",
+        "79880",
+        "3057",
+        "3056",
+        "3055",
+        "3022",
+        "3044",
+        "3046",
+        "3045",
+        "52593",
+        "3033",
+        "3041",
+        "3039",
+        "3038",
+        "3037",
+        "3036",
+        "3035",
+        "3034",
+        "3023",
+        "3032",
+        "3031",
+        "3030",
+        "3029",
+        "3028",
+        "3027",
+        "3026",
+        "3025",
+        "3024",
+        "3012",
+        "3016",
+        "106998",
+        "3021",
+        "3019",
+        "3018",
+        "3017",
+        "3013",
+        "3015",
+        "3014",
+        "2971",
+        "3007",
+        "3011",
+        "3010",
+        "3009",
+        "3008",
+        "3003",
+        "3006",
+        "3005",
+        "3004",
+        "2994",
+        "3000",
+        "2999",
+        "2998",
+        "2997",
+        "2996",
+        "2995",
+        "2989",
+        "2993",
+        "2992",
+        "2991",
+        "2990",
+        "2983",
+        "2986",
+        "2985",
+        "2984",
+        "2977",
+        "2982",
+        "52592",
+        "2981",
+        "2979",
+        "2978",
+        "2972",
+        "2974",
+        "2973",
+        "2950",
+        "2964",
+        "2970",
+        "2968",
+        "2967",
+        "2956",
+        "2962",
+        "2961",
+        "2960",
+        "52591",
+        "2958",
+        "2957",
+        "2951",
+        "2953",
+        "2952",
+        "2935",
+        "2940",
+        "2949",
+        "2946",
+        "52590",
+        "2945",
+        "2944",
+        "2943",
+        "2942",
+        "2941",
+        "2936",
+        "2939",
+        "2938",
+        "2937"
+      ]
+    },
+    {
+      "book_id": "biology_node_3067",
+      "book_name": "生物圈中的其他生物",
+      "chapter_id": "biology_node_3069",
+      "section_title": "无脊椎动物类群",
+      "full_path_title": "多种多样的动物类群 / 无脊椎动物类群",
+      "level": 2,
+      "parent_chapter_id": "biology_node_3068",
+      "source": "tree",
+      "main_kp_ids": [
+        "105010",
+        "3075",
+        "3074",
+        "3073",
+        "3072",
+        "3071",
+        "3070"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "105010",
+          "name": "棘皮动物"
+        },
+        {
+          "id": "3075",
+          "name": "节肢动物"
+        },
+        {
+          "id": "3074",
+          "name": "软体动物"
+        },
+        {
+          "id": "3073",
+          "name": "环节动物"
+        },
+        {
+          "id": "3072",
+          "name": "线形动物（线虫动物）"
+        },
+        {
+          "id": "3071",
+          "name": "扁形动物"
+        },
+        {
+          "id": "3070",
+          "name": "腔肠动物（刺胞动物）"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3069",
+        "105010",
+        "3075",
+        "3074",
+        "3073",
+        "3072",
+        "3071",
+        "3070"
+      ]
+    },
+    {
+      "book_id": "biology_node_3067",
+      "book_name": "生物圈中的其他生物",
+      "chapter_id": "biology_node_3076",
+      "section_title": "脊椎动物类群",
+      "full_path_title": "多种多样的动物类群 / 脊椎动物类群",
+      "level": 2,
+      "parent_chapter_id": "biology_node_3068",
+      "source": "tree",
+      "main_kp_ids": [
+        "3087",
+        "3086",
+        "3085",
+        "3084",
+        "3082",
+        "3080",
+        "3078",
+        "3077"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3087",
+          "name": "哺乳动物常见种类及其与人类生活的关系"
+        },
+        {
+          "id": "3086",
+          "name": "哺乳动物的主要特征"
+        },
+        {
+          "id": "3085",
+          "name": "多种多样的鸟"
+        },
+        {
+          "id": "3084",
+          "name": "鸟类的主要特征及适于飞行的形态结构特点"
+        },
+        {
+          "id": "3082",
+          "name": "爬行动物"
+        },
+        {
+          "id": "3080",
+          "name": "两栖动物"
+        },
+        {
+          "id": "3078",
+          "name": "鱼的常见类型及与人类生活的关系"
+        },
+        {
+          "id": "3077",
+          "name": "鱼的主要特征及与其水中生活相适应的特点"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3076",
+        "3087",
+        "3086",
+        "3085",
+        "3084",
+        "3082",
+        "3080",
+        "3078",
+        "3077"
+      ]
+    },
+    {
+      "book_id": "biology_node_3067",
+      "book_name": "生物圈中的其他生物",
+      "chapter_id": "biology_node_3090",
+      "section_title": "动物在生物圈中的作用",
+      "full_path_title": "多种多样的动物类群 / 动物在生物圈中的作用",
+      "level": 2,
+      "parent_chapter_id": "biology_node_3068",
+      "source": "tree",
+      "main_kp_ids": [
+        "3090"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3090",
+          "name": "动物在生物圈中的作用"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3090"
+      ]
+    },
+    {
+      "book_id": "biology_node_3067",
+      "book_name": "生物圈中的其他生物",
+      "chapter_id": "biology_node_3068",
+      "section_title": "多种多样的动物类群",
+      "full_path_title": "多种多样的动物类群",
+      "level": 1,
+      "parent_chapter_id": "biology_node_3067",
+      "source": "tree",
+      "main_kp_ids": [
+        "3090",
+        "3087",
+        "3086",
+        "3085",
+        "3084",
+        "3082",
+        "3080",
+        "3078",
+        "3077",
+        "105010",
+        "3075",
+        "3074",
+        "3073",
+        "3072",
+        "3071",
+        "3070"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3090",
+          "name": "动物在生物圈中的作用"
+        },
+        {
+          "id": "3087",
+          "name": "哺乳动物常见种类及其与人类生活的关系"
+        },
+        {
+          "id": "3086",
+          "name": "哺乳动物的主要特征"
+        },
+        {
+          "id": "3085",
+          "name": "多种多样的鸟"
+        },
+        {
+          "id": "3084",
+          "name": "鸟类的主要特征及适于飞行的形态结构特点"
+        },
+        {
+          "id": "3082",
+          "name": "爬行动物"
+        },
+        {
+          "id": "3080",
+          "name": "两栖动物"
+        },
+        {
+          "id": "3078",
+          "name": "鱼的常见类型及与人类生活的关系"
+        },
+        {
+          "id": "3077",
+          "name": "鱼的主要特征及与其水中生活相适应的特点"
+        },
+        {
+          "id": "105010",
+          "name": "棘皮动物"
+        },
+        {
+          "id": "3075",
+          "name": "节肢动物"
+        },
+        {
+          "id": "3074",
+          "name": "软体动物"
+        },
+        {
+          "id": "3073",
+          "name": "环节动物"
+        },
+        {
+          "id": "3072",
+          "name": "线形动物（线虫动物）"
+        },
+        {
+          "id": "3071",
+          "name": "扁形动物"
+        },
+        {
+          "id": "3070",
+          "name": "腔肠动物（刺胞动物）"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3068",
+        "3090",
+        "3076",
+        "3087",
+        "3086",
+        "3085",
+        "3084",
+        "3082",
+        "3080",
+        "3078",
+        "3077",
+        "3069",
+        "105010",
+        "3075",
+        "3074",
+        "3073",
+        "3072",
+        "3071",
+        "3070"
+      ]
+    },
+    {
+      "book_id": "biology_node_3067",
+      "book_name": "生物圈中的其他生物",
+      "chapter_id": "biology_node_3097",
+      "section_title": "细菌和真菌",
+      "full_path_title": "分布广泛的微生物 / 细菌和真菌",
+      "level": 2,
+      "parent_chapter_id": "biology_node_3096",
+      "source": "tree",
+      "main_kp_ids": [
+        "3111",
+        "3108",
+        "52595",
+        "3106",
+        "3105",
+        "3104",
+        "3103",
+        "3102",
+        "3101",
+        "3100"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [
+        "3107"
+      ],
+      "main_kp": [
+        {
+          "id": "3111",
+          "name": "人类对细菌和真菌的利用"
+        },
+        {
+          "id": "3108",
+          "name": "细菌和真菌在自然界中的作用"
+        },
+        {
+          "id": "52595",
+          "name": "观察酵母菌和霉菌"
+        },
+        {
+          "id": "3106",
+          "name": "真菌的营养及生殖"
+        },
+        {
+          "id": "3105",
+          "name": "真菌的种类和结构"
+        },
+        {
+          "id": "3104",
+          "name": "细菌的营养和生殖"
+        },
+        {
+          "id": "3103",
+          "name": "细菌的形态和结构"
+        },
+        {
+          "id": "3102",
+          "name": "细菌的发现"
+        },
+        {
+          "id": "3101",
+          "name": "检测不同环境中的细菌和真菌"
+        },
+        {
+          "id": "3100",
+          "name": "细菌和真菌的分布"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [
+        {
+          "id": "3107",
+          "name": "细菌和真菌的区别"
+        }
+      ],
+      "all_node_ids": [
+        "3097",
+        "3111",
+        "3108",
+        "52595",
+        "3107",
+        "3106",
+        "3105",
+        "3104",
+        "3103",
+        "3102",
+        "3101",
+        "3100"
+      ]
+    },
+    {
+      "book_id": "biology_node_3067",
+      "book_name": "生物圈中的其他生物",
+      "chapter_id": "biology_node_3116",
+      "section_title": "放线菌",
+      "full_path_title": "分布广泛的微生物 / 放线菌",
+      "level": 2,
+      "parent_chapter_id": "biology_node_3096",
+      "source": "tree",
+      "main_kp_ids": [
+        "3116"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3116",
+          "name": "放线菌"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3116"
+      ]
+    },
+    {
+      "book_id": "biology_node_3067",
+      "book_name": "生物圈中的其他生物",
+      "chapter_id": "biology_node_3118",
+      "section_title": "蓝细菌",
+      "full_path_title": "分布广泛的微生物 / 蓝细菌",
+      "level": 2,
+      "parent_chapter_id": "biology_node_3096",
+      "source": "tree",
+      "main_kp_ids": [
+        "3118"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3118",
+          "name": "蓝细菌"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3118"
+      ]
+    },
+    {
+      "book_id": "biology_node_3067",
+      "book_name": "生物圈中的其他生物",
+      "chapter_id": "biology_node_3120",
+      "section_title": "病毒",
+      "full_path_title": "分布广泛的微生物 / 病毒",
+      "level": 2,
+      "parent_chapter_id": "biology_node_3096",
+      "source": "tree",
+      "main_kp_ids": [
+        "3124",
+        "3123",
+        "3122",
+        "3121"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3124",
+          "name": "病毒在自然界中的作用及与人类生活的关系"
+        },
+        {
+          "id": "3123",
+          "name": "病毒的繁殖和生活"
+        },
+        {
+          "id": "3122",
+          "name": "病毒的结构特征"
+        },
+        {
+          "id": "3121",
+          "name": "病毒的形态和种类"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3120",
+        "3124",
+        "3123",
+        "3122",
+        "3121"
+      ]
+    },
+    {
+      "book_id": "biology_node_3067",
+      "book_name": "生物圈中的其他生物",
+      "chapter_id": "biology_node_3096",
+      "section_title": "分布广泛的微生物",
+      "full_path_title": "分布广泛的微生物",
+      "level": 1,
+      "parent_chapter_id": "biology_node_3067",
+      "source": "tree",
+      "main_kp_ids": [
+        "3124",
+        "3123",
+        "3122",
+        "3121",
+        "3118",
+        "3116",
+        "3111",
+        "3108",
+        "52595",
+        "3106",
+        "3105",
+        "3104",
+        "3103",
+        "3102",
+        "3101",
+        "3100"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [
+        "3107"
+      ],
+      "main_kp": [
+        {
+          "id": "3124",
+          "name": "病毒在自然界中的作用及与人类生活的关系"
+        },
+        {
+          "id": "3123",
+          "name": "病毒的繁殖和生活"
+        },
+        {
+          "id": "3122",
+          "name": "病毒的结构特征"
+        },
+        {
+          "id": "3121",
+          "name": "病毒的形态和种类"
+        },
+        {
+          "id": "3118",
+          "name": "蓝细菌"
+        },
+        {
+          "id": "3116",
+          "name": "放线菌"
+        },
+        {
+          "id": "3111",
+          "name": "人类对细菌和真菌的利用"
+        },
+        {
+          "id": "3108",
+          "name": "细菌和真菌在自然界中的作用"
+        },
+        {
+          "id": "52595",
+          "name": "观察酵母菌和霉菌"
+        },
+        {
+          "id": "3106",
+          "name": "真菌的营养及生殖"
+        },
+        {
+          "id": "3105",
+          "name": "真菌的种类和结构"
+        },
+        {
+          "id": "3104",
+          "name": "细菌的营养和生殖"
+        },
+        {
+          "id": "3103",
+          "name": "细菌的形态和结构"
+        },
+        {
+          "id": "3102",
+          "name": "细菌的发现"
+        },
+        {
+          "id": "3101",
+          "name": "检测不同环境中的细菌和真菌"
+        },
+        {
+          "id": "3100",
+          "name": "细菌和真菌的分布"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [
+        {
+          "id": "3107",
+          "name": "细菌和真菌的区别"
+        }
+      ],
+      "all_node_ids": [
+        "3096",
+        "3120",
+        "3124",
+        "3123",
+        "3122",
+        "3121",
+        "3118",
+        "3116",
+        "3097",
+        "3111",
+        "3108",
+        "52595",
+        "3107",
+        "3106",
+        "3105",
+        "3104",
+        "3103",
+        "3102",
+        "3101",
+        "3100"
+      ]
+    },
+    {
+      "book_id": "biology_node_3067",
+      "book_name": "生物圈中的其他生物",
+      "chapter_id": "biology_node_3067",
+      "section_title": "生物圈中的其他生物",
+      "full_path_title": "生物圈中的其他生物",
+      "level": 0,
+      "parent_chapter_id": "",
+      "source": "tree",
+      "main_kp_ids": [
+        "3124",
+        "3123",
+        "3122",
+        "3121",
+        "3118",
+        "3116",
+        "3111",
+        "3108",
+        "52595",
+        "3106",
+        "3105",
+        "3104",
+        "3103",
+        "3102",
+        "3101",
+        "3100",
+        "3090",
+        "3087",
+        "3086",
+        "3085",
+        "3084",
+        "3082",
+        "3080",
+        "3078",
+        "3077",
+        "105010",
+        "3075",
+        "3074",
+        "3073",
+        "3072",
+        "3071",
+        "3070"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [
+        "3107"
+      ],
+      "main_kp": [
+        {
+          "id": "3124",
+          "name": "病毒在自然界中的作用及与人类生活的关系"
+        },
+        {
+          "id": "3123",
+          "name": "病毒的繁殖和生活"
+        },
+        {
+          "id": "3122",
+          "name": "病毒的结构特征"
+        },
+        {
+          "id": "3121",
+          "name": "病毒的形态和种类"
+        },
+        {
+          "id": "3118",
+          "name": "蓝细菌"
+        },
+        {
+          "id": "3116",
+          "name": "放线菌"
+        },
+        {
+          "id": "3111",
+          "name": "人类对细菌和真菌的利用"
+        },
+        {
+          "id": "3108",
+          "name": "细菌和真菌在自然界中的作用"
+        },
+        {
+          "id": "52595",
+          "name": "观察酵母菌和霉菌"
+        },
+        {
+          "id": "3106",
+          "name": "真菌的营养及生殖"
+        },
+        {
+          "id": "3105",
+          "name": "真菌的种类和结构"
+        },
+        {
+          "id": "3104",
+          "name": "细菌的营养和生殖"
+        },
+        {
+          "id": "3103",
+          "name": "细菌的形态和结构"
+        },
+        {
+          "id": "3102",
+          "name": "细菌的发现"
+        },
+        {
+          "id": "3101",
+          "name": "检测不同环境中的细菌和真菌"
+        },
+        {
+          "id": "3100",
+          "name": "细菌和真菌的分布"
+        },
+        {
+          "id": "3090",
+          "name": "动物在生物圈中的作用"
+        },
+        {
+          "id": "3087",
+          "name": "哺乳动物常见种类及其与人类生活的关系"
+        },
+        {
+          "id": "3086",
+          "name": "哺乳动物的主要特征"
+        },
+        {
+          "id": "3085",
+          "name": "多种多样的鸟"
+        },
+        {
+          "id": "3084",
+          "name": "鸟类的主要特征及适于飞行的形态结构特点"
+        },
+        {
+          "id": "3082",
+          "name": "爬行动物"
+        },
+        {
+          "id": "3080",
+          "name": "两栖动物"
+        },
+        {
+          "id": "3078",
+          "name": "鱼的常见类型及与人类生活的关系"
+        },
+        {
+          "id": "3077",
+          "name": "鱼的主要特征及与其水中生活相适应的特点"
+        },
+        {
+          "id": "105010",
+          "name": "棘皮动物"
+        },
+        {
+          "id": "3075",
+          "name": "节肢动物"
+        },
+        {
+          "id": "3074",
+          "name": "软体动物"
+        },
+        {
+          "id": "3073",
+          "name": "环节动物"
+        },
+        {
+          "id": "3072",
+          "name": "线形动物（线虫动物）"
+        },
+        {
+          "id": "3071",
+          "name": "扁形动物"
+        },
+        {
+          "id": "3070",
+          "name": "腔肠动物（刺胞动物）"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [
+        {
+          "id": "3107",
+          "name": "细菌和真菌的区别"
+        }
+      ],
+      "all_node_ids": [
+        "3067",
+        "3096",
+        "3120",
+        "3124",
+        "3123",
+        "3122",
+        "3121",
+        "3118",
+        "3116",
+        "3097",
+        "3111",
+        "3108",
+        "52595",
+        "3107",
+        "3106",
+        "3105",
+        "3104",
+        "3103",
+        "3102",
+        "3101",
+        "3100",
+        "3068",
+        "3090",
+        "3076",
+        "3087",
+        "3086",
+        "3085",
+        "3084",
+        "3082",
+        "3080",
+        "3078",
+        "3077",
+        "3069",
+        "105010",
+        "3075",
+        "3074",
+        "3073",
+        "3072",
+        "3071",
+        "3070"
+      ]
+    },
+    {
+      "book_id": "biology_node_3125",
+      "book_name": "动物的运动和行为",
+      "chapter_id": "biology_node_3127",
+      "section_title": "脊椎动物运动系统的组成",
+      "full_path_title": "动物的运动 / 脊椎动物运动系统的组成",
+      "level": 2,
+      "parent_chapter_id": "biology_node_3126",
+      "source": "tree",
+      "main_kp_ids": [
+        "3133",
+        "3130",
+        "3129"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3133",
+          "name": "骨的结构和功能"
+        },
+        {
+          "id": "3130",
+          "name": "骨骼肌的组成及生理特性"
+        },
+        {
+          "id": "3129",
+          "name": "关节的结构与功能"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3127",
+        "3133",
+        "3130",
+        "3129"
+      ]
+    },
+    {
+      "book_id": "biology_node_3125",
+      "book_name": "动物的运动和行为",
+      "chapter_id": "biology_node_3136",
+      "section_title": "运动的完成、方式及意义",
+      "full_path_title": "动物的运动 / 运动的完成、方式及意义",
+      "level": 2,
+      "parent_chapter_id": "biology_node_3126",
+      "source": "tree",
+      "main_kp_ids": [
+        "3138",
+        "3137",
+        "52596"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3138",
+          "name": "动物运动方式及意义"
+        },
+        {
+          "id": "3137",
+          "name": "运动的完成需要骨、关节和肌肉的协调配合"
+        },
+        {
+          "id": "52596",
+          "name": "动物运动的能量来源"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3136",
+        "3138",
+        "3137",
+        "52596"
+      ]
+    },
+    {
+      "book_id": "biology_node_3125",
+      "book_name": "动物的运动和行为",
+      "chapter_id": "biology_node_3126",
+      "section_title": "动物的运动",
+      "full_path_title": "动物的运动",
+      "level": 1,
+      "parent_chapter_id": "biology_node_3125",
+      "source": "tree",
+      "main_kp_ids": [
+        "3138",
+        "3137",
+        "52596",
+        "3133",
+        "3130",
+        "3129"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3138",
+          "name": "动物运动方式及意义"
+        },
+        {
+          "id": "3137",
+          "name": "运动的完成需要骨、关节和肌肉的协调配合"
+        },
+        {
+          "id": "52596",
+          "name": "动物运动的能量来源"
+        },
+        {
+          "id": "3133",
+          "name": "骨的结构和功能"
+        },
+        {
+          "id": "3130",
+          "name": "骨骼肌的组成及生理特性"
+        },
+        {
+          "id": "3129",
+          "name": "关节的结构与功能"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3126",
+        "3136",
+        "3138",
+        "3137",
+        "52596",
+        "3127",
+        "3133",
+        "3130",
+        "3129"
+      ]
+    },
+    {
+      "book_id": "biology_node_3125",
+      "book_name": "动物的运动和行为",
+      "chapter_id": "biology_node_3142",
+      "section_title": "动物行为的类型与特点",
+      "full_path_title": "动物的行为 / 动物行为的类型与特点",
+      "level": 2,
+      "parent_chapter_id": "biology_node_3139",
+      "source": "tree",
+      "main_kp_ids": [
+        "3142"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3142",
+          "name": "动物行为的类型与特点"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3142"
+      ]
+    },
+    {
+      "book_id": "biology_node_3125",
+      "book_name": "动物的运动和行为",
+      "chapter_id": "biology_node_3143",
+      "section_title": "区分先天性行为和学习行为",
+      "full_path_title": "动物的行为 / 区分先天性行为和学习行为",
+      "level": 2,
+      "parent_chapter_id": "biology_node_3139",
+      "source": "tree",
+      "main_kp_ids": [
+        "3143"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3143",
+          "name": "区分先天性行为和学习行为"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3143"
+      ]
+    },
+    {
+      "book_id": "biology_node_3125",
+      "book_name": "动物的运动和行为",
+      "chapter_id": "biology_node_3144",
+      "section_title": "研究动物的行为",
+      "full_path_title": "动物的行为 / 研究动物的行为",
+      "level": 2,
+      "parent_chapter_id": "biology_node_3139",
+      "source": "tree",
+      "main_kp_ids": [
+        "3144"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3144",
+          "name": "研究动物的行为"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3144"
+      ]
+    },
+    {
+      "book_id": "biology_node_3125",
+      "book_name": "动物的运动和行为",
+      "chapter_id": "biology_node_3146",
+      "section_title": "社会行为的特征和意义",
+      "full_path_title": "动物的行为 / 社会行为的特征和意义",
+      "level": 2,
+      "parent_chapter_id": "biology_node_3139",
+      "source": "tree",
+      "main_kp_ids": [
+        "3146"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3146",
+          "name": "社会行为的特征和意义"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3146"
+      ]
+    },
+    {
+      "book_id": "biology_node_3125",
+      "book_name": "动物的运动和行为",
+      "chapter_id": "biology_node_3139",
+      "section_title": "动物的行为",
+      "full_path_title": "动物的行为",
+      "level": 1,
+      "parent_chapter_id": "biology_node_3125",
+      "source": "tree",
+      "main_kp_ids": [
+        "3146",
+        "3144",
+        "3143",
+        "3142"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3146",
+          "name": "社会行为的特征和意义"
+        },
+        {
+          "id": "3144",
+          "name": "研究动物的行为"
+        },
+        {
+          "id": "3143",
+          "name": "区分先天性行为和学习行为"
+        },
+        {
+          "id": "3142",
+          "name": "动物行为的类型与特点"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3139",
+        "3146",
+        "3144",
+        "3143",
+        "3142"
+      ]
+    },
+    {
+      "book_id": "biology_node_3125",
+      "book_name": "动物的运动和行为",
+      "chapter_id": "biology_node_3125",
+      "section_title": "动物的运动和行为",
+      "full_path_title": "动物的运动和行为",
+      "level": 0,
+      "parent_chapter_id": "",
+      "source": "tree",
+      "main_kp_ids": [
+        "3146",
+        "3144",
+        "3143",
+        "3142",
+        "3138",
+        "3137",
+        "52596",
+        "3133",
+        "3130",
+        "3129"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3146",
+          "name": "社会行为的特征和意义"
+        },
+        {
+          "id": "3144",
+          "name": "研究动物的行为"
+        },
+        {
+          "id": "3143",
+          "name": "区分先天性行为和学习行为"
+        },
+        {
+          "id": "3142",
+          "name": "动物行为的类型与特点"
+        },
+        {
+          "id": "3138",
+          "name": "动物运动方式及意义"
+        },
+        {
+          "id": "3137",
+          "name": "运动的完成需要骨、关节和肌肉的协调配合"
+        },
+        {
+          "id": "52596",
+          "name": "动物运动的能量来源"
+        },
+        {
+          "id": "3133",
+          "name": "骨的结构和功能"
+        },
+        {
+          "id": "3130",
+          "name": "骨骼肌的组成及生理特性"
+        },
+        {
+          "id": "3129",
+          "name": "关节的结构与功能"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3125",
+        "3139",
+        "3146",
+        "3144",
+        "3143",
+        "3142",
+        "3126",
+        "3136",
+        "3138",
+        "3137",
+        "52596",
+        "3127",
+        "3133",
+        "3130",
+        "3129"
+      ]
+    },
+    {
+      "book_id": "biology_node_3148",
+      "book_name": "生物的多样性的认识及其保护",
+      "chapter_id": "biology_node_3150",
+      "section_title": "尝试对生物进行分类",
+      "full_path_title": "根据生物的特征进行分类 / 尝试对生物进行分类",
+      "level": 2,
+      "parent_chapter_id": "biology_node_3149",
+      "source": "tree",
+      "main_kp_ids": [
+        "3153",
+        "3152",
+        "3151",
+        "103757"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3153",
+          "name": "尝试对微生物分类"
+        },
+        {
+          "id": "3152",
+          "name": "尝试对动物分类"
+        },
+        {
+          "id": "3151",
+          "name": "尝试对植物分类"
+        },
+        {
+          "id": "103757",
+          "name": "双名法"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3150",
+        "3153",
+        "3152",
+        "3151",
+        "103757"
+      ]
+    },
+    {
+      "book_id": "biology_node_3148",
+      "book_name": "生物的多样性的认识及其保护",
+      "chapter_id": "biology_node_3154",
+      "section_title": "从种到界",
+      "full_path_title": "根据生物的特征进行分类 / 从种到界",
+      "level": 2,
+      "parent_chapter_id": "biology_node_3149",
+      "source": "tree",
+      "main_kp_ids": [
+        "3157",
+        "3156"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3157",
+          "name": "生物分类的特点"
+        },
+        {
+          "id": "3156",
+          "name": "生物分类的等级"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3154",
+        "3157",
+        "3156"
+      ]
+    },
+    {
+      "book_id": "biology_node_3148",
+      "book_name": "生物的多样性的认识及其保护",
+      "chapter_id": "biology_node_3149",
+      "section_title": "根据生物的特征进行分类",
+      "full_path_title": "根据生物的特征进行分类",
+      "level": 1,
+      "parent_chapter_id": "biology_node_3148",
+      "source": "tree",
+      "main_kp_ids": [
+        "3157",
+        "3156",
+        "3153",
+        "3152",
+        "3151",
+        "103757"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3157",
+          "name": "生物分类的特点"
+        },
+        {
+          "id": "3156",
+          "name": "生物分类的等级"
+        },
+        {
+          "id": "3153",
+          "name": "尝试对微生物分类"
+        },
+        {
+          "id": "3152",
+          "name": "尝试对动物分类"
+        },
+        {
+          "id": "3151",
+          "name": "尝试对植物分类"
+        },
+        {
+          "id": "103757",
+          "name": "双名法"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3149",
+        "3154",
+        "3157",
+        "3156",
+        "3150",
+        "3153",
+        "3152",
+        "3151",
+        "103757"
+      ]
+    },
+    {
+      "book_id": "biology_node_3148",
+      "book_name": "生物的多样性的认识及其保护",
+      "chapter_id": "biology_node_3162",
+      "section_title": "认识生物的多样性",
+      "full_path_title": "认识和保护生物的多样性 / 认识生物的多样性",
+      "level": 2,
+      "parent_chapter_id": "biology_node_3160",
+      "source": "tree",
+      "main_kp_ids": [
+        "3162"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3162",
+          "name": "认识生物的多样性"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3162"
+      ]
+    },
+    {
+      "book_id": "biology_node_3148",
+      "book_name": "生物的多样性的认识及其保护",
+      "chapter_id": "biology_node_106997",
+      "section_title": "我国的珍惜动植物资源",
+      "full_path_title": "认识和保护生物的多样性 / 我国的珍惜动植物资源",
+      "level": 2,
+      "parent_chapter_id": "biology_node_3160",
+      "source": "tree",
+      "main_kp_ids": [
+        "106997"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "106997",
+          "name": "我国的珍惜动植物资源"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "106997"
+      ]
+    },
+    {
+      "book_id": "biology_node_3148",
+      "book_name": "生物的多样性的认识及其保护",
+      "chapter_id": "biology_node_3166",
+      "section_title": "保护生物的多样性",
+      "full_path_title": "认识和保护生物的多样性 / 保护生物的多样性",
+      "level": 2,
+      "parent_chapter_id": "biology_node_3160",
+      "source": "tree",
+      "main_kp_ids": [
+        "3168",
+        "3167"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3168",
+          "name": "保护生物多样性的主要措施"
+        },
+        {
+          "id": "3167",
+          "name": "生物多样性面临的威胁及其原因"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3166",
+        "3168",
+        "3167"
+      ]
+    },
+    {
+      "book_id": "biology_node_3148",
+      "book_name": "生物的多样性的认识及其保护",
+      "chapter_id": "biology_node_3160",
+      "section_title": "认识和保护生物的多样性",
+      "full_path_title": "认识和保护生物的多样性",
+      "level": 1,
+      "parent_chapter_id": "biology_node_3148",
+      "source": "tree",
+      "main_kp_ids": [
+        "3168",
+        "3167",
+        "106997",
+        "3162"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3168",
+          "name": "保护生物多样性的主要措施"
+        },
+        {
+          "id": "3167",
+          "name": "生物多样性面临的威胁及其原因"
+        },
+        {
+          "id": "106997",
+          "name": "我国的珍惜动植物资源"
+        },
+        {
+          "id": "3162",
+          "name": "认识生物的多样性"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3160",
+        "3166",
+        "3168",
+        "3167",
+        "106997",
+        "3162"
+      ]
+    },
+    {
+      "book_id": "biology_node_3148",
+      "book_name": "生物的多样性的认识及其保护",
+      "chapter_id": "biology_node_3148",
+      "section_title": "生物的多样性的认识及其保护",
+      "full_path_title": "生物的多样性的认识及其保护",
+      "level": 0,
+      "parent_chapter_id": "",
+      "source": "tree",
+      "main_kp_ids": [
+        "3168",
+        "3167",
+        "106997",
+        "3162",
+        "3157",
+        "3156",
+        "3153",
+        "3152",
+        "3151",
+        "103757"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3168",
+          "name": "保护生物多样性的主要措施"
+        },
+        {
+          "id": "3167",
+          "name": "生物多样性面临的威胁及其原因"
+        },
+        {
+          "id": "106997",
+          "name": "我国的珍惜动植物资源"
+        },
+        {
+          "id": "3162",
+          "name": "认识生物的多样性"
+        },
+        {
+          "id": "3157",
+          "name": "生物分类的特点"
+        },
+        {
+          "id": "3156",
+          "name": "生物分类的等级"
+        },
+        {
+          "id": "3153",
+          "name": "尝试对微生物分类"
+        },
+        {
+          "id": "3152",
+          "name": "尝试对动物分类"
+        },
+        {
+          "id": "3151",
+          "name": "尝试对植物分类"
+        },
+        {
+          "id": "103757",
+          "name": "双名法"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3148",
+        "3160",
+        "3166",
+        "3168",
+        "3167",
+        "106997",
+        "3162",
+        "3149",
+        "3154",
+        "3157",
+        "3156",
+        "3150",
+        "3153",
+        "3152",
+        "3151",
+        "103757"
+      ]
+    },
+    {
+      "book_id": "biology_node_3169",
+      "book_name": "生物圈中生命的延续和发展",
+      "chapter_id": "biology_node_3171",
+      "section_title": "植物的生殖",
+      "full_path_title": "生物的生殖和发育 / 植物的生殖",
+      "level": 2,
+      "parent_chapter_id": "biology_node_3170",
+      "source": "tree",
+      "main_kp_ids": [
+        "3173",
+        "3172"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3173",
+          "name": "植物的无性生殖"
+        },
+        {
+          "id": "3172",
+          "name": "植物的有性生殖"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3171",
+        "3173",
+        "3172"
+      ]
+    },
+    {
+      "book_id": "biology_node_3169",
+      "book_name": "生物圈中生命的延续和发展",
+      "chapter_id": "biology_node_3174",
+      "section_title": "昆虫的生殖和发育",
+      "full_path_title": "生物的生殖和发育 / 昆虫的生殖和发育",
+      "level": 2,
+      "parent_chapter_id": "biology_node_3170",
+      "source": "tree",
+      "main_kp_ids": [
+        "3178",
+        "3177",
+        "3175"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3178",
+          "name": "完全变态发育及实例"
+        },
+        {
+          "id": "3177",
+          "name": "不完全变态发育"
+        },
+        {
+          "id": "3175",
+          "name": "昆虫的生殖"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3174",
+        "3178",
+        "3177",
+        "3175"
+      ]
+    },
+    {
+      "book_id": "biology_node_3169",
+      "book_name": "生物圈中生命的延续和发展",
+      "chapter_id": "biology_node_3181",
+      "section_title": "两栖动物的生殖和发育",
+      "full_path_title": "生物的生殖和发育 / 两栖动物的生殖和发育",
+      "level": 2,
+      "parent_chapter_id": "biology_node_3170",
+      "source": "tree",
+      "main_kp_ids": [
+        "3183",
+        "3182"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3183",
+          "name": "两栖动物的发育"
+        },
+        {
+          "id": "3182",
+          "name": "两栖动物的生殖"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3181",
+        "3183",
+        "3182"
+      ]
+    },
+    {
+      "book_id": "biology_node_3169",
+      "book_name": "生物圈中生命的延续和发展",
+      "chapter_id": "biology_node_3184",
+      "section_title": "鸟的生殖和发育",
+      "full_path_title": "生物的生殖和发育 / 鸟的生殖和发育",
+      "level": 2,
+      "parent_chapter_id": "biology_node_3170",
+      "source": "tree",
+      "main_kp_ids": [
+        "3186",
+        "3185"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3186",
+          "name": "鸟类的生殖方式和发育过程"
+        },
+        {
+          "id": "3185",
+          "name": "鸟卵的结构"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3184",
+        "3186",
+        "3185"
+      ]
+    },
+    {
+      "book_id": "biology_node_3169",
+      "book_name": "生物圈中生命的延续和发展",
+      "chapter_id": "biology_node_3170",
+      "section_title": "生物的生殖和发育",
+      "full_path_title": "生物的生殖和发育",
+      "level": 1,
+      "parent_chapter_id": "biology_node_3169",
+      "source": "tree",
+      "main_kp_ids": [
+        "3186",
+        "3185",
+        "3183",
+        "3182",
+        "3178",
+        "3177",
+        "3175",
+        "3173",
+        "3172"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3186",
+          "name": "鸟类的生殖方式和发育过程"
+        },
+        {
+          "id": "3185",
+          "name": "鸟卵的结构"
+        },
+        {
+          "id": "3183",
+          "name": "两栖动物的发育"
+        },
+        {
+          "id": "3182",
+          "name": "两栖动物的生殖"
+        },
+        {
+          "id": "3178",
+          "name": "完全变态发育及实例"
+        },
+        {
+          "id": "3177",
+          "name": "不完全变态发育"
+        },
+        {
+          "id": "3175",
+          "name": "昆虫的生殖"
+        },
+        {
+          "id": "3173",
+          "name": "植物的无性生殖"
+        },
+        {
+          "id": "3172",
+          "name": "植物的有性生殖"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3170",
+        "3184",
+        "3186",
+        "3185",
+        "3181",
+        "3183",
+        "3182",
+        "3174",
+        "3178",
+        "3177",
+        "3175",
+        "3171",
+        "3173",
+        "3172"
+      ]
+    },
+    {
+      "book_id": "biology_node_3169",
+      "book_name": "生物圈中生命的延续和发展",
+      "chapter_id": "biology_node_3188",
+      "section_title": "DNA是主要的遗传物质",
+      "full_path_title": "生物的遗传和变异 / DNA是主要的遗传物质",
+      "level": 2,
+      "parent_chapter_id": "biology_node_3187",
+      "source": "tree",
+      "main_kp_ids": [
+        "3191",
+        "3190",
+        "3189"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3191",
+          "name": "DNA是主要的遗传物质的总结"
+        },
+        {
+          "id": "3190",
+          "name": "DNA是遗传物质的其他实例"
+        },
+        {
+          "id": "3189",
+          "name": "噬菌体侵染细菌繁殖后代的过程"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3188",
+        "3191",
+        "3190",
+        "3189"
+      ]
+    },
+    {
+      "book_id": "biology_node_3169",
+      "book_name": "生物圈中生命的延续和发展",
+      "chapter_id": "biology_node_3192",
+      "section_title": "生物的性状和遗传",
+      "full_path_title": "生物的遗传和变异 / 生物的性状和遗传",
+      "level": 2,
+      "parent_chapter_id": "biology_node_3187",
+      "source": "tree",
+      "main_kp_ids": [
+        "3199",
+        "3198",
+        "3197",
+        "3196",
+        "3195",
+        "3194",
+        "3193"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3199",
+          "name": "显性性状和隐性性状"
+        },
+        {
+          "id": "3198",
+          "name": "孟德尔杂交实验的过程及解释"
+        },
+        {
+          "id": "3197",
+          "name": "基因在亲子代之间的传递"
+        },
+        {
+          "id": "3196",
+          "name": "基因、DNA、染色体之间的关系"
+        },
+        {
+          "id": "3195",
+          "name": "基因控制生物的性状及相关实验"
+        },
+        {
+          "id": "3194",
+          "name": "生物的性状与相对性状的概念"
+        },
+        {
+          "id": "3193",
+          "name": "遗传的概念及实例"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3192",
+        "3199",
+        "3198",
+        "3197",
+        "3196",
+        "3195",
+        "3194",
+        "3193"
+      ]
+    },
+    {
+      "book_id": "biology_node_3169",
+      "book_name": "生物圈中生命的延续和发展",
+      "chapter_id": "biology_node_3202",
+      "section_title": "人的性别决定",
+      "full_path_title": "生物的遗传和变异 / 人的性别决定",
+      "level": 2,
+      "parent_chapter_id": "biology_node_3187",
+      "source": "tree",
+      "main_kp_ids": [
+        "3204",
+        "3203"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3204",
+          "name": "生男生女的机会均等"
+        },
+        {
+          "id": "3203",
+          "name": "男女染色体的差别"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3202",
+        "3204",
+        "3203"
+      ]
+    },
+    {
+      "book_id": "biology_node_3169",
+      "book_name": "生物圈中生命的延续和发展",
+      "chapter_id": "biology_node_3205",
+      "section_title": "遗传病和优生优育",
+      "full_path_title": "生物的遗传和变异 / 遗传病和优生优育",
+      "level": 2,
+      "parent_chapter_id": "biology_node_3187",
+      "source": "tree",
+      "main_kp_ids": [
+        "3207",
+        "3206"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3207",
+          "name": "优生优育"
+        },
+        {
+          "id": "3206",
+          "name": "遗传病及其分析"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3205",
+        "3207",
+        "3206"
+      ]
+    },
+    {
+      "book_id": "biology_node_3169",
+      "book_name": "生物圈中生命的延续和发展",
+      "chapter_id": "biology_node_3209",
+      "section_title": "生物的变异",
+      "full_path_title": "生物的遗传和变异 / 生物的变异",
+      "level": 2,
+      "parent_chapter_id": "biology_node_3187",
+      "source": "tree",
+      "main_kp_ids": [
+        "3212",
+        "3211",
+        "3210"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3212",
+          "name": "遗传变异在育种中的应用"
+        },
+        {
+          "id": "3211",
+          "name": "生物变异的类型和原因"
+        },
+        {
+          "id": "3210",
+          "name": "变异的概念及实例"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3209",
+        "3212",
+        "3211",
+        "3210"
+      ]
+    },
+    {
+      "book_id": "biology_node_3169",
+      "book_name": "生物圈中生命的延续和发展",
+      "chapter_id": "biology_node_3187",
+      "section_title": "生物的遗传和变异",
+      "full_path_title": "生物的遗传和变异",
+      "level": 1,
+      "parent_chapter_id": "biology_node_3169",
+      "source": "tree",
+      "main_kp_ids": [
+        "3212",
+        "3211",
+        "3210",
+        "3207",
+        "3206",
+        "3204",
+        "3203",
+        "3199",
+        "3198",
+        "3197",
+        "3196",
+        "3195",
+        "3194",
+        "3193",
+        "3191",
+        "3190",
+        "3189"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3212",
+          "name": "遗传变异在育种中的应用"
+        },
+        {
+          "id": "3211",
+          "name": "生物变异的类型和原因"
+        },
+        {
+          "id": "3210",
+          "name": "变异的概念及实例"
+        },
+        {
+          "id": "3207",
+          "name": "优生优育"
+        },
+        {
+          "id": "3206",
+          "name": "遗传病及其分析"
+        },
+        {
+          "id": "3204",
+          "name": "生男生女的机会均等"
+        },
+        {
+          "id": "3203",
+          "name": "男女染色体的差别"
+        },
+        {
+          "id": "3199",
+          "name": "显性性状和隐性性状"
+        },
+        {
+          "id": "3198",
+          "name": "孟德尔杂交实验的过程及解释"
+        },
+        {
+          "id": "3197",
+          "name": "基因在亲子代之间的传递"
+        },
+        {
+          "id": "3196",
+          "name": "基因、DNA、染色体之间的关系"
+        },
+        {
+          "id": "3195",
+          "name": "基因控制生物的性状及相关实验"
+        },
+        {
+          "id": "3194",
+          "name": "生物的性状与相对性状的概念"
+        },
+        {
+          "id": "3193",
+          "name": "遗传的概念及实例"
+        },
+        {
+          "id": "3191",
+          "name": "DNA是主要的遗传物质的总结"
+        },
+        {
+          "id": "3190",
+          "name": "DNA是遗传物质的其他实例"
+        },
+        {
+          "id": "3189",
+          "name": "噬菌体侵染细菌繁殖后代的过程"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3187",
+        "3209",
+        "3212",
+        "3211",
+        "3210",
+        "3205",
+        "3207",
+        "3206",
+        "3202",
+        "3204",
+        "3203",
+        "3192",
+        "3199",
+        "3198",
+        "3197",
+        "3196",
+        "3195",
+        "3194",
+        "3193",
+        "3188",
+        "3191",
+        "3190",
+        "3189"
+      ]
+    },
+    {
+      "book_id": "biology_node_3169",
+      "book_name": "生物圈中生命的延续和发展",
+      "chapter_id": "biology_node_3214",
+      "section_title": "地球上生命的起源",
+      "full_path_title": "生命的起源和生物的进化 / 地球上生命的起源",
+      "level": 2,
+      "parent_chapter_id": "biology_node_3213",
+      "source": "tree",
+      "main_kp_ids": [
+        "3216",
+        "3215"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3216",
+          "name": "生命起源的条件"
+        },
+        {
+          "id": "3215",
+          "name": "生命起源的过程"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3214",
+        "3216",
+        "3215"
+      ]
+    },
+    {
+      "book_id": "biology_node_3169",
+      "book_name": "生物圈中生命的延续和发展",
+      "chapter_id": "biology_node_3217",
+      "section_title": "生物进化的历程",
+      "full_path_title": "生命的起源和生物的进化 / 生物进化的历程",
+      "level": 2,
+      "parent_chapter_id": "biology_node_3213",
+      "source": "tree",
+      "main_kp_ids": [
+        "3220",
+        "3219",
+        "3218"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3220",
+          "name": "生物进化的大致历程"
+        },
+        {
+          "id": "3219",
+          "name": "学习研究生物进化的方法"
+        },
+        {
+          "id": "3218",
+          "name": "生物进化的证据及实例"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3217",
+        "3220",
+        "3219",
+        "3218"
+      ]
+    },
+    {
+      "book_id": "biology_node_3169",
+      "book_name": "生物圈中生命的延续和发展",
+      "chapter_id": "biology_node_3221",
+      "section_title": "生物进化的原因",
+      "full_path_title": "生命的起源和生物的进化 / 生物进化的原因",
+      "level": 2,
+      "parent_chapter_id": "biology_node_3213",
+      "source": "tree",
+      "main_kp_ids": [
+        "3223",
+        "3222"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [
+        "3224"
+      ],
+      "main_kp": [
+        {
+          "id": "3223",
+          "name": "用进废退学说与自然选择学说"
+        },
+        {
+          "id": "3222",
+          "name": "分析生物进化原因的实例"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [
+        {
+          "id": "3224",
+          "name": "自然选择与人工选择"
+        }
+      ],
+      "all_node_ids": [
+        "3221",
+        "3224",
+        "3223",
+        "3222"
+      ]
+    },
+    {
+      "book_id": "biology_node_3169",
+      "book_name": "生物圈中生命的延续和发展",
+      "chapter_id": "biology_node_3213",
+      "section_title": "生命的起源和生物的进化",
+      "full_path_title": "生命的起源和生物的进化",
+      "level": 1,
+      "parent_chapter_id": "biology_node_3169",
+      "source": "tree",
+      "main_kp_ids": [
+        "3223",
+        "3222",
+        "3220",
+        "3219",
+        "3218",
+        "3216",
+        "3215"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [
+        "3224"
+      ],
+      "main_kp": [
+        {
+          "id": "3223",
+          "name": "用进废退学说与自然选择学说"
+        },
+        {
+          "id": "3222",
+          "name": "分析生物进化原因的实例"
+        },
+        {
+          "id": "3220",
+          "name": "生物进化的大致历程"
+        },
+        {
+          "id": "3219",
+          "name": "学习研究生物进化的方法"
+        },
+        {
+          "id": "3218",
+          "name": "生物进化的证据及实例"
+        },
+        {
+          "id": "3216",
+          "name": "生命起源的条件"
+        },
+        {
+          "id": "3215",
+          "name": "生命起源的过程"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [
+        {
+          "id": "3224",
+          "name": "自然选择与人工选择"
+        }
+      ],
+      "all_node_ids": [
+        "3213",
+        "3221",
+        "3224",
+        "3223",
+        "3222",
+        "3217",
+        "3220",
+        "3219",
+        "3218",
+        "3214",
+        "3216",
+        "3215"
+      ]
+    },
+    {
+      "book_id": "biology_node_3169",
+      "book_name": "生物圈中生命的延续和发展",
+      "chapter_id": "biology_node_3169",
+      "section_title": "生物圈中生命的延续和发展",
+      "full_path_title": "生物圈中生命的延续和发展",
+      "level": 0,
+      "parent_chapter_id": "",
+      "source": "tree",
+      "main_kp_ids": [
+        "3223",
+        "3222",
+        "3220",
+        "3219",
+        "3218",
+        "3216",
+        "3215",
+        "3212",
+        "3211",
+        "3210",
+        "3207",
+        "3206",
+        "3204",
+        "3203",
+        "3199",
+        "3198",
+        "3197",
+        "3196",
+        "3195",
+        "3194",
+        "3193",
+        "3191",
+        "3190",
+        "3189",
+        "3186",
+        "3185",
+        "3183",
+        "3182",
+        "3178",
+        "3177",
+        "3175",
+        "3173",
+        "3172"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [
+        "3224"
+      ],
+      "main_kp": [
+        {
+          "id": "3223",
+          "name": "用进废退学说与自然选择学说"
+        },
+        {
+          "id": "3222",
+          "name": "分析生物进化原因的实例"
+        },
+        {
+          "id": "3220",
+          "name": "生物进化的大致历程"
+        },
+        {
+          "id": "3219",
+          "name": "学习研究生物进化的方法"
+        },
+        {
+          "id": "3218",
+          "name": "生物进化的证据及实例"
+        },
+        {
+          "id": "3216",
+          "name": "生命起源的条件"
+        },
+        {
+          "id": "3215",
+          "name": "生命起源的过程"
+        },
+        {
+          "id": "3212",
+          "name": "遗传变异在育种中的应用"
+        },
+        {
+          "id": "3211",
+          "name": "生物变异的类型和原因"
+        },
+        {
+          "id": "3210",
+          "name": "变异的概念及实例"
+        },
+        {
+          "id": "3207",
+          "name": "优生优育"
+        },
+        {
+          "id": "3206",
+          "name": "遗传病及其分析"
+        },
+        {
+          "id": "3204",
+          "name": "生男生女的机会均等"
+        },
+        {
+          "id": "3203",
+          "name": "男女染色体的差别"
+        },
+        {
+          "id": "3199",
+          "name": "显性性状和隐性性状"
+        },
+        {
+          "id": "3198",
+          "name": "孟德尔杂交实验的过程及解释"
+        },
+        {
+          "id": "3197",
+          "name": "基因在亲子代之间的传递"
+        },
+        {
+          "id": "3196",
+          "name": "基因、DNA、染色体之间的关系"
+        },
+        {
+          "id": "3195",
+          "name": "基因控制生物的性状及相关实验"
+        },
+        {
+          "id": "3194",
+          "name": "生物的性状与相对性状的概念"
+        },
+        {
+          "id": "3193",
+          "name": "遗传的概念及实例"
+        },
+        {
+          "id": "3191",
+          "name": "DNA是主要的遗传物质的总结"
+        },
+        {
+          "id": "3190",
+          "name": "DNA是遗传物质的其他实例"
+        },
+        {
+          "id": "3189",
+          "name": "噬菌体侵染细菌繁殖后代的过程"
+        },
+        {
+          "id": "3186",
+          "name": "鸟类的生殖方式和发育过程"
+        },
+        {
+          "id": "3185",
+          "name": "鸟卵的结构"
+        },
+        {
+          "id": "3183",
+          "name": "两栖动物的发育"
+        },
+        {
+          "id": "3182",
+          "name": "两栖动物的生殖"
+        },
+        {
+          "id": "3178",
+          "name": "完全变态发育及实例"
+        },
+        {
+          "id": "3177",
+          "name": "不完全变态发育"
+        },
+        {
+          "id": "3175",
+          "name": "昆虫的生殖"
+        },
+        {
+          "id": "3173",
+          "name": "植物的无性生殖"
+        },
+        {
+          "id": "3172",
+          "name": "植物的有性生殖"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [
+        {
+          "id": "3224",
+          "name": "自然选择与人工选择"
+        }
+      ],
+      "all_node_ids": [
+        "3169",
+        "3213",
+        "3221",
+        "3224",
+        "3223",
+        "3222",
+        "3217",
+        "3220",
+        "3219",
+        "3218",
+        "3214",
+        "3216",
+        "3215",
+        "3187",
+        "3209",
+        "3212",
+        "3211",
+        "3210",
+        "3205",
+        "3207",
+        "3206",
+        "3202",
+        "3204",
+        "3203",
+        "3192",
+        "3199",
+        "3198",
+        "3197",
+        "3196",
+        "3195",
+        "3194",
+        "3193",
+        "3188",
+        "3191",
+        "3190",
+        "3189",
+        "3170",
+        "3184",
+        "3186",
+        "3185",
+        "3181",
+        "3183",
+        "3182",
+        "3174",
+        "3178",
+        "3177",
+        "3175",
+        "3171",
+        "3173",
+        "3172"
+      ]
+    },
+    {
+      "book_id": "biology_node_3227",
+      "book_name": "现代生物技术",
+      "chapter_id": "biology_node_3229",
+      "section_title": "基因工程和转基因技术",
+      "full_path_title": "现代生物技术的应用 / 基因工程和转基因技术",
+      "level": 2,
+      "parent_chapter_id": "biology_node_3228",
+      "source": "tree",
+      "main_kp_ids": [
+        "3229"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3229",
+          "name": "基因工程和转基因技术"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3229"
+      ]
+    },
+    {
+      "book_id": "biology_node_3227",
+      "book_name": "现代生物技术",
+      "chapter_id": "biology_node_3230",
+      "section_title": "细胞工程和克隆技术",
+      "full_path_title": "现代生物技术的应用 / 细胞工程和克隆技术",
+      "level": 2,
+      "parent_chapter_id": "biology_node_3228",
+      "source": "tree",
+      "main_kp_ids": [
+        "3230"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3230",
+          "name": "细胞工程和克隆技术"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3230"
+      ]
+    },
+    {
+      "book_id": "biology_node_3227",
+      "book_name": "现代生物技术",
+      "chapter_id": "biology_node_3228",
+      "section_title": "现代生物技术的应用",
+      "full_path_title": "现代生物技术的应用",
+      "level": 1,
+      "parent_chapter_id": "biology_node_3227",
+      "source": "tree",
+      "main_kp_ids": [
+        "3230",
+        "3229"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3230",
+          "name": "细胞工程和克隆技术"
+        },
+        {
+          "id": "3229",
+          "name": "基因工程和转基因技术"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3228",
+        "3230",
+        "3229"
+      ]
+    },
+    {
+      "book_id": "biology_node_3227",
+      "book_name": "现代生物技术",
+      "chapter_id": "biology_node_3232",
+      "section_title": "生物技术的安全性问题",
+      "full_path_title": "生物技术的安全性问题",
+      "level": 1,
+      "parent_chapter_id": "biology_node_3227",
+      "source": "tree",
+      "main_kp_ids": [
+        "3232"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3232",
+          "name": "生物技术的安全性问题"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3232"
+      ]
+    },
+    {
+      "book_id": "biology_node_3227",
+      "book_name": "现代生物技术",
+      "chapter_id": "biology_node_3227",
+      "section_title": "现代生物技术",
+      "full_path_title": "现代生物技术",
+      "level": 0,
+      "parent_chapter_id": "",
+      "source": "tree",
+      "main_kp_ids": [
+        "3232",
+        "3230",
+        "3229"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3232",
+          "name": "生物技术的安全性问题"
+        },
+        {
+          "id": "3230",
+          "name": "细胞工程和克隆技术"
+        },
+        {
+          "id": "3229",
+          "name": "基因工程和转基因技术"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3227",
+        "3232",
+        "3228",
+        "3230",
+        "3229"
+      ]
+    },
+    {
+      "book_id": "biology_node_3233",
+      "book_name": "健康地生活",
+      "chapter_id": "biology_node_3235",
+      "section_title": "传染病及其预防",
+      "full_path_title": "传染病和免疫 / 传染病及其预防",
+      "level": 2,
+      "parent_chapter_id": "biology_node_3234",
+      "source": "tree",
+      "main_kp_ids": [
+        "3239",
+        "3238",
+        "3237",
+        "3236"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3239",
+          "name": "艾滋病的流行与发生"
+        },
+        {
+          "id": "3238",
+          "name": "传染病的预防措施"
+        },
+        {
+          "id": "3237",
+          "name": "传染病流行的基本环节"
+        },
+        {
+          "id": "3236",
+          "name": "传染病的概念及常见的传染病"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3235",
+        "3239",
+        "3238",
+        "3237",
+        "3236"
+      ]
+    },
+    {
+      "book_id": "biology_node_3233",
+      "book_name": "健康地生活",
+      "chapter_id": "biology_node_3240",
+      "section_title": "免疫与计划免疫",
+      "full_path_title": "传染病和免疫 / 免疫与计划免疫",
+      "level": 2,
+      "parent_chapter_id": "biology_node_3234",
+      "source": "tree",
+      "main_kp_ids": [
+        "3245",
+        "3244",
+        "3243",
+        "3242",
+        "3241"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3245",
+          "name": "计划免疫及意义"
+        },
+        {
+          "id": "3244",
+          "name": "过敏反应与免疫排斥"
+        },
+        {
+          "id": "3243",
+          "name": "抗原和抗体"
+        },
+        {
+          "id": "3242",
+          "name": "免疫的功能"
+        },
+        {
+          "id": "3241",
+          "name": "人体的三道防线"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3240",
+        "3245",
+        "3244",
+        "3243",
+        "3242",
+        "3241"
+      ]
+    },
+    {
+      "book_id": "biology_node_3233",
+      "book_name": "健康地生活",
+      "chapter_id": "biology_node_3234",
+      "section_title": "传染病和免疫",
+      "full_path_title": "传染病和免疫",
+      "level": 1,
+      "parent_chapter_id": "biology_node_3233",
+      "source": "tree",
+      "main_kp_ids": [
+        "3245",
+        "3244",
+        "3243",
+        "3242",
+        "3241",
+        "3239",
+        "3238",
+        "3237",
+        "3236"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3245",
+          "name": "计划免疫及意义"
+        },
+        {
+          "id": "3244",
+          "name": "过敏反应与免疫排斥"
+        },
+        {
+          "id": "3243",
+          "name": "抗原和抗体"
+        },
+        {
+          "id": "3242",
+          "name": "免疫的功能"
+        },
+        {
+          "id": "3241",
+          "name": "人体的三道防线"
+        },
+        {
+          "id": "3239",
+          "name": "艾滋病的流行与发生"
+        },
+        {
+          "id": "3238",
+          "name": "传染病的预防措施"
+        },
+        {
+          "id": "3237",
+          "name": "传染病流行的基本环节"
+        },
+        {
+          "id": "3236",
+          "name": "传染病的概念及常见的传染病"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3234",
+        "3240",
+        "3245",
+        "3244",
+        "3243",
+        "3242",
+        "3241",
+        "3235",
+        "3239",
+        "3238",
+        "3237",
+        "3236"
+      ]
+    },
+    {
+      "book_id": "biology_node_3233",
+      "book_name": "健康地生活",
+      "chapter_id": "biology_node_3247",
+      "section_title": "安全用药",
+      "full_path_title": "用药与急救 / 安全用药",
+      "level": 2,
+      "parent_chapter_id": "biology_node_3246",
+      "source": "tree",
+      "main_kp_ids": [
+        "3250",
+        "3249"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3250",
+          "name": "学会阅读药物使用说明及家庭小药箱的配备原则"
+        },
+        {
+          "id": "3249",
+          "name": "安全用药及常识"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3247",
+        "3250",
+        "3249"
+      ]
+    },
+    {
+      "book_id": "biology_node_3233",
+      "book_name": "健康地生活",
+      "chapter_id": "biology_node_3251",
+      "section_title": "急救",
+      "full_path_title": "用药与急救 / 急救",
+      "level": 2,
+      "parent_chapter_id": "biology_node_3246",
+      "source": "tree",
+      "main_kp_ids": [
+        "3255",
+        "3254",
+        "3253",
+        "3252"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3255",
+          "name": "煤气中毒的急救、预防及其他的急救方法"
+        },
+        {
+          "id": "3254",
+          "name": "出血和止血"
+        },
+        {
+          "id": "3253",
+          "name": "胸外心脏按压与人工呼吸"
+        },
+        {
+          "id": "3252",
+          "name": "紧急急救及注意事项"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3251",
+        "3255",
+        "3254",
+        "3253",
+        "3252"
+      ]
+    },
+    {
+      "book_id": "biology_node_3233",
+      "book_name": "健康地生活",
+      "chapter_id": "biology_node_3246",
+      "section_title": "用药与急救",
+      "full_path_title": "用药与急救",
+      "level": 1,
+      "parent_chapter_id": "biology_node_3233",
+      "source": "tree",
+      "main_kp_ids": [
+        "3255",
+        "3254",
+        "3253",
+        "3252",
+        "3250",
+        "3249"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3255",
+          "name": "煤气中毒的急救、预防及其他的急救方法"
+        },
+        {
+          "id": "3254",
+          "name": "出血和止血"
+        },
+        {
+          "id": "3253",
+          "name": "胸外心脏按压与人工呼吸"
+        },
+        {
+          "id": "3252",
+          "name": "紧急急救及注意事项"
+        },
+        {
+          "id": "3250",
+          "name": "学会阅读药物使用说明及家庭小药箱的配备原则"
+        },
+        {
+          "id": "3249",
+          "name": "安全用药及常识"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3246",
+        "3251",
+        "3255",
+        "3254",
+        "3253",
+        "3252",
+        "3247",
+        "3250",
+        "3249"
+      ]
+    },
+    {
+      "book_id": "biology_node_3233",
+      "book_name": "健康地生活",
+      "chapter_id": "biology_node_3258",
+      "section_title": "评价自己的健康状况",
+      "full_path_title": "了解自己，增进健康 / 评价自己的健康状况",
+      "level": 2,
+      "parent_chapter_id": "biology_node_3257",
+      "source": "tree",
+      "main_kp_ids": [
+        "3260",
+        "3259"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3260",
+          "name": "保持愉快心情的方法"
+        },
+        {
+          "id": "3259",
+          "name": "健康的新概念及对自己健康状况的评价"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3258",
+        "3260",
+        "3259"
+      ]
+    },
+    {
+      "book_id": "biology_node_3233",
+      "book_name": "健康地生活",
+      "chapter_id": "biology_node_3261",
+      "section_title": "选择健康的生活方式",
+      "full_path_title": "了解自己，增进健康 / 选择健康的生活方式",
+      "level": 2,
+      "parent_chapter_id": "biology_node_3257",
+      "source": "tree",
+      "main_kp_ids": [
+        "3267",
+        "3263",
+        "3262"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3267",
+          "name": "健康生活方式及意义"
+        },
+        {
+          "id": "3263",
+          "name": "探究酒精或烟草浸出液对水蚤心率的影响"
+        },
+        {
+          "id": "3262",
+          "name": "生活方式对健康的影响"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3261",
+        "3267",
+        "3263",
+        "3262"
+      ]
+    },
+    {
+      "book_id": "biology_node_3233",
+      "book_name": "健康地生活",
+      "chapter_id": "biology_node_3257",
+      "section_title": "了解自己，增进健康",
+      "full_path_title": "了解自己，增进健康",
+      "level": 1,
+      "parent_chapter_id": "biology_node_3233",
+      "source": "tree",
+      "main_kp_ids": [
+        "3267",
+        "3263",
+        "3262",
+        "3260",
+        "3259"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3267",
+          "name": "健康生活方式及意义"
+        },
+        {
+          "id": "3263",
+          "name": "探究酒精或烟草浸出液对水蚤心率的影响"
+        },
+        {
+          "id": "3262",
+          "name": "生活方式对健康的影响"
+        },
+        {
+          "id": "3260",
+          "name": "保持愉快心情的方法"
+        },
+        {
+          "id": "3259",
+          "name": "健康的新概念及对自己健康状况的评价"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3257",
+        "3261",
+        "3267",
+        "3263",
+        "3262",
+        "3258",
+        "3260",
+        "3259"
+      ]
+    },
+    {
+      "book_id": "biology_node_3233",
+      "book_name": "健康地生活",
+      "chapter_id": "biology_node_3233",
+      "section_title": "健康地生活",
+      "full_path_title": "健康地生活",
+      "level": 0,
+      "parent_chapter_id": "",
+      "source": "tree",
+      "main_kp_ids": [
+        "3267",
+        "3263",
+        "3262",
+        "3260",
+        "3259",
+        "3255",
+        "3254",
+        "3253",
+        "3252",
+        "3250",
+        "3249",
+        "3245",
+        "3244",
+        "3243",
+        "3242",
+        "3241",
+        "3239",
+        "3238",
+        "3237",
+        "3236"
+      ],
+      "related_kp_ids": [],
+      "testing_point_ids": [],
+      "main_kp": [
+        {
+          "id": "3267",
+          "name": "健康生活方式及意义"
+        },
+        {
+          "id": "3263",
+          "name": "探究酒精或烟草浸出液对水蚤心率的影响"
+        },
+        {
+          "id": "3262",
+          "name": "生活方式对健康的影响"
+        },
+        {
+          "id": "3260",
+          "name": "保持愉快心情的方法"
+        },
+        {
+          "id": "3259",
+          "name": "健康的新概念及对自己健康状况的评价"
+        },
+        {
+          "id": "3255",
+          "name": "煤气中毒的急救、预防及其他的急救方法"
+        },
+        {
+          "id": "3254",
+          "name": "出血和止血"
+        },
+        {
+          "id": "3253",
+          "name": "胸外心脏按压与人工呼吸"
+        },
+        {
+          "id": "3252",
+          "name": "紧急急救及注意事项"
+        },
+        {
+          "id": "3250",
+          "name": "学会阅读药物使用说明及家庭小药箱的配备原则"
+        },
+        {
+          "id": "3249",
+          "name": "安全用药及常识"
+        },
+        {
+          "id": "3245",
+          "name": "计划免疫及意义"
+        },
+        {
+          "id": "3244",
+          "name": "过敏反应与免疫排斥"
+        },
+        {
+          "id": "3243",
+          "name": "抗原和抗体"
+        },
+        {
+          "id": "3242",
+          "name": "免疫的功能"
+        },
+        {
+          "id": "3241",
+          "name": "人体的三道防线"
+        },
+        {
+          "id": "3239",
+          "name": "艾滋病的流行与发生"
+        },
+        {
+          "id": "3238",
+          "name": "传染病的预防措施"
+        },
+        {
+          "id": "3237",
+          "name": "传染病流行的基本环节"
+        },
+        {
+          "id": "3236",
+          "name": "传染病的概念及常见的传染病"
+        }
+      ],
+      "related_kp": [],
+      "testing_points": [],
+      "all_node_ids": [
+        "3233",
+        "3257",
+        "3261",
+        "3267",
+        "3263",
+        "3262",
+        "3258",
+        "3260",
+        "3259",
+        "3246",
+        "3251",
+        "3255",
+        "3254",
+        "3253",
+        "3252",
+        "3247",
+        "3250",
+        "3249",
+        "3234",
+        "3240",
+        "3245",
+        "3244",
+        "3243",
+        "3242",
+        "3241",
+        "3235",
+        "3239",
+        "3238",
+        "3237",
+        "3236"
+      ]
+    }
+  ]
+}

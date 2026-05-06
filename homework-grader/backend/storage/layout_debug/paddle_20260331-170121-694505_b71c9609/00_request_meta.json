@@ -1,0 +1,34 @@
+{
+  "api_url": "https://kcvaq3k2x0wcmfk4.aistudio-app.com/layout-parsing",
+  "request_options": {
+    "fileType": 1,
+    "markdownIgnoreLabels": [
+      "header",
+      "header_image",
+      "footer",
+      "footer_image",
+      "number",
+      "footnote",
+      "aside_text"
+    ],
+    "useDocOrientationClassify": false,
+    "useDocUnwarping": false,
+    "useLayoutDetection": true,
+    "useChartRecognition": false,
+    "useSealRecognition": true,
+    "useOcrForImageBlock": false,
+    "mergeTables": true,
+    "relevelTitles": true,
+    "layoutShapeMode": "auto",
+    "promptLabel": "ocr",
+    "repetitionPenalty": 1,
+    "temperature": 0,
+    "topP": 1,
+    "minPixels": 147384,
+    "maxPixels": 2822400,
+    "layoutNms": true,
+    "restructurePages": true
+  },
+  "page_width": 1080,
+  "page_height": 1480
+}

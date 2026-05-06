@@ -1,0 +1,240 @@
+{
+  "visual_candidates": [
+    {
+      "candidate_id": "visual_1",
+      "page_index": 0,
+      "label": "image",
+      "bbox": [
+        1850,
+        357,
+        405,
+        219
+      ],
+      "block_order": null,
+      "reading_index": null,
+      "figure_title_question_no": null,
+      "caption_text": "9. 如图所示，小明用刻度尺测量铅笔长度时的正确读数方法是 $ \\underline{B} $（填“A”或“B”），铅笔的长度为 $ \\underline{7.4} $cm，他使用的刻度尺的量程是 $ \\underline{9cm} $。",
+      "context_before_texts": [],
+      "context_after_texts": [
+        "8. 如图所示，圆柱体的直径为 $ \\underline{1.20} $cm。",
+        "9. 如图所示，小明用刻度尺测量铅笔长度时的正确读数方法是 $ \\underline{B} $（填“A”或“B”），铅笔的长度为 $ \\underline{7.4} $cm，他使用的刻度尺的量程是 $ \\underline{9cm} $。",
+        "10. 测量紧密排绕在铅笔上的细铜丝的直径，如图所示。以下说法中正确的是（D）"
+      ],
+      "nearby_text_markdown": "9. 如图所示，小明用刻度尺测量铅笔长度时的正确读数方法是 $ \\underline{B} $（填“A”或“B”），铅笔的长度为 $ \\underline{7.4} $cm，他使用的刻度尺的量程是 $ \\underline{9cm} $。\n\n8. 如图所示，圆柱体的直径为 $ \\underline{1.20} $cm。\n\n9. 如图所示，小明用刻度尺测量铅笔长度时的正确读数方法是 $ \\underline{B} $（填“A”或“B”），铅笔的长度为 $ \\underline{7.4} $cm，他使用的刻度尺的量程是 $ \\underline{9cm} $。\n\n10. 测量紧密排绕在铅笔上的细铜丝的直径，如图所示。以下说法中正确的是（D）",
+      "question_no_hint": 9,
+      "image_base64_length": 46464
+    },
+    {
+      "candidate_id": "visual_2",
+      "page_index": 0,
+      "label": "image",
+      "bbox": [
+        1412,
+        370,
+        392,
+        210
+      ],
+      "block_order": null,
+      "reading_index": null,
+      "figure_title_question_no": null,
+      "caption_text": "9. 如图所示，小明用刻度尺测量铅笔长度时的正确读数方法是 $ \\underline{B} $（填“A”或“B”），铅笔的长度为 $ \\underline{7.4} $cm，他使用的刻度尺的量程是 $ \\underline{9cm} $。",
+      "context_before_texts": [],
+      "context_after_texts": [
+        "8. 如图所示，圆柱体的直径为 $ \\underline{1.20} $cm。",
+        "9. 如图所示，小明用刻度尺测量铅笔长度时的正确读数方法是 $ \\underline{B} $（填“A”或“B”），铅笔的长度为 $ \\underline{7.4} $cm，他使用的刻度尺的量程是 $ \\underline{9cm} $。",
+        "10. 测量紧密排绕在铅笔上的细铜丝的直径，如图所示。以下说法中正确的是（D）"
+      ],
+      "nearby_text_markdown": "9. 如图所示，小明用刻度尺测量铅笔长度时的正确读数方法是 $ \\underline{B} $（填“A”或“B”），铅笔的长度为 $ \\underline{7.4} $cm，他使用的刻度尺的量程是 $ \\underline{9cm} $。\n\n8. 如图所示，圆柱体的直径为 $ \\underline{1.20} $cm。\n\n9. 如图所示，小明用刻度尺测量铅笔长度时的正确读数方法是 $ \\underline{B} $（填“A”或“B”），铅笔的长度为 $ \\underline{7.4} $cm，他使用的刻度尺的量程是 $ \\underline{9cm} $。\n\n10. 测量紧密排绕在铅笔上的细铜丝的直径，如图所示。以下说法中正确的是（D）",
+      "question_no_hint": 9,
+      "image_base64_length": 43204
+    },
+    {
+      "candidate_id": "visual_3",
+      "page_index": 0,
+      "label": "image",
+      "bbox": [
+        954,
+        385,
+        405,
+        199
+      ],
+      "block_order": null,
+      "reading_index": null,
+      "figure_title_question_no": null,
+      "caption_text": "8. 如图所示，圆柱体的直径为 $ \\underline{1.20} $cm。",
+      "context_before_texts": [],
+      "context_after_texts": [
+        "8. 如图所示，圆柱体的直径为 $ \\underline{1.20} $cm。",
+        "9. 如图所示，小明用刻度尺测量铅笔长度时的正确读数方法是 $ \\underline{B} $（填“A”或“B”），铅笔的长度为 $ \\underline{7.4} $cm，他使用的刻度尺的量程是 $ \\underline{9cm} $。",
+        "10. 测量紧密排绕在铅笔上的细铜丝的直径，如图所示。以下说法中正确的是（D）"
+      ],
+      "nearby_text_markdown": "8. 如图所示，圆柱体的直径为 $ \\underline{1.20} $cm。\n\n8. 如图所示，圆柱体的直径为 $ \\underline{1.20} $cm。\n\n9. 如图所示，小明用刻度尺测量铅笔长度时的正确读数方法是 $ \\underline{B} $（填“A”或“B”），铅笔的长度为 $ \\underline{7.4} $cm，他使用的刻度尺的量程是 $ \\underline{9cm} $。\n\n10. 测量紧密排绕在铅笔上的细铜丝的直径，如图所示。以下说法中正确的是（D）",
+      "question_no_hint": 8,
+      "image_base64_length": 42308
+    },
+    {
+      "candidate_id": "visual_4",
+      "page_index": 0,
+      "label": "image",
+      "bbox": [
+        515,
+        483,
+        379,
+        117
+      ],
+      "block_order": null,
+      "reading_index": null,
+      "figure_title_question_no": null,
+      "caption_text": "8. 如图所示，圆柱体的直径为 $ \\underline{1.20} $cm。",
+      "context_before_texts": [],
+      "context_after_texts": [
+        "8. 如图所示，圆柱体的直径为 $ \\underline{1.20} $cm。",
+        "9. 如图所示，小明用刻度尺测量铅笔长度时的正确读数方法是 $ \\underline{B} $（填“A”或“B”），铅笔的长度为 $ \\underline{7.4} $cm，他使用的刻度尺的量程是 $ \\underline{9cm} $。",
+        "10. 测量紧密排绕在铅笔上的细铜丝的直径，如图所示。以下说法中正确的是（D）"
+      ],
+      "nearby_text_markdown": "8. 如图所示，圆柱体的直径为 $ \\underline{1.20} $cm。\n\n8. 如图所示，圆柱体的直径为 $ \\underline{1.20} $cm。\n\n9. 如图所示，小明用刻度尺测量铅笔长度时的正确读数方法是 $ \\underline{B} $（填“A”或“B”），铅笔的长度为 $ \\underline{7.4} $cm，他使用的刻度尺的量程是 $ \\underline{9cm} $。\n\n10. 测量紧密排绕在铅笔上的细铜丝的直径，如图所示。以下说法中正确的是（D）",
+      "question_no_hint": 8,
+      "image_base64_length": 26552
+    },
+    {
+      "candidate_id": "visual_5",
+      "page_index": 0,
+      "label": "image",
+      "bbox": [
+        825,
+        841,
+        513,
+        356
+      ],
+      "block_order": null,
+      "reading_index": null,
+      "figure_title_question_no": null,
+      "caption_text": "9. 如图所示，小明用刻度尺测量铅笔长度时的正确读数方法是 $ \\underline{B} $（填“A”或“B”），铅笔的长度为 $ \\underline{7.4} $cm，他使用的刻度尺的量程是 $ \\underline{9cm} $。",
+      "context_before_texts": [
+        "D",
+        "B",
+        "A"
+      ],
+      "context_after_texts": [
+        "9. 如图所示，小明用刻度尺测量铅笔长度时的正确读数方法是 $ \\underline{B} $（填“A”或“B”），铅笔的长度为 $ \\underline{7.4} $cm，他使用的刻度尺的量程是 $ \\underline{9cm} $。",
+        "10. 测量紧密排绕在铅笔上的细铜丝的直径，如图所示。以下说法中正确的是（D）",
+        "A. 所用刻度尺的分度值为 1cm\nB. 读取图中刻度尺的示数时，视线应与尺面平行\nC. 测得图中细铜丝的总宽度为 18.90cm\nD. 实验中采用了累积法测量细铜丝的直径"
+      ],
+      "nearby_text_markdown": "D\n\nB\n\nA\n\n9. 如图所示，小明用刻度尺测量铅笔长度时的正确读数方法是 $ \\underline{B} $（填“A”或“B”），铅笔的长度为 $ \\underline{7.4} $cm，他使用的刻度尺的量程是 $ \\underline{9cm} $。\n\n9. 如图所示，小明用刻度尺测量铅笔长度时的正确读数方法是 $ \\underline{B} $（填“A”或“B”），铅笔的长度为 $ \\underline{7.4} $cm，他使用的刻度尺的量程是 $ \\underline{9cm} $。\n\n10. 测量紧密排绕在铅笔上的细铜丝的直径，如图所示。以下说法中正确的是（D）\n\nA. 所用刻度尺的分度值为 1cm\nB. 读取图中刻度尺的示数时，视线应与尺面平行\nC. 测得图中细铜丝的总宽度为 18.90cm\nD. 实验中采用了累积法测量细铜丝的直径",
+      "question_no_hint": 9,
+      "image_base64_length": 95320
+    },
+    {
+      "candidate_id": "visual_6",
+      "page_index": 0,
+      "label": "image",
+      "bbox": [
+        818,
+        1449,
+        919,
+        313
+      ],
+      "block_order": null,
+      "reading_index": null,
+      "figure_title_question_no": null,
+      "caption_text": "10. 测量紧密排绕在铅笔上的细铜丝的直径，如图所示。以下说法中正确的是（D）",
+      "context_before_texts": [
+        "D",
+        "B",
+        "A"
+      ],
+      "context_after_texts": [
+        "10. 测量紧密排绕在铅笔上的细铜丝的直径，如图所示。以下说法中正确的是（D）",
+        "A. 所用刻度尺的分度值为 1cm\nB. 读取图中刻度尺的示数时，视线应与尺面平行\nC. 测得图中细铜丝的总宽度为 18.90cm\nD. 实验中采用了累积法测量细铜丝的直径",
+        "巩固提高综合练"
+      ],
+      "nearby_text_markdown": "D\n\nB\n\nA\n\n10. 测量紧密排绕在铅笔上的细铜丝的直径，如图所示。以下说法中正确的是（D）\n\n10. 测量紧密排绕在铅笔上的细铜丝的直径，如图所示。以下说法中正确的是（D）\n\nA. 所用刻度尺的分度值为 1cm\nB. 读取图中刻度尺的示数时，视线应与尺面平行\nC. 测得图中细铜丝的总宽度为 18.90cm\nD. 实验中采用了累积法测量细铜丝的直径\n\n巩固提高综合练",
+      "question_no_hint": 10,
+      "image_base64_length": 143100
+    },
+    {
+      "candidate_id": "visual_7",
+      "page_index": 0,
+      "label": "image",
+      "bbox": [
+        915,
+        1914,
+        655,
+        238
+      ],
+      "block_order": null,
+      "reading_index": null,
+      "figure_title_question_no": null,
+      "caption_text": "11. 测量跳远成绩时，下列测量工具合适的是（A）\nA. 分度值是 1cm 的 15m 的卷尺\nB. 分度值是 1mm 的米尺\nC. 分度值是 1cm 的 1.5m 的钢卷尺\nD. 分度值是 0.1mm 的游标卡尺",
+      "context_before_texts": [
+        "D",
+        "B",
+        "A"
+      ],
+      "context_after_texts": [
+        "A. 所用刻度尺的分度值为 1cm\nB. 读取图中刻度尺的示数时，视线应与尺面平行\nC. 测得图中细铜丝的总宽度为 18.90cm\nD. 实验中采用了累积法测量细铜丝的直径",
+        "巩固提高综合练",
+        "11. 测量跳远成绩时，下列测量工具合适的是（A）\nA. 分度值是 1cm 的 15m 的卷尺\nB. 分度值是 1mm 的米尺\nC. 分度值是 1cm 的 1.5m 的钢卷尺\nD. 分度值是 0.1mm 的游标卡尺"
+      ],
+      "nearby_text_markdown": "D\n\nB\n\nA\n\n11. 测量跳远成绩时，下列测量工具合适的是（A）\nA. 分度值是 1cm 的 15m 的卷尺\nB. 分度值是 1mm 的米尺\nC. 分度值是 1cm 的 1.5m 的钢卷尺\nD. 分度值是 0.1mm 的游标卡尺\n\nA. 所用刻度尺的分度值为 1cm\nB. 读取图中刻度尺的示数时，视线应与尺面平行\nC. 测得图中细铜丝的总宽度为 18.90cm\nD. 实验中采用了累积法测量细铜丝的直径\n\n巩固提高综合练\n\n11. 测量跳远成绩时，下列测量工具合适的是（A）\nA. 分度值是 1cm 的 15m 的卷尺\nB. 分度值是 1mm 的米尺\nC. 分度值是 1cm 的 1.5m 的钢卷尺\nD. 分度值是 0.1mm 的游标卡尺",
+      "question_no_hint": 11,
+      "image_base64_length": 80744
+    },
+    {
+      "candidate_id": "visual_8",
+      "page_index": 0,
+      "label": "image",
+      "bbox": [
+        357,
+        2634,
+        177,
+        174
+      ],
+      "block_order": null,
+      "reading_index": null,
+      "figure_title_question_no": null,
+      "caption_text": "12. 如图所示，用 A、B 两把刻度尺测量同一木块的长度。则：A 刻度尺的分度值是___。B 刻",
+      "context_before_texts": [
+        "D",
+        "B",
+        "A"
+      ],
+      "context_after_texts": [
+        "巩固提高综合练",
+        "11. 测量跳远成绩时，下列测量工具合适的是（A）\nA. 分度值是 1cm 的 15m 的卷尺\nB. 分度值是 1mm 的米尺\nC. 分度值是 1cm 的 1.5m 的钢卷尺\nD. 分度值是 0.1mm 的游标卡尺",
+        "12. 如图所示，用 A、B 两把刻度尺测量同一木块的长度。则：A 刻度尺的分度值是___。B 刻"
+      ],
+      "nearby_text_markdown": "D\n\nB\n\nA\n\n12. 如图所示，用 A、B 两把刻度尺测量同一木块的长度。则：A 刻度尺的分度值是___。B 刻\n\n巩固提高综合练\n\n11. 测量跳远成绩时，下列测量工具合适的是（A）\nA. 分度值是 1cm 的 15m 的卷尺\nB. 分度值是 1mm 的米尺\nC. 分度值是 1cm 的 1.5m 的钢卷尺\nD. 分度值是 0.1mm 的游标卡尺\n\n12. 如图所示，用 A、B 两把刻度尺测量同一木块的长度。则：A 刻度尺的分度值是___。B 刻",
+      "question_no_hint": 12,
+      "image_base64_length": 18188
+    },
+    {
+      "candidate_id": "visual_9",
+      "page_index": 0,
+      "label": "image",
+      "bbox": [
+        1014,
+        2657,
+        225,
+        142
+      ],
+      "block_order": null,
+      "reading_index": null,
+      "figure_title_question_no": null,
+      "caption_text": "11. 测量跳远成绩时，下列测量工具合适的是（A）\nA. 分度值是 1cm 的 15m 的卷尺\nB. 分度值是 1mm 的米尺\nC. 分度值是 1cm 的 1.5m 的钢卷尺\nD. 分度值是 0.1mm 的游标卡尺",
+      "context_before_texts": [
+        "D",
+        "B",
+        "A"
+      ],
+      "context_after_texts": [
+        "巩固提高综合练",
+        "11. 测量跳远成绩时，下列测量工具合适的是（A）\nA. 分度值是 1cm 的 15m 的卷尺\nB. 分度值是 1mm 的米尺\nC. 分度值是 1cm 的 1.5m 的钢卷尺\nD. 分度值是 0.1mm 的游标卡尺",
+        "12. 如图所示，用 A、B 两把刻度尺测量同一木块的长度。则：A 刻度尺的分度值是___。B 刻"
+      ],
+      "nearby_text_markdown": "D\n\nB\n\nA\n\n11. 测量跳远成绩时，下列测量工具合适的是（A）\nA. 分度值是 1cm 的 15m 的卷尺\nB. 分度值是 1mm 的米尺\nC. 分度值是 1cm 的 1.5m 的钢卷尺\nD. 分度值是 0.1mm 的游标卡尺\n\n巩固提高综合练\n\n11. 测量跳远成绩时，下列测量工具合适的是（A）\nA. 分度值是 1cm 的 15m 的卷尺\nB. 分度值是 1mm 的米尺\nC. 分度值是 1cm 的 1.5m 的钢卷尺\nD. 分度值是 0.1mm 的游标卡尺\n\n12. 如图所示，用 A、B 两把刻度尺测量同一木块的长度。则：A 刻度尺的分度值是___。B 刻",
+      "question_no_hint": 11,
+      "image_base64_length": 16788
+    }
+  ]
+}

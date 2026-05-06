@@ -1,0 +1,226 @@
+[
+  {
+    "from_kp_id": "1795",
+    "from_kp_name": "江南开发的原因",
+    "to_kp_id": "1796",
+    "to_kp_name": "江南开发的表现、影响",
+    "confidence": 0.9382,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.59"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "105461",
+    "from_kp_name": "孝文帝改革的背景",
+    "to_kp_id": "1800",
+    "to_kp_name": "孝文帝改革的措施",
+    "confidence": 0.9625,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.75"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "105461",
+    "from_kp_name": "孝文帝改革的背景",
+    "to_kp_id": "1801",
+    "to_kp_name": "孝文帝改革的影响",
+    "confidence": 0.9625,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.75"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "2063",
+    "from_kp_name": "洋务运动的背景、目的",
+    "to_kp_id": "2064",
+    "to_kp_name": "洋务运动的内容",
+    "confidence": 0.9382,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.59"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "2063",
+    "from_kp_name": "洋务运动的背景、目的",
+    "to_kp_id": "2066",
+    "to_kp_name": "洋务运动的评价",
+    "confidence": 0.9382,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.59"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "2064",
+    "from_kp_name": "洋务运动的内容",
+    "to_kp_id": "2066",
+    "to_kp_name": "洋务运动的评价",
+    "confidence": 0.9571,
+    "source": "rule",
+    "evidence": [
+      "operation_to_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.71"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "2072",
+    "from_kp_name": "戊戌变法的性质和影响",
+    "to_kp_id": "107650",
+    "to_kp_name": "戊戌变法的评价",
+    "confidence": 0.9382,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.59"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "2085",
+    "from_kp_name": "新文化运动的背景",
+    "to_kp_id": "105551",
+    "to_kp_name": "新文化运动的内容",
+    "confidence": 0.9625,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.75"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "2085",
+    "from_kp_name": "新文化运动的背景",
+    "to_kp_id": "105552",
+    "to_kp_name": "新文化运动的意义",
+    "confidence": 0.9625,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.75"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "105563",
+    "from_kp_name": "抗日战争胜利的原因",
+    "to_kp_id": "105564",
+    "to_kp_name": "抗日战争胜利的伟大意义",
+    "confidence": 0.955,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.70"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "2471",
+    "from_kp_name": "英国资产阶级革命的背景",
+    "to_kp_id": "2473",
+    "to_kp_name": "英国资产阶级革命的影响",
+    "confidence": 0.9727,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.82"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "2475",
+    "from_kp_name": "美国独立战争的背景",
+    "to_kp_id": "2477",
+    "to_kp_name": "美国独立战争的内容及影响",
+    "confidence": 0.95,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.67"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "2523",
+    "from_kp_name": "南北战争的背景",
+    "to_kp_id": "52643",
+    "to_kp_name": "南北战争的影响",
+    "confidence": 0.9571,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.71"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "2549",
+    "from_kp_name": "一战的背景",
+    "to_kp_id": "2551",
+    "to_kp_name": "一战的影响",
+    "confidence": 0.94,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.60"
+    ],
+    "status": "accepted"
+  }
+]

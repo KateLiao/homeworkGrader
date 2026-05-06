@@ -1,0 +1,18 @@
+[
+  {
+    "from_kp_id": "53851",
+    "from_kp_name": "文学常识综合",
+    "to_kp_id": "52052",
+    "to_kp_name": "文化常识综合",
+    "confidence": 0.975,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.83"
+    ],
+    "status": "accepted"
+  }
+]

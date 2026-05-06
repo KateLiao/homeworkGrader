@@ -1,0 +1,256 @@
+{
+  "visual_candidates": [
+    {
+      "candidate_id": "visual_1",
+      "page_index": 0,
+      "label": "image",
+      "bbox": [
+        650,
+        350,
+        174,
+        120
+      ],
+      "block_order": null,
+      "reading_index": null,
+      "figure_title_question_no": null,
+      "caption_text": "④如图3，∠PAB的角平分线交CD于M，且AM∥PC，点N在直线AB,CD之间，连接CN,MN，∠PCN=n∠NCD，∠AMN= $ \\frac{1}{n} $∠NMD，n>1，则∠P和∠N的关系为 $ \\frac{\\angle N}{\\angle P}=\\frac{n-1}{n+1} $（用含n的式子表示，题中的角均指大于0°且小于180°的角）.",
+      "context_before_texts": [
+        "②如图 2，点 Q 在 AB, CD 之间，当  $ \\angle QAP = \\angle QAB $， $ \\angle QCP = \\angle QCD $，则  $ \\angle APC + 2\\angle AQC = 360^\\circ $；",
+        "③如图2，点Q在AB,CD之间，当∠QAP=2∠QAB，∠QCP=2∠QCD，则∠APC+3∠AQC=360°；",
+        "④如图3，∠PAB的角平分线交CD于M，且AM∥PC，点N在直线AB,CD之间，连接CN,MN，∠PCN=n∠NCD，∠AMN= $ \\frac{1}{n} $∠NMD，n>1，则∠P和∠N的关系为 $ \\frac{\\angle N}{\\angle P}=\\frac{n-1}{n+1} $（用含n的式子表示，题中的角均指大于0°且小于180°的角）."
+      ],
+      "context_after_texts": [
+        "A. 1 B. 2",
+        "二、填空题：（本题共5小题，每小题3分，共15分）",
+        "11.三角形的两边长分别为 5cm 和 8cm，第三边长的范围是  $ \\underline{\\text{3<2<13}} $ cm"
+      ],
+      "nearby_text_markdown": "②如图 2，点 Q 在 AB, CD 之间，当  $ \\angle QAP = \\angle QAB $， $ \\angle QCP = \\angle QCD $，则  $ \\angle APC + 2\\angle AQC = 360^\\circ $；\n\n③如图2，点Q在AB,CD之间，当∠QAP=2∠QAB，∠QCP=2∠QCD，则∠APC+3∠AQC=360°；\n\n④如图3，∠PAB的角平分线交CD于M，且AM∥PC，点N在直线AB,CD之间，连接CN,MN，∠PCN=n∠NCD，∠AMN= $ \\frac{1}{n} $∠NMD，n>1，则∠P和∠N的关系为 $ \\frac{\\angle N}{\\angle P}=\\frac{n-1}{n+1} $（用含n的式子表示，题中的角均指大于0°且小于180°的角）.\n\n④如图3，∠PAB的角平分线交CD于M，且AM∥PC，点N在直线AB,CD之间，连接CN,MN，∠PCN=n∠NCD，∠AMN= $ \\frac{1}{n} $∠NMD，n>1，则∠P和∠N的关系为 $ \\frac{\\angle N}{\\angle P}=\\frac{n-1}{n+1} $（用含n的式子表示，题中的角均指大于0°且小于180°的角）.\n\nA. 1 B. 2\n\n二、填空题：（本题共5小题，每小题3分，共15分）\n\n11.三角形的两边长分别为 5cm 和 8cm，第三边长的范围是  $ \\underline{\\text{3<2<13}} $ cm",
+      "question_no_hint": 4,
+      "image_base64_length": 9776
+    },
+    {
+      "candidate_id": "visual_2",
+      "page_index": 0,
+      "label": "image",
+      "bbox": [
+        457,
+        357,
+        172,
+        119
+      ],
+      "block_order": null,
+      "reading_index": null,
+      "figure_title_question_no": null,
+      "caption_text": "A. 1 B. 2",
+      "context_before_texts": [
+        "②如图 2，点 Q 在 AB, CD 之间，当  $ \\angle QAP = \\angle QAB $， $ \\angle QCP = \\angle QCD $，则  $ \\angle APC + 2\\angle AQC = 360^\\circ $；",
+        "③如图2，点Q在AB,CD之间，当∠QAP=2∠QAB，∠QCP=2∠QCD，则∠APC+3∠AQC=360°；",
+        "④如图3，∠PAB的角平分线交CD于M，且AM∥PC，点N在直线AB,CD之间，连接CN,MN，∠PCN=n∠NCD，∠AMN= $ \\frac{1}{n} $∠NMD，n>1，则∠P和∠N的关系为 $ \\frac{\\angle N}{\\angle P}=\\frac{n-1}{n+1} $（用含n的式子表示，题中的角均指大于0°且小于180°的角）."
+      ],
+      "context_after_texts": [
+        "A. 1 B. 2",
+        "二、填空题：（本题共5小题，每小题3分，共15分）",
+        "11.三角形的两边长分别为 5cm 和 8cm，第三边长的范围是  $ \\underline{\\text{3<2<13}} $ cm"
+      ],
+      "nearby_text_markdown": "②如图 2，点 Q 在 AB, CD 之间，当  $ \\angle QAP = \\angle QAB $， $ \\angle QCP = \\angle QCD $，则  $ \\angle APC + 2\\angle AQC = 360^\\circ $；\n\n③如图2，点Q在AB,CD之间，当∠QAP=2∠QAB，∠QCP=2∠QCD，则∠APC+3∠AQC=360°；\n\n④如图3，∠PAB的角平分线交CD于M，且AM∥PC，点N在直线AB,CD之间，连接CN,MN，∠PCN=n∠NCD，∠AMN= $ \\frac{1}{n} $∠NMD，n>1，则∠P和∠N的关系为 $ \\frac{\\angle N}{\\angle P}=\\frac{n-1}{n+1} $（用含n的式子表示，题中的角均指大于0°且小于180°的角）.\n\nA. 1 B. 2\n\nA. 1 B. 2\n\n二、填空题：（本题共5小题，每小题3分，共15分）\n\n11.三角形的两边长分别为 5cm 和 8cm，第三边长的范围是  $ \\underline{\\text{3<2<13}} $ cm",
+      "question_no_hint": 2,
+      "image_base64_length": 8372
+    },
+    {
+      "candidate_id": "visual_3",
+      "page_index": 0,
+      "label": "image",
+      "bbox": [
+        256,
+        374,
+        155,
+        116
+      ],
+      "block_order": null,
+      "reading_index": null,
+      "figure_title_question_no": null,
+      "caption_text": "A. 1 B. 2",
+      "context_before_texts": [
+        "②如图 2，点 Q 在 AB, CD 之间，当  $ \\angle QAP = \\angle QAB $， $ \\angle QCP = \\angle QCD $，则  $ \\angle APC + 2\\angle AQC = 360^\\circ $；",
+        "③如图2，点Q在AB,CD之间，当∠QAP=2∠QAB，∠QCP=2∠QCD，则∠APC+3∠AQC=360°；",
+        "④如图3，∠PAB的角平分线交CD于M，且AM∥PC，点N在直线AB,CD之间，连接CN,MN，∠PCN=n∠NCD，∠AMN= $ \\frac{1}{n} $∠NMD，n>1，则∠P和∠N的关系为 $ \\frac{\\angle N}{\\angle P}=\\frac{n-1}{n+1} $（用含n的式子表示，题中的角均指大于0°且小于180°的角）."
+      ],
+      "context_after_texts": [
+        "A. 1 B. 2",
+        "二、填空题：（本题共5小题，每小题3分，共15分）",
+        "11.三角形的两边长分别为 5cm 和 8cm，第三边长的范围是  $ \\underline{\\text{3<2<13}} $ cm"
+      ],
+      "nearby_text_markdown": "②如图 2，点 Q 在 AB, CD 之间，当  $ \\angle QAP = \\angle QAB $， $ \\angle QCP = \\angle QCD $，则  $ \\angle APC + 2\\angle AQC = 360^\\circ $；\n\n③如图2，点Q在AB,CD之间，当∠QAP=2∠QAB，∠QCP=2∠QCD，则∠APC+3∠AQC=360°；\n\n④如图3，∠PAB的角平分线交CD于M，且AM∥PC，点N在直线AB,CD之间，连接CN,MN，∠PCN=n∠NCD，∠AMN= $ \\frac{1}{n} $∠NMD，n>1，则∠P和∠N的关系为 $ \\frac{\\angle N}{\\angle P}=\\frac{n-1}{n+1} $（用含n的式子表示，题中的角均指大于0°且小于180°的角）.\n\nA. 1 B. 2\n\nA. 1 B. 2\n\n二、填空题：（本题共5小题，每小题3分，共15分）\n\n11.三角形的两边长分别为 5cm 和 8cm，第三边长的范围是  $ \\underline{\\text{3<2<13}} $ cm",
+      "question_no_hint": 2,
+      "image_base64_length": 6216
+    },
+    {
+      "candidate_id": "visual_4",
+      "page_index": 0,
+      "label": "image",
+      "bbox": [
+        699,
+        547,
+        86,
+        79
+      ],
+      "block_order": null,
+      "reading_index": null,
+      "figure_title_question_no": null,
+      "caption_text": "图3",
+      "context_before_texts": [
+        "图3",
+        "图2",
+        "图1"
+      ],
+      "context_after_texts": [
+        "11.三角形的两边长分别为 5cm 和 8cm，第三边长的范围是  $ \\underline{\\text{3<2<13}} $ cm",
+        "12. 如图，正方形卡片 A 类，B 类和长方形卡片 C 类若干张，如果要拼一个长为  $ (3a+b) $，宽为  $ (a+3b) $ 的大长方形，则需要 C 类卡片张数为  $ \\underline{\\text{12}} $",
+        "13. 如图，BD 是  $ \\triangle ABC $ 的角平分线，延长 BD 至点 E，使 DE = AD，若  $ \\angle ADB = 60^\\circ $， $ \\angle BAC = 78^\\circ $，则  $ \\angle BEC = \\underline{108^\\circ} $。"
+      ],
+      "nearby_text_markdown": "图3\n\n图2\n\n图1\n\n图3\n\n11.三角形的两边长分别为 5cm 和 8cm，第三边长的范围是  $ \\underline{\\text{3<2<13}} $ cm\n\n12. 如图，正方形卡片 A 类，B 类和长方形卡片 C 类若干张，如果要拼一个长为  $ (3a+b) $，宽为  $ (a+3b) $ 的大长方形，则需要 C 类卡片张数为  $ \\underline{\\text{12}} $\n\n13. 如图，BD 是  $ \\triangle ABC $ 的角平分线，延长 BD 至点 E，使 DE = AD，若  $ \\angle ADB = 60^\\circ $， $ \\angle BAC = 78^\\circ $，则  $ \\angle BEC = \\underline{108^\\circ} $。",
+      "question_no_hint": 11,
+      "image_base64_length": 3788
+    },
+    {
+      "candidate_id": "visual_5",
+      "page_index": 0,
+      "label": "image",
+      "bbox": [
+        903,
+        559,
+        91,
+        74
+      ],
+      "block_order": null,
+      "reading_index": null,
+      "figure_title_question_no": null,
+      "caption_text": "11.三角形的两边长分别为 5cm 和 8cm，第三边长的范围是  $ \\underline{\\text{3<2<13}} $ cm",
+      "context_before_texts": [
+        "图3",
+        "图2",
+        "图1"
+      ],
+      "context_after_texts": [
+        "11.三角形的两边长分别为 5cm 和 8cm，第三边长的范围是  $ \\underline{\\text{3<2<13}} $ cm",
+        "12. 如图，正方形卡片 A 类，B 类和长方形卡片 C 类若干张，如果要拼一个长为  $ (3a+b) $，宽为  $ (a+3b) $ 的大长方形，则需要 C 类卡片张数为  $ \\underline{\\text{12}} $",
+        "13. 如图，BD 是  $ \\triangle ABC $ 的角平分线，延长 BD 至点 E，使 DE = AD，若  $ \\angle ADB = 60^\\circ $， $ \\angle BAC = 78^\\circ $，则  $ \\angle BEC = \\underline{108^\\circ} $。"
+      ],
+      "nearby_text_markdown": "图3\n\n图2\n\n图1\n\n11.三角形的两边长分别为 5cm 和 8cm，第三边长的范围是  $ \\underline{\\text{3<2<13}} $ cm\n\n11.三角形的两边长分别为 5cm 和 8cm，第三边长的范围是  $ \\underline{\\text{3<2<13}} $ cm\n\n12. 如图，正方形卡片 A 类，B 类和长方形卡片 C 类若干张，如果要拼一个长为  $ (3a+b) $，宽为  $ (a+3b) $ 的大长方形，则需要 C 类卡片张数为  $ \\underline{\\text{12}} $\n\n13. 如图，BD 是  $ \\triangle ABC $ 的角平分线，延长 BD 至点 E，使 DE = AD，若  $ \\angle ADB = 60^\\circ $， $ \\angle BAC = 78^\\circ $，则  $ \\angle BEC = \\underline{108^\\circ} $。",
+      "question_no_hint": 11,
+      "image_base64_length": 3864
+    },
+    {
+      "candidate_id": "visual_6",
+      "page_index": 0,
+      "label": "image",
+      "bbox": [
+        812,
+        561,
+        73,
+        75
+      ],
+      "block_order": null,
+      "reading_index": null,
+      "figure_title_question_no": null,
+      "caption_text": "11.三角形的两边长分别为 5cm 和 8cm，第三边长的范围是  $ \\underline{\\text{3<2<13}} $ cm",
+      "context_before_texts": [
+        "图3",
+        "图2",
+        "图1"
+      ],
+      "context_after_texts": [
+        "11.三角形的两边长分别为 5cm 和 8cm，第三边长的范围是  $ \\underline{\\text{3<2<13}} $ cm",
+        "12. 如图，正方形卡片 A 类，B 类和长方形卡片 C 类若干张，如果要拼一个长为  $ (3a+b) $，宽为  $ (a+3b) $ 的大长方形，则需要 C 类卡片张数为  $ \\underline{\\text{12}} $",
+        "13. 如图，BD 是  $ \\triangle ABC $ 的角平分线，延长 BD 至点 E，使 DE = AD，若  $ \\angle ADB = 60^\\circ $， $ \\angle BAC = 78^\\circ $，则  $ \\angle BEC = \\underline{108^\\circ} $。"
+      ],
+      "nearby_text_markdown": "图3\n\n图2\n\n图1\n\n11.三角形的两边长分别为 5cm 和 8cm，第三边长的范围是  $ \\underline{\\text{3<2<13}} $ cm\n\n11.三角形的两边长分别为 5cm 和 8cm，第三边长的范围是  $ \\underline{\\text{3<2<13}} $ cm\n\n12. 如图，正方形卡片 A 类，B 类和长方形卡片 C 类若干张，如果要拼一个长为  $ (3a+b) $，宽为  $ (a+3b) $ 的大长方形，则需要 C 类卡片张数为  $ \\underline{\\text{12}} $\n\n13. 如图，BD 是  $ \\triangle ABC $ 的角平分线，延长 BD 至点 E，使 DE = AD，若  $ \\angle ADB = 60^\\circ $， $ \\angle BAC = 78^\\circ $，则  $ \\angle BEC = \\underline{108^\\circ} $。",
+      "question_no_hint": 11,
+      "image_base64_length": 3772
+    },
+    {
+      "candidate_id": "visual_7",
+      "page_index": 0,
+      "label": "image",
+      "bbox": [
+        767,
+        665,
+        251,
+        108
+      ],
+      "block_order": null,
+      "reading_index": null,
+      "figure_title_question_no": null,
+      "caption_text": "13. 如图，BD 是  $ \\triangle ABC $ 的角平分线，延长 BD 至点 E，使 DE = AD，若  $ \\angle ADB = 60^\\circ $， $ \\angle BAC = 78^\\circ $，则  $ \\angle BEC = \\underline{108^\\circ} $。",
+      "context_before_texts": [
+        "图3",
+        "图2",
+        "图1"
+      ],
+      "context_after_texts": [
+        "13. 如图，BD 是  $ \\triangle ABC $ 的角平分线，延长 BD 至点 E，使 DE = AD，若  $ \\angle ADB = 60^\\circ $， $ \\angle BAC = 78^\\circ $，则  $ \\angle BEC = \\underline{108^\\circ} $。",
+        "14. 若  $ a $， $ b $ 满足  $ 2a^2 + b^2 + 2ab - 4a + 4 = 0 $，则  $ a + 3b $ 的值为  $ \\underline{-2} $。",
+        "15. 如图，直线  $ GH \\parallel MN $，一副三角板按如图 1 摆放，其中  $ \\angle EDF = \\angle ACB = 90^\\circ $， $ \\angle E = 45^\\circ $， $ \\angle BAC = 30^\\circ $。保持三角板 ABC 不动，现将三角板 DEF 绕点 D 以每秒  $ 2^\\circ $ 的速度顺时针旋转，如图 2，设旋转时间为 t 秒，且  $ 0 \\leq t \\leq 180 $，则经过  $ \\underline{15} $ 秒边 BC 与三角板的一条直角边（边 DE，DF）平行。"
+      ],
+      "nearby_text_markdown": "图3\n\n图2\n\n图1\n\n13. 如图，BD 是  $ \\triangle ABC $ 的角平分线，延长 BD 至点 E，使 DE = AD，若  $ \\angle ADB = 60^\\circ $， $ \\angle BAC = 78^\\circ $，则  $ \\angle BEC = \\underline{108^\\circ} $。\n\n13. 如图，BD 是  $ \\triangle ABC $ 的角平分线，延长 BD 至点 E，使 DE = AD，若  $ \\angle ADB = 60^\\circ $， $ \\angle BAC = 78^\\circ $，则  $ \\angle BEC = \\underline{108^\\circ} $。\n\n14. 若  $ a $， $ b $ 满足  $ 2a^2 + b^2 + 2ab - 4a + 4 = 0 $，则  $ a + 3b $ 的值为  $ \\underline{-2} $。\n\n15. 如图，直线  $ GH \\parallel MN $，一副三角板按如图 1 摆放，其中  $ \\angle EDF = \\angle ACB = 90^\\circ $， $ \\angle E = 45^\\circ $， $ \\angle BAC = 30^\\circ $。保持三角板 ABC 不动，现将三角板 DEF 绕点 D 以每秒  $ 2^\\circ $ 的速度顺时针旋转，如图 2，设旋转时间为 t 秒，且  $ 0 \\leq t \\leq 180 $，则经过  $ \\underline{15} $ 秒边 BC 与三角板的一条直角边（边 DE，DF）平行。",
+      "question_no_hint": 13,
+      "image_base64_length": 10120
+    },
+    {
+      "candidate_id": "visual_8",
+      "page_index": 0,
+      "label": "image",
+      "bbox": [
+        879,
+        847,
+        190,
+        118
+      ],
+      "block_order": null,
+      "reading_index": null,
+      "figure_title_question_no": null,
+      "caption_text": "15. 如图，直线  $ GH \\parallel MN $，一副三角板按如图 1 摆放，其中  $ \\angle EDF = \\angle ACB = 90^\\circ $， $ \\angle E = 45^\\circ $， $ \\angle BAC = 30^\\circ $。保持三角板 ABC 不动，现将三角板 DEF 绕点 D 以每秒  $ 2^\\circ $ 的速度顺时针旋转，如图 2，设旋转时间为 t 秒，且  $ 0 \\leq t \\leq 180 $，则经过  $ \\underline{15} $ 秒边 BC 与三角板的一条直角边（边 DE，DF）平行。",
+      "context_before_texts": [
+        "图3",
+        "图2",
+        "图1"
+      ],
+      "context_after_texts": [
+        "15. 如图，直线  $ GH \\parallel MN $，一副三角板按如图 1 摆放，其中  $ \\angle EDF = \\angle ACB = 90^\\circ $， $ \\angle E = 45^\\circ $， $ \\angle BAC = 30^\\circ $。保持三角板 ABC 不动，现将三角板 DEF 绕点 D 以每秒  $ 2^\\circ $ 的速度顺时针旋转，如图 2，设旋转时间为 t 秒，且  $ 0 \\leq t \\leq 180 $，则经过  $ \\underline{15} $ 秒边 BC 与三角板的一条直角边（边 DE，DF）平行。",
+        "三、解答题：（本题共7小题，共55分）。",
+        "16.（本题6分）计算："
+      ],
+      "nearby_text_markdown": "图3\n\n图2\n\n图1\n\n15. 如图，直线  $ GH \\parallel MN $，一副三角板按如图 1 摆放，其中  $ \\angle EDF = \\angle ACB = 90^\\circ $， $ \\angle E = 45^\\circ $， $ \\angle BAC = 30^\\circ $。保持三角板 ABC 不动，现将三角板 DEF 绕点 D 以每秒  $ 2^\\circ $ 的速度顺时针旋转，如图 2，设旋转时间为 t 秒，且  $ 0 \\leq t \\leq 180 $，则经过  $ \\underline{15} $ 秒边 BC 与三角板的一条直角边（边 DE，DF）平行。\n\n15. 如图，直线  $ GH \\parallel MN $，一副三角板按如图 1 摆放，其中  $ \\angle EDF = \\angle ACB = 90^\\circ $， $ \\angle E = 45^\\circ $， $ \\angle BAC = 30^\\circ $。保持三角板 ABC 不动，现将三角板 DEF 绕点 D 以每秒  $ 2^\\circ $ 的速度顺时针旋转，如图 2，设旋转时间为 t 秒，且  $ 0 \\leq t \\leq 180 $，则经过  $ \\underline{15} $ 秒边 BC 与三角板的一条直角边（边 DE，DF）平行。\n\n三、解答题：（本题共7小题，共55分）。\n\n16.（本题6分）计算：",
+      "question_no_hint": 15,
+      "image_base64_length": 9516
+    },
+    {
+      "candidate_id": "visual_9",
+      "page_index": 0,
+      "label": "image",
+      "bbox": [
+        665,
+        850,
+        192,
+        116
+      ],
+      "block_order": null,
+      "reading_index": null,
+      "figure_title_question_no": null,
+      "caption_text": "图3",
+      "context_before_texts": [
+        "图3",
+        "图2",
+        "图1"
+      ],
+      "context_after_texts": [
+        "15. 如图，直线  $ GH \\parallel MN $，一副三角板按如图 1 摆放，其中  $ \\angle EDF = \\angle ACB = 90^\\circ $， $ \\angle E = 45^\\circ $， $ \\angle BAC = 30^\\circ $。保持三角板 ABC 不动，现将三角板 DEF 绕点 D 以每秒  $ 2^\\circ $ 的速度顺时针旋转，如图 2，设旋转时间为 t 秒，且  $ 0 \\leq t \\leq 180 $，则经过  $ \\underline{15} $ 秒边 BC 与三角板的一条直角边（边 DE，DF）平行。",
+        "三、解答题：（本题共7小题，共55分）。",
+        "16.（本题6分）计算："
+      ],
+      "nearby_text_markdown": "图3\n\n图2\n\n图1\n\n图3\n\n15. 如图，直线  $ GH \\parallel MN $，一副三角板按如图 1 摆放，其中  $ \\angle EDF = \\angle ACB = 90^\\circ $， $ \\angle E = 45^\\circ $， $ \\angle BAC = 30^\\circ $。保持三角板 ABC 不动，现将三角板 DEF 绕点 D 以每秒  $ 2^\\circ $ 的速度顺时针旋转，如图 2，设旋转时间为 t 秒，且  $ 0 \\leq t \\leq 180 $，则经过  $ \\underline{15} $ 秒边 BC 与三角板的一条直角边（边 DE，DF）平行。\n\n三、解答题：（本题共7小题，共55分）。\n\n16.（本题6分）计算：",
+      "question_no_hint": 15,
+      "image_base64_length": 9796
+    }
+  ]
+}

@@ -1,0 +1,669 @@
+{
+  "blocks": [
+    {
+      "label": "image",
+      "text": "",
+      "bbox_xyxy": [
+        1,
+        41,
+        1080,
+        253
+      ],
+      "bbox": [
+        1,
+        41,
+        1079,
+        212
+      ],
+      "block_order": null,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "text",
+      "text": "A. 12 B. 19 C. 18 D. 11",
+      "bbox_xyxy": [
+        110,
+        284,
+        676,
+        326
+      ],
+      "bbox": [
+        110,
+        284,
+        566,
+        42
+      ],
+      "block_order": 1,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "text",
+      "text": "10. 已知直线  $ AB \\parallel CD $，点 P 在直线 AB, CD 之间，连接 AP, CP．下面结论正确的个数为（C）",
+      "bbox_xyxy": [
+        83,
+        316,
+        839,
+        361
+      ],
+      "bbox": [
+        83,
+        316,
+        756,
+        45
+      ],
+      "block_order": 2,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "text",
+      "text": "①如图 1，若  $ \\angle APC = \\alpha $， $ \\angle PAB = \\beta $，则  $ \\angle PCD = 360^\\circ - \\alpha - \\beta $；",
+      "bbox_xyxy": [
+        78,
+        359,
+        588,
+        393
+      ],
+      "bbox": [
+        78,
+        359,
+        510,
+        34
+      ],
+      "block_order": 3,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "text",
+      "text": "②如图 2，点 Q 在 AB, CD 之间，当  $ \\angle QAP = \\angle QAB $， $ \\angle QCP = \\angle QCD $，则  $ \\angle APC + 2\\angle AQC = 360^\\circ $；",
+      "bbox_xyxy": [
+        76,
+        387,
+        865,
+        434
+      ],
+      "bbox": [
+        76,
+        387,
+        789,
+        47
+      ],
+      "block_order": 4,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "text",
+      "text": "③如图2，点Q在AB,CD之间，当∠QAP=2∠QAB，∠QCP=2∠QCD，则∠APC+3∠AQC=360°；\n④如图3，∠PAB的角平分线交CD于M，且AM∥PC，点N在直线AB,CD之间，连接CN,MN，∠PCN=n∠NCD，∠AMN= $ \\frac{1}{n} $∠NMD，n>1，则∠P和∠N的关系为 $ \\frac{\\angle N}{\\angle P}=\\frac{n-1}{n+1} $（用含n的式子表示，题中的角均指大于0°且小于180°的角）.",
+      "bbox_xyxy": [
+        75,
+        425,
+        859,
+        472
+      ],
+      "bbox": [
+        75,
+        425,
+        784,
+        47
+      ],
+      "block_order": 5,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "text",
+      "text": "",
+      "bbox_xyxy": [
+        77,
+        462,
+        1003,
+        604
+      ],
+      "bbox": [
+        77,
+        462,
+        926,
+        142
+      ],
+      "block_order": 6,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "image",
+      "text": "",
+      "bbox_xyxy": [
+        256,
+        618,
+        411,
+        736
+      ],
+      "bbox": [
+        256,
+        618,
+        155,
+        118
+      ],
+      "block_order": null,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "figure_title",
+      "text": "图1",
+      "bbox_xyxy": [
+        322,
+        723,
+        352,
+        743
+      ],
+      "bbox": [
+        322,
+        723,
+        30,
+        20
+      ],
+      "block_order": null,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "text",
+      "text": "B. 2",
+      "bbox_xyxy": [
+        260,
+        756,
+        308,
+        777
+      ],
+      "bbox": [
+        260,
+        756,
+        48,
+        21
+      ],
+      "block_order": 7,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "image",
+      "text": "",
+      "bbox_xyxy": [
+        457,
+        600,
+        630,
+        723
+      ],
+      "bbox": [
+        457,
+        600,
+        173,
+        123
+      ],
+      "block_order": null,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "text",
+      "text": "C. 3",
+      "bbox_xyxy": [
+        444,
+        751,
+        490,
+        775
+      ],
+      "bbox": [
+        444,
+        751,
+        46,
+        24
+      ],
+      "block_order": 8,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "figure_title",
+      "text": "图2",
+      "bbox_xyxy": [
+        538,
+        718,
+        570,
+        739
+      ],
+      "bbox": [
+        538,
+        718,
+        32,
+        21
+      ],
+      "block_order": null,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "image",
+      "text": "",
+      "bbox_xyxy": [
+        649,
+        594,
+        824,
+        715
+      ],
+      "bbox": [
+        649,
+        594,
+        175,
+        121
+      ],
+      "block_order": null,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "figure_title",
+      "text": "图3",
+      "bbox_xyxy": [
+        733,
+        713,
+        763,
+        733
+      ],
+      "bbox": [
+        733,
+        713,
+        30,
+        20
+      ],
+      "block_order": null,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "paragraph_title",
+      "text": "二、填空题：（本题共5小题，每小题3分，共15分）",
+      "bbox_xyxy": [
+        72,
+        789,
+        578,
+        822
+      ],
+      "bbox": [
+        72,
+        789,
+        506,
+        33
+      ],
+      "block_order": 9,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "text",
+      "text": "11.三角形的两边长分别为 5cm 和 8cm，第三边长的范围是  $ 3 \\leq 2 \\leq 13 \\, cm $\n\n12. 如图，正方形卡片 A 类，B 类和长方形卡片 C 类若干张，如果要拼一个长为  $ (3a+b) $，宽为  $ (a+3b) $ 的大长方形，则需要 C 类卡片\n\n13. 如图，BD 是  $ \\triangle ABC $ 的角平分线，延长 BD 至点 E，使 DE = AD，若  $ \\angle ADB = 60^\\circ $， $ \\angle BAC = 78^\\circ $，则  $ \\angle BEC = \\underline{108^\\circ} $。",
+      "bbox_xyxy": [
+        72,
+        804,
+        789,
+        869
+      ],
+      "bbox": [
+        72,
+        804,
+        717,
+        65
+      ],
+      "block_order": 10,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "text",
+      "text": "",
+      "bbox_xyxy": [
+        71,
+        872,
+        717,
+        946
+      ],
+      "bbox": [
+        71,
+        872,
+        646,
+        74
+      ],
+      "block_order": 11,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "text",
+      "text": "",
+      "bbox_xyxy": [
+        69,
+        940,
+        744,
+        1030
+      ],
+      "bbox": [
+        69,
+        940,
+        675,
+        90
+      ],
+      "block_order": 12,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "image",
+      "text": "",
+      "bbox_xyxy": [
+        700,
+        791,
+        785,
+        874
+      ],
+      "bbox": [
+        700,
+        791,
+        85,
+        83
+      ],
+      "block_order": null,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "image",
+      "text": "",
+      "bbox_xyxy": [
+        811,
+        803,
+        884,
+        877
+      ],
+      "bbox": [
+        811,
+        803,
+        73,
+        74
+      ],
+      "block_order": null,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "image",
+      "text": "",
+      "bbox_xyxy": [
+        904,
+        803,
+        994,
+        873
+      ],
+      "bbox": [
+        904,
+        803,
+        90,
+        70
+      ],
+      "block_order": null,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "image",
+      "text": "",
+      "bbox_xyxy": [
+        767,
+        907,
+        1019,
+        1017
+      ],
+      "bbox": [
+        767,
+        907,
+        252,
+        110
+      ],
+      "block_order": null,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "text",
+      "text": "14. 若  $ a $， $ b $ 满足  $ 2a^{2} + b^{2} + 2ab - 4a + 4 = 0 $，则  $ a + 3b $ 的值为  $ \\underline{-2} $。",
+      "bbox_xyxy": [
+        65,
+        1029,
+        653,
+        1070
+      ],
+      "bbox": [
+        65,
+        1029,
+        588,
+        41
+      ],
+      "block_order": 13,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "text",
+      "text": "15. 如图，直线  $ GH \\parallel MN $，一副三角板按如图 1 摆放，其中  $ \\angle EDF = \\angle ACB = 90^\\circ $， $ \\angle E = 45^\\circ $， $ \\angle BAC = 30^\\circ $。保持三角板 ABC 不动，现将三角板 DEF 绕点 D 以每秒  $ 2^\\circ $ 的速度顺时针旋转，如图 2，设旋转时间为 t 秒，且  $ 0 \\leq t \\leq 180 $，则经过  $ \\underline{15} $ 秒边 BC 与三角板的一条直角边（边 DE，DF）平行。",
+      "bbox_xyxy": [
+        48,
+        1076,
+        656,
+        1290
+      ],
+      "bbox": [
+        48,
+        1076,
+        608,
+        214
+      ],
+      "block_order": 14,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "image",
+      "text": "",
+      "bbox_xyxy": [
+        664,
+        1093,
+        856,
+        1225
+      ],
+      "bbox": [
+        664,
+        1093,
+        192,
+        132
+      ],
+      "block_order": null,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "figure_title",
+      "text": "图1",
+      "bbox_xyxy": [
+        741,
+        1209,
+        767,
+        1230
+      ],
+      "bbox": [
+        741,
+        1209,
+        26,
+        21
+      ],
+      "block_order": null,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "image",
+      "text": "",
+      "bbox_xyxy": [
+        879,
+        1091,
+        1070,
+        1212
+      ],
+      "bbox": [
+        879,
+        1091,
+        191,
+        121
+      ],
+      "block_order": null,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "figure_title",
+      "text": "图2",
+      "bbox_xyxy": [
+        952,
+        1207,
+        982,
+        1227
+      ],
+      "bbox": [
+        952,
+        1207,
+        30,
+        20
+      ],
+      "block_order": null,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "paragraph_title",
+      "text": "三、解答题：（本题共7小题，共55分）。",
+      "bbox_xyxy": [
+        42,
+        1300,
+        463,
+        1334
+      ],
+      "bbox": [
+        42,
+        1300,
+        421,
+        34
+      ],
+      "block_order": 15,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "text",
+      "text": "16.（本题6分）计算：",
+      "bbox_xyxy": [
+        38,
+        1351,
+        247,
+        1378
+      ],
+      "bbox": [
+        38,
+        1351,
+        209,
+        27
+      ],
+      "block_order": 16,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "display_formula",
+      "text": " $$ \\begin{aligned}(1)\\left(\\frac{1}{2}\\right)^{-2}-(\\pi-3)^{0}+|-2|+(-1)^{2003};\\\\  原式 =4-1+2-1\\\\ =4\\end{aligned} $$ ",
+      "bbox_xyxy": [
+        20,
+        1405,
+        336,
+        1560
+      ],
+      "bbox": [
+        20,
+        1405,
+        316,
+        155
+      ],
+      "block_order": 17,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "display_formula",
+      "text": " $$ \\begin{aligned}(2)a\\cdot a^{3}+\\left(-2a^{2}\\right)^{3}+a^{8}\\div a^{2}.\\\\  原式 =a^{4}+(-8a^{6})+a^{6}\\\\ =a^{4}-7a^{6}\\end{aligned} $$ ",
+      "bbox_xyxy": [
+        524,
+        1410,
+        812,
+        1548
+      ],
+      "bbox": [
+        524,
+        1410,
+        288,
+        138
+      ],
+      "block_order": 18,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "text",
+      "text": "17.（本题8分）先化简，再求值：",
+      "bbox_xyxy": [
+        11,
+        1595,
+        340,
+        1626
+      ],
+      "bbox": [
+        11,
+        1595,
+        329,
+        31
+      ],
+      "block_order": 19,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "number",
+      "text": "第2页，共4页",
+      "bbox_xyxy": [
+        492,
+        1672,
+        622,
+        1698
+      ],
+      "bbox": [
+        492,
+        1672,
+        130,
+        26
+      ],
+      "block_order": null,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    }
+  ]
+}

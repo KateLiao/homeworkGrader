@@ -1,0 +1,4428 @@
+[
+  {
+    "from_kp_id": "3276",
+    "from_kp_name": "有理数的初步认识",
+    "to_kp_id": "3301",
+    "to_kp_name": "有理数比较大小",
+    "confidence": 0.91,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3392",
+    "from_kp_name": "实数概念理解",
+    "to_kp_id": "3397",
+    "to_kp_name": "实数的大小比较",
+    "confidence": 0.8962,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3392",
+    "from_kp_name": "实数概念理解",
+    "to_kp_id": "3403",
+    "to_kp_name": "实数的运算",
+    "confidence": 0.9045,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3393",
+    "from_kp_name": "实数的分类",
+    "to_kp_id": "3397",
+    "to_kp_name": "实数的大小比较",
+    "confidence": 0.925,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3393",
+    "from_kp_name": "实数的分类",
+    "to_kp_id": "3403",
+    "to_kp_name": "实数的运算",
+    "confidence": 0.94,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.60"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3394",
+    "from_kp_name": "实数的性质",
+    "to_kp_id": "3397",
+    "to_kp_name": "实数的大小比较",
+    "confidence": 0.925,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3394",
+    "from_kp_name": "实数的性质",
+    "to_kp_id": "3403",
+    "to_kp_name": "实数的运算",
+    "confidence": 0.94,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.60"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3417",
+    "from_kp_name": "代数式的概念及意义",
+    "to_kp_id": "3421",
+    "to_kp_name": "代数式求值",
+    "confidence": 0.9143,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3515",
+    "from_kp_name": "因式分解的定义",
+    "to_kp_id": "3524",
+    "to_kp_name": "公式法分解因式",
+    "confidence": 0.8929,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3515",
+    "from_kp_name": "因式分解的定义",
+    "to_kp_id": "3530",
+    "to_kp_name": "综合提公因式和公式法分解因式",
+    "confidence": 0.9071,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3524",
+    "from_kp_name": "公式法分解因式",
+    "to_kp_id": "3531",
+    "to_kp_name": "因式分解在有理数简算中的应用",
+    "confidence": 0.8929,
+    "source": "rule",
+    "evidence": [
+      "operation_to_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3530",
+    "from_kp_name": "综合提公因式和公式法分解因式",
+    "to_kp_id": "3531",
+    "to_kp_name": "因式分解在有理数简算中的应用",
+    "confidence": 0.8929,
+    "source": "rule",
+    "evidence": [
+      "operation_to_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3530",
+    "from_kp_name": "综合提公因式和公式法分解因式",
+    "to_kp_id": "3534",
+    "to_kp_name": "因式分解的应用",
+    "confidence": 0.9071,
+    "source": "rule",
+    "evidence": [
+      "operation_to_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3652",
+    "from_kp_name": "等式的性质",
+    "to_kp_id": "3656",
+    "to_kp_name": "解一元一次方程",
+    "confidence": 0.85,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3652",
+    "from_kp_name": "等式的性质",
+    "to_kp_id": "3665",
+    "to_kp_name": "实际问题与一元一次方程",
+    "confidence": 0.85,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3683",
+    "from_kp_name": "二元一次方程的定义",
+    "to_kp_id": "3686",
+    "to_kp_name": "二元一次方程的解",
+    "confidence": 0.9735,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.82"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3724",
+    "from_kp_name": "三元一次方程组的定义及解",
+    "to_kp_id": "3725",
+    "to_kp_name": "三元一次方程组的应用",
+    "confidence": 0.9591,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.73"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3727",
+    "from_kp_name": "一元二次方程的相关概念",
+    "to_kp_id": "3753",
+    "to_kp_name": "实际问题与一元二次方程",
+    "confidence": 0.9318,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3746",
+    "from_kp_name": "公式法解一元二次方程",
+    "to_kp_id": "3747",
+    "to_kp_name": "因式分解法解一元二次方程",
+    "confidence": 0.9727,
+    "source": "rule",
+    "evidence": [
+      "operation_to_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.82"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3746",
+    "from_kp_name": "公式法解一元二次方程",
+    "to_kp_id": "3748",
+    "to_kp_name": "换元法解一元二次方程",
+    "confidence": 0.97,
+    "source": "rule",
+    "evidence": [
+      "operation_to_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.80"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3746",
+    "from_kp_name": "公式法解一元二次方程",
+    "to_kp_id": "3749",
+    "to_kp_name": "一元二次方程的根与系数的关系",
+    "confidence": 0.925,
+    "source": "rule",
+    "evidence": [
+      "operation_to_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3768",
+    "from_kp_name": "分式方程的定义",
+    "to_kp_id": "3769",
+    "to_kp_name": "解分式方程（化为一元一次）",
+    "confidence": 0.9167,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3768",
+    "from_kp_name": "分式方程的定义",
+    "to_kp_id": "107002",
+    "to_kp_name": "解分式方程（化为一元二次）",
+    "confidence": 0.9167,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3768",
+    "from_kp_name": "分式方程的定义",
+    "to_kp_id": "3772",
+    "to_kp_name": "分式方程的解",
+    "confidence": 0.9654,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.77"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3768",
+    "from_kp_name": "分式方程的定义",
+    "to_kp_id": "3777",
+    "to_kp_name": "分式方程的应用",
+    "confidence": 0.9571,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.71"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3789",
+    "from_kp_name": "一元一次不等式的定义",
+    "to_kp_id": "3798",
+    "to_kp_name": "一元一次不等式的应用",
+    "confidence": 0.97,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.80"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3803",
+    "from_kp_name": "一元一次不等式组的定义",
+    "to_kp_id": "3812",
+    "to_kp_name": "一元一次不等式组的应用",
+    "confidence": 0.9727,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.82"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3850",
+    "from_kp_name": "函数的概念",
+    "to_kp_id": "3851",
+    "to_kp_name": "函数解析式",
+    "confidence": 0.91,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3850",
+    "from_kp_name": "函数的概念",
+    "to_kp_id": "3853",
+    "to_kp_name": "自变量和函数值",
+    "confidence": 0.9,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3850",
+    "from_kp_name": "函数的概念",
+    "to_kp_id": "3856",
+    "to_kp_name": "函数的图象",
+    "confidence": 0.94,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.60"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3850",
+    "from_kp_name": "函数的概念",
+    "to_kp_id": "3861",
+    "to_kp_name": "函数的三种表示方法",
+    "confidence": 0.9143,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3865",
+    "from_kp_name": "正比例函数的定义",
+    "to_kp_id": "3877",
+    "to_kp_name": "一次函数的图象",
+    "confidence": 0.91,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3865",
+    "from_kp_name": "正比例函数的定义",
+    "to_kp_id": "3890",
+    "to_kp_name": "求一次函数解析式",
+    "confidence": 0.8875,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3869",
+    "from_kp_name": "正比例函数图象和性质",
+    "to_kp_id": "3877",
+    "to_kp_name": "一次函数的图象",
+    "confidence": 0.9206,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3869",
+    "from_kp_name": "正比例函数图象和性质",
+    "to_kp_id": "3890",
+    "to_kp_name": "求一次函数解析式",
+    "confidence": 0.8833,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3869",
+    "from_kp_name": "正比例函数图象和性质",
+    "to_kp_id": "3896",
+    "to_kp_name": "一次函数与一元一次方程",
+    "confidence": 0.8786,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3872",
+    "from_kp_name": "一次函数的定义",
+    "to_kp_id": "3877",
+    "to_kp_name": "一次函数的图象",
+    "confidence": 0.9571,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.71"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3872",
+    "from_kp_name": "一次函数的定义",
+    "to_kp_id": "3890",
+    "to_kp_name": "求一次函数解析式",
+    "confidence": 0.93,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3872",
+    "from_kp_name": "一次函数的定义",
+    "to_kp_id": "3896",
+    "to_kp_name": "一次函数与一元一次方程",
+    "confidence": 0.9167,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3872",
+    "from_kp_name": "一次函数的定义",
+    "to_kp_id": "3901",
+    "to_kp_name": "一次函数与一元一次不等式",
+    "confidence": 0.9132,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3884",
+    "from_kp_name": "一次函数的性质",
+    "to_kp_id": "3890",
+    "to_kp_name": "求一次函数解析式",
+    "confidence": 0.93,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3884",
+    "from_kp_name": "一次函数的性质",
+    "to_kp_id": "3896",
+    "to_kp_name": "一次函数与一元一次方程",
+    "confidence": 0.9167,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3884",
+    "from_kp_name": "一次函数的性质",
+    "to_kp_id": "3901",
+    "to_kp_name": "一次函数与一元一次不等式",
+    "confidence": 0.9132,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3884",
+    "from_kp_name": "一次函数的性质",
+    "to_kp_id": "3904",
+    "to_kp_name": "一次函数与二元一次方程（组）",
+    "confidence": 0.9132,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3884",
+    "from_kp_name": "一次函数的性质",
+    "to_kp_id": "3909",
+    "to_kp_name": "一次函数的实际应用",
+    "confidence": 0.9437,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.62"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3919",
+    "from_kp_name": "二次函数的定义",
+    "to_kp_id": "3941",
+    "to_kp_name": "二次函数的图象与系数的关系",
+    "confidence": 0.925,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3919",
+    "from_kp_name": "二次函数的定义",
+    "to_kp_id": "3947",
+    "to_kp_name": "二次函数的对称",
+    "confidence": 0.9571,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.71"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3919",
+    "from_kp_name": "二次函数的定义",
+    "to_kp_id": "3952",
+    "to_kp_name": "二次函数的最值",
+    "confidence": 0.9571,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.71"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3923",
+    "from_kp_name": "二次函数的图象和性质",
+    "to_kp_id": "3941",
+    "to_kp_name": "二次函数的图象与系数的关系",
+    "confidence": 0.9413,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.61"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3923",
+    "from_kp_name": "二次函数的图象和性质",
+    "to_kp_id": "3947",
+    "to_kp_name": "二次函数的对称",
+    "confidence": 0.9382,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.59"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3923",
+    "from_kp_name": "二次函数的图象和性质",
+    "to_kp_id": "3952",
+    "to_kp_name": "二次函数的最值",
+    "confidence": 0.9382,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.59"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3923",
+    "from_kp_name": "二次函数的图象和性质",
+    "to_kp_id": "3955",
+    "to_kp_name": "待定系数法求二次函数解析式",
+    "confidence": 0.9022,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3935",
+    "from_kp_name": "二次函数y=ax²+bx+c的图象和性质",
+    "to_kp_id": "3941",
+    "to_kp_name": "二次函数的图象与系数的关系",
+    "confidence": 0.9136,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3935",
+    "from_kp_name": "二次函数y=ax²+bx+c的图象和性质",
+    "to_kp_id": "3947",
+    "to_kp_name": "二次函数的对称",
+    "confidence": 0.9056,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3935",
+    "from_kp_name": "二次函数y=ax²+bx+c的图象和性质",
+    "to_kp_id": "3952",
+    "to_kp_name": "二次函数的最值",
+    "confidence": 0.9056,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3935",
+    "from_kp_name": "二次函数y=ax²+bx+c的图象和性质",
+    "to_kp_id": "3955",
+    "to_kp_name": "待定系数法求二次函数解析式",
+    "confidence": 0.8864,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3935",
+    "from_kp_name": "二次函数y=ax²+bx+c的图象和性质",
+    "to_kp_id": "3956",
+    "to_kp_name": "二次函数图象的平移",
+    "confidence": 0.9121,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "4000",
+    "from_kp_name": "反比例函数的定义",
+    "to_kp_id": "4007",
+    "to_kp_name": "反比例函数的图象",
+    "confidence": 0.9625,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.75"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "4000",
+    "from_kp_name": "反比例函数的定义",
+    "to_kp_id": "4020",
+    "to_kp_name": "求反比例函数解析式",
+    "confidence": 0.9382,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.59"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "4000",
+    "from_kp_name": "反比例函数的定义",
+    "to_kp_id": "4021",
+    "to_kp_name": "反比例函数与一次函数的综合",
+    "confidence": 0.9357,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.57"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "4011",
+    "from_kp_name": "反比例函数的性质",
+    "to_kp_id": "4020",
+    "to_kp_name": "求反比例函数解析式",
+    "confidence": 0.9382,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.59"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "4011",
+    "from_kp_name": "反比例函数的性质",
+    "to_kp_id": "4021",
+    "to_kp_name": "反比例函数与一次函数的综合",
+    "confidence": 0.9357,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.57"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "4011",
+    "from_kp_name": "反比例函数的性质",
+    "to_kp_id": "4026",
+    "to_kp_name": "实际问题与反比例函数",
+    "confidence": 0.9333,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.56"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "4011",
+    "from_kp_name": "反比例函数的性质",
+    "to_kp_id": "4028",
+    "to_kp_name": "反比例函数与几何综合",
+    "confidence": 0.9333,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.56"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "4017",
+    "from_kp_name": "反比例函数系数k的几何意义",
+    "to_kp_id": "4020",
+    "to_kp_name": "求反比例函数解析式",
+    "confidence": 0.9182,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "4017",
+    "from_kp_name": "反比例函数系数k的几何意义",
+    "to_kp_id": "4021",
+    "to_kp_name": "反比例函数与一次函数的综合",
+    "confidence": 0.9308,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "4017",
+    "from_kp_name": "反比例函数系数k的几何意义",
+    "to_kp_id": "4026",
+    "to_kp_name": "实际问题与反比例函数",
+    "confidence": 0.9152,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "4017",
+    "from_kp_name": "反比例函数系数k的几何意义",
+    "to_kp_id": "4028",
+    "to_kp_name": "反比例函数与几何综合",
+    "confidence": 0.9413,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.61"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "4089",
+    "from_kp_name": "角的概念",
+    "to_kp_id": "4104",
+    "to_kp_name": "角的比较",
+    "confidence": 0.925,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "4089",
+    "from_kp_name": "角的概念",
+    "to_kp_id": "4105",
+    "to_kp_name": "角的运算",
+    "confidence": 0.925,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "4438",
+    "from_kp_name": "菱形的判定与性质综合",
+    "to_kp_id": "4459",
+    "to_kp_name": "四边形综合",
+    "confidence": 0.91,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "4442",
+    "from_kp_name": "正方形的性质",
+    "to_kp_id": "4459",
+    "to_kp_name": "四边形综合",
+    "confidence": 0.8773,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "4454",
+    "from_kp_name": "正方形的判定与性质综合",
+    "to_kp_id": "4459",
+    "to_kp_name": "四边形综合",
+    "confidence": 0.9062,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "4476",
+    "from_kp_name": "圆的基本认识",
+    "to_kp_id": "4494",
+    "to_kp_name": "垂径定理的实际应用",
+    "confidence": 0.87,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "4535",
+    "from_kp_name": "切线的性质定理",
+    "to_kp_id": "4547",
+    "to_kp_name": "三角形内切圆与外接圆综合",
+    "confidence": 0.8658,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "4538",
+    "from_kp_name": "切线的性质和判定的综合应用",
+    "to_kp_id": "4547",
+    "to_kp_name": "三角形内切圆与外接圆综合",
+    "confidence": 0.886,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "4637",
+    "from_kp_name": "平移的性质",
+    "to_kp_id": "4648",
+    "to_kp_name": "平移综合题(几何变换)",
+    "confidence": 0.8929,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "4687",
+    "from_kp_name": "旋转的性质",
+    "to_kp_id": "4703",
+    "to_kp_name": "旋转综合题(几何变换)",
+    "confidence": 0.8929,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "4756",
+    "from_kp_name": "相似三角形的判定与性质综合",
+    "to_kp_id": "4763",
+    "to_kp_name": "相似三角形实际应用",
+    "confidence": 0.9182,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "4757",
+    "from_kp_name": "相似三角形的性质",
+    "to_kp_id": "4763",
+    "to_kp_name": "相似三角形实际应用",
+    "confidence": 0.9382,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.59"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "4795",
+    "from_kp_name": "用计算器求锐角三角函数值",
+    "to_kp_id": "4799",
+    "to_kp_name": "由三角函数值求锐角",
+    "confidence": 0.9214,
+    "source": "rule",
+    "evidence": [
+      "operation_to_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "4795",
+    "from_kp_name": "用计算器求锐角三角函数值",
+    "to_kp_id": "4802",
+    "to_kp_name": "锐角三角函数的增减性",
+    "confidence": 0.9318,
+    "source": "rule",
+    "evidence": [
+      "operation_to_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "4795",
+    "from_kp_name": "用计算器求锐角三角函数值",
+    "to_kp_id": "4805",
+    "to_kp_name": "同角三角函数关系",
+    "confidence": 0.925,
+    "source": "rule",
+    "evidence": [
+      "operation_to_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "4795",
+    "from_kp_name": "用计算器求锐角三角函数值",
+    "to_kp_id": "4808",
+    "to_kp_name": "互余两角三角函数的关系",
+    "confidence": 0.9152,
+    "source": "rule",
+    "evidence": [
+      "operation_to_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "4795",
+    "from_kp_name": "用计算器求锐角三角函数值",
+    "to_kp_id": "4809",
+    "to_kp_name": "三角函数综合",
+    "confidence": 0.9167,
+    "source": "rule",
+    "evidence": [
+      "operation_to_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "4973",
+    "from_kp_name": "事件的分类",
+    "to_kp_id": "4984",
+    "to_kp_name": "简单的概率计算",
+    "confidence": 0.875,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "4981",
+    "from_kp_name": "概率的意义",
+    "to_kp_id": "4984",
+    "to_kp_name": "简单的概率计算",
+    "confidence": 0.9,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "86129",
+    "from_kp_name": "向量的相关概念",
+    "to_kp_id": "53761",
+    "to_kp_name": "向量的线性运算",
+    "confidence": 0.9143,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "77875",
+    "from_kp_name": "分数的意义、读写及分类",
+    "to_kp_id": "77876",
+    "to_kp_name": "分数大小的比较",
+    "confidence": 0.9,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "81169",
+    "from_kp_name": "带余除法和利用余数分类",
+    "to_kp_id": "81171",
+    "to_kp_name": "因数分解的表示法，约数个数的计算",
+    "confidence": 0.8731,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "81169",
+    "from_kp_name": "带余除法和利用余数分类",
+    "to_kp_id": "81172",
+    "to_kp_name": "有理数的表示法，有理数四则运算的封闭性",
+    "confidence": 0.8707,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "81169",
+    "from_kp_name": "带余除法和利用余数分类",
+    "to_kp_id": "81173",
+    "to_kp_name": "整数问题的综合应用",
+    "confidence": 0.865,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "81171",
+    "from_kp_name": "因数分解的表示法，约数个数的计算",
+    "to_kp_id": "81173",
+    "to_kp_name": "整数问题的综合应用",
+    "confidence": 0.875,
+    "source": "rule",
+    "evidence": [
+      "operation_to_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "81172",
+    "from_kp_name": "有理数的表示法，有理数四则运算的封闭性",
+    "to_kp_id": "81173",
+    "to_kp_name": "整数问题的综合应用",
+    "confidence": 0.8722,
+    "source": "rule",
+    "evidence": [
+      "operation_to_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "81200",
+    "from_kp_name": "y=|ax+b|,y=|ax2+bx+c|及 y=ax2+bx+c的图像和性质",
+    "to_kp_id": "81201",
+    "to_kp_name": "含字母系数的二次函数",
+    "confidence": 0.8564,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "81200",
+    "from_kp_name": "y=|ax+b|,y=|ax2+bx+c|及 y=ax2+bx+c的图像和性质",
+    "to_kp_id": "81202",
+    "to_kp_name": "三角函数",
+    "confidence": 0.85,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "81200",
+    "from_kp_name": "y=|ax+b|,y=|ax2+bx+c|及 y=ax2+bx+c的图像和性质",
+    "to_kp_id": "81203",
+    "to_kp_name": "整式函数的最值",
+    "confidence": 0.8568,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "81200",
+    "from_kp_name": "y=|ax+b|,y=|ax2+bx+c|及 y=ax2+bx+c的图像和性质",
+    "to_kp_id": "81204",
+    "to_kp_name": "分式函数的最值",
+    "confidence": 0.8568,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "81200",
+    "from_kp_name": "y=|ax+b|,y=|ax2+bx+c|及 y=ax2+bx+c的图像和性质",
+    "to_kp_id": "81205",
+    "to_kp_name": "绝对值函数的最值和无理函数的最值",
+    "confidence": 0.8613,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "81214",
+    "from_kp_name": "圆的性质",
+    "to_kp_id": "81217",
+    "to_kp_name": "圆的综合问题",
+    "confidence": 0.91,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "3305",
+    "from_kp_name": "有理数的加法法则",
+    "to_kp_id": "3309",
+    "to_kp_name": "有理数加法运算律",
+    "confidence": 0.8,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3305",
+    "from_kp_name": "有理数的加法法则",
+    "to_kp_id": "3311",
+    "to_kp_name": "有理数的减法法则",
+    "confidence": 0.9,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.88",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3309",
+    "from_kp_name": "有理数加法运算律",
+    "to_kp_id": "3314",
+    "to_kp_name": "有理数加减混合运算",
+    "confidence": 0.8324,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.71",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3319",
+    "from_kp_name": "有理数的乘法法则",
+    "to_kp_id": "3327",
+    "to_kp_name": "有理数乘法运算律",
+    "confidence": 0.8,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3319",
+    "from_kp_name": "有理数的乘法法则",
+    "to_kp_id": "3329",
+    "to_kp_name": "有理数的除法法则",
+    "confidence": 0.9,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.88",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3319",
+    "from_kp_name": "有理数的乘法法则",
+    "to_kp_id": "3334",
+    "to_kp_name": "有理数的乘方",
+    "confidence": 0.8357,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.71",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3319",
+    "from_kp_name": "有理数的乘法法则",
+    "to_kp_id": "3340",
+    "to_kp_name": "有理数的混合运算法则",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3329",
+    "from_kp_name": "有理数的除法法则",
+    "to_kp_id": "3340",
+    "to_kp_name": "有理数的混合运算法则",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3355",
+    "from_kp_name": "科学记数法—表示较大的数",
+    "to_kp_id": "3596",
+    "to_kp_name": "科学记数法—表示较小的数",
+    "confidence": 0.9,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.91",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3364",
+    "from_kp_name": "算术平方根",
+    "to_kp_id": "3371",
+    "to_kp_name": "平方根",
+    "confidence": 0.85,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.75",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3371",
+    "from_kp_name": "平方根",
+    "to_kp_id": "3379",
+    "to_kp_name": "立方根",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3389",
+    "from_kp_name": "无理数",
+    "to_kp_id": "3398",
+    "to_kp_name": "无理数的估算",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3393",
+    "from_kp_name": "实数的分类",
+    "to_kp_id": "3394",
+    "to_kp_name": "实数的性质",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3412",
+    "from_kp_name": "代数式",
+    "to_kp_id": "3421",
+    "to_kp_name": "代数式求值",
+    "confidence": 0.85,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.75",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3426",
+    "from_kp_name": "单项式",
+    "to_kp_id": "3431",
+    "to_kp_name": "多项式",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3440",
+    "from_kp_name": "数字类规律探索",
+    "to_kp_id": "3441",
+    "to_kp_name": "图形类规律探索",
+    "confidence": 0.8357,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.71",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3443",
+    "from_kp_name": "同类项",
+    "to_kp_id": "3446",
+    "to_kp_name": "合并同类项",
+    "confidence": 0.85,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.75",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3448",
+    "from_kp_name": "去括号",
+    "to_kp_id": "3450",
+    "to_kp_name": "添括号",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3459",
+    "from_kp_name": "同底数幂的乘法",
+    "to_kp_id": "3469",
+    "to_kp_name": "同底数幂的除法",
+    "confidence": 0.8929,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.86",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3463",
+    "from_kp_name": "幂的乘方",
+    "to_kp_id": "3466",
+    "to_kp_name": "积的乘方",
+    "confidence": 0.85,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.75",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3473",
+    "from_kp_name": "单项式乘单项式",
+    "to_kp_id": "3476",
+    "to_kp_name": "单项式乘多项式",
+    "confidence": 0.8929,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.86",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3473",
+    "from_kp_name": "单项式乘单项式",
+    "to_kp_id": "3481",
+    "to_kp_name": "多项式乘多项式",
+    "confidence": 0.8357,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.71",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3473",
+    "from_kp_name": "单项式乘单项式",
+    "to_kp_id": "3489",
+    "to_kp_name": "单项式除以单项式",
+    "confidence": 0.87,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.80",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3476",
+    "from_kp_name": "单项式乘多项式",
+    "to_kp_id": "3481",
+    "to_kp_name": "多项式乘多项式",
+    "confidence": 0.8929,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.86",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3476",
+    "from_kp_name": "单项式乘多项式",
+    "to_kp_id": "3489",
+    "to_kp_name": "单项式除以单项式",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3481",
+    "from_kp_name": "多项式乘多项式",
+    "to_kp_id": "3492",
+    "to_kp_name": "多项式除以单项式",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3488",
+    "from_kp_name": "整式乘法混合运算",
+    "to_kp_id": "3496",
+    "to_kp_name": "整式四则混合运算",
+    "confidence": 0.85,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.75",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3489",
+    "from_kp_name": "单项式除以单项式",
+    "to_kp_id": "3492",
+    "to_kp_name": "多项式除以单项式",
+    "confidence": 0.9,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.88",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3498",
+    "from_kp_name": "平方差公式",
+    "to_kp_id": "3503",
+    "to_kp_name": "完全平方公式",
+    "confidence": 0.8409,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.73",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3518",
+    "from_kp_name": "公因式",
+    "to_kp_id": "3524",
+    "to_kp_name": "公式法分解因式",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3521",
+    "from_kp_name": "提公因式法分解因式",
+    "to_kp_id": "3524",
+    "to_kp_name": "公式法分解因式",
+    "confidence": 0.9,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.88",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3521",
+    "from_kp_name": "提公因式法分解因式",
+    "to_kp_id": "3530",
+    "to_kp_name": "综合提公因式和公式法分解因式",
+    "confidence": 0.863,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.78",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3524",
+    "from_kp_name": "公式法分解因式",
+    "to_kp_id": "3530",
+    "to_kp_name": "综合提公因式和公式法分解因式",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3531",
+    "from_kp_name": "因式分解在有理数简算中的应用",
+    "to_kp_id": "3534",
+    "to_kp_name": "因式分解的应用",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3541",
+    "from_kp_name": "分式的定义",
+    "to_kp_id": "3549",
+    "to_kp_name": "分式的值",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3545",
+    "from_kp_name": "分式有无意义的条件",
+    "to_kp_id": "3548",
+    "to_kp_name": "分式值为零的条件",
+    "confidence": 0.7853,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.59",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3561",
+    "from_kp_name": "最简分式",
+    "to_kp_id": "3565",
+    "to_kp_name": "最简公分母",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3584",
+    "from_kp_name": "分式化简求值",
+    "to_kp_id": "105627",
+    "to_kp_name": "分式最值",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3587",
+    "from_kp_name": "零指数幂",
+    "to_kp_id": "3590",
+    "to_kp_name": "负整数指数幂",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3587",
+    "from_kp_name": "零指数幂",
+    "to_kp_id": "3593",
+    "to_kp_name": "分数指数幂",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3590",
+    "from_kp_name": "负整数指数幂",
+    "to_kp_id": "3593",
+    "to_kp_name": "分数指数幂",
+    "confidence": 0.8409,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.73",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3590",
+    "from_kp_name": "负整数指数幂",
+    "to_kp_id": "3594",
+    "to_kp_name": "整数指数幂的运算",
+    "confidence": 0.8357,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.71",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3593",
+    "from_kp_name": "分数指数幂",
+    "to_kp_id": "3594",
+    "to_kp_name": "整数指数幂的运算",
+    "confidence": 0.7962,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3613",
+    "from_kp_name": "二次根式的乘法",
+    "to_kp_id": "3615",
+    "to_kp_name": "二次根式的除法",
+    "confidence": 0.8929,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.86",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3613",
+    "from_kp_name": "二次根式的乘法",
+    "to_kp_id": "3617",
+    "to_kp_name": "二次根式的乘除混合运算",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3613",
+    "from_kp_name": "二次根式的乘法",
+    "to_kp_id": "3618",
+    "to_kp_name": "最简二次根式",
+    "confidence": 0.7962,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3615",
+    "from_kp_name": "二次根式的除法",
+    "to_kp_id": "3617",
+    "to_kp_name": "二次根式的乘除混合运算",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3615",
+    "from_kp_name": "二次根式的除法",
+    "to_kp_id": "3618",
+    "to_kp_name": "最简二次根式",
+    "confidence": 0.7962,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3626",
+    "from_kp_name": "二次根式的加减运算",
+    "to_kp_id": "3627",
+    "to_kp_name": "二次根式的混合运算",
+    "confidence": 0.8611,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.78",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3643",
+    "from_kp_name": "方程",
+    "to_kp_id": "3647",
+    "to_kp_name": "方程的解",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3656",
+    "from_kp_name": "解一元一次方程",
+    "to_kp_id": "3665",
+    "to_kp_name": "实际问题与一元一次方程",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "105632",
+    "from_kp_name": "等式的性质1",
+    "to_kp_id": "105633",
+    "to_kp_name": "等式的性质2",
+    "confidence": 0.8833,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.83",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3658",
+    "from_kp_name": "解一元一次方程（二）——去括号",
+    "to_kp_id": "3659",
+    "to_kp_name": "解一元一次方程（三）——去分母",
+    "confidence": 0.8409,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.73",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3683",
+    "from_kp_name": "二元一次方程的定义",
+    "to_kp_id": "3690",
+    "to_kp_name": "二元一次方程组定义",
+    "confidence": 0.9,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.89",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3686",
+    "from_kp_name": "二元一次方程的解",
+    "to_kp_id": "3690",
+    "to_kp_name": "二元一次方程组定义",
+    "confidence": 0.8324,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.71",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3695",
+    "from_kp_name": "代入消元法",
+    "to_kp_id": "3698",
+    "to_kp_name": "加减消元法",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3699",
+    "from_kp_name": "二元一次方程组的特殊解法",
+    "to_kp_id": "3700",
+    "to_kp_name": "解二元一次方程组的应用",
+    "confidence": 0.8283,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.70",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3706",
+    "from_kp_name": "列二元一次方程组",
+    "to_kp_id": "3709",
+    "to_kp_name": "二元一次方程组的应用",
+    "confidence": 0.8611,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.78",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3737",
+    "from_kp_name": "解一元二次方程——直接开平方法",
+    "to_kp_id": "3738",
+    "to_kp_name": "解一元二次方程——配方法",
+    "confidence": 0.863,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.78",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3737",
+    "from_kp_name": "解一元二次方程——直接开平方法",
+    "to_kp_id": "3746",
+    "to_kp_name": "公式法解一元二次方程",
+    "confidence": 0.7935,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.61",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3737",
+    "from_kp_name": "解一元二次方程——直接开平方法",
+    "to_kp_id": "3748",
+    "to_kp_name": "换元法解一元二次方程",
+    "confidence": 0.7935,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.61",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3738",
+    "from_kp_name": "解一元二次方程——配方法",
+    "to_kp_id": "3746",
+    "to_kp_name": "公式法解一元二次方程",
+    "confidence": 0.83,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.70",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3738",
+    "from_kp_name": "解一元二次方程——配方法",
+    "to_kp_id": "3747",
+    "to_kp_name": "因式分解法解一元二次方程",
+    "confidence": 0.8045,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.64",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3738",
+    "from_kp_name": "解一元二次方程——配方法",
+    "to_kp_id": "3748",
+    "to_kp_name": "换元法解一元二次方程",
+    "confidence": 0.83,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.70",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3743",
+    "from_kp_name": "一元二次方程根的判别式",
+    "to_kp_id": "3749",
+    "to_kp_name": "一元二次方程的根与系数的关系",
+    "confidence": 0.806,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.64",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3747",
+    "from_kp_name": "因式分解法解一元二次方程",
+    "to_kp_id": "3748",
+    "to_kp_name": "换元法解一元二次方程",
+    "confidence": 0.8409,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.73",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3769",
+    "from_kp_name": "解分式方程（化为一元一次）",
+    "to_kp_id": "107002",
+    "to_kp_name": "解分式方程（化为一元二次）",
+    "confidence": 0.9,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.91",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3772",
+    "from_kp_name": "分式方程的解",
+    "to_kp_id": "3777",
+    "to_kp_name": "分式方程的应用",
+    "confidence": 0.8577,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.77",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3789",
+    "from_kp_name": "一元一次不等式的定义",
+    "to_kp_id": "3792",
+    "to_kp_name": "解一元一次不等式",
+    "confidence": 0.8611,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.78",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3792",
+    "from_kp_name": "解一元一次不等式",
+    "to_kp_id": "3798",
+    "to_kp_name": "一元一次不等式的应用",
+    "confidence": 0.8611,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.78",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3803",
+    "from_kp_name": "一元一次不等式组的定义",
+    "to_kp_id": "3804",
+    "to_kp_name": "解一元一次不等式组",
+    "confidence": 0.87,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.80",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3804",
+    "from_kp_name": "解一元一次不等式组",
+    "to_kp_id": "3812",
+    "to_kp_name": "一元一次不等式组的应用",
+    "confidence": 0.87,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.80",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3865",
+    "from_kp_name": "正比例函数的定义",
+    "to_kp_id": "3872",
+    "to_kp_name": "一次函数的定义",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3872",
+    "from_kp_name": "一次函数的定义",
+    "to_kp_id": "3884",
+    "to_kp_name": "一次函数的性质",
+    "confidence": 0.8357,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.71",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3872",
+    "from_kp_name": "一次函数的定义",
+    "to_kp_id": "3909",
+    "to_kp_name": "一次函数的实际应用",
+    "confidence": 0.8,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3877",
+    "from_kp_name": "一次函数的图象",
+    "to_kp_id": "3884",
+    "to_kp_name": "一次函数的性质",
+    "confidence": 0.8357,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.71",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3877",
+    "from_kp_name": "一次函数的图象",
+    "to_kp_id": "3909",
+    "to_kp_name": "一次函数的实际应用",
+    "confidence": 0.8,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3896",
+    "from_kp_name": "一次函数与一元一次方程",
+    "to_kp_id": "3901",
+    "to_kp_name": "一次函数与一元一次不等式",
+    "confidence": 0.863,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.78",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3896",
+    "from_kp_name": "一次函数与一元一次方程",
+    "to_kp_id": "3904",
+    "to_kp_name": "一次函数与二元一次方程（组）",
+    "confidence": 0.8978,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.87",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3901",
+    "from_kp_name": "一次函数与一元一次不等式",
+    "to_kp_id": "3904",
+    "to_kp_name": "一次函数与二元一次方程（组）",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3919",
+    "from_kp_name": "二次函数的定义",
+    "to_kp_id": "3923",
+    "to_kp_name": "二次函数的图象和性质",
+    "confidence": 0.7853,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.59",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3919",
+    "from_kp_name": "二次函数的定义",
+    "to_kp_id": "3956",
+    "to_kp_name": "二次函数图象的平移",
+    "confidence": 0.8,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3923",
+    "from_kp_name": "二次函数的图象和性质",
+    "to_kp_id": "3935",
+    "to_kp_name": "二次函数y=ax²+bx+c的图象和性质",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3923",
+    "from_kp_name": "二次函数的图象和性质",
+    "to_kp_id": "3956",
+    "to_kp_name": "二次函数图象的平移",
+    "confidence": 0.8026,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.63",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3941",
+    "from_kp_name": "二次函数的图象与系数的关系",
+    "to_kp_id": "3956",
+    "to_kp_name": "二次函数图象的平移",
+    "confidence": 0.8045,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.64",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3947",
+    "from_kp_name": "二次函数的对称",
+    "to_kp_id": "3952",
+    "to_kp_name": "二次函数的最值",
+    "confidence": 0.8357,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.71",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3947",
+    "from_kp_name": "二次函数的对称",
+    "to_kp_id": "3956",
+    "to_kp_name": "二次函数图象的平移",
+    "confidence": 0.8,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3952",
+    "from_kp_name": "二次函数的最值",
+    "to_kp_id": "3956",
+    "to_kp_name": "二次函数图象的平移",
+    "confidence": 0.8,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "3952",
+    "from_kp_name": "二次函数的最值",
+    "to_kp_id": "3990",
+    "to_kp_name": "二次函数综合",
+    "confidence": 0.7962,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4000",
+    "from_kp_name": "反比例函数的定义",
+    "to_kp_id": "4011",
+    "to_kp_name": "反比例函数的性质",
+    "confidence": 0.85,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.75",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4000",
+    "from_kp_name": "反比例函数的定义",
+    "to_kp_id": "4017",
+    "to_kp_name": "反比例函数系数k的几何意义",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4007",
+    "from_kp_name": "反比例函数的图象",
+    "to_kp_id": "4011",
+    "to_kp_name": "反比例函数的性质",
+    "confidence": 0.85,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.75",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4007",
+    "from_kp_name": "反比例函数的图象",
+    "to_kp_id": "4020",
+    "to_kp_name": "求反比例函数解析式",
+    "confidence": 0.7853,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.59",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4021",
+    "from_kp_name": "反比例函数与一次函数的综合",
+    "to_kp_id": "4028",
+    "to_kp_name": "反比例函数与几何综合",
+    "confidence": 0.8283,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.70",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4146",
+    "from_kp_name": "平行线",
+    "to_kp_id": "4154",
+    "to_kp_name": "平行线的判定",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4160",
+    "from_kp_name": "平行线的性质定理",
+    "to_kp_id": "4164",
+    "to_kp_name": "平行线性质的应用",
+    "confidence": 0.8,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4160",
+    "from_kp_name": "平行线的性质定理",
+    "to_kp_id": "4168",
+    "to_kp_name": "平行线的判定与性质",
+    "confidence": 0.8324,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.71",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4164",
+    "from_kp_name": "平行线性质的应用",
+    "to_kp_id": "4168",
+    "to_kp_name": "平行线的判定与性质",
+    "confidence": 0.7853,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.59",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4176",
+    "from_kp_name": "三角形的认识",
+    "to_kp_id": "4179",
+    "to_kp_name": "三角形的分类",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4176",
+    "from_kp_name": "三角形的认识",
+    "to_kp_id": "4182",
+    "to_kp_name": "三角形的稳定性",
+    "confidence": 0.7962,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4176",
+    "from_kp_name": "三角形的认识",
+    "to_kp_id": "4191",
+    "to_kp_name": "三角形的高",
+    "confidence": 0.8409,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.73",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4176",
+    "from_kp_name": "三角形的认识",
+    "to_kp_id": "4195",
+    "to_kp_name": "三角形的中线",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4176",
+    "from_kp_name": "三角形的认识",
+    "to_kp_id": "4198",
+    "to_kp_name": "三角形的重心",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4179",
+    "from_kp_name": "三角形的分类",
+    "to_kp_id": "4182",
+    "to_kp_name": "三角形的稳定性",
+    "confidence": 0.7962,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4179",
+    "from_kp_name": "三角形的分类",
+    "to_kp_id": "4191",
+    "to_kp_name": "三角形的高",
+    "confidence": 0.8409,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.73",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4179",
+    "from_kp_name": "三角形的分类",
+    "to_kp_id": "4195",
+    "to_kp_name": "三角形的中线",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4179",
+    "from_kp_name": "三角形的分类",
+    "to_kp_id": "4198",
+    "to_kp_name": "三角形的重心",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4179",
+    "from_kp_name": "三角形的分类",
+    "to_kp_id": "4201",
+    "to_kp_name": "三角形的角平分线",
+    "confidence": 0.8357,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.71",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4182",
+    "from_kp_name": "三角形的稳定性",
+    "to_kp_id": "4191",
+    "to_kp_name": "三角形的高",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4182",
+    "from_kp_name": "三角形的稳定性",
+    "to_kp_id": "4195",
+    "to_kp_name": "三角形的中线",
+    "confidence": 0.7962,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4182",
+    "from_kp_name": "三角形的稳定性",
+    "to_kp_id": "4198",
+    "to_kp_name": "三角形的重心",
+    "confidence": 0.7962,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4185",
+    "from_kp_name": "三角形的三边关系",
+    "to_kp_id": "4191",
+    "to_kp_name": "三角形的高",
+    "confidence": 0.7962,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4191",
+    "from_kp_name": "三角形的高",
+    "to_kp_id": "4195",
+    "to_kp_name": "三角形的中线",
+    "confidence": 0.8409,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.73",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4191",
+    "from_kp_name": "三角形的高",
+    "to_kp_id": "4198",
+    "to_kp_name": "三角形的重心",
+    "confidence": 0.8409,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.73",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4191",
+    "from_kp_name": "三角形的高",
+    "to_kp_id": "4201",
+    "to_kp_name": "三角形的角平分线",
+    "confidence": 0.7962,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4195",
+    "from_kp_name": "三角形的中线",
+    "to_kp_id": "4198",
+    "to_kp_name": "三角形的重心",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4195",
+    "from_kp_name": "三角形的中线",
+    "to_kp_id": "4201",
+    "to_kp_name": "三角形的角平分线",
+    "confidence": 0.8357,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.71",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4222",
+    "from_kp_name": "全等三角形的概念",
+    "to_kp_id": "4224",
+    "to_kp_name": "全等三角形的性质",
+    "confidence": 0.85,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.75",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4264",
+    "from_kp_name": "角平分线的性质定理",
+    "to_kp_id": "4267",
+    "to_kp_name": "角平分线的判定定理",
+    "confidence": 0.8611,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.78",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4264",
+    "from_kp_name": "角平分线的性质定理",
+    "to_kp_id": "4269",
+    "to_kp_name": "角平分线性质的实际应用",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4273",
+    "from_kp_name": "线段垂直平分线的性质",
+    "to_kp_id": "4276",
+    "to_kp_name": "线段垂直平分线的判定",
+    "confidence": 0.87,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.80",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4273",
+    "from_kp_name": "线段垂直平分线的性质",
+    "to_kp_id": "4278",
+    "to_kp_name": "作已知线段的垂直平分线",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4276",
+    "from_kp_name": "线段垂直平分线的判定",
+    "to_kp_id": "4278",
+    "to_kp_name": "作已知线段的垂直平分线",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4284",
+    "from_kp_name": "等腰三角形的定义及性质",
+    "to_kp_id": "4289",
+    "to_kp_name": "等腰三角形的判定",
+    "confidence": 0.8447,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.74",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4284",
+    "from_kp_name": "等腰三角形的定义及性质",
+    "to_kp_id": "4299",
+    "to_kp_name": "等腰三角形的性质和判定",
+    "confidence": 0.8409,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.73",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4289",
+    "from_kp_name": "等腰三角形的判定",
+    "to_kp_id": "4299",
+    "to_kp_name": "等腰三角形的性质和判定",
+    "confidence": 0.8868,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.84",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4306",
+    "from_kp_name": "等边三角形的性质",
+    "to_kp_id": "4309",
+    "to_kp_name": "等边三角形的判定",
+    "confidence": 0.85,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.75",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4306",
+    "from_kp_name": "等边三角形的性质",
+    "to_kp_id": "4313",
+    "to_kp_name": "等边三角形的判定和性质",
+    "confidence": 0.8868,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.84",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4309",
+    "from_kp_name": "等边三角形的判定",
+    "to_kp_id": "4313",
+    "to_kp_name": "等边三角形的判定和性质",
+    "confidence": 0.8868,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.84",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4324",
+    "from_kp_name": "勾股定理",
+    "to_kp_id": "4340",
+    "to_kp_name": "勾股定理的应用",
+    "confidence": 0.8409,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.73",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4324",
+    "from_kp_name": "勾股定理",
+    "to_kp_id": "4353",
+    "to_kp_name": "勾股定理的逆定理",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4340",
+    "from_kp_name": "勾股定理的应用",
+    "to_kp_id": "4353",
+    "to_kp_name": "勾股定理的逆定理",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4368",
+    "from_kp_name": "多边形的对角线",
+    "to_kp_id": "4371",
+    "to_kp_name": "多边形的内角和",
+    "confidence": 0.8357,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.71",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4368",
+    "from_kp_name": "多边形的对角线",
+    "to_kp_id": "4377",
+    "to_kp_name": "多边形的外角和",
+    "confidence": 0.8357,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.71",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4371",
+    "from_kp_name": "多边形的内角和",
+    "to_kp_id": "4377",
+    "to_kp_name": "多边形的外角和",
+    "confidence": 0.8929,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.86",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4386",
+    "from_kp_name": "平行四边形的性质",
+    "to_kp_id": "4391",
+    "to_kp_name": "平行四边形的判定",
+    "confidence": 0.85,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.75",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4386",
+    "from_kp_name": "平行四边形的性质",
+    "to_kp_id": "4399",
+    "to_kp_name": "平行四边形的判定与性质综合",
+    "confidence": 0.8548,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.76",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4391",
+    "from_kp_name": "平行四边形的判定",
+    "to_kp_id": "4399",
+    "to_kp_name": "平行四边形的判定与性质综合",
+    "confidence": 0.8548,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.76",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4409",
+    "from_kp_name": "矩形的性质",
+    "to_kp_id": "4420",
+    "to_kp_name": "矩形的判定",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4409",
+    "from_kp_name": "矩形的性质",
+    "to_kp_id": "4424",
+    "to_kp_name": "矩形的判定与性质综合",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4409",
+    "from_kp_name": "矩形的性质",
+    "to_kp_id": "4428",
+    "to_kp_name": "菱形的性质",
+    "confidence": 0.87,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.80",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4409",
+    "from_kp_name": "矩形的性质",
+    "to_kp_id": "4442",
+    "to_kp_name": "正方形的性质",
+    "confidence": 0.8409,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.73",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4420",
+    "from_kp_name": "矩形的判定",
+    "to_kp_id": "4424",
+    "to_kp_name": "矩形的判定与性质综合",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4420",
+    "from_kp_name": "矩形的判定",
+    "to_kp_id": "4434",
+    "to_kp_name": "菱形的判定",
+    "confidence": 0.87,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.80",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4420",
+    "from_kp_name": "矩形的判定",
+    "to_kp_id": "4450",
+    "to_kp_name": "正方形的判定",
+    "confidence": 0.8409,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.73",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4424",
+    "from_kp_name": "矩形的判定与性质综合",
+    "to_kp_id": "4438",
+    "to_kp_name": "菱形的判定与性质综合",
+    "confidence": 0.9,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.90",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4424",
+    "from_kp_name": "矩形的判定与性质综合",
+    "to_kp_id": "4454",
+    "to_kp_name": "正方形的判定与性质综合",
+    "confidence": 0.8929,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.86",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4428",
+    "from_kp_name": "菱形的性质",
+    "to_kp_id": "4434",
+    "to_kp_name": "菱形的判定",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4428",
+    "from_kp_name": "菱形的性质",
+    "to_kp_id": "4438",
+    "to_kp_name": "菱形的判定与性质综合",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4428",
+    "from_kp_name": "菱形的性质",
+    "to_kp_id": "4442",
+    "to_kp_name": "正方形的性质",
+    "confidence": 0.8409,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.73",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4434",
+    "from_kp_name": "菱形的判定",
+    "to_kp_id": "4438",
+    "to_kp_name": "菱形的判定与性质综合",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4434",
+    "from_kp_name": "菱形的判定",
+    "to_kp_id": "4450",
+    "to_kp_name": "正方形的判定",
+    "confidence": 0.8409,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.73",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4438",
+    "from_kp_name": "菱形的判定与性质综合",
+    "to_kp_id": "4454",
+    "to_kp_name": "正方形的判定与性质综合",
+    "confidence": 0.8929,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.86",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4442",
+    "from_kp_name": "正方形的性质",
+    "to_kp_id": "4450",
+    "to_kp_name": "正方形的判定",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4442",
+    "from_kp_name": "正方形的性质",
+    "to_kp_id": "4454",
+    "to_kp_name": "正方形的判定与性质综合",
+    "confidence": 0.8324,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.71",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4450",
+    "from_kp_name": "正方形的判定",
+    "to_kp_id": "4454",
+    "to_kp_name": "正方形的判定与性质综合",
+    "confidence": 0.8324,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.71",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4487",
+    "from_kp_name": "垂径定理",
+    "to_kp_id": "4492",
+    "to_kp_name": "垂径定理的推论",
+    "confidence": 0.8409,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.73",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4487",
+    "from_kp_name": "垂径定理",
+    "to_kp_id": "4494",
+    "to_kp_name": "垂径定理的实际应用",
+    "confidence": 0.7962,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4492",
+    "from_kp_name": "垂径定理的推论",
+    "to_kp_id": "4494",
+    "to_kp_name": "垂径定理的实际应用",
+    "confidence": 0.8,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4498",
+    "from_kp_name": "圆心角",
+    "to_kp_id": "4501",
+    "to_kp_name": "圆周角",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4508",
+    "from_kp_name": "点和圆的位置关系",
+    "to_kp_id": "4524",
+    "to_kp_name": "直线和圆的位置关系",
+    "confidence": 0.8794,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.82",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4512",
+    "from_kp_name": "三角形的外接圆",
+    "to_kp_id": "4542",
+    "to_kp_name": "三角形内切圆",
+    "confidence": 0.7962,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4531",
+    "from_kp_name": "切线的判定定理",
+    "to_kp_id": "4535",
+    "to_kp_name": "切线的性质定理",
+    "confidence": 0.8357,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.71",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4531",
+    "from_kp_name": "切线的判定定理",
+    "to_kp_id": "4539",
+    "to_kp_name": "切线长定理",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4535",
+    "from_kp_name": "切线的性质定理",
+    "to_kp_id": "4538",
+    "to_kp_name": "切线的性质和判定的综合应用",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4535",
+    "from_kp_name": "切线的性质定理",
+    "to_kp_id": "4539",
+    "to_kp_name": "切线长定理",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4542",
+    "from_kp_name": "三角形内切圆",
+    "to_kp_id": "4547",
+    "to_kp_name": "三角形内切圆与外接圆综合",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4569",
+    "from_kp_name": "正多边形的中心角",
+    "to_kp_id": "4572",
+    "to_kp_name": "正多边形和圆的综合",
+    "confidence": 0.7853,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.59",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4587",
+    "from_kp_name": "扇形的定义及面积",
+    "to_kp_id": "4593",
+    "to_kp_name": "圆锥的定义及面积",
+    "confidence": 0.85,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.75",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4602",
+    "from_kp_name": "命题",
+    "to_kp_id": "4612",
+    "to_kp_name": "逆命题",
+    "confidence": 0.87,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.80",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4069",
+    "from_kp_name": "作线段(尺规作图)",
+    "to_kp_id": "4235",
+    "to_kp_name": "尺规作图——作角",
+    "confidence": 0.7962,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4069",
+    "from_kp_name": "作线段(尺规作图)",
+    "to_kp_id": "4270",
+    "to_kp_name": "作角平分线(尺规作图)",
+    "confidence": 0.85,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.75",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4069",
+    "from_kp_name": "作线段(尺规作图)",
+    "to_kp_id": "4279",
+    "to_kp_name": "作垂线(尺规作图)",
+    "confidence": 0.8929,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.86",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4069",
+    "from_kp_name": "作线段(尺规作图)",
+    "to_kp_id": "4297",
+    "to_kp_name": "作等腰三角形(尺规作图)",
+    "confidence": 0.7853,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.59",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4069",
+    "from_kp_name": "作线段(尺规作图)",
+    "to_kp_id": "4522",
+    "to_kp_name": "画圆(尺规作图)",
+    "confidence": 0.7962,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4235",
+    "from_kp_name": "尺规作图——作角",
+    "to_kp_id": "4239",
+    "to_kp_name": "尺规作图——作三角形",
+    "confidence": 0.8929,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.86",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4235",
+    "from_kp_name": "尺规作图——作角",
+    "to_kp_id": "4279",
+    "to_kp_name": "作垂线(尺规作图)",
+    "confidence": 0.7962,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4235",
+    "from_kp_name": "尺规作图——作角",
+    "to_kp_id": "4522",
+    "to_kp_name": "画圆(尺规作图)",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4239",
+    "from_kp_name": "尺规作图——作三角形",
+    "to_kp_id": "4579",
+    "to_kp_name": "尺规作图——正多边形",
+    "confidence": 0.8,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4270",
+    "from_kp_name": "作角平分线(尺规作图)",
+    "to_kp_id": "4279",
+    "to_kp_name": "作垂线(尺规作图)",
+    "confidence": 0.85,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.75",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4270",
+    "from_kp_name": "作角平分线(尺规作图)",
+    "to_kp_id": "4297",
+    "to_kp_name": "作等腰三角形(尺规作图)",
+    "confidence": 0.8026,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.63",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4279",
+    "from_kp_name": "作垂线(尺规作图)",
+    "to_kp_id": "4297",
+    "to_kp_name": "作等腰三角形(尺规作图)",
+    "confidence": 0.7853,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.59",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4279",
+    "from_kp_name": "作垂线(尺规作图)",
+    "to_kp_id": "4522",
+    "to_kp_name": "画圆(尺规作图)",
+    "confidence": 0.7962,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4651",
+    "from_kp_name": "轴对称图形的识别",
+    "to_kp_id": "4667",
+    "to_kp_name": "画轴对称图形",
+    "confidence": 0.8357,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.71",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4667",
+    "from_kp_name": "画轴对称图形",
+    "to_kp_id": "4669",
+    "to_kp_name": "设计轴对称图案",
+    "confidence": 0.7962,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4691",
+    "from_kp_name": "画旋转图形",
+    "to_kp_id": "4695",
+    "to_kp_name": "旋转对称图形",
+    "confidence": 0.8409,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.73",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4706",
+    "from_kp_name": "成中心对称",
+    "to_kp_id": "4708",
+    "to_kp_name": "中心对称的性质",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4706",
+    "from_kp_name": "成中心对称",
+    "to_kp_id": "4712",
+    "to_kp_name": "中心对称图形",
+    "confidence": 0.8409,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.73",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4708",
+    "from_kp_name": "中心对称的性质",
+    "to_kp_id": "4712",
+    "to_kp_name": "中心对称图形",
+    "confidence": 0.7962,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4732",
+    "from_kp_name": "比例线段",
+    "to_kp_id": "4733",
+    "to_kp_name": "成比例线段",
+    "confidence": 0.9,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.89",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4739",
+    "from_kp_name": "相似图形",
+    "to_kp_id": "4741",
+    "to_kp_name": "相似多边形",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4741",
+    "from_kp_name": "相似多边形",
+    "to_kp_id": "4744",
+    "to_kp_name": "相似多边形的性质",
+    "confidence": 0.8577,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.77",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4753",
+    "from_kp_name": "相似三角形的判定",
+    "to_kp_id": "4756",
+    "to_kp_name": "相似三角形的判定与性质综合",
+    "confidence": 0.8548,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.76",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4753",
+    "from_kp_name": "相似三角形的判定",
+    "to_kp_id": "4757",
+    "to_kp_name": "相似三角形的性质",
+    "confidence": 0.85,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.75",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4753",
+    "from_kp_name": "相似三角形的判定",
+    "to_kp_id": "4763",
+    "to_kp_name": "相似三角形实际应用",
+    "confidence": 0.7853,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.59",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4756",
+    "from_kp_name": "相似三角形的判定与性质综合",
+    "to_kp_id": "4757",
+    "to_kp_name": "相似三角形的性质",
+    "confidence": 0.8548,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.76",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4765",
+    "from_kp_name": "位似图形",
+    "to_kp_id": "4771",
+    "to_kp_name": "坐标系与位似图形",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4791",
+    "from_kp_name": "特殊角的三角函数",
+    "to_kp_id": "4805",
+    "to_kp_name": "同角三角函数关系",
+    "confidence": 0.8,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4805",
+    "from_kp_name": "同角三角函数关系",
+    "to_kp_id": "4808",
+    "to_kp_name": "互余两角三角函数的关系",
+    "confidence": 0.8447,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.74",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4811",
+    "from_kp_name": "解直角三角形",
+    "to_kp_id": "4815",
+    "to_kp_name": "解直角三角形的应用",
+    "confidence": 0.87,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.80",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4884",
+    "from_kp_name": "条形统计图",
+    "to_kp_id": "4888",
+    "to_kp_name": "扇形统计图",
+    "confidence": 0.87,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.80",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4884",
+    "from_kp_name": "条形统计图",
+    "to_kp_id": "4895",
+    "to_kp_name": "折线统计图",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4884",
+    "from_kp_name": "条形统计图",
+    "to_kp_id": "4900",
+    "to_kp_name": "象形统计图",
+    "confidence": 0.87,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.80",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4888",
+    "from_kp_name": "扇形统计图",
+    "to_kp_id": "4895",
+    "to_kp_name": "折线统计图",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4888",
+    "from_kp_name": "扇形统计图",
+    "to_kp_id": "4900",
+    "to_kp_name": "象形统计图",
+    "confidence": 0.87,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.80",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4895",
+    "from_kp_name": "折线统计图",
+    "to_kp_id": "4900",
+    "to_kp_name": "象形统计图",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4916",
+    "from_kp_name": "频数分布表",
+    "to_kp_id": "4923",
+    "to_kp_name": "频数分布直方图",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4916",
+    "from_kp_name": "频数分布表",
+    "to_kp_id": "4928",
+    "to_kp_name": "频数分布折线图",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4923",
+    "from_kp_name": "频数分布直方图",
+    "to_kp_id": "4928",
+    "to_kp_name": "频数分布折线图",
+    "confidence": 0.8357,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.71",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4934",
+    "from_kp_name": "算术平均数",
+    "to_kp_id": "4939",
+    "to_kp_name": "加权平均数",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "4934",
+    "from_kp_name": "算术平均数",
+    "to_kp_id": "4944",
+    "to_kp_name": "用计算器求平均数",
+    "confidence": 0.7962,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "77880",
+    "from_kp_name": "约分的认识及应用",
+    "to_kp_id": "77881",
+    "to_kp_name": "通分的认识及应用",
+    "confidence": 0.9,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.88",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "74365",
+    "from_kp_name": "分数乘法",
+    "to_kp_id": "74366",
+    "to_kp_name": "分数除法",
+    "confidence": 0.85,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.75",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "77900",
+    "from_kp_name": "分数的乘、除法的混合运算",
+    "to_kp_id": "77901",
+    "to_kp_name": "分数的四则混合运算",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "77930",
+    "from_kp_name": "比",
+    "to_kp_id": "77931",
+    "to_kp_name": "比例",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "81186",
+    "from_kp_name": "含字母系数的一元一次、二次方程的解法",
+    "to_kp_id": "81188",
+    "to_kp_name": "含绝对值的一元一次、二次方程的解法",
+    "confidence": 0.87,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.80",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "81187",
+    "from_kp_name": "一元二次方程根的分布",
+    "to_kp_id": "81192",
+    "to_kp_name": "二元二次方程组",
+    "confidence": 0.7853,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.59",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "81189",
+    "from_kp_name": "一次不定方程",
+    "to_kp_id": "81190",
+    "to_kp_name": "非一次不定方程（组）",
+    "confidence": 0.8929,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.86",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "81195",
+    "from_kp_name": "含字母系数的一元一次不等式的解法",
+    "to_kp_id": "81196",
+    "to_kp_name": "含绝对值的一元一次不等式",
+    "confidence": 0.8071,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.64",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "81196",
+    "from_kp_name": "含绝对值的一元一次不等式",
+    "to_kp_id": "81197",
+    "to_kp_name": "一元二次不等式",
+    "confidence": 0.8026,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.63",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "81203",
+    "from_kp_name": "整式函数的最值",
+    "to_kp_id": "81204",
+    "to_kp_name": "分式函数的最值",
+    "confidence": 0.8929,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.86",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "81203",
+    "from_kp_name": "整式函数的最值",
+    "to_kp_id": "81206",
+    "to_kp_name": "函数实际问题中的最值",
+    "confidence": 0.7853,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.59",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "81204",
+    "from_kp_name": "分式函数的最值",
+    "to_kp_id": "81206",
+    "to_kp_name": "函数实际问题中的最值",
+    "confidence": 0.7853,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.59",
+      "model_proxy_candidate"
+    ],
+    "status": "review_needed"
+  }
+]

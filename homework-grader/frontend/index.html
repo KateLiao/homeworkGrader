@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>作业批改 Demo — 上传试卷</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<nav class="navbar">
+  <a class="logo" href="index.html">
+    <span class="logo-icon">📝</span>
+    AI作业批改
+  </a>
+  <div class="nav-links">
+    <a href="index.html" class="active">上传试卷</a>
+    <a href="history.html">历史记录</a>
+  </div>
+</nav>
+
+<div class="container">
+  <div style="text-align:center; margin-bottom:32px;">
+    <h1 style="font-size:28px; font-weight:700; margin-bottom:8px;">上传试卷，智能批改</h1>
+    <p style="color:var(--text-muted); font-size:15px;">
+      支持 JPG / PNG / WEBP 格式，一次最多上传 5 张图，每张最大 10MB。系统会先切题，再并发生成参考答案与批改结果。
+    </p>
+  </div>
+
+  <div class="card">
+    <div class="upload-zone" id="uploadZone">
+      <div class="icon">📸</div>
+      <h2>拖拽图片到此处</h2>
+      <p style="margin-bottom:20px;">或点击选择最多 5 张图片</p>
+      <button type="button" id="chooseFileBtn" class="btn btn-primary">
+        选择图片
+      </button>
+      <input type="file" id="fileInput" accept="image/jpeg,image/png,image/webp" multiple />
+    </div>
+
+    <div class="preview-wrap" id="previewWrap" style="margin-top:20px;">
+      <div id="previewSummary" style="margin-bottom:12px; color:var(--text-muted);"></div>
+      <div id="previewGrid" class="preview-grid"></div>
+      <div style="margin-top:16px; display:flex; gap:12px; justify-content:center; flex-wrap:wrap;">
+        <button class="btn btn-outline" id="addMoreBtn">➕ 继续添加</button>
+        <button class="btn btn-ghost" id="reSelectBtn">🔄 重新选择</button>
+        <button class="btn btn-primary" id="uploadBtn">
+          🚀 开始批改
+        </button>
+      </div>
+    </div>
+
+    <div class="progress-wrap" id="progressWrap" style="margin-top:20px;">
+      <div class="progress-bar-bg">
+        <div class="progress-bar-fill" id="progressFill" style="width:30%"></div>
+      </div>
+      <div class="progress-msg" id="progressMsg">正在处理...</div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:24px;">
+    <h3 style="font-size:16px; font-weight:600; margin-bottom:16px;">📖 使用说明</h3>
+    <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:16px;">
+      <div style="text-align:center; padding:16px; background:#f8fafc; border-radius:10px;">
+        <div style="font-size:28px; margin-bottom:8px;">📸</div>
+        <div style="font-weight:600; margin-bottom:4px;">1. 多图上传</div>
+        <div style="font-size:13px; color:var(--text-muted);">一次可上传最多 5 张试卷图片</div>
+      </div>
+      <div style="text-align:center; padding:16px; background:#f8fafc; border-radius:10px;">
+        <div style="font-size:28px; margin-bottom:8px;">🔍</div>
+        <div style="font-weight:600; margin-bottom:4px;">2. 自动切题</div>
+        <div style="font-size:13px; color:var(--text-muted);">系统按页切分题目并合并为同一个任务</div>
+      </div>
+      <div style="text-align:center; padding:16px; background:#f8fafc; border-radius:10px;">
+        <div style="font-size:28px; margin-bottom:8px;">✍️</div>
+        <div style="font-weight:600; margin-bottom:4px;">3. 并发批改</div>
+        <div style="font-size:13px; color:var(--text-muted);">先做题再批改，先完成的题会先显示结果</div>
+      </div>
+      <div style="text-align:center; padding:16px; background:#f8fafc; border-radius:10px;">
+        <div style="font-size:28px; margin-bottom:8px;">📊</div>
+        <div style="font-weight:600; margin-bottom:4px;">4. 渐进展示</div>
+        <div style="font-size:13px; color:var(--text-muted);">进入等待页后，结果会实时逐题刷新</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="toast-wrap" id="toastWrap"></div>
+
+<script>
+  const API_BASE = location.origin;
+  const uploadZone = document.getElementById('uploadZone');
+  const fileInput = document.getElementById('fileInput');
+  const chooseFileBtn = document.getElementById('chooseFileBtn');
+  const previewWrap = document.getElementById('previewWrap');
+  const previewSummary = document.getElementById('previewSummary');
+  const previewGrid = document.getElementById('previewGrid');
+  const addMoreBtn = document.getElementById('addMoreBtn');
+  const uploadBtn = document.getElementById('uploadBtn');
+  const reSelectBtn = document.getElementById('reSelectBtn');
+  const progressWrap = document.getElementById('progressWrap');
+  const progressFill = document.getElementById('progressFill');
+  const progressMsg = document.getElementById('progressMsg');
+
+  let selectedFiles = [];
+  let dragIndex = -1;
+
+  fileInput.addEventListener('change', (e) => {
+    const files = Array.from(e.target.files || []);
+    if (files.length) handleFiles(files);
+  });
+
+  uploadZone.addEventListener('dragover', (e) => {
+    e.preventDefault();
+    uploadZone.classList.add('drag-over');
+  });
+  uploadZone.addEventListener('dragleave', () => uploadZone.classList.remove('drag-over'));
+  uploadZone.addEventListener('drop', (e) => {
+    e.preventDefault();
+    uploadZone.classList.remove('drag-over');
+    const files = Array.from(e.dataTransfer.files || []);
+    if (files.length) handleFiles(files);
+  });
+  chooseFileBtn.addEventListener('click', (e) => {
+    e.preventDefault();
+    e.stopPropagation();
+    fileInput.click();
+  });
+  addMoreBtn.addEventListener('click', () => fileInput.click());
+  uploadZone.addEventListener('click', (e) => {
+    if (e.target.closest('#chooseFileBtn') || e.target === fileInput) return;
+    fileInput.click();
+  });
+
+  function handleFiles(files) {
+    const merged = [...selectedFiles];
+    for (const file of files) {
+      const exists = merged.some((item) =>
+        item.file.name === file.name &&
+        item.file.size === file.size &&
+        item.file.lastModified === file.lastModified
+      );
+      if (!exists) {
+        merged.push({ id: crypto.randomUUID(), file });
+      }
+    }
+    if (merged.length > 5) {
+      showToast('一次最多上传 5 张图片', 'error');
+      return;
+    }
+    for (const file of merged.map(item => item.file)) {
+      if (!['image/jpeg', 'image/png', 'image/webp'].includes(file.type)) {
+        showToast('请上传 JPG/PNG/WEBP 格式的图片', 'error');
+        return;
+      }
+      if (file.size > 10 * 1024 * 1024) {
+        showToast(`文件 ${file.name} 大小不能超过 10MB`, 'error');
+        return;
+      }
+    }
+    selectedFiles = merged;
+    fileInput.value = '';
+    renderPreview();
+  }
+
+  reSelectBtn.addEventListener('click', () => {
+    selectedFiles = [];
+    fileInput.value = '';
+    uploadZone.style.display = 'block';
+    previewWrap.style.display = 'none';
+    progressWrap.style.display = 'none';
+    uploadBtn.disabled = false;
+    uploadBtn.innerHTML = '🚀 开始批改';
+    reSelectBtn.style.display = 'inline-flex';
+  });
+
+  uploadBtn.addEventListener('click', async () => {
+    if (!selectedFiles.length) return;
+
+    uploadBtn.disabled = true;
+    uploadBtn.innerHTML = '<span class="spinner"></span> 上传中...';
+    reSelectBtn.style.display = 'none';
+    progressWrap.style.display = 'block';
+    setProgress(10, '正在上传图片...');
+
+    try {
+      const formData = new FormData();
+      selectedFiles.forEach((item) => formData.append('files', item.file));
+
+      const resp = await fetch(`${API_BASE}/upload`, {
+        method: 'POST',
+        body: formData,
+      });
+
+      if (!resp.ok) {
+        const err = await resp.json();
+        throw new Error(err.detail || '上传失败');
+      }
+
+      const data = await resp.json();
+      setProgress(30, '上传成功，正在进入等待页...');
+      showToast('上传成功！正在进入等待页...', 'info');
+      setTimeout(() => {
+        window.location.href = `report.html?task_id=${data.task_id}`;
+      }, 300);
+    } catch (e) {
+      showToast('上传失败：' + e.message, 'error');
+      uploadBtn.disabled = false;
+      uploadBtn.innerHTML = '🚀 开始批改';
+      reSelectBtn.style.display = 'inline-flex';
+    }
+  });
+
+  function renderPreview() {
+    uploadZone.style.display = 'none';
+    previewWrap.style.display = 'block';
+    progressWrap.style.display = 'none';
+    previewSummary.textContent = `已选择 ${selectedFiles.length} 张图片，可继续添加或拖拽调整顺序`;
+    Promise.all(selectedFiles.map((item) => readPreview(item.file).then((preview) => ({ ...preview, id: item.id })))).then((items) => {
+      previewGrid.innerHTML = items.map((item, index) => `
+        <div class="preview-item" draggable="true" data-index="${index}">
+          <div class="preview-item-toolbar">
+            <span class="preview-item-order">第 ${index + 1} 张</span>
+            <button type="button" class="preview-remove-btn" data-id="${item.id}">删除</button>
+          </div>
+          <img src="${item.src}" alt="${escapeAttr(item.name)}" />
+          <div class="preview-item-name">${escapeHtml(item.name)}</div>
+        </div>
+      `).join('');
+      bindPreviewInteractions();
+    });
+  }
+
+  function readPreview(file) {
+    return new Promise((resolve) => {
+      const reader = new FileReader();
+      reader.onload = (e) => resolve({ name: file.name, src: e.target.result });
+      reader.readAsDataURL(file);
+    });
+  }
+
+  function bindPreviewInteractions() {
+    previewGrid.querySelectorAll('.preview-item').forEach((el) => {
+      el.addEventListener('dragstart', () => {
+        dragIndex = Number(el.dataset.index);
+        el.classList.add('dragging');
+      });
+      el.addEventListener('dragend', () => {
+        dragIndex = -1;
+        el.classList.remove('dragging');
+      });
+      el.addEventListener('dragover', (e) => {
+        e.preventDefault();
+      });
+      el.addEventListener('drop', (e) => {
+        e.preventDefault();
+        const dropIndex = Number(el.dataset.index);
+        if (dragIndex < 0 || dropIndex < 0 || dragIndex === dropIndex) return;
+        const moved = selectedFiles.splice(dragIndex, 1)[0];
+        selectedFiles.splice(dropIndex, 0, moved);
+        renderPreview();
+      });
+    });
+
+    previewGrid.querySelectorAll('.preview-remove-btn').forEach((btn) => {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const id = btn.dataset.id;
+        selectedFiles = selectedFiles.filter((item) => item.id !== id);
+        if (!selectedFiles.length) {
+          reSelectBtn.click();
+          return;
+        }
+        renderPreview();
+      });
+    });
+  }
+
+  function setProgress(pct, msg) {
+    progressFill.style.width = pct + '%';
+    progressMsg.textContent = msg;
+  }
+
+  function escapeHtml(str) {
+    return String(str)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
+  }
+
+  function escapeAttr(str) {
+    return escapeHtml(str);
+  }
+
+  function showToast(msg, type = 'info') {
+    const wrap = document.getElementById('toastWrap');
+    const el = document.createElement('div');
+    el.className = `toast ${type}`;
+    el.textContent = msg;
+    wrap.appendChild(el);
+    setTimeout(() => el.remove(), 4000);
+  }
+</script>
+
+</body>
+</html>

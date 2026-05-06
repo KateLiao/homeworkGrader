@@ -1,0 +1,197 @@
+{
+  "questions": [
+    {
+      "question_id": "q1",
+      "bbox": [
+        97,
+        120,
+        356,
+        173
+      ],
+      "score": 1.0,
+      "layout_blocks": [
+        {
+          "label": "text",
+          "text": " $ \\therefore \\angle AFB = 90^\\circ $ (等量代换).",
+          "bbox": [
+            101,
+            120,
+            200,
+            26
+          ],
+          "block_order": 1,
+          "reading_index": 0.0
+        },
+        {
+          "label": "text",
+          "text": "又∵∠AFC+∠AFB+∠2=180°(平角的定义)，",
+          "bbox": [
+            99,
+            152,
+            354,
+            30
+          ],
+          "block_order": 2,
+          "reading_index": 1.0
+        },
+        {
+          "label": "text",
+          "text": " $ \\therefore \\angle AFC + \\angle 2 = 90^\\circ. $",
+          "bbox": [
+            99,
+            194,
+            161,
+            25
+          ],
+          "block_order": 3,
+          "reading_index": 2.0
+        },
+        {
+          "label": "text",
+          "text": "又∵∠A+∠2=90°(已知)，",
+          "bbox": [
+            98,
+            230,
+            209,
+            25
+          ],
+          "block_order": 4,
+          "reading_index": 3.0
+        },
+        {
+          "label": "text",
+          "text": " $ \\therefore \\angle A = \\angle AFC(\\text{等边三角形}) \\text{等边三角形} $",
+          "bbox": [
+            97,
+            259,
+            343,
+            34
+          ],
+          "block_order": 5,
+          "reading_index": 4.0
+        }
+      ],
+      "question_no": null,
+      "anchor_type": "",
+      "candidate_order": 0,
+      "reading_index": 0.0,
+      "layout_debug_dir": "D:\\02Code\\Cursor\\001工作区\\探索-作业试卷批改\\homework-grader\\backend\\storage\\layout_debug\\paddle_20260331-094628-498338_485a19f8",
+      "is_continuation_candidate": true,
+      "anchor_text": "$ \\therefore \\angle AFB = 90^\\circ $ (等量代换)."
+    },
+    {
+      "question_id": "q2",
+      "bbox": [
+        76,
+        299,
+        874,
+        467
+      ],
+      "score": 1.0,
+      "layout_blocks": [
+        {
+          "label": "text",
+          "text": "∴ AB//CD（内错角相等两直线平行）.\n20. 如图(1)，AB//CD，∠ACD = 100°，点E为CD上在点C的右侧的一动点，过点E作EF⊥AE交AB于点F，EG平分∠CEF交AB于点G，设∠CAE = x°.",
+          "bbox": [
+            97,
+            299,
+            308,
+            32
+          ],
+          "block_order": 6,
+          "reading_index": 5.0
+        },
+        {
+          "label": "image",
+          "text": "",
+          "bbox": [
+            610,
+            393,
+            246,
+            128
+          ],
+          "block_order": null,
+          "reading_index": 5.5
+        },
+        {
+          "label": "image",
+          "text": "",
+          "bbox": [
+            318,
+            426,
+            214,
+            102
+          ],
+          "block_order": null,
+          "reading_index": 5.5
+        },
+        {
+          "label": "image",
+          "text": "",
+          "bbox": [
+            103,
+            431,
+            203,
+            97
+          ],
+          "block_order": null,
+          "reading_index": 5.5
+        },
+        {
+          "label": "text",
+          "text": "",
+          "bbox": [
+            93,
+            327,
+            829,
+            78
+          ],
+          "block_order": 7,
+          "reading_index": 6.0
+        },
+        {
+          "label": "text",
+          "text": "(1)求证： $ \\angle AEG = \\left(5 + \\frac{x}{2}\\right)^\\circ $;",
+          "bbox": [
+            85,
+            610,
+            237,
+            37
+          ],
+          "block_order": 8,
+          "reading_index": 7.0
+        },
+        {
+          "label": "text",
+          "text": "(2)如图(2)，过点G作GH平分∠EGF交CD于点H，交EF于点M，当∠FGH = ∠CAE时，求x的值；",
+          "bbox": [
+            82,
+            652,
+            759,
+            35
+          ],
+          "block_order": 9,
+          "reading_index": 8.0
+        },
+        {
+          "label": "text",
+          "text": "(3)如图(3)，在(2)的条件下，将$\\angle CAE$绕着点$A$以每秒$4^\\circ$的速度逆时针旋转得到$\\angle C'AE'$，$\\angle GFM$绕着点$F$以每秒$6^\\circ$的速度顺时针旋转得到$\\angle G'FM'$，设时间为$t$秒，$0 \\leq t \\leq 20$。求$\\angle C'AE'$的某条边与$FM'$平行时的时间$t$的值。",
+          "bbox": [
+            76,
+            688,
+            874,
+            78
+          ],
+          "block_order": 10,
+          "reading_index": 9.0
+        }
+      ],
+      "question_no": 20,
+      "anchor_type": "strong",
+      "candidate_order": 1,
+      "reading_index": 5.0,
+      "layout_debug_dir": "D:\\02Code\\Cursor\\001工作区\\探索-作业试卷批改\\homework-grader\\backend\\storage\\layout_debug\\paddle_20260331-094628-498338_485a19f8",
+      "anchor_text": "∴ AB//CD（内错角相等两直线平行）.\n20. 如图(1)，AB//CD，∠ACD = 100°，点E为CD上在点C的右侧的一动点，过点E作EF⊥AE交AB于点F，EG平分∠CEF交AB于点G，设∠CAE = x°."
+    }
+  ]
+}

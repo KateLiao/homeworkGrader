@@ -1,0 +1,707 @@
+{
+  "generated_at": 1774350722,
+  "mode": "tree",
+  "cascade_labels": {
+    "level0": "地理领域",
+    "level1": "区域/主题",
+    "level2": "知识点组"
+  },
+  "books": [
+    {
+      "book_id": "geography_node_52683",
+      "book_name": "地球和地图",
+      "grade": null,
+      "volume": null,
+      "chapters": [
+        {
+          "chapter_id": "geography_node_104853",
+          "title": "地球的宇宙环境",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "geography_node_104854",
+              "title": "地球在宇宙中",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_104858",
+              "title": "太空探索",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "geography_node_52684",
+          "title": "地球和地球仪",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "geography_node_52685",
+              "title": "地球的形状和大小",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_105241",
+              "title": "地球表层概述",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_52688",
+              "title": "地球的模型——地球仪",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_52690",
+              "title": "纬线和纬度",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_52694",
+              "title": "经线和经度",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_52697",
+              "title": "利用经纬网定位",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "geography_node_52718",
+          "title": "地球的运动",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "geography_node_52719",
+              "title": "地球自转的特征",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_52722",
+              "title": "地球自转产生的现象",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_52728",
+              "title": "地球公转的特征",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_52731",
+              "title": "地球公转产生的现象",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "geography_node_52700",
+          "title": "地图",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "geography_node_52701",
+              "title": "学会阅读地图",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_52705",
+              "title": "选择适用的地图",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_52706",
+              "title": "现代高科技地图及其应用",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_52707",
+              "title": "等高线地形图",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_52712",
+              "title": "分层设色地形图",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_52716",
+              "title": "地形剖面图",
+              "level": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_id": "geography_node_52737",
+      "book_name": "世界地理",
+      "grade": null,
+      "volume": null,
+      "chapters": [
+        {
+          "chapter_id": "geography_node_52738",
+          "title": "陆地和海洋",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "geography_node_52739",
+              "title": "大洲和大洋",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_52756",
+              "title": "世界的河流和湖泊",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_71528",
+              "title": "世界的地形",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_52748",
+              "title": "海陆的变迁",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "geography_node_52757",
+          "title": "天气与气候",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "geography_node_52758",
+              "title": "多变的天气",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_52766",
+              "title": "气温的变化与分布",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_52774",
+              "title": "降水的变化与分布",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_52783",
+              "title": "世界的气候",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "geography_node_52799",
+          "title": "居民与文化",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "geography_node_52800",
+              "title": "人口与人种",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_52819",
+              "title": "城镇与乡村",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_52815",
+              "title": "多样的文化",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "geography_node_52825",
+          "title": "发展与合作",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "geography_node_71520",
+              "title": "国家概述",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_52826",
+              "title": "地域发展差异",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_52829",
+              "title": "发达国家和发展中国家",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_52833",
+              "title": "国际经济合作",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "geography_node_52836",
+          "title": "资源与环境问题",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "geography_node_52837",
+              "title": "自然资源",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_52842",
+              "title": "环境污染及其防治",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "geography_node_52843",
+          "title": "东半球的地区和国家",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "geography_node_52844",
+              "title": "亚洲",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_71495",
+              "title": "欧洲",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_71506",
+              "title": "非洲",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_52861",
+              "title": "东南亚",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_52876",
+              "title": "南亚",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_52890",
+              "title": "日本",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_52907",
+              "title": "印度",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_52919",
+              "title": "俄罗斯",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_52932",
+              "title": "西亚（中东）",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_52950",
+              "title": "欧洲西部",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_52965",
+              "title": "撒哈拉以南的非洲",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_52981",
+              "title": "大洋洲与澳大利亚",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_52996",
+              "title": "法国",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_53006",
+              "title": "德国",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_53017",
+              "title": "尼日利亚",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_53025",
+              "title": "埃及",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "geography_node_53037",
+          "title": "西半球的地区和国家",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "geography_node_53038",
+              "title": "美洲",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_53051",
+              "title": "美国",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_53071",
+              "title": "巴西",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "geography_node_53085",
+          "title": "极地地区",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "geography_node_53086",
+              "title": "极地地区的位置范围",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_53089",
+              "title": "极地地区的自然环境",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_53094",
+              "title": "极地地区的科学考察",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_53098",
+              "title": "极地地区的环境保护",
+              "level": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_id": "geography_node_53100",
+      "book_name": "中国地理",
+      "grade": null,
+      "volume": null,
+      "chapters": [
+        {
+          "chapter_id": "geography_node_53101",
+          "title": "从世界看中国",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "geography_node_53102",
+              "title": "疆域",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_53116",
+              "title": "人口",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_53125",
+              "title": "民族",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "geography_node_53133",
+          "title": "中国的自然环境",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "geography_node_53134",
+              "title": "地势和地形",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_53147",
+              "title": "气候",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_53166",
+              "title": "河流和湖泊",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_53182",
+              "title": "自然灾害",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "geography_node_53194",
+          "title": "中国的自然资源",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "geography_node_53195",
+              "title": "自然资源概况",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_53201",
+              "title": "土地资源",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_53214",
+              "title": "水资源",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_107680",
+              "title": "矿产资源",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_53226",
+              "title": "海洋资源",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "geography_node_53231",
+          "title": "中国的经济发展",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "geography_node_53232",
+              "title": "交通运输业",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_53243",
+              "title": "农业",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_53258",
+              "title": "工业",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_53269",
+              "title": "地方文化特色与旅游",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_53276",
+              "title": "国内贸易与国际贸易",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_53279",
+              "title": "环境问题与环境保护",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "geography_node_53282",
+          "title": "中国的地理差异",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "geography_node_82208",
+              "title": "我国地理差异显著",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_53283",
+              "title": "四大地理区域及其划分",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_53286",
+              "title": "北方地区",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_53301",
+              "title": "南方地区",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_53313",
+              "title": "西北地区",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_53324",
+              "title": "青藏地区",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "geography_node_53337",
+          "title": "认识省际区域",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "geography_node_53338",
+              "title": "东北三省",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_53354",
+              "title": "黄土高原",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_53372",
+              "title": "长江沿江地带",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_71486",
+              "title": "长江三角洲地区",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_53390",
+              "title": "珠江三角洲地区",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_53400",
+              "title": "四川盆地和川西高原山地",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "geography_node_53421",
+          "title": "认识省级行政区域",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "geography_node_53422",
+              "title": "北京",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_53431",
+              "title": "香港和澳门",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_53444",
+              "title": "台湾省",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_53459",
+              "title": "新疆维吾尔自治区",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_53470",
+              "title": "陕西省",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_53481",
+              "title": "贵州省",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_53494",
+              "title": "山东省",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "geography_node_53509",
+          "title": "认识省内区域",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "geography_node_53510",
+              "title": "塔里木盆地",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_53520",
+              "title": "三江源地区",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_53532",
+              "title": "长株潭城市群",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_53539",
+              "title": "河西走廊",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_53547",
+              "title": "西双版纳",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_53553",
+              "title": "福建省泰宁县",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "geography_node_53561",
+          "title": "中国的地位与责任",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "geography_node_53562",
+              "title": "我国的基本国情",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_53563",
+              "title": "我国发展的成就",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_53564",
+              "title": "我国发展中面临的问题",
+              "level": 2
+            },
+            {
+              "chapter_id": "geography_node_53568",
+              "title": "做负责任的大国",
+              "level": 2
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "task_id": "b2c12950-8256-4d19-bc69-1eee20c43ef9",
+  "status": "processing",
+  "created_at": "2026-04-01T15:38:40.480922",
+  "updated_at": "2026-04-01T15:38:40.480922",
+  "progress_msg": "任务已创建",
+  "split_done": false,
+  "report_done": false,
+  "questions": [],
+  "report": {},
+  "source_images": [],
+  "source_image_count": 0
+}

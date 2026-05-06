@@ -1,0 +1,128 @@
+{
+  "p2_q1": {
+    "triggered": false,
+    "trigger_reasons": [
+      "题干命中figure提示"
+    ],
+    "candidate_count": 0,
+    "prefiltered_candidates": [],
+    "matched": false,
+    "candidate_id": "",
+    "confidence": 0.0,
+    "reason": "",
+    "needs_stitch": false,
+    "reocr_performed": false
+  },
+  "p2_q2": {
+    "triggered": false,
+    "trigger_reasons": [
+      "题干命中figure提示"
+    ],
+    "candidate_count": 0,
+    "prefiltered_candidates": [],
+    "matched": false,
+    "candidate_id": "",
+    "confidence": 0.0,
+    "reason": "",
+    "needs_stitch": false,
+    "reocr_performed": false
+  },
+  "p2_q3": {
+    "triggered": false,
+    "trigger_reasons": [
+      "题干命中figure提示"
+    ],
+    "candidate_count": 0,
+    "prefiltered_candidates": [],
+    "matched": false,
+    "candidate_id": "",
+    "confidence": 0.0,
+    "reason": "",
+    "needs_stitch": false,
+    "reocr_performed": false
+  },
+  "p2_q4": {
+    "triggered": false,
+    "trigger_reasons": [
+      "当前题块未挂接 image/table",
+      "视觉提取未识别到配图"
+    ],
+    "candidate_count": 0,
+    "prefiltered_candidates": [],
+    "matched": false,
+    "candidate_id": "",
+    "confidence": 0.0,
+    "reason": "",
+    "needs_stitch": false,
+    "reocr_performed": false
+  },
+  "p2_q5": {
+    "triggered": true,
+    "trigger_reasons": [
+      "题干命中figure提示",
+      "当前题块未挂接 image/table",
+      "OCR 报告有配图但版式未挂接 image/table，以版式为准仍尝试补配"
+    ],
+    "candidate_count": 4,
+    "prefiltered_candidates": [
+      {
+        "candidate_id": "visual_8",
+        "page_index": 1,
+        "label": "image",
+        "bbox": [
+          357,
+          2634,
+          177,
+          174
+        ],
+        "question_no_hint": 12,
+        "prefilter_score": 202.274
+      },
+      {
+        "candidate_id": "visual_9",
+        "page_index": 1,
+        "label": "image",
+        "bbox": [
+          1014,
+          2657,
+          225,
+          142
+        ],
+        "question_no_hint": 11,
+        "prefilter_score": 93.279
+      },
+      {
+        "candidate_id": "visual_2",
+        "page_index": 1,
+        "label": "image",
+        "bbox": [
+          1412,
+          370,
+          392,
+          210
+        ],
+        "question_no_hint": 9,
+        "prefilter_score": 64.811
+      },
+      {
+        "candidate_id": "visual_6",
+        "page_index": 1,
+        "label": "image",
+        "bbox": [
+          818,
+          1449,
+          919,
+          313
+        ],
+        "question_no_hint": 10,
+        "prefilter_score": 63.517
+      }
+    ],
+    "matched": true,
+    "candidate_id": "visual_8",
+    "confidence": 0.95,
+    "reason": "题干明确为第12题，要求用A、B两把刻度尺测量同一木块长度并求分度值；candidate visual_8的caption_text与题干文字完全一致（含题号12及‘A、B两把刻度尺’），且nearby_text_markdown中也重复出现该题干，虽图像内容模糊（显示计算器图标），但文本线索高度匹配；其余候选图对应题号9、10、11，与本题无关。",
+    "needs_stitch": false,
+    "reocr_performed": false
+  }
+}

@@ -1,0 +1,1535 @@
+[
+  {
+    "chapter_id": "physics_node_13960",
+    "book_id": "physics_node_13958",
+    "section_title": "长度的单位",
+    "full_path_title": "长度和时间的测量 / 长度的单位",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_105011",
+    "book_id": "physics_node_13958",
+    "section_title": "长度的测量",
+    "full_path_title": "长度和时间的测量 / 长度的测量",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_13978",
+    "book_id": "physics_node_13958",
+    "section_title": "时间及其测量",
+    "full_path_title": "长度和时间的测量 / 时间及其测量",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_13984",
+    "book_id": "physics_node_13958",
+    "section_title": "误差",
+    "full_path_title": "长度和时间的测量 / 误差",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_13959",
+    "book_id": "physics_node_13958",
+    "section_title": "长度和时间的测量",
+    "full_path_title": "长度和时间的测量",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_13991",
+    "book_id": "physics_node_13958",
+    "section_title": "质量",
+    "full_path_title": "质量和密度 / 质量",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14000",
+    "book_id": "physics_node_13958",
+    "section_title": "质量的测量",
+    "full_path_title": "质量和密度 / 质量的测量",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14012",
+    "book_id": "physics_node_13958",
+    "section_title": "密度",
+    "full_path_title": "质量和密度 / 密度",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14027",
+    "book_id": "physics_node_13958",
+    "section_title": "测量物质的密度",
+    "full_path_title": "质量和密度 / 测量物质的密度",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14046",
+    "book_id": "physics_node_13958",
+    "section_title": "密度的应用",
+    "full_path_title": "质量和密度 / 密度的应用",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_13989",
+    "book_id": "physics_node_13958",
+    "section_title": "质量和密度",
+    "full_path_title": "质量和密度",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_14057",
+    "book_id": "physics_node_13958",
+    "section_title": "机械运动的概念",
+    "full_path_title": "机械运动 / 机械运动的概念",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14064",
+    "book_id": "physics_node_13958",
+    "section_title": "机械运动的相对性",
+    "full_path_title": "机械运动 / 机械运动的相对性",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14060",
+    "book_id": "physics_node_13958",
+    "section_title": "参照物",
+    "full_path_title": "机械运动 / 参照物",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14065",
+    "book_id": "physics_node_13958",
+    "section_title": "速度",
+    "full_path_title": "机械运动 / 速度",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14076",
+    "book_id": "physics_node_13958",
+    "section_title": "平均速度",
+    "full_path_title": "机械运动 / 平均速度",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_70921",
+    "book_id": "physics_node_13958",
+    "section_title": "运动图像",
+    "full_path_title": "机械运动 / 运动图像",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_70920",
+    "book_id": "physics_node_13958",
+    "section_title": "运动示意图",
+    "full_path_title": "机械运动 / 运动示意图",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_70903",
+    "book_id": "physics_node_13958",
+    "section_title": "机械运动的分类",
+    "full_path_title": "机械运动 / 机械运动的分类",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14092",
+    "book_id": "physics_node_13958",
+    "section_title": "追及、相遇及行程问题",
+    "full_path_title": "机械运动 / 追及、相遇及行程问题",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14055",
+    "book_id": "physics_node_13958",
+    "section_title": "机械运动",
+    "full_path_title": "机械运动",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_14099",
+    "book_id": "physics_node_13958",
+    "section_title": "力的概念及性质",
+    "full_path_title": "运动和力 / 力的概念及性质",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14116",
+    "book_id": "physics_node_13958",
+    "section_title": "弹力",
+    "full_path_title": "运动和力 / 弹力",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14143",
+    "book_id": "physics_node_13958",
+    "section_title": "重力",
+    "full_path_title": "运动和力 / 重力",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14164",
+    "book_id": "physics_node_13958",
+    "section_title": "摩擦力",
+    "full_path_title": "运动和力 / 摩擦力",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14187",
+    "book_id": "physics_node_13958",
+    "section_title": "牛顿第一定律和惯性",
+    "full_path_title": "运动和力 / 牛顿第一定律和惯性",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14206",
+    "book_id": "physics_node_13958",
+    "section_title": "力的合成",
+    "full_path_title": "运动和力 / 力的合成",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14211",
+    "book_id": "physics_node_13958",
+    "section_title": "二力平衡的条件及应用",
+    "full_path_title": "运动和力 / 二力平衡的条件及应用",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14098",
+    "book_id": "physics_node_13958",
+    "section_title": "运动和力",
+    "full_path_title": "运动和力",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_14226",
+    "book_id": "physics_node_13958",
+    "section_title": "压力与压强",
+    "full_path_title": "压强 / 压力与压强",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14251",
+    "book_id": "physics_node_13958",
+    "section_title": "液体压强",
+    "full_path_title": "压强 / 液体压强",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14274",
+    "book_id": "physics_node_13958",
+    "section_title": "大气压强",
+    "full_path_title": "压强 / 大气压强",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14291",
+    "book_id": "physics_node_13958",
+    "section_title": "流体压强与流速的关系",
+    "full_path_title": "压强 / 流体压强与流速的关系",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14225",
+    "book_id": "physics_node_13958",
+    "section_title": "压强",
+    "full_path_title": "压强",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_14300",
+    "book_id": "physics_node_13958",
+    "section_title": "浮力基础",
+    "full_path_title": "浮力 / 浮力基础",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14312",
+    "book_id": "physics_node_13958",
+    "section_title": "阿基米德原理",
+    "full_path_title": "浮力 / 阿基米德原理",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14323",
+    "book_id": "physics_node_13958",
+    "section_title": "物体的浮沉条件",
+    "full_path_title": "浮力 / 物体的浮沉条件",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14334",
+    "book_id": "physics_node_13958",
+    "section_title": "浮力的应用",
+    "full_path_title": "浮力 / 浮力的应用",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14299",
+    "book_id": "physics_node_13958",
+    "section_title": "浮力",
+    "full_path_title": "浮力",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_14341",
+    "book_id": "physics_node_13958",
+    "section_title": "功及其计算",
+    "full_path_title": "做功与机械能 / 功及其计算",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14354",
+    "book_id": "physics_node_13958",
+    "section_title": "功率及其计算",
+    "full_path_title": "做功与机械能 / 功率及其计算",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14374",
+    "book_id": "physics_node_13958",
+    "section_title": "动能和势能",
+    "full_path_title": "做功与机械能 / 动能和势能",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14407",
+    "book_id": "physics_node_13958",
+    "section_title": "机械能及其相互转化",
+    "full_path_title": "做功与机械能 / 机械能及其相互转化",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14340",
+    "book_id": "physics_node_13958",
+    "section_title": "做功与机械能",
+    "full_path_title": "做功与机械能",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_14429",
+    "book_id": "physics_node_13958",
+    "section_title": "杠杆",
+    "full_path_title": "简单机械及机械效率 / 杠杆",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14461",
+    "book_id": "physics_node_13958",
+    "section_title": "滑轮及滑轮组",
+    "full_path_title": "简单机械及机械效率 / 滑轮及滑轮组",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_71746",
+    "book_id": "physics_node_13958",
+    "section_title": "其他简单机械",
+    "full_path_title": "简单机械及机械效率 / 其他简单机械",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14506",
+    "book_id": "physics_node_13958",
+    "section_title": "生活中简单机械的应用",
+    "full_path_title": "简单机械及机械效率 / 生活中简单机械的应用",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14507",
+    "book_id": "physics_node_13958",
+    "section_title": "机械效率",
+    "full_path_title": "简单机械及机械效率 / 机械效率",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14428",
+    "book_id": "physics_node_13958",
+    "section_title": "简单机械及机械效率",
+    "full_path_title": "简单机械及机械效率",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_13958",
+    "book_id": "physics_node_13958",
+    "section_title": "力学",
+    "full_path_title": "力学",
+    "level": 0
+  },
+  {
+    "chapter_id": "physics_node_14541",
+    "book_id": "physics_node_14539",
+    "section_title": "电荷",
+    "full_path_title": "电流和电路 / 电荷",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14574",
+    "book_id": "physics_node_14539",
+    "section_title": "电流",
+    "full_path_title": "电流和电路 / 电流",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14588",
+    "book_id": "physics_node_14539",
+    "section_title": "简单电路",
+    "full_path_title": "电流和电路 / 简单电路",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14613",
+    "book_id": "physics_node_14539",
+    "section_title": "串联和并联电路",
+    "full_path_title": "电流和电路 / 串联和并联电路",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14637",
+    "book_id": "physics_node_14539",
+    "section_title": "电流的测量",
+    "full_path_title": "电流和电路 / 电流的测量",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14655",
+    "book_id": "physics_node_14539",
+    "section_title": "串并联电路电流的规律",
+    "full_path_title": "电流和电路 / 串并联电路电流的规律",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14540",
+    "book_id": "physics_node_14539",
+    "section_title": "电流和电路",
+    "full_path_title": "电流和电路",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_14670",
+    "book_id": "physics_node_14539",
+    "section_title": "电压及其测量",
+    "full_path_title": "电压和电阻 / 电压及其测量",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14689",
+    "book_id": "physics_node_14539",
+    "section_title": "串并联电路电压的规律",
+    "full_path_title": "电压和电阻 / 串并联电路电压的规律",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14706",
+    "book_id": "physics_node_14539",
+    "section_title": "电阻",
+    "full_path_title": "电压和电阻 / 电阻",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14739",
+    "book_id": "physics_node_14539",
+    "section_title": "变阻器",
+    "full_path_title": "电压和电阻 / 变阻器",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14669",
+    "book_id": "physics_node_14539",
+    "section_title": "电压和电阻",
+    "full_path_title": "电压和电阻",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_14759",
+    "book_id": "physics_node_14539",
+    "section_title": "电流与电压、电阻的关系",
+    "full_path_title": "欧姆定律 / 电流与电压、电阻的关系",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14769",
+    "book_id": "physics_node_14539",
+    "section_title": "欧姆定律的内容及理解",
+    "full_path_title": "欧姆定律 / 欧姆定律的内容及理解",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14776",
+    "book_id": "physics_node_14539",
+    "section_title": "欧姆定律的应用",
+    "full_path_title": "欧姆定律 / 欧姆定律的应用",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14783",
+    "book_id": "physics_node_14539",
+    "section_title": "电路的动态分析",
+    "full_path_title": "欧姆定律 / 电路的动态分析",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14789",
+    "book_id": "physics_node_14539",
+    "section_title": "电流表和电压表的改装",
+    "full_path_title": "欧姆定律 / 电流表和电压表的改装",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14792",
+    "book_id": "physics_node_14539",
+    "section_title": "电路故障的分析",
+    "full_path_title": "欧姆定律 / 电路故障的分析",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14796",
+    "book_id": "physics_node_14539",
+    "section_title": "电阻的测量",
+    "full_path_title": "欧姆定律 / 电阻的测量",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14758",
+    "book_id": "physics_node_14539",
+    "section_title": "欧姆定律",
+    "full_path_title": "欧姆定律",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_14829",
+    "book_id": "physics_node_14539",
+    "section_title": "电能和电功",
+    "full_path_title": "电功和电功率 / 电能和电功",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14852",
+    "book_id": "physics_node_14539",
+    "section_title": "电功率",
+    "full_path_title": "电功和电功率 / 电功率",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14909",
+    "book_id": "physics_node_14539",
+    "section_title": "焦耳定律",
+    "full_path_title": "电功和电功率 / 焦耳定律",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14942",
+    "book_id": "physics_node_14539",
+    "section_title": "家庭电路",
+    "full_path_title": "电功和电功率 / 家庭电路",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14977",
+    "book_id": "physics_node_14539",
+    "section_title": "安全用电",
+    "full_path_title": "电功和电功率 / 安全用电",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14828",
+    "book_id": "physics_node_14539",
+    "section_title": "电功和电功率",
+    "full_path_title": "电功和电功率",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_14992",
+    "book_id": "physics_node_14539",
+    "section_title": "磁现象",
+    "full_path_title": "电和磁 / 磁现象",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_15007",
+    "book_id": "physics_node_14539",
+    "section_title": "磁场",
+    "full_path_title": "电和磁 / 磁场",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_15027",
+    "book_id": "physics_node_14539",
+    "section_title": "电生磁",
+    "full_path_title": "电和磁 / 电生磁",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_15045",
+    "book_id": "physics_node_14539",
+    "section_title": "电磁铁和电磁继电器",
+    "full_path_title": "电和磁 / 电磁铁和电磁继电器",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_15072",
+    "book_id": "physics_node_14539",
+    "section_title": "磁场对电流的作用、电动机",
+    "full_path_title": "电和磁 / 磁场对电流的作用、电动机",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_15091",
+    "book_id": "physics_node_14539",
+    "section_title": "磁生电",
+    "full_path_title": "电和磁 / 磁生电",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_14991",
+    "book_id": "physics_node_14539",
+    "section_title": "电和磁",
+    "full_path_title": "电和磁",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_15113",
+    "book_id": "physics_node_14539",
+    "section_title": "现代通信技术",
+    "full_path_title": "信息的传递 / 现代通信技术",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_15149",
+    "book_id": "physics_node_14539",
+    "section_title": "通信技术的发展前景",
+    "full_path_title": "信息的传递 / 通信技术的发展前景",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_15171",
+    "book_id": "physics_node_14539",
+    "section_title": "电磁波的海洋",
+    "full_path_title": "信息的传递 / 电磁波的海洋",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_15112",
+    "book_id": "physics_node_14539",
+    "section_title": "信息的传递",
+    "full_path_title": "信息的传递",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_14539",
+    "book_id": "physics_node_14539",
+    "section_title": "电磁学",
+    "full_path_title": "电磁学",
+    "level": 0
+  },
+  {
+    "chapter_id": "physics_node_15194",
+    "book_id": "physics_node_15192",
+    "section_title": "温度和温度计",
+    "full_path_title": "温度与物态变化 / 温度和温度计",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_15217",
+    "book_id": "physics_node_15192",
+    "section_title": "熔化和凝固",
+    "full_path_title": "温度与物态变化 / 熔化和凝固",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_15249",
+    "book_id": "physics_node_15192",
+    "section_title": "汽化和液化",
+    "full_path_title": "温度与物态变化 / 汽化和液化",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_15274",
+    "book_id": "physics_node_15192",
+    "section_title": "升华和凝华",
+    "full_path_title": "温度与物态变化 / 升华和凝华",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_15282",
+    "book_id": "physics_node_15192",
+    "section_title": "水循环与水资源",
+    "full_path_title": "温度与物态变化 / 水循环与水资源",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_15193",
+    "book_id": "physics_node_15192",
+    "section_title": "温度与物态变化",
+    "full_path_title": "温度与物态变化",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_15291",
+    "book_id": "physics_node_15192",
+    "section_title": "分子动理论",
+    "full_path_title": "内能 / 分子动理论",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_15316",
+    "book_id": "physics_node_15192",
+    "section_title": "内能基础",
+    "full_path_title": "内能 / 内能基础",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_15342",
+    "book_id": "physics_node_15192",
+    "section_title": "比热容",
+    "full_path_title": "内能 / 比热容",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_15290",
+    "book_id": "physics_node_15192",
+    "section_title": "内能",
+    "full_path_title": "内能",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_15372",
+    "book_id": "physics_node_15192",
+    "section_title": "热机",
+    "full_path_title": "内能的利用 / 热机",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_15392",
+    "book_id": "physics_node_15192",
+    "section_title": "热值及热机效率",
+    "full_path_title": "内能的利用 / 热值及热机效率",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_15371",
+    "book_id": "physics_node_15192",
+    "section_title": "内能的利用",
+    "full_path_title": "内能的利用",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_15416",
+    "book_id": "physics_node_15192",
+    "section_title": "能量的转化和守恒",
+    "full_path_title": "能量 / 能量的转化和守恒",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_15431",
+    "book_id": "physics_node_15192",
+    "section_title": "能源的概念及分类",
+    "full_path_title": "能量 / 能源的概念及分类",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_15473",
+    "book_id": "physics_node_15192",
+    "section_title": "能源利用的现状和面临的挑战",
+    "full_path_title": "能量 / 能源利用的现状和面临的挑战",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_15430",
+    "book_id": "physics_node_15192",
+    "section_title": "能量",
+    "full_path_title": "能量",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_15192",
+    "book_id": "physics_node_15192",
+    "section_title": "热学",
+    "full_path_title": "热学",
+    "level": 0
+  },
+  {
+    "chapter_id": "physics_node_15486",
+    "book_id": "physics_node_15484",
+    "section_title": "光的直线传播",
+    "full_path_title": "光现象 / 光的直线传播",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_15506",
+    "book_id": "physics_node_15484",
+    "section_title": "光的反射",
+    "full_path_title": "光现象 / 光的反射",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_15528",
+    "book_id": "physics_node_15484",
+    "section_title": "平面镜成像",
+    "full_path_title": "光现象 / 平面镜成像",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_15550",
+    "book_id": "physics_node_15484",
+    "section_title": "凸面镜和凹面镜",
+    "full_path_title": "光现象 / 凸面镜和凹面镜",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_15555",
+    "book_id": "physics_node_15484",
+    "section_title": "光的折射",
+    "full_path_title": "光现象 / 光的折射",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_15580",
+    "book_id": "physics_node_15484",
+    "section_title": "光的色散",
+    "full_path_title": "光现象 / 光的色散",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_15485",
+    "book_id": "physics_node_15484",
+    "section_title": "光现象",
+    "full_path_title": "光现象",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_15596",
+    "book_id": "physics_node_15484",
+    "section_title": "透镜",
+    "full_path_title": "透镜及其应用 / 透镜",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_15619",
+    "book_id": "physics_node_15484",
+    "section_title": "凸透镜的成像规律",
+    "full_path_title": "透镜及其应用 / 凸透镜的成像规律",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_15648",
+    "book_id": "physics_node_15484",
+    "section_title": "透镜的应用",
+    "full_path_title": "透镜及其应用 / 透镜的应用",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_15636",
+    "book_id": "physics_node_15484",
+    "section_title": "眼睛和眼镜",
+    "full_path_title": "透镜及其应用 / 眼睛和眼镜",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_15595",
+    "book_id": "physics_node_15484",
+    "section_title": "透镜及其应用",
+    "full_path_title": "透镜及其应用",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_15484",
+    "book_id": "physics_node_15484",
+    "section_title": "光学",
+    "full_path_title": "光学",
+    "level": 0
+  },
+  {
+    "chapter_id": "physics_node_15665",
+    "book_id": "physics_node_15662",
+    "section_title": "声音的产生",
+    "full_path_title": "声音的产生和传播 / 声音的产生",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_15669",
+    "book_id": "physics_node_15662",
+    "section_title": "声音的传播",
+    "full_path_title": "声音的产生和传播 / 声音的传播",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_15674",
+    "book_id": "physics_node_15662",
+    "section_title": "声速",
+    "full_path_title": "声音的产生和传播 / 声速",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_15681",
+    "book_id": "physics_node_15662",
+    "section_title": "人耳",
+    "full_path_title": "声音的产生和传播 / 人耳",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_104951",
+    "book_id": "physics_node_15662",
+    "section_title": "回声",
+    "full_path_title": "声音的产生和传播 / 回声",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_15664",
+    "book_id": "physics_node_15662",
+    "section_title": "声音的产生和传播",
+    "full_path_title": "声音的产生和传播",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_15686",
+    "book_id": "physics_node_15662",
+    "section_title": "音调",
+    "full_path_title": "声音的特性 / 音调",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_15691",
+    "book_id": "physics_node_15662",
+    "section_title": "响度",
+    "full_path_title": "声音的特性 / 响度",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_15694",
+    "book_id": "physics_node_15662",
+    "section_title": "音色",
+    "full_path_title": "声音的特性 / 音色",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_15697",
+    "book_id": "physics_node_15662",
+    "section_title": "区分音调、响度与音色",
+    "full_path_title": "声音的特性 / 区分音调、响度与音色",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_42535",
+    "book_id": "physics_node_15662",
+    "section_title": "用波形图比较声音特性",
+    "full_path_title": "声音的特性 / 用波形图比较声音特性",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_15685",
+    "book_id": "physics_node_15662",
+    "section_title": "声音的特性",
+    "full_path_title": "声音的特性",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_15701",
+    "book_id": "physics_node_15662",
+    "section_title": "声与信息",
+    "full_path_title": "声的利用 / 声与信息",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_15705",
+    "book_id": "physics_node_15662",
+    "section_title": "声与能量",
+    "full_path_title": "声的利用 / 声与能量",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_15709",
+    "book_id": "physics_node_15662",
+    "section_title": "声的利用与防范",
+    "full_path_title": "声的利用 / 声的利用与防范",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_15700",
+    "book_id": "physics_node_15662",
+    "section_title": "声的利用",
+    "full_path_title": "声的利用",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_15716",
+    "book_id": "physics_node_15662",
+    "section_title": "噪声及其来源",
+    "full_path_title": "噪声的危害与控制 / 噪声及其来源",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_15720",
+    "book_id": "physics_node_15662",
+    "section_title": "噪声的强弱等级和危害",
+    "full_path_title": "噪声的危害与控制 / 噪声的强弱等级和危害",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_15723",
+    "book_id": "physics_node_15662",
+    "section_title": "控制噪声的主要途径",
+    "full_path_title": "噪声的危害与控制 / 控制噪声的主要途径",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_15715",
+    "book_id": "physics_node_15662",
+    "section_title": "噪声的危害与控制",
+    "full_path_title": "噪声的危害与控制",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_15662",
+    "book_id": "physics_node_15662",
+    "section_title": "声学",
+    "full_path_title": "声学",
+    "level": 0
+  },
+  {
+    "chapter_id": "physics_node_15729",
+    "book_id": "physics_node_15727",
+    "section_title": "认识分子",
+    "full_path_title": "走进微观 / 认识分子",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_15730",
+    "book_id": "physics_node_15727",
+    "section_title": "认识原子",
+    "full_path_title": "走进微观 / 认识原子",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_15728",
+    "book_id": "physics_node_15727",
+    "section_title": "走进微观",
+    "full_path_title": "走进微观",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_15732",
+    "book_id": "physics_node_15727",
+    "section_title": "认识物质的物理属性",
+    "full_path_title": "点击新材料 / 认识物质的物理属性",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_15733",
+    "book_id": "physics_node_15727",
+    "section_title": "认识新材料",
+    "full_path_title": "点击新材料 / 认识新材料",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_15731",
+    "book_id": "physics_node_15727",
+    "section_title": "点击新材料",
+    "full_path_title": "点击新材料",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_15738",
+    "book_id": "physics_node_15727",
+    "section_title": "飞出地球",
+    "full_path_title": "探索宇宙 / 飞出地球",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_15739",
+    "book_id": "physics_node_15727",
+    "section_title": "宇宙深处",
+    "full_path_title": "探索宇宙 / 宇宙深处",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_15737",
+    "book_id": "physics_node_15727",
+    "section_title": "探索宇宙",
+    "full_path_title": "探索宇宙",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_71711",
+    "book_id": "physics_node_15727",
+    "section_title": "发现问题",
+    "full_path_title": "探索的方法 / 发现问题",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_71712",
+    "book_id": "physics_node_15727",
+    "section_title": "提出假设",
+    "full_path_title": "探索的方法 / 提出假设",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_71710",
+    "book_id": "physics_node_15727",
+    "section_title": "制定计划",
+    "full_path_title": "探索的方法 / 制定计划",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_71709",
+    "book_id": "physics_node_15727",
+    "section_title": "获取事实",
+    "full_path_title": "探索的方法 / 获取事实",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_71713",
+    "book_id": "physics_node_15727",
+    "section_title": "分析推算",
+    "full_path_title": "探索的方法 / 分析推算",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_71708",
+    "book_id": "physics_node_15727",
+    "section_title": "探索的方法",
+    "full_path_title": "探索的方法",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_71733",
+    "book_id": "physics_node_15727",
+    "section_title": "重要人物",
+    "full_path_title": "探索的历程 / 重要人物",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_71734",
+    "book_id": "physics_node_15727",
+    "section_title": "经典实验",
+    "full_path_title": "探索的历程 / 经典实验",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_71735",
+    "book_id": "physics_node_15727",
+    "section_title": "关键事件",
+    "full_path_title": "探索的历程 / 关键事件",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_71732",
+    "book_id": "physics_node_15727",
+    "section_title": "探索的历程",
+    "full_path_title": "探索的历程",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_71792",
+    "book_id": "physics_node_15727",
+    "section_title": "现代技术",
+    "full_path_title": "现代技术",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_15727",
+    "book_id": "physics_node_15727",
+    "section_title": "科学探索",
+    "full_path_title": "科学探索",
+    "level": 0
+  },
+  {
+    "chapter_id": "physics_node_15743",
+    "book_id": "physics_node_15742",
+    "section_title": "控制变量法",
+    "full_path_title": "控制变量法",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_15748",
+    "book_id": "physics_node_15742",
+    "section_title": "理想模型法",
+    "full_path_title": "理想模型法",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_15744",
+    "book_id": "physics_node_15742",
+    "section_title": "等效替代法",
+    "full_path_title": "等效替代法",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_68489",
+    "book_id": "physics_node_15742",
+    "section_title": "实验推理法",
+    "full_path_title": "实验推理法",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_15749",
+    "book_id": "physics_node_15742",
+    "section_title": "比值定义法",
+    "full_path_title": "比值定义法",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_74515",
+    "book_id": "physics_node_15742",
+    "section_title": "逆向思维法",
+    "full_path_title": "逆向思维法",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_15745",
+    "book_id": "physics_node_15742",
+    "section_title": "转换法",
+    "full_path_title": "转换法",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_15746",
+    "book_id": "physics_node_15742",
+    "section_title": "类比法",
+    "full_path_title": "类比法",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_68490",
+    "book_id": "physics_node_15742",
+    "section_title": "比较法",
+    "full_path_title": "比较法",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_15750",
+    "book_id": "physics_node_15742",
+    "section_title": "归纳法",
+    "full_path_title": "归纳法",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_68491",
+    "book_id": "physics_node_15742",
+    "section_title": "估测法",
+    "full_path_title": "估测法",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_15747",
+    "book_id": "physics_node_15742",
+    "section_title": "图像法",
+    "full_path_title": "图像法",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_68492",
+    "book_id": "physics_node_15742",
+    "section_title": "放大法",
+    "full_path_title": "放大法",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_68493",
+    "book_id": "physics_node_15742",
+    "section_title": "分类法",
+    "full_path_title": "分类法",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_68494",
+    "book_id": "physics_node_15742",
+    "section_title": "观察法",
+    "full_path_title": "观察法",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_15742",
+    "book_id": "physics_node_15742",
+    "section_title": "物理方法",
+    "full_path_title": "物理方法",
+    "level": 0
+  },
+  {
+    "chapter_id": "physics_node_15751",
+    "book_id": "physics_node_15751",
+    "section_title": "物理常识",
+    "full_path_title": "物理常识",
+    "level": 0
+  },
+  {
+    "chapter_id": "physics_node_69665",
+    "book_id": "physics_node_69664",
+    "section_title": "节约能源与绿色化学",
+    "full_path_title": "节约能源与绿色化学",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_69666",
+    "book_id": "physics_node_69664",
+    "section_title": "生活常识与科学应用",
+    "full_path_title": "生活常识与科学应用",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_69667",
+    "book_id": "physics_node_69664",
+    "section_title": "物理变化与化学变化",
+    "full_path_title": "物理变化与化学变化",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_69668",
+    "book_id": "physics_node_69664",
+    "section_title": "实验操作与注意事项",
+    "full_path_title": "实验操作与注意事项",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_69669",
+    "book_id": "physics_node_69664",
+    "section_title": "分子动理论",
+    "full_path_title": "分子动理论",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_69670",
+    "book_id": "physics_node_69664",
+    "section_title": "物质的分类",
+    "full_path_title": "物质的分类",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_69671",
+    "book_id": "physics_node_69664",
+    "section_title": "观察现象与总结规律",
+    "full_path_title": "观察现象与总结规律",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_69664",
+    "book_id": "physics_node_69664",
+    "section_title": "理化综合",
+    "full_path_title": "理化综合",
+    "level": 0
+  },
+  {
+    "chapter_id": "physics_node_86172",
+    "book_id": "physics_node_86170",
+    "section_title": "机械运动及其描述",
+    "full_path_title": "力学 / 机械运动及其描述",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_86173",
+    "book_id": "physics_node_86170",
+    "section_title": "直线运动",
+    "full_path_title": "力学 / 直线运动",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_86174",
+    "book_id": "physics_node_86170",
+    "section_title": "相互作用",
+    "full_path_title": "力学 / 相互作用",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_86175",
+    "book_id": "physics_node_86170",
+    "section_title": "牛顿运动定律",
+    "full_path_title": "力学 / 牛顿运动定律",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_86176",
+    "book_id": "physics_node_86170",
+    "section_title": "曲线运动",
+    "full_path_title": "力学 / 曲线运动",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_86177",
+    "book_id": "physics_node_86170",
+    "section_title": "万有引力与航天",
+    "full_path_title": "力学 / 万有引力与航天",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_86178",
+    "book_id": "physics_node_86170",
+    "section_title": "功和能",
+    "full_path_title": "力学 / 功和能",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_86179",
+    "book_id": "physics_node_86170",
+    "section_title": "动量",
+    "full_path_title": "力学 / 动量",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_86180",
+    "book_id": "physics_node_86170",
+    "section_title": "机械振动与机械波",
+    "full_path_title": "力学 / 机械振动与机械波",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_86171",
+    "book_id": "physics_node_86170",
+    "section_title": "力学",
+    "full_path_title": "力学",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_86182",
+    "book_id": "physics_node_86170",
+    "section_title": "静电场",
+    "full_path_title": "电学 / 静电场",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_86183",
+    "book_id": "physics_node_86170",
+    "section_title": "恒定电流",
+    "full_path_title": "电学 / 恒定电流",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_86184",
+    "book_id": "physics_node_86170",
+    "section_title": "磁场",
+    "full_path_title": "电学 / 磁场",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_86185",
+    "book_id": "physics_node_86170",
+    "section_title": "电磁感应",
+    "full_path_title": "电学 / 电磁感应",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_86186",
+    "book_id": "physics_node_86170",
+    "section_title": "交变电流",
+    "full_path_title": "电学 / 交变电流",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_86187",
+    "book_id": "physics_node_86170",
+    "section_title": "传感器",
+    "full_path_title": "电学 / 传感器",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_86181",
+    "book_id": "physics_node_86170",
+    "section_title": "电学",
+    "full_path_title": "电学",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_86189",
+    "book_id": "physics_node_86170",
+    "section_title": "分子动理论",
+    "full_path_title": "热学 / 分子动理论",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_86190",
+    "book_id": "physics_node_86170",
+    "section_title": "理想气体",
+    "full_path_title": "热学 / 理想气体",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_86191",
+    "book_id": "physics_node_86170",
+    "section_title": "物态和物态变化",
+    "full_path_title": "热学 / 物态和物态变化",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_86192",
+    "book_id": "physics_node_86170",
+    "section_title": "热力学定律",
+    "full_path_title": "热学 / 热力学定律",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_86193",
+    "book_id": "physics_node_86170",
+    "section_title": "热机、制冷机",
+    "full_path_title": "热学 / 热机、制冷机",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_86188",
+    "book_id": "physics_node_86170",
+    "section_title": "热学",
+    "full_path_title": "热学",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_86195",
+    "book_id": "physics_node_86170",
+    "section_title": "几何光学",
+    "full_path_title": "光学 / 几何光学",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_86196",
+    "book_id": "physics_node_86170",
+    "section_title": "物理光学",
+    "full_path_title": "光学 / 物理光学",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_86194",
+    "book_id": "physics_node_86170",
+    "section_title": "光学",
+    "full_path_title": "光学",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_86198",
+    "book_id": "physics_node_86170",
+    "section_title": "波粒二象性",
+    "full_path_title": "近代物理 / 波粒二象性",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_86199",
+    "book_id": "physics_node_86170",
+    "section_title": "原子结构",
+    "full_path_title": "近代物理 / 原子结构",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_86200",
+    "book_id": "physics_node_86170",
+    "section_title": "原子核",
+    "full_path_title": "近代物理 / 原子核",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_86201",
+    "book_id": "physics_node_86170",
+    "section_title": "相对论简介",
+    "full_path_title": "近代物理 / 相对论简介",
+    "level": 2
+  },
+  {
+    "chapter_id": "physics_node_86197",
+    "book_id": "physics_node_86170",
+    "section_title": "近代物理",
+    "full_path_title": "近代物理",
+    "level": 1
+  },
+  {
+    "chapter_id": "physics_node_86170",
+    "book_id": "physics_node_86170",
+    "section_title": "高中衔接知识点",
+    "full_path_title": "高中衔接知识点",
+    "level": 0
+  }
+]

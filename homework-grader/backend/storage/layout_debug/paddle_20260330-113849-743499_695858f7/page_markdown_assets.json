@@ -1,0 +1,23 @@
+{
+  "page_markdown_images": [
+    {
+      "image_id": "img_1",
+      "markdown_ref": "imgs/img_in_seal_box_746_409_863_526.jpg",
+      "placeholder_ref": "paddle_asset://img_1",
+      "source_type": "url",
+      "content_type": "remote",
+      "local_path": "D:\\02Code\\Cursor\\001工作区\\探索-作业试卷批改\\homework-grader\\backend\\storage\\layout_debug\\paddle_20260330-113849-743499_695858f7\\markdown_assets\\img_in_seal_box_746_409_863_526.jpg"
+    },
+    {
+      "image_id": "img_2",
+      "markdown_ref": "imgs/img_in_image_box_660_1031_884_1169.jpg",
+      "placeholder_ref": "paddle_asset://img_2",
+      "source_type": "url",
+      "content_type": "remote",
+      "local_path": "D:\\02Code\\Cursor\\001工作区\\探索-作业试卷批改\\homework-grader\\backend\\storage\\layout_debug\\paddle_20260330-113849-743499_695858f7\\markdown_assets\\img_in_image_box_660_1031_884_1169.jpg"
+    }
+  ],
+  "output_images": {
+    "layout_det_res": "https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl-15//1a6c1727-e363-4eaa-821f-4f7396ef3c79/layout_det_res_0.jpg?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2026-03-26T12%3A03%3A17Z%2F-1%2F%2F717a8814e5e01755ad2fcbb009457fa3a90902caa3d58a33b9b3ee05edd98fee"
+  }
+}

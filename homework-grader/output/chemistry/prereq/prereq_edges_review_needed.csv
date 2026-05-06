@@ -1,0 +1,16 @@
+﻿from_kp_id,from_kp_name,to_kp_id,to_kp_name,confidence,source,status,evidence
+22,分解反应,23,复分解反应,0.9,model,review_needed,semantic_sim=0.89
+34,质量守恒定律分析,38,质量守恒定律的应用,0.8324,model,review_needed,semantic_sim=0.71
+187,工业制取氧气,188,实验室制取氧气,0.7962,model,review_needed,semantic_sim=0.62
+212,二氧化碳的制取,224,二氧化碳,0.8409,model,review_needed,semantic_sim=0.73
+224,二氧化碳,234,一氧化碳,0.85,model,review_needed,semantic_sim=0.75
+259,金属与氧气反应,260,金属与酸反应,0.8577,model,review_needed,semantic_sim=0.77
+259,金属与氧气反应,263,金属与盐溶液反应,0.8167,model,review_needed,semantic_sim=0.67
+260,金属与酸反应,263,金属与盐溶液反应,0.8357,model,review_needed,semantic_sim=0.71
+348,溶质的质量分数,352,配制一定溶质质量分数的溶液,0.79,model,review_needed,semantic_sim=0.60
+364,常见酸主要性质及用途,377,常见碱主要性质及用途,0.9,model,review_needed,semantic_sim=0.90
+373,酸的化学性质,387,碱的化学性质,0.8833,model,review_needed,semantic_sim=0.83
+395,中和反应原理,398,中和反应的应用,0.7962,model,review_needed,semantic_sim=0.62
+449,人体内的常量元素,451,人体内的微量元素,0.9,model,review_needed,semantic_sim=0.88
+588,物质的鉴别,592,物质的推断,0.79,model,review_needed,semantic_sim=0.60
+74853,实验的设计与操作,74856,实验的设计与评价,0.85,model,review_needed,semantic_sim=0.75

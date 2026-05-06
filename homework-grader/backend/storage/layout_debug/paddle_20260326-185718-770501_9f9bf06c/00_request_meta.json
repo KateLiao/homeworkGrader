@@ -1,0 +1,16 @@
+{
+  "api_url": "https://kcvaq3k2x0wcmfk4.aistudio-app.com/layout-parsing",
+  "request_options": {
+    "fileType": 1,
+    "useDocOrientationClassify": true,
+    "useDocUnwarping": true,
+    "useLayoutDetection": true,
+    "layoutShapeMode": "rect",
+    "layoutThreshold": 0.42,
+    "layoutNms": true,
+    "layoutMergeBboxesMode": "large",
+    "useChartRecognition": false
+  },
+  "page_width": 3024,
+  "page_height": 4032
+}

@@ -1,0 +1,1430 @@
+[
+  {
+    "from_kp_id": "14013",
+    "from_kp_name": "密度的定义及公式",
+    "to_kp_id": "14019",
+    "to_kp_name": "密度公式的应用",
+    "confidence": 0.93,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "14066",
+    "from_kp_name": "速度的定义",
+    "to_kp_id": "14072",
+    "to_kp_name": "速度的计算",
+    "confidence": 0.94,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.60"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "14066",
+    "from_kp_name": "速度的定义",
+    "to_kp_id": "53678",
+    "to_kp_name": "速度变化的探究实验",
+    "confidence": 0.9143,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "70919",
+    "from_kp_name": "平均速度概念及理解",
+    "to_kp_id": "86168",
+    "to_kp_name": "平均速度的计算",
+    "confidence": 0.925,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "70919",
+    "from_kp_name": "平均速度概念及理解",
+    "to_kp_id": "14093",
+    "to_kp_name": "测量物体运动的平均速度",
+    "confidence": 0.91,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "14227",
+    "from_kp_name": "压力的概念",
+    "to_kp_id": "105035",
+    "to_kp_name": "压力大小的计算",
+    "confidence": 0.925,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "14227",
+    "from_kp_name": "压力的概念",
+    "to_kp_id": "14230",
+    "to_kp_name": "探究影响压力作用效果的因素",
+    "confidence": 0.9,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "14227",
+    "from_kp_name": "压力的概念",
+    "to_kp_id": "14238",
+    "to_kp_name": "压强公式及其计算",
+    "confidence": 0.8731,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "14227",
+    "from_kp_name": "压力的概念",
+    "to_kp_id": "14248",
+    "to_kp_name": "改变压强的方法和应用",
+    "confidence": 0.89,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "105035",
+    "from_kp_name": "压力大小的计算",
+    "to_kp_id": "14230",
+    "to_kp_name": "探究影响压力作用效果的因素",
+    "confidence": 0.895,
+    "source": "rule",
+    "evidence": [
+      "operation_to_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "14235",
+    "from_kp_name": "压强的定义和单位",
+    "to_kp_id": "14238",
+    "to_kp_name": "压强公式及其计算",
+    "confidence": 0.8875,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "14235",
+    "from_kp_name": "压强的定义和单位",
+    "to_kp_id": "14248",
+    "to_kp_name": "改变压强的方法和应用",
+    "confidence": 0.9167,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "14254",
+    "from_kp_name": "探究液体内部压强的特点",
+    "to_kp_id": "14262",
+    "to_kp_name": "液体压强的计算和比较",
+    "confidence": 0.9214,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "14259",
+    "from_kp_name": "液体压强的特点和公式",
+    "to_kp_id": "14262",
+    "to_kp_name": "液体压强的计算和比较",
+    "confidence": 0.94,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.60"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "14283",
+    "from_kp_name": "气压计的构造及原理",
+    "to_kp_id": "14284",
+    "to_kp_name": "仿照托里拆利实验测量大气压可以支撑水柱的高度",
+    "confidence": 0.879,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "14305",
+    "from_kp_name": "浮力大小的计算",
+    "to_kp_id": "14308",
+    "to_kp_name": "探究影响浮力大小的因素",
+    "confidence": 0.9333,
+    "source": "rule",
+    "evidence": [
+      "operation_to_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.56"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "14335",
+    "from_kp_name": "密度计原理及应用",
+    "to_kp_id": "42526",
+    "to_kp_name": "浮力综合问题",
+    "confidence": 0.85,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "14336",
+    "from_kp_name": "盐水选种的原理",
+    "to_kp_id": "42526",
+    "to_kp_name": "浮力综合问题",
+    "confidence": 0.85,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "14337",
+    "from_kp_name": "轮船的原理",
+    "to_kp_id": "42526",
+    "to_kp_name": "浮力综合问题",
+    "confidence": 0.85,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "14338",
+    "from_kp_name": "潜水艇的原理",
+    "to_kp_id": "42526",
+    "to_kp_name": "浮力综合问题",
+    "confidence": 0.85,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "14339",
+    "from_kp_name": "气球和飞艇的原理",
+    "to_kp_id": "42526",
+    "to_kp_name": "浮力综合问题",
+    "confidence": 0.85,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "14342",
+    "from_kp_name": "功的概念和单位",
+    "to_kp_id": "14348",
+    "to_kp_name": "功的计算和估算",
+    "confidence": 0.9143,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "14375",
+    "from_kp_name": "能量的概念",
+    "to_kp_id": "14383",
+    "to_kp_name": "探究影响物体动能的因素",
+    "confidence": 0.8875,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "14375",
+    "from_kp_name": "能量的概念",
+    "to_kp_id": "14392",
+    "to_kp_name": "探究影响物体重力势能的因素",
+    "confidence": 0.8833,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "14514",
+    "from_kp_name": "机械效率的概念及计算",
+    "to_kp_id": "14523",
+    "to_kp_name": "机械效率的综合计算",
+    "confidence": 0.9605,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.74"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "14656",
+    "from_kp_name": "探究串联电路和并联电路中电流的特点",
+    "to_kp_id": "14661",
+    "to_kp_name": "串联电路的电流规律",
+    "confidence": 0.9192,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "14656",
+    "from_kp_name": "探究串联电路和并联电路中电流的特点",
+    "to_kp_id": "14664",
+    "to_kp_name": "并联电路的电流规律",
+    "confidence": 0.9192,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "14656",
+    "from_kp_name": "探究串联电路和并联电路中电流的特点",
+    "to_kp_id": "69871",
+    "to_kp_name": "应用串、并联电路电流规律",
+    "confidence": 0.9224,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "14690",
+    "from_kp_name": "探究串联电路和并联电路中电压的特点",
+    "to_kp_id": "14693",
+    "to_kp_name": "串联电路的电压规律及应用",
+    "confidence": 0.9121,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "14690",
+    "from_kp_name": "探究串联电路和并联电路中电压的特点",
+    "to_kp_id": "14697",
+    "to_kp_name": "并联电路的电压规律及应用",
+    "confidence": 0.9121,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "14776",
+    "from_kp_name": "欧姆定律的应用",
+    "to_kp_id": "14783",
+    "to_kp_name": "电路的动态分析",
+    "confidence": 0.8714,
+    "source": "rule",
+    "evidence": [
+      "operation_to_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "14776",
+    "from_kp_name": "欧姆定律的应用",
+    "to_kp_id": "14792",
+    "to_kp_name": "电路故障的分析",
+    "confidence": 0.8714,
+    "source": "rule",
+    "evidence": [
+      "operation_to_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "14856",
+    "from_kp_name": "电功率的概念",
+    "to_kp_id": "14862",
+    "to_kp_name": "电功率的计算",
+    "confidence": 0.95,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.67"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "14856",
+    "from_kp_name": "电功率的概念",
+    "to_kp_id": "14897",
+    "to_kp_name": "电功率的测量",
+    "confidence": 0.95,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.67"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "14919",
+    "from_kp_name": "焦耳定律及其应用",
+    "to_kp_id": "14936",
+    "to_kp_name": "欧姆定律与电功的综合",
+    "confidence": 0.8833,
+    "source": "rule",
+    "evidence": [
+      "operation_to_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "15046",
+    "from_kp_name": "电磁铁的构造及原理",
+    "to_kp_id": "15053",
+    "to_kp_name": "探究影响电磁铁磁性强弱的因素",
+    "confidence": 0.9022,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "15046",
+    "from_kp_name": "电磁铁的构造及原理",
+    "to_kp_id": "15057",
+    "to_kp_name": "电磁铁在实际生活中的应用",
+    "confidence": 0.9071,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "15046",
+    "from_kp_name": "电磁铁的构造及原理",
+    "to_kp_id": "15061",
+    "to_kp_name": "电磁继电器及其应用",
+    "confidence": 0.9,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "15257",
+    "from_kp_name": "探究水在沸腾前后温度变化的特点",
+    "to_kp_id": "15270",
+    "to_kp_name": "液化的方法及应用",
+    "confidence": 0.8761,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "15267",
+    "from_kp_name": "液化的概念和现象",
+    "to_kp_id": "15270",
+    "to_kp_name": "液化的方法及应用",
+    "confidence": 0.9062,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "15275",
+    "from_kp_name": "升华与凝华的概念和现象",
+    "to_kp_id": "15278",
+    "to_kp_name": "升华与凝华的吸放热及其应用",
+    "confidence": 0.925,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "15507",
+    "from_kp_name": "光的反射的概念和现象",
+    "to_kp_id": "15511",
+    "to_kp_name": "探究光的反射定律",
+    "confidence": 0.9167,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "15507",
+    "from_kp_name": "光的反射的概念和现象",
+    "to_kp_id": "15515",
+    "to_kp_name": "光的反射定律的应用",
+    "confidence": 0.9289,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "15566",
+    "from_kp_name": "探究光的折射特点",
+    "to_kp_id": "15560",
+    "to_kp_name": "自然现象中光的折射规律",
+    "confidence": 0.9132,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "15566",
+    "from_kp_name": "探究光的折射特点",
+    "to_kp_id": "15579",
+    "to_kp_name": "光的折射规律的应用",
+    "confidence": 0.9206,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "15597",
+    "from_kp_name": "透镜的特点与分类",
+    "to_kp_id": "15600",
+    "to_kp_name": "探究透镜对光的作用",
+    "confidence": 0.9029,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "14033",
+    "from_kp_name": "直接测量固体的密度",
+    "to_kp_id": "14037",
+    "to_kp_name": "直接测量液体的密度",
+    "confidence": 0.9,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.89"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "14057",
+    "from_kp_name": "机械运动的概念",
+    "to_kp_id": "14064",
+    "to_kp_name": "机械运动的相对性",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "14066",
+    "from_kp_name": "速度的定义",
+    "to_kp_id": "14069",
+    "to_kp_name": "速度的单位",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "14069",
+    "from_kp_name": "速度的单位",
+    "to_kp_id": "14072",
+    "to_kp_name": "速度的计算",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "14084",
+    "from_kp_name": "s-t图像",
+    "to_kp_id": "14088",
+    "to_kp_name": "v-t图像",
+    "confidence": 0.85,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.75"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "14080",
+    "from_kp_name": "匀速直线运动",
+    "to_kp_id": "14082",
+    "to_kp_name": "变速直线运动",
+    "confidence": 0.8833,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.83"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "14080",
+    "from_kp_name": "匀速直线运动",
+    "to_kp_id": "71741",
+    "to_kp_name": "曲线运动",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "14082",
+    "from_kp_name": "变速直线运动",
+    "to_kp_id": "71741",
+    "to_kp_name": "曲线运动",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "14169",
+    "from_kp_name": "静摩擦力",
+    "to_kp_id": "14175",
+    "to_kp_name": "滑动摩擦力",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "14254",
+    "from_kp_name": "探究液体内部压强的特点",
+    "to_kp_id": "14259",
+    "to_kp_name": "液体压强的特点和公式",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "14278",
+    "from_kp_name": "证明大气压的存在",
+    "to_kp_id": "14277",
+    "to_kp_name": "用生活中的现象证明大气压强的存在",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "14293",
+    "from_kp_name": "流体压强与流速的关系及现象解释",
+    "to_kp_id": "14295",
+    "to_kp_name": "探究流体压强与流速的关系",
+    "confidence": 0.8463,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.74"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "14336",
+    "from_kp_name": "盐水选种的原理",
+    "to_kp_id": "14338",
+    "to_kp_name": "潜水艇的原理",
+    "confidence": 0.7962,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "14359",
+    "from_kp_name": "功率的计算",
+    "to_kp_id": "14372",
+    "to_kp_name": "功率的测量",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "14383",
+    "from_kp_name": "探究影响物体动能的因素",
+    "to_kp_id": "14392",
+    "to_kp_name": "探究影响物体重力势能的因素",
+    "confidence": 0.8833,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.83"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "14383",
+    "from_kp_name": "探究影响物体动能的因素",
+    "to_kp_id": "14402",
+    "to_kp_name": "探究影响物体弹性势能的因素",
+    "confidence": 0.8833,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.83"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "14392",
+    "from_kp_name": "探究影响物体重力势能的因素",
+    "to_kp_id": "14402",
+    "to_kp_name": "探究影响物体弹性势能的因素",
+    "confidence": 0.8885,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.85"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "14408",
+    "from_kp_name": "机械能",
+    "to_kp_id": "14419",
+    "to_kp_name": "机械能守恒",
+    "confidence": 0.85,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.75"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "14440",
+    "from_kp_name": "杠杆的平衡条件",
+    "to_kp_id": "14446",
+    "to_kp_name": "探究杠杆的平衡条件",
+    "confidence": 0.9,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.88"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "14452",
+    "from_kp_name": "杠杆的分类",
+    "to_kp_id": "14458",
+    "to_kp_name": "杠杆的应用",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "14462",
+    "from_kp_name": "定滑轮及其工作特点",
+    "to_kp_id": "14469",
+    "to_kp_name": "动滑轮及其工作特点",
+    "confidence": 0.9,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.89"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "14462",
+    "from_kp_name": "定滑轮及其工作特点",
+    "to_kp_id": "14481",
+    "to_kp_name": "滑轮组及其工作特点",
+    "confidence": 0.9,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.89"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "14469",
+    "from_kp_name": "动滑轮及其工作特点",
+    "to_kp_id": "14481",
+    "to_kp_name": "滑轮组及其工作特点",
+    "confidence": 0.9,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.89"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "14503",
+    "from_kp_name": "斜面模型及相关计算",
+    "to_kp_id": "14498",
+    "to_kp_name": "轮轴模型及相关计算",
+    "confidence": 0.8611,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.78"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "14532",
+    "from_kp_name": "测量滑轮组的机械效率",
+    "to_kp_id": "14537",
+    "to_kp_name": "测量斜面的机械效率",
+    "confidence": 0.8447,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.74"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "14532",
+    "from_kp_name": "测量滑轮组的机械效率",
+    "to_kp_id": "14538",
+    "to_kp_name": "测量杠杆的机械效率",
+    "confidence": 0.8447,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.74"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "14537",
+    "from_kp_name": "测量斜面的机械效率",
+    "to_kp_id": "14538",
+    "to_kp_name": "测量杠杆的机械效率",
+    "confidence": 0.8611,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.78"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "14575",
+    "from_kp_name": "电流的形成",
+    "to_kp_id": "14578",
+    "to_kp_name": "电流的方向",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "14661",
+    "from_kp_name": "串联电路的电流规律",
+    "to_kp_id": "14664",
+    "to_kp_name": "并联电路的电流规律",
+    "confidence": 0.9,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.89"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "14661",
+    "from_kp_name": "串联电路的电流规律",
+    "to_kp_id": "69871",
+    "to_kp_name": "应用串、并联电路电流规律",
+    "confidence": 0.8548,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.76"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "14664",
+    "from_kp_name": "并联电路的电流规律",
+    "to_kp_id": "69871",
+    "to_kp_name": "应用串、并联电路电流规律",
+    "confidence": 0.8548,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.76"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "14693",
+    "from_kp_name": "串联电路的电压规律及应用",
+    "to_kp_id": "14697",
+    "to_kp_name": "并联电路的电压规律及应用",
+    "confidence": 0.9,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.92"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "14707",
+    "from_kp_name": "电阻的概念",
+    "to_kp_id": "105266",
+    "to_kp_name": "电阻的单位",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "14733",
+    "from_kp_name": "压敏电阻",
+    "to_kp_id": "14734",
+    "to_kp_name": "热敏电阻",
+    "confidence": 0.85,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.75"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "14733",
+    "from_kp_name": "压敏电阻",
+    "to_kp_id": "14735",
+    "to_kp_name": "光敏电阻",
+    "confidence": 0.85,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.75"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "14734",
+    "from_kp_name": "热敏电阻",
+    "to_kp_id": "14735",
+    "to_kp_name": "光敏电阻",
+    "confidence": 0.85,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.75"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "14760",
+    "from_kp_name": "探究电流与电压的关系",
+    "to_kp_id": "14764",
+    "to_kp_name": "探究电流与电阻的关系",
+    "confidence": 0.9,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.90"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "14769",
+    "from_kp_name": "欧姆定律的内容及理解",
+    "to_kp_id": "14776",
+    "to_kp_name": "欧姆定律的应用",
+    "confidence": 0.7853,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.59"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "14783",
+    "from_kp_name": "电路的动态分析",
+    "to_kp_id": "14792",
+    "to_kp_name": "电路故障的分析",
+    "confidence": 0.8357,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.71"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "14797",
+    "from_kp_name": "伏安法测电阻",
+    "to_kp_id": "14810",
+    "to_kp_name": "特殊方法测电阻",
+    "confidence": 0.7962,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "14816",
+    "from_kp_name": "电阻的串联",
+    "to_kp_id": "14820",
+    "to_kp_name": "电阻的并联",
+    "confidence": 0.87,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "14862",
+    "from_kp_name": "电功率的计算",
+    "to_kp_id": "14897",
+    "to_kp_name": "电功率的测量",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "14943",
+    "from_kp_name": "家庭电路的组成和连接",
+    "to_kp_id": "14973",
+    "to_kp_name": "家庭电路的保护",
+    "confidence": 0.7853,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.59"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "105276",
+    "from_kp_name": "安培定则",
+    "to_kp_id": "105277",
+    "to_kp_name": "利用安培定则作图",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "15195",
+    "from_kp_name": "温度",
+    "to_kp_id": "15212",
+    "to_kp_name": "温度计",
+    "confidence": 0.87,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "15223",
+    "from_kp_name": "熔化和凝固现象",
+    "to_kp_id": "15231",
+    "to_kp_name": "熔化和凝固的探究实验",
+    "confidence": 0.7853,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.59"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "15250",
+    "from_kp_name": "汽化的概念和现象",
+    "to_kp_id": "15267",
+    "to_kp_name": "液化的概念和现象",
+    "confidence": 0.9,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.88"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "15333",
+    "from_kp_name": "热传递改变物体的内能",
+    "to_kp_id": "15334",
+    "to_kp_name": "做功改变物体的内能",
+    "confidence": 0.8447,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.74"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "15379",
+    "from_kp_name": "汽油机的构造与工作过程",
+    "to_kp_id": "15382",
+    "to_kp_name": "柴油机的构造与工作过程",
+    "confidence": 0.9,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.91"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "15437",
+    "from_kp_name": "一次能源与二次能源",
+    "to_kp_id": "15440",
+    "to_kp_name": "常规能源与新能源",
+    "confidence": 0.7853,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.59"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "15511",
+    "from_kp_name": "探究光的反射定律",
+    "to_kp_id": "15514",
+    "to_kp_name": "光的反射定律",
+    "confidence": 0.8929,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "15511",
+    "from_kp_name": "探究光的反射定律",
+    "to_kp_id": "15515",
+    "to_kp_name": "光的反射定律的应用",
+    "confidence": 0.8324,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.71"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "15514",
+    "from_kp_name": "光的反射定律",
+    "to_kp_id": "15515",
+    "to_kp_name": "光的反射定律的应用",
+    "confidence": 0.87,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "15560",
+    "from_kp_name": "自然现象中光的折射规律",
+    "to_kp_id": "15579",
+    "to_kp_name": "光的折射规律的应用",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "15569",
+    "from_kp_name": "光的折射的作图",
+    "to_kp_id": "15579",
+    "to_kp_name": "光的折射规律的应用",
+    "confidence": 0.8,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "15620",
+    "from_kp_name": "探究凸透镜成像的规律",
+    "to_kp_id": "15624",
+    "to_kp_name": "凸透镜成像规律的应用",
+    "confidence": 0.83,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.70"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "15654",
+    "from_kp_name": "显微镜的构造",
+    "to_kp_id": "15657",
+    "to_kp_name": "望远镜的构造",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "15665",
+    "from_kp_name": "声音的产生",
+    "to_kp_id": "15669",
+    "to_kp_name": "声音的传播",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "15729",
+    "from_kp_name": "认识分子",
+    "to_kp_id": "15730",
+    "to_kp_name": "认识原子",
+    "confidence": 0.85,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.75"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "15746",
+    "from_kp_name": "类比法",
+    "to_kp_id": "68490",
+    "to_kp_name": "比较法",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "15746",
+    "from_kp_name": "类比法",
+    "to_kp_id": "68493",
+    "to_kp_name": "分类法",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  }
+]

@@ -1,0 +1,676 @@
+{
+  "questions": [
+    {
+      "question_id": "q1",
+      "bbox": [
+        72,
+        72,
+        931,
+        564
+      ],
+      "score": 1.0,
+      "layout_blocks": [
+        {
+          "label": "text",
+          "text": "10. 已知直线  $ AB \\parallel CD $，点  $ P $ 在直线  $ AB, CD $ 之间，连接  $ AP, CP $．下面结论正确的个数为（ ）",
+          "bbox": [
+            79,
+            72,
+            763,
+            42
+          ],
+          "block_order": 2,
+          "reading_index": 1.0
+        },
+        {
+          "label": "image",
+          "text": "",
+          "bbox": [
+            650,
+            350,
+            174,
+            120
+          ],
+          "block_order": null,
+          "reading_index": 1.5
+        },
+        {
+          "label": "image",
+          "text": "",
+          "bbox": [
+            457,
+            357,
+            172,
+            119
+          ],
+          "block_order": null,
+          "reading_index": 1.5
+        },
+        {
+          "label": "image",
+          "text": "",
+          "bbox": [
+            256,
+            374,
+            155,
+            116
+          ],
+          "block_order": null,
+          "reading_index": 1.5
+        },
+        {
+          "label": "image",
+          "text": "",
+          "bbox": [
+            699,
+            547,
+            86,
+            79
+          ],
+          "block_order": null,
+          "reading_index": 1.5
+        },
+        {
+          "label": "image",
+          "text": "",
+          "bbox": [
+            903,
+            559,
+            91,
+            74
+          ],
+          "block_order": null,
+          "reading_index": 1.5
+        },
+        {
+          "label": "image",
+          "text": "",
+          "bbox": [
+            812,
+            561,
+            73,
+            75
+          ],
+          "block_order": null,
+          "reading_index": 1.5
+        },
+        {
+          "label": "text",
+          "text": "①如图 1，若  $ \\angle APC = \\alpha $， $ \\angle PAB = \\beta $，则  $ \\angle PCD = 360^\\circ - \\alpha - \\beta $；",
+          "bbox": [
+            79,
+            114,
+            763,
+            42
+          ],
+          "block_order": 2,
+          "reading_index": 2.0
+        },
+        {
+          "label": "text",
+          "text": "②如图 2，点 Q 在 AB, CD 之间，当  $ \\angle QAP = \\angle QAB $， $ \\angle QCP = \\angle QCD $，则  $ \\angle APC + 2\\angle AQC = 360^\\circ $；",
+          "bbox": [
+            76,
+            145,
+            788,
+            46
+          ],
+          "block_order": 3,
+          "reading_index": 3.0
+        },
+        {
+          "label": "text",
+          "text": "③如图2，点Q在AB,CD之间，当∠QAP=2∠QAB，∠QCP=2∠QCD，则∠APC+3∠AQC=360°；",
+          "bbox": [
+            76,
+            184,
+            775,
+            22
+          ],
+          "block_order": 4,
+          "reading_index": 4.0
+        },
+        {
+          "label": "text",
+          "text": "④如图3，∠PAB的角平分线交CD于M，且AM∥PC，点N在直线AB,CD之间，连接CN,MN，∠PCN=n∠NCD，∠AMN= $ \\frac{1}{n} $∠NMD，n>1，则∠P和∠N的关系为 $ \\frac{\\angle N}{\\angle P}=\\frac{n-1}{n+1} $（用含n的式子表示，题中的角均指大于0°且小于180°的角）.",
+          "bbox": [
+            76,
+            206,
+            775,
+            22
+          ],
+          "block_order": 4,
+          "reading_index": 5.0
+        },
+        {
+          "label": "text",
+          "text": "",
+          "bbox": [
+            76,
+            219,
+            927,
+            145
+          ],
+          "block_order": 5,
+          "reading_index": 6.0
+        },
+        {
+          "label": "text",
+          "text": "A. 1 B. 2",
+          "bbox": [
+            104,
+            503,
+            573,
+            34
+          ],
+          "block_order": 6,
+          "reading_index": 7.0
+        },
+        {
+          "label": "paragraph_title",
+          "text": "二、填空题：（本题共5小题，每小题3分，共15分）",
+          "bbox": [
+            72,
+            545,
+            506,
+            34
+          ],
+          "block_order": 8,
+          "reading_index": 8.0
+        }
+      ],
+      "question_no": 10,
+      "anchor_type": "strong",
+      "candidate_order": 0,
+      "reading_index": 1.0,
+      "layout_debug_dir": "D:\\02Code\\Cursor\\001工作区\\探索-作业试卷批改\\homework-grader\\backend\\storage\\layout_debug\\paddle_20260331-170123-494072_e5ed3b14",
+      "anchor_text": "10. 已知直线  $ AB \\parallel CD $，点  $ P $ 在直线  $ AB, CD $ 之间，连接  $ AP, CP $．下面结论正确的个数为（ ）",
+      "page_visual_candidates": [
+        {
+          "candidate_id": "visual_1",
+          "page_index": 0,
+          "label": "image",
+          "bbox": [
+            650,
+            350,
+            174,
+            120
+          ],
+          "block_order": null,
+          "reading_index": null,
+          "caption_text": "",
+          "context_before_texts": [
+            "③如图2，点Q在AB,CD之间，当∠QAP=2∠QAB，∠QCP=2∠QCD，则∠APC+3∠AQC=360°；",
+            "④如图3，∠PAB的角平分线交CD于M，且AM∥PC，点N在直线AB,CD之间，连接CN,MN，∠PCN=n∠NCD，∠AMN= $ \\frac{1}{n} $∠NMD，n>1，则∠P和∠N的关系为 $ \\frac{\\angle N}{\\angle P}=\\frac{n-1}{n+1} $（用含n的式子表示，题中的角均指大于0°且小于180°的角）."
+          ],
+          "context_after_texts": [
+            "A. 1 B. 2",
+            "二、填空题：（本题共5小题，每小题3分，共15分）",
+            "11.三角形的两边长分别为 5cm 和 8cm，第三边长的范围是  $ \\underline{\\text{3<2<13}} $ cm"
+          ],
+          "nearby_text_markdown": "③如图2，点Q在AB,CD之间，当∠QAP=2∠QAB，∠QCP=2∠QCD，则∠APC+3∠AQC=360°；\n\n④如图3，∠PAB的角平分线交CD于M，且AM∥PC，点N在直线AB,CD之间，连接CN,MN，∠PCN=n∠NCD，∠AMN= $ \\frac{1}{n} $∠NMD，n>1，则∠P和∠N的关系为 $ \\frac{\\angle N}{\\angle P}=\\frac{n-1}{n+1} $（用含n的式子表示，题中的角均指大于0°且小于180°的角）.\n\nA. 1 B. 2\n\n二、填空题：（本题共5小题，每小题3分，共15分）\n\n11.三角形的两边长分别为 5cm 和 8cm，第三边长的范围是  $ \\underline{\\text{3<2<13}} $ cm",
+          "question_no_hint": 3,
+          "image_base64": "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"
+        },
+        {
+          "candidate_id": "visual_2",
+          "page_index": 0,
+          "label": "image",
+          "bbox": [
+            457,
+            357,
+            172,
+            119
+          ],
+          "block_order": null,
+          "reading_index": null,
+          "caption_text": "A. 1 B. 2",
+          "context_before_texts": [
+            "③如图2，点Q在AB,CD之间，当∠QAP=2∠QAB，∠QCP=2∠QCD，则∠APC+3∠AQC=360°；",
+            "④如图3，∠PAB的角平分线交CD于M，且AM∥PC，点N在直线AB,CD之间，连接CN,MN，∠PCN=n∠NCD，∠AMN= $ \\frac{1}{n} $∠NMD，n>1，则∠P和∠N的关系为 $ \\frac{\\angle N}{\\angle P}=\\frac{n-1}{n+1} $（用含n的式子表示，题中的角均指大于0°且小于180°的角）."
+          ],
+          "context_after_texts": [
+            "A. 1 B. 2",
+            "二、填空题：（本题共5小题，每小题3分，共15分）",
+            "11.三角形的两边长分别为 5cm 和 8cm，第三边长的范围是  $ \\underline{\\text{3<2<13}} $ cm"
+          ],
+          "nearby_text_markdown": "③如图2，点Q在AB,CD之间，当∠QAP=2∠QAB，∠QCP=2∠QCD，则∠APC+3∠AQC=360°；\n\n④如图3，∠PAB的角平分线交CD于M，且AM∥PC，点N在直线AB,CD之间，连接CN,MN，∠PCN=n∠NCD，∠AMN= $ \\frac{1}{n} $∠NMD，n>1，则∠P和∠N的关系为 $ \\frac{\\angle N}{\\angle P}=\\frac{n-1}{n+1} $（用含n的式子表示，题中的角均指大于0°且小于180°的角）.\n\nA. 1 B. 2\n\nA. 1 B. 2\n\n二、填空题：（本题共5小题，每小题3分，共15分）\n\n11.三角形的两边长分别为 5cm 和 8cm，第三边长的范围是  $ \\underline{\\text{3<2<13}} $ cm",
+          "question_no_hint": 3,
+          "image_base64": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAIBAQEBAQIBAQECAgICAgQDAgICAgUEBAMEBgUGBgYFBgYGBwkIBgcJBwYGCAsICQoKCgoKBggLDAsKDAkKCgr/2wBDAQICAgICAgUDAwUKBwYHCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgr/wAARCAB3AKwDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD7v2lMSE/epajfPlpk9x3pV6j61xgPooooAMZ4JxnvSKS7eTgkrzwOtLtDfKy5B4IHeqmt6/pXhnRLzxd4tu/sWn6ZayT3DZ+7Gilmb2woJ5NVGPMUki3zgdT2JA4zz/QH9fSivCf2N/jp8Qvj58TPjRrvjHRbrR9A0TX9G0rwto14R5lrClm83mnHWSVp/mGcBcnHFe7ZJ6KaTjyg1YVeo+tPqPB9KByf8M0iSSimYwRwRz3p7Y2nBHT+9QAUE459KjHBBJxz3x/jUgIPQg/Qg/1oARQUYOT1NSEqBuGOKZ7MfpnFKCQRj73bg9fyoAgjuG81vl7dxQ0xKkDjI67asOo2nzeHI+UAdTUCrMHGRxn0NAC25AXLHIHemTNtlUsrH5gdqjkiluAWkCr1JwMU6cPLqCQSTBFCfM2B8o9cZ5qlHmA4fxx+1d+zh8MfGF78PfHXxo0DSdasUWbVILlyjW8R6GRiPlXuTjpnp1r0C0EHiOwt9d0H/S7K7gWS1utNvllhmQ9HViR1/wAmvgj4v/FL4waMP2nP2w/A/hLwzqHhaGUeDjql7dBpLbT7FhbXcywDiQiWTIT+LGO+a+xf2bvhV4Q+Ef7OvgT4X+Ermwn0rQ/Clnb6dJ4iJgufLKeZgoAcLudsc9KTjygdNnPH9KKaLlWO3J59qcTtG70pAGR/kUq9R9aYLlWO3J59qcW2Ase3NAEm3f8AKDjPGcH+nP5V5D8XfAXjj9of4x23wi8ceBdasfhZp9p9sv8AUYNXFqfEN4nzR24MWZBbQkBl38hhmvWTOHJQMi5OAznAHuT6V4L+0T478cfGv4jyfsX/AAP8aXeianIqXHxM8XROV/4R7S/+WcEZH3byTnkEHBGSOtaQGm0O/YR+G3xS+Gt58T0+I3ge50z/AISf4hT65o73erfbWktPJEEYDL+8PygDL8Ada+gHtp9hd3MAAyVA/wAcV8S/sufsufCfW9e8Q/s+ftCax4zufiB4PmdtTki+IGoouqaZIf8ARL+KGGbaoZiA+7p6V7Av/BPf9kaY+RceGPE05HU33jjVj+YM2D+PFKe4N3PdflXDPfDGed52j8T2pTc6dyDqdmuOrG+4Huc14nD/AME8/wBi1YyLj4U3c5QE5bxVfkfiPO5oX/gnx+xPGwk/4Z7sZ8nrc65fk/kZiD+II9jUCPYrjXfDNq4WXxdo4bPAa/C5P49KqXnjv4eWYP8AaPxI8O2zAceZr8AH615rB+wN+xMkZJ/Zq8MMAOUvElm3e3zcfnxVq1/Yj/Yysxm1/ZP8DADrnT1x+XQ/Q01FMDtD8Xfg/bKftfxh8J4A5P8Ab1uRj8Ko3X7SH7O+mtsuf2hPBMB7K2v2+TWND+yN+yJAuIP2Ufh2Pc6BbnFW7T9mH9mG14tP2X/h6B/s6Bbk/l3+lDSWwBdftd/snWOW1T9pPwSpUZJOuw8fkc1nXP7bf7GSn93+0/4KJ/h268c59sZrorf4HfA7T12ad8BfBNsvcJ4TgU/n2+tammfDz4e6cANP+GvhW3XPbQbfNIDz+b/goD+xVpsbJqH7TvhfbtO4JcGdiO+MAkn6An2qmf8Agox+wuqlrT49aZcAD/llp1yW/ACDJPsK9bTSfDtk6/ZvB+gAA9YtDtww+h7H3q0phZgLW1toRn7q2UIP5jkfhQB4s/8AwUe/Y4KkWXxNaYkYVl8P35Ofb9zVHWf+Chv7L2paLd6Xofj7xXHc3FtJEL3TfAF9M1uWUgOp8gjKk5GQenQ170NU1VWFvbDAzg1INV1yH5Q2M989KqMrAfF/7Ofwa/ZI+M7R/AXTvFfxi1vQrG5m1mbw/wCKtNn0vTZZmuVkkkmzaKHPB2puGemVBr7JePSrmKGS4gRFWBEt4YyQsUSjaiAD0AqeTWNQv1MVzek7QeCPxqsyQvjeinAwDSk7gNopMt3X9acoJIx/OkAhIAJJxgdTTsMkgUxAtu/1bd8c4P1pxAIIMe//AGc4z7VzfxT+K3gz4EfDnWfi58SdRktdO0eM3d00wwZ22nbBFnHLYwCe5FUo3A4z9p79om5+A/hXSPCvw702LWfiN4xnOm+CtGj5IulPz3cnpBFkO2R0U1qfsyfALTP2bfhpB4RvNZn1LxRqt02p+ONfuT/pGoalId5eTsUQHapz0FcV+yd8JPHuv+K7/wDbL/aFtIR4t8Vaetr4V0N+V8KaCG3Q2if9PL8PJ/smvcbhDI28E9c9ev19afwAeL/th/DrxVFbeH/2pfg9p0snjT4aiWfUNLgXnXtHk/4+dNcf89/KDzx4HUAYFepfD34leE/jV8PtK+Kvge9hn0zXrb7TZSWp+VBt2yQyZ/jVwRjj6VqQyJbyJNJGSqEZHJyo/h47Y4xXz54VaX9jb9qZvAm7d8LfjRqMl34Uldf3GheJXxJcW8eM5jvFG9RjIkA4P3qmTuB9D2ttt+YAD6CpWJK8nPHeoJGNvO0bOc8jHofTjJzjn0HfFIswLAZ6mkBICR0J/OhyShHtRRSauAW4Kryx/On5HTNMHzHb68dKeLcKd2elCVgF47ijNB6GoZeEI74NMCZckfKaFALDuc+tRtd+TdLH5ZOYscU7d5P77r7UATNhQflANR4bO7mkFysvzEdPQUG4BIUIefWgBSN3Hr3pPso9RTl6j61Jg+350AZ6rvO3djPXI6fjUpjS2cozqCvJVmxt9z3+nFY/xE8R/wDCIfDXxJ4u1DVZdMj0vQLu8S7hX57cxwu4dc/xDbke4Ar5E+H/AO0n+05pHwb+CPxVH7Qdv4t8a/EzXdMS++H91ZWCwHT5pCJp2MR83fFCDJk9x1PWqUeYD7XmaGONnu3jjiXIle4+4oAyS3tjtXzb4Njf9uz45W3xgnnmb4QeANWWTwRFFw3ivW4pB5uosRx5ELL+7weGUVq/tIa1rn7QPxUm/YQ+FZvLLS2sorz4w+I0YF9J0hh+70+PPHnzuSnOTtavb9D8O6F4R0Cz8GeDtIt9O0TRrGO3tLCxBCQQgARqM99/zMBkdafwAWpnSWYOLTyIoxsiQH3pZOI2+hqJMZAySM9DU34VMncCJ1SSNEZ9gY4L56D1rkfjb8FfCf7RPwo1T4S+MpJYbfUrFfIvIQPMsb+IloLtf9pHCyD3UYxXYvgoQ0YIxyDUcRKyq4uDG24fvf7vvxSA8t/ZN+LHjfx74L1T4VfGu1lj+Ivw6uk0fxlFN0ukj/49tRXnPlzptdDjO9ccjmvUUB3heCc8HPB/wH+cV4f+2B4X8UfDTVtH/bY+DWkTt4i8CRGHxt4btGAbW/Dx+a9gbsZrYgzRk8FgMCvaPC/iPw98RfCemeNPAWoW11peuWcVxYS2Z/dzI2CGw2CG3/I2RxyRQBfyMZPH+8CP54P6Ubh2ByCR27DNed6t+074Z1DxZrPgD4UfDzxB8QLzQV2+J9Q8MqDDZSY4iMtx8ryD/njGSzn5Rya2fhP8aPBf7Qfw4s/ix8P7jdYXtxLFcLc2xhazuEJR4HHOHyMem7AzQB1QnycZpwJyOaitsbc/zqSgB7NtUt6DNRhDN844xyQaWlXqKAEAGR6561JRRQAqk5H+FRzEeaMevant0P0pg5IzzzQA89DTMn1NPooA8N/4KHWnxH8c/s1av8JPhJ8Mdf1+/wDFci2d/NpMQbybF7lZLlwDwT5YbgnBxjvXp/gX4XfCv4cWNsvgf4S6Bpdx/Z1rDK6aFAl1JEsS5ErAcSFx1B69q2VmDMAO54PcfjSXAVmCmASDp5fHzD0pwk0gPDPHxPwf/wCChHg/4hSyiLS/jJ4Zn8K+ILgn5bnV9PUy2cuf4t8f7vNe9yxXEdy+esQKPlueuD9K8a/bs8C658Qv2Zta1XwkDceIvBd5Z+KvDkpB3G7sJBcpHnqcwxMMZ68Zr0H4ffE/Tfi98MvDnxX0SXy7LxXpcN/FKSOCyjfHnvmRSv44qm+ZAdFkdjSOW2n5e3rVVR8w69fWpPrWSYCpy4AHepn+42Bng8ZA/U8VCoUMPNHGeQSBkeuTUF/qWnaJZ3er+I75LfTrSB5p7iSQoscags7E5BUBQTn2zmtIx5gJ1ltLSKe71G7t4baNSbm4u3KRRoBlmkJ52gZ3E9Bk818ifs//ABK8Y+BPhR+0D4p/Zq0Oe9+GPhqy1TV/hJqN/Dwl8beU3UFrF/HahwWV8A7uvFdNLeeJv+ChWofZLE3Ph74C6bdPBql08WyXx3cxn54bcEfudMwCjAffy3HOa+hyq+G/Bsvhb4dadpFjJpumi00SzvQWswNu1POypzHnG7g/LnitIJRWoHhP7JPjz4S/spf8E7/B/wAWvEPiyKWzTw0Nc1i/JMc2q392zyqiof4mceSEHJZhxWv/AME6vhR45+E37K0WofEzR0tNe8c+KNU8WanpD2ZEunSX1yHSE9h+6AfjGPavM/hN+xb+098HvEvn/wDCvvgz4glbV5NS0u71i9vvs+is7ZJjs5GeJjzkMqJ7kCvqfw1F4qs/DtjZeNvEcOsazbBl1PU7S28mGfd91oh12D7mD2qajV9ANJSdwx61Nlv7v61BSrjcM9M81mBPz6UU3fBH+8C528gCk88R5l6h+MelAEi9R9acx4xg1XNxkYXGe1J/aYhHlyo2W4GBQBMeOp/Oky3939aiI88eZu6c4NNoAnBYn7v60FlHGahUhWDDJwfSphBv+fzQM9s0AVAy55PHenFrcjpk9qiXqPrUgbBzgflUJtANkYWkTO6ZDqcruxnI5H414R+xJav8M9K8efsrahqIll+F3jWaLQZNuDdaBf5ubM9j8rbwR0GCK90nmDyBHh8wE42bM59sV4h8TEt/g9+2d8PvjLPL5OmfErRbjwPr4Y/f1SEfabAZ7nP2nn6DpxVxk7WA9xtrjeNpA5qdV3uEVScnGccZ9KrGJoLpoV5eNjx0BIOMZqDxX4r8KeB/D13458ceIoNP0axs5J7ye7X91GiKWd36/KACT6AEmkoa6AP13xPpPh3S7nxdr18tpp+nQSS3t3LwsMMalnZiOmACcdRivnKz0/WP+CjeqC/8QwXWjfs/aVfH7PpUgNvL44eNsxG4QcQ2PmDai/8ALQnHepdB8IeI/wBv/wAQW3jv4l6LeaF8ENNvN/hzwtcr5E/jieJgxubyM/6uxXGYVOTIeABmvo20t4bO2/su2t4reO2jSO3to1HlW0KcIi+vGK1sqewEthYaXpmnR6Ro9vFb2Npbx2+nWqf6qGBMAIv0A4p6YDAN0J+b3qHK4CrgD0HTNKQWBXBGR6VnJuQBGbc2pj5I84HaTwTnrj+vWpCSR8zEnAGSeagS3IcNk4B6YqaQ7Y2b0U1GqAWlRtrhvQ5qE5RUkJPzEVK33aqOoCxJ5U7TL1apH+zFSZc78fL9argnOCT1p+CBxj86dgEbO07euOKfEJzGSyjGKbyOpFG4djRYApU++PrSc46ilB2vyp6jrkY/SgCfOOapy3IEhGR19KuE7OSvI7c/nyMVUkgZ3Lhup9KAGKAWADd/SlbgEH0qZSFYMegPNFwikgrHM3mcBbb/AFhz2X/a9Peos7gNYrp9pNe39xHbwW8TSXM8siokSjqzPyFUDnceK8U/atj8JfHv9nHxJpHwr8Y6FrPiXS44ta8KQ6PdwSzHUtNJuYFYjBGI4zgjPXj1rmvF3m/tWf8ABQDVPgH44Am+H3wm8I2Wt6xoEN2RB4g1i9kBikkjwRJbRkAbeSTkEHNey6f+z78JdK+MelfHPwx4X0/S9V0TRrzTIPsFtbwRzRXEgcEjOAEA/LrW3IgKvhb49fDHxH+z3pX7TWs+LYdI8L3nhqPUtSv704Fq23bMrHAA2ujd68h8JeBfGP7eni6w+N/xx8MXehfCTRrv7V4E8AX4Fvc61cBgF1G+i/555AaOL+AYfjrXEXv7Bv7Xnhz4mDQNAl8DeNfhL4b8R32r+AvCPijxC1k1u91KLnZMYQfNFtKvyLjDZxg17NDff8FNJ1htW8CfBGD93tTz9cuGjiVf9WigQgnHHfJ9aaagrAev+Y7q0Nr5kMcUccQVSPKiRP8AVxr69v60mFI2yjn+EDnmvJGtP+CmTp5U9r8B7cn7oS+1F8H2UfePt1pn9g/8FNJfl/4Sb4I2+eP+Qdq3H4nj8+Kz1A9fjG2Vcg/eHQD+pFXScYOc/Uj+ma8THg7/AIKSuwW5+MnwTtiTjA8NX1wfwyQPzIp0nw9/4KM3iMo/aW+FlsVB4tfAdwf087n6U1FMD2o7WGN2M8U1rVtpbGQB7V4tb/C3/goRINl/+2T4At1PDBPhrPux3xmbGabH8D/24bqdt37cegoP79r8M1IX3+eUj8wR6iqVNPqB7MQG+Urkdsc4qaW3zCu5Tg9cc14uf2dP2yp/nu/+CgDrjva/DSwGPxxxSj9mH9pu6cf2n/wUP8TE56WngGx/lR7NLqB7H9nYAiI/L3zjp+dIlqHYKgBOexH+NeORfspfHPziJ/8Agof443HhR/wiunwHP05/kfpSL+xv8SLtnOtf8FBfimWwebK2sYT+GIc5o5F3A9pbTLoKWUbiBwPX8qiW01Fjt/s8n/dwf614yn7E+qswN5+3V8b7gZ5KeIoITj2Cw5/KoH/YS8O3VwW1P9rj48XX+98QTCD+AhB/Ij6ilyR7ge7w6ZelNk2njDDBy3OPpXBftIfG2P8AZq+CmofG3VvA11rtvpDWv2mystRWKcySyBI0RX4LFsKA3GSM8VxE/wDwT++G26Od/wBoD41Surgq03xJnZMg/wASk4YeoPBHFc/+3v4n8M+IvGvwZ/ZwvPF1npVl4i8fwaxrMU94pK6VpMAnDNOxCu7zRjqcZq400+oHbp+1Rq/hDxr4X8B/HP4D6r4MtfGTR23h3VBrsOp2M98QHSGWSIfuZWyBtIABzkYBNevvE7O2zGAxHIxjFfNX7T+r6J+2N8VvAX7PnwNuLXVLLRPiBa+KvHev6WhfTtEtrKaSeG1+0w/KZpS2AhwCSBzX0/PqQnvJrm1to5opXDxO/HylRwOelTOPKBiYzx60NJG4KSn5UGT8mePoeD9KKKwv7wHlnxD/AGbdQ1L47N+0z8Ffi4vgvxhrWhJpviJNT0k3+m6tYQcxvcRD5jKnVSvTHFdt4F+Hnirwa95ffED4jXXiXxNqSrJfXXkrb2ywjkCKBcoFx3Pzj60UVc22Buthuoz7Nz/P/wDXQCSQGdjj1YmiipTaAkOD1/nSoFLgBB17qKKKOZgWCFXonPtTVZkOVTH0OM0UUXYBsNwPMZuAPmbJ6jGT+tCWnzfPHxwT0Jxn3ooqo7ANitwhWVnwkufK64JyR0/DvinfuyNrHAbjBHY8f5+lFFD2AQO1q+y3OATg44p4JLAk8+uaKKzTYDzu6qST2yf600Abv3y/MemTmiimA8tsHzpvA6ozEBvasbXvg/8AC3xpfvrfin4SaDrt99mKPe6ho1vcOI+pTM3Jooq4tpAXdM06x8N2EWiaN4dsdKsIyBb2mn2cVuqdMDEXBHA4NWtiAABRgAAYPaiiiTYH/9k="
+        },
+        {
+          "candidate_id": "visual_3",
+          "page_index": 0,
+          "label": "image",
+          "bbox": [
+            256,
+            374,
+            155,
+            116
+          ],
+          "block_order": null,
+          "reading_index": null,
+          "caption_text": "A. 1 B. 2",
+          "context_before_texts": [
+            "③如图2，点Q在AB,CD之间，当∠QAP=2∠QAB，∠QCP=2∠QCD，则∠APC+3∠AQC=360°；",
+            "④如图3，∠PAB的角平分线交CD于M，且AM∥PC，点N在直线AB,CD之间，连接CN,MN，∠PCN=n∠NCD，∠AMN= $ \\frac{1}{n} $∠NMD，n>1，则∠P和∠N的关系为 $ \\frac{\\angle N}{\\angle P}=\\frac{n-1}{n+1} $（用含n的式子表示，题中的角均指大于0°且小于180°的角）."
+          ],
+          "context_after_texts": [
+            "A. 1 B. 2",
+            "二、填空题：（本题共5小题，每小题3分，共15分）",
+            "11.三角形的两边长分别为 5cm 和 8cm，第三边长的范围是  $ \\underline{\\text{3<2<13}} $ cm"
+          ],
+          "nearby_text_markdown": "③如图2，点Q在AB,CD之间，当∠QAP=2∠QAB，∠QCP=2∠QCD，则∠APC+3∠AQC=360°；\n\n④如图3，∠PAB的角平分线交CD于M，且AM∥PC，点N在直线AB,CD之间，连接CN,MN，∠PCN=n∠NCD，∠AMN= $ \\frac{1}{n} $∠NMD，n>1，则∠P和∠N的关系为 $ \\frac{\\angle N}{\\angle P}=\\frac{n-1}{n+1} $（用含n的式子表示，题中的角均指大于0°且小于180°的角）.\n\nA. 1 B. 2\n\nA. 1 B. 2\n\n二、填空题：（本题共5小题，每小题3分，共15分）\n\n11.三角形的两边长分别为 5cm 和 8cm，第三边长的范围是  $ \\underline{\\text{3<2<13}} $ cm",
+          "question_no_hint": 3,
+          "image_base64": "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"
+        },
+        {
+          "candidate_id": "visual_4",
+          "page_index": 0,
+          "label": "image",
+          "bbox": [
+            699,
+            547,
+            86,
+            79
+          ],
+          "block_order": null,
+          "reading_index": null,
+          "caption_text": "图3",
+          "context_before_texts": [
+            "图3",
+            "图2",
+            "图1"
+          ],
+          "context_after_texts": [
+            "11.三角形的两边长分别为 5cm 和 8cm，第三边长的范围是  $ \\underline{\\text{3<2<13}} $ cm",
+            "12. 如图，正方形卡片 A 类，B 类和长方形卡片 C 类若干张，如果要拼一个长为  $ (3a+b) $，宽为  $ (a+3b) $ 的大长方形，则需要 C 类卡片张数为  $ \\underline{\\text{12}} $"
+          ],
+          "nearby_text_markdown": "图3\n\n图2\n\n图1\n\n图3\n\n11.三角形的两边长分别为 5cm 和 8cm，第三边长的范围是  $ \\underline{\\text{3<2<13}} $ cm\n\n12. 如图，正方形卡片 A 类，B 类和长方形卡片 C 类若干张，如果要拼一个长为  $ (3a+b) $，宽为  $ (a+3b) $ 的大长方形，则需要 C 类卡片张数为  $ \\underline{\\text{12}} $",
+          "question_no_hint": 11,
+          "image_base64": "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"
+        },
+        {
+          "candidate_id": "visual_5",
+          "page_index": 0,
+          "label": "image",
+          "bbox": [
+            903,
+            559,
+            91,
+            74
+          ],
+          "block_order": null,
+          "reading_index": null,
+          "caption_text": "12. 如图，正方形卡片 A 类，B 类和长方形卡片 C 类若干张，如果要拼一个长为  $ (3a+b) $，宽为  $ (a+3b) $ 的大长方形，则需要 C 类卡片张数为  $ \\underline{\\text{12}} $",
+          "context_before_texts": [
+            "图3",
+            "图2",
+            "图1"
+          ],
+          "context_after_texts": [
+            "12. 如图，正方形卡片 A 类，B 类和长方形卡片 C 类若干张，如果要拼一个长为  $ (3a+b) $，宽为  $ (a+3b) $ 的大长方形，则需要 C 类卡片张数为  $ \\underline{\\text{12}} $",
+            "13. 如图，BD 是  $ \\triangle ABC $ 的角平分线，延长 BD 至点 E，使 DE = AD，若  $ \\angle ADB = 60^\\circ $， $ \\angle BAC = 78^\\circ $，则  $ \\angle BEC = \\underline{108^\\circ} $。"
+          ],
+          "nearby_text_markdown": "图3\n\n图2\n\n图1\n\n12. 如图，正方形卡片 A 类，B 类和长方形卡片 C 类若干张，如果要拼一个长为  $ (3a+b) $，宽为  $ (a+3b) $ 的大长方形，则需要 C 类卡片张数为  $ \\underline{\\text{12}} $\n\n12. 如图，正方形卡片 A 类，B 类和长方形卡片 C 类若干张，如果要拼一个长为  $ (3a+b) $，宽为  $ (a+3b) $ 的大长方形，则需要 C 类卡片张数为  $ \\underline{\\text{12}} $\n\n13. 如图，BD 是  $ \\triangle ABC $ 的角平分线，延长 BD 至点 E，使 DE = AD，若  $ \\angle ADB = 60^\\circ $， $ \\angle BAC = 78^\\circ $，则  $ \\angle BEC = \\underline{108^\\circ} $。",
+          "question_no_hint": 12,
+          "image_base64": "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"
+        },
+        {
+          "candidate_id": "visual_6",
+          "page_index": 0,
+          "label": "image",
+          "bbox": [
+            812,
+            561,
+            73,
+            75
+          ],
+          "block_order": null,
+          "reading_index": null,
+          "caption_text": "12. 如图，正方形卡片 A 类，B 类和长方形卡片 C 类若干张，如果要拼一个长为  $ (3a+b) $，宽为  $ (a+3b) $ 的大长方形，则需要 C 类卡片张数为  $ \\underline{\\text{12}} $",
+          "context_before_texts": [
+            "图3",
+            "图2",
+            "图1"
+          ],
+          "context_after_texts": [
+            "12. 如图，正方形卡片 A 类，B 类和长方形卡片 C 类若干张，如果要拼一个长为  $ (3a+b) $，宽为  $ (a+3b) $ 的大长方形，则需要 C 类卡片张数为  $ \\underline{\\text{12}} $",
+            "13. 如图，BD 是  $ \\triangle ABC $ 的角平分线，延长 BD 至点 E，使 DE = AD，若  $ \\angle ADB = 60^\\circ $， $ \\angle BAC = 78^\\circ $，则  $ \\angle BEC = \\underline{108^\\circ} $。"
+          ],
+          "nearby_text_markdown": "图3\n\n图2\n\n图1\n\n12. 如图，正方形卡片 A 类，B 类和长方形卡片 C 类若干张，如果要拼一个长为  $ (3a+b) $，宽为  $ (a+3b) $ 的大长方形，则需要 C 类卡片张数为  $ \\underline{\\text{12}} $\n\n12. 如图，正方形卡片 A 类，B 类和长方形卡片 C 类若干张，如果要拼一个长为  $ (3a+b) $，宽为  $ (a+3b) $ 的大长方形，则需要 C 类卡片张数为  $ \\underline{\\text{12}} $\n\n13. 如图，BD 是  $ \\triangle ABC $ 的角平分线，延长 BD 至点 E，使 DE = AD，若  $ \\angle ADB = 60^\\circ $， $ \\angle BAC = 78^\\circ $，则  $ \\angle BEC = \\underline{108^\\circ} $。",
+          "question_no_hint": 12,
+          "image_base64": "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"
+        },
+        {
+          "candidate_id": "visual_7",
+          "page_index": 0,
+          "label": "image",
+          "bbox": [
+            767,
+            665,
+            251,
+            108
+          ],
+          "block_order": null,
+          "reading_index": null,
+          "caption_text": "13. 如图，BD 是  $ \\triangle ABC $ 的角平分线，延长 BD 至点 E，使 DE = AD，若  $ \\angle ADB = 60^\\circ $， $ \\angle BAC = 78^\\circ $，则  $ \\angle BEC = \\underline{108^\\circ} $。",
+          "context_before_texts": [
+            "图3",
+            "图2",
+            "图1"
+          ],
+          "context_after_texts": [
+            "13. 如图，BD 是  $ \\triangle ABC $ 的角平分线，延长 BD 至点 E，使 DE = AD，若  $ \\angle ADB = 60^\\circ $， $ \\angle BAC = 78^\\circ $，则  $ \\angle BEC = \\underline{108^\\circ} $。",
+            "14. 若  $ a $， $ b $ 满足  $ 2a^2 + b^2 + 2ab - 4a + 4 = 0 $，则  $ a + 3b $ 的值为  $ \\underline{-2} $。",
+            "15. 如图，直线  $ GH \\parallel MN $，一副三角板按如图 1 摆放，其中  $ \\angle EDF = \\angle ACB = 90^\\circ $， $ \\angle E = 45^\\circ $， $ \\angle BAC = 30^\\circ $。保持三角板 ABC 不动，现将三角板 DEF 绕点 D 以每秒  $ 2^\\circ $ 的速度顺时针旋转，如图 2，设旋转时间为 t 秒，且  $ 0 \\leq t \\leq 180 $，则经过  $ \\underline{15} $ 秒边 BC 与三角板的一条直角边（边 DE，DF）平行。"
+          ],
+          "nearby_text_markdown": "图3\n\n图2\n\n图1\n\n13. 如图，BD 是  $ \\triangle ABC $ 的角平分线，延长 BD 至点 E，使 DE = AD，若  $ \\angle ADB = 60^\\circ $， $ \\angle BAC = 78^\\circ $，则  $ \\angle BEC = \\underline{108^\\circ} $。\n\n13. 如图，BD 是  $ \\triangle ABC $ 的角平分线，延长 BD 至点 E，使 DE = AD，若  $ \\angle ADB = 60^\\circ $， $ \\angle BAC = 78^\\circ $，则  $ \\angle BEC = \\underline{108^\\circ} $。\n\n14. 若  $ a $， $ b $ 满足  $ 2a^2 + b^2 + 2ab - 4a + 4 = 0 $，则  $ a + 3b $ 的值为  $ \\underline{-2} $。\n\n15. 如图，直线  $ GH \\parallel MN $，一副三角板按如图 1 摆放，其中  $ \\angle EDF = \\angle ACB = 90^\\circ $， $ \\angle E = 45^\\circ $， $ \\angle BAC = 30^\\circ $。保持三角板 ABC 不动，现将三角板 DEF 绕点 D 以每秒  $ 2^\\circ $ 的速度顺时针旋转，如图 2，设旋转时间为 t 秒，且  $ 0 \\leq t \\leq 180 $，则经过  $ \\underline{15} $ 秒边 BC 与三角板的一条直角边（边 DE，DF）平行。",
+          "question_no_hint": 13,
+          "image_base64": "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"
+        },
+        {
+          "candidate_id": "visual_8",
+          "page_index": 0,
+          "label": "image",
+          "bbox": [
+            879,
+            847,
+            190,
+            118
+          ],
+          "block_order": null,
+          "reading_index": null,
+          "caption_text": "15. 如图，直线  $ GH \\parallel MN $，一副三角板按如图 1 摆放，其中  $ \\angle EDF = \\angle ACB = 90^\\circ $， $ \\angle E = 45^\\circ $， $ \\angle BAC = 30^\\circ $。保持三角板 ABC 不动，现将三角板 DEF 绕点 D 以每秒  $ 2^\\circ $ 的速度顺时针旋转，如图 2，设旋转时间为 t 秒，且  $ 0 \\leq t \\leq 180 $，则经过  $ \\underline{15} $ 秒边 BC 与三角板的一条直角边（边 DE，DF）平行。",
+          "context_before_texts": [
+            "图3",
+            "图2",
+            "图1"
+          ],
+          "context_after_texts": [
+            "15. 如图，直线  $ GH \\parallel MN $，一副三角板按如图 1 摆放，其中  $ \\angle EDF = \\angle ACB = 90^\\circ $， $ \\angle E = 45^\\circ $， $ \\angle BAC = 30^\\circ $。保持三角板 ABC 不动，现将三角板 DEF 绕点 D 以每秒  $ 2^\\circ $ 的速度顺时针旋转，如图 2，设旋转时间为 t 秒，且  $ 0 \\leq t \\leq 180 $，则经过  $ \\underline{15} $ 秒边 BC 与三角板的一条直角边（边 DE，DF）平行。",
+            "三、解答题：（本题共7小题，共55分）。",
+            "16.（本题6分）计算："
+          ],
+          "nearby_text_markdown": "图3\n\n图2\n\n图1\n\n15. 如图，直线  $ GH \\parallel MN $，一副三角板按如图 1 摆放，其中  $ \\angle EDF = \\angle ACB = 90^\\circ $， $ \\angle E = 45^\\circ $， $ \\angle BAC = 30^\\circ $。保持三角板 ABC 不动，现将三角板 DEF 绕点 D 以每秒  $ 2^\\circ $ 的速度顺时针旋转，如图 2，设旋转时间为 t 秒，且  $ 0 \\leq t \\leq 180 $，则经过  $ \\underline{15} $ 秒边 BC 与三角板的一条直角边（边 DE，DF）平行。\n\n15. 如图，直线  $ GH \\parallel MN $，一副三角板按如图 1 摆放，其中  $ \\angle EDF = \\angle ACB = 90^\\circ $， $ \\angle E = 45^\\circ $， $ \\angle BAC = 30^\\circ $。保持三角板 ABC 不动，现将三角板 DEF 绕点 D 以每秒  $ 2^\\circ $ 的速度顺时针旋转，如图 2，设旋转时间为 t 秒，且  $ 0 \\leq t \\leq 180 $，则经过  $ \\underline{15} $ 秒边 BC 与三角板的一条直角边（边 DE，DF）平行。\n\n三、解答题：（本题共7小题，共55分）。\n\n16.（本题6分）计算：",
+          "question_no_hint": 15,
+          "image_base64": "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"
+        },
+        {
+          "candidate_id": "visual_9",
+          "page_index": 0,
+          "label": "image",
+          "bbox": [
+            665,
+            850,
+            192,
+            116
+          ],
+          "block_order": null,
+          "reading_index": null,
+          "caption_text": "图3",
+          "context_before_texts": [
+            "图3",
+            "图2",
+            "图1"
+          ],
+          "context_after_texts": [
+            "15. 如图，直线  $ GH \\parallel MN $，一副三角板按如图 1 摆放，其中  $ \\angle EDF = \\angle ACB = 90^\\circ $， $ \\angle E = 45^\\circ $， $ \\angle BAC = 30^\\circ $。保持三角板 ABC 不动，现将三角板 DEF 绕点 D 以每秒  $ 2^\\circ $ 的速度顺时针旋转，如图 2，设旋转时间为 t 秒，且  $ 0 \\leq t \\leq 180 $，则经过  $ \\underline{15} $ 秒边 BC 与三角板的一条直角边（边 DE，DF）平行。",
+            "三、解答题：（本题共7小题，共55分）。",
+            "16.（本题6分）计算："
+          ],
+          "nearby_text_markdown": "图3\n\n图2\n\n图1\n\n图3\n\n15. 如图，直线  $ GH \\parallel MN $，一副三角板按如图 1 摆放，其中  $ \\angle EDF = \\angle ACB = 90^\\circ $， $ \\angle E = 45^\\circ $， $ \\angle BAC = 30^\\circ $。保持三角板 ABC 不动，现将三角板 DEF 绕点 D 以每秒  $ 2^\\circ $ 的速度顺时针旋转，如图 2，设旋转时间为 t 秒，且  $ 0 \\leq t \\leq 180 $，则经过  $ \\underline{15} $ 秒边 BC 与三角板的一条直角边（边 DE，DF）平行。\n\n三、解答题：（本题共7小题，共55分）。\n\n16.（本题6分）计算：",
+          "question_no_hint": 15,
+          "image_base64": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAIBAQEBAQIBAQECAgICAgQDAgICAgUEBAMEBgUGBgYFBgYGBwkIBgcJBwYGCAsICQoKCgoKBggLDAsKDAkKCgr/2wBDAQICAgICAgUDAwUKBwYHCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgr/wAARCAB0AMADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD7f2rnGDSELyBjOOhp8SyXTiCztX3kgHfnH6VQuPFfguz1BdF1Dx5oMN4+3FlJqyLMNzbRmJyMZPGc59q4wLStITzHjn0qVck8frT5YfJnaCWHZInBQtkkYzuB6EY560iQszh4p0IByR3oAVRKWAYDGeeKl8hPU0u5uhQj3PalXAILTrjPPFACJCoYHJ61MFGeQKiLR7wEmU81ISF5LrxQBIFXqP50uM8U2JkddzTLx2pTJGBnDUABiUDIT9KjcqEJZWIxyq9T9PenCeJuCrY70o2L+9RnRV5Ln+EDvzigCPVtW0jwtpE+o65q9vZxwuiPdTviJmc4VV/2iSB7mrbxfZJ5II5g6gLtk7NkZ4/Cvkf9uj4ka/4+j0zwrotjqB8NaT440u3/ALbgKC21G7+0xmVMh+Qq5xxjNfXEvkSLA8BCxmCNhHLkbT5IHHqfpQA1uFJ9qiEmT1H5098qhdpBtA5OCP1xUSsXwYwMdyZc4oAfkHjNKqDI+U9fSgYJA80nPYAf/F0pKI2CSSOdpKD+vFADigxwKq6xrOkeHdAvPEus3Zt7SwtnnuZ+vloilmbAIJwATVj7UkTB5bfCj5m/fqeB1PWvNv2vPF+meBv2YfFepzX6o1xp32C0Xzo963FyDEDk5XA3A5IxT5WwNb4ZftIfAP4wa0nhn4ffEQX+qz2zXNpZy2TW7TwJ/rHQvneBg8dTXasT5pjCkge1fH/7NWgXtr+1h4X8JeJvE+leJovDHgRv7E1LRNiQ2JdwXilZMh5ecDkDPavr+38m7uNyuqmSYRRx7VLFicDjdzzQ00UlcVkVQdwx65pjW4LBwW45rlfEvxw8BeD/AImaB8INVtNabWvFEDXGkNDpw8pIlOGaVg52r79hzTvB3xq8C+PfiTr3wq8Pafra6t4bGNYe40sCCJsZA8zf3+lITVjiv2xvib4k+Ev7M/irx34U+1rqUEdvZW11bcGGW4mEDTD0KK25T2YA1xXxl8A/Br4XeCPA3wm8a/Be61258Xara2lj4mNyv2trtAk7XLSHMhAJ6AheOle8eJPCXhfxl4dvvB3jHSY9U0jUbWS21DTbonyriNzzu2kEHk4III7EVxXhL9mP4ZeFPFWh+MDquualdeGraWHQo9WvxPFZiTguo2jLgcBjjAHIbpQI0PiF4x/aA8L64mmeAf2ZY/EGkxwo9nqT+K4IGGYwnlkMjH86w5fit+1iE3J+xlChHOf+E3t8D64ir05JJVmMa48tm+bcoO4+vQYNTRwrHJ5gxnORhRQB5R/wtP8Aa/mUlP2VNGQY6TeNYx/7Rpq/EP8AbJk5i/ZY8LKP78njtCB78RZr1xj5hy4YnsTIajlQqjOZWGBkgYwaTdgPK18f/tvqf9G/Zq8EEd8+Nif/AGWpT42/bruI2Cfs8/D6EEcmbxiTj3wFyfwr1G0eZxvhcAD/AGRUp3swZm5ByGUYI9wRQncDyaPxN+3Y3yJ8JvhfHnj5vEtxn9EzUi6v+32TuHww+GIQfeZtevjgfTy+a9X3O3Msssn+/cOf/ZqTCg7kGwg5BXPH60wPLRrH7c8nB8GfCqPPZtT1An8tlV9QT9ufVbaXTp/Dnwl8m4jaOWGa91AB1YYIJKgDIOOo+or1uRnlUiVy2R1I5/SoGW3i+U2yMT/E5Ykf+PUAfLnxD+Ff7Unhf4T2+jaP+zF8L/E2jWGotdjQ9C1S6a4tbgnLXUUZk3SSL95VBySAAc1vfCX44/tQfGOGSx+GnjX4Yu9goTUtAuNL1JdR0tlGMSW0ziQ4x98MUGOeK+hLaaeO8M5nZQRtIT5Mr3B24yPxFcn8Wv2cPhD8fJItT8f6AsWu2vOneK9LmNlqVsRyv+kxDcyg4OHDrxyrDggHNxWH7ecqlh44+FKTRsBPEmnXrtBnoHzOMMey9/WnNpv7ernYvxH+GSMen/FP3OB9Qbrp9ay/+Eh/a6+AShPELP8AGfwlaqU/tKyVYPEVlAP+ekCkRXiouSDhXbGOCa7/AOD/AMdvhL8eLdx8NPFcc2oWvF/oF5GIby2f+48ThSGzxwpH+1QByv8AYX7eyRNJdfFf4XRqFy0n/CMzYUevE/8AKqV3on7a8M0UV/8AtBfDS3a4ZRbPceHWiEjk/KqrJcBmJOMDHNet+IdRk0fQ9W1iGRY7jS9NnukAQ71aONnG5cE4yOSAa+ffgP8Asx/C34+/DGw+Mf7QunN4s1zxJZtd3F3d6vMTYxl2i+z26o6FT0G5cOpORgjNNRbA7afwl+23GHY/H/wIgLAIf+EGZiT3IxKcqK5X4u+D/wBqS3+Huta98RPjx8P7/R9MsXvJrS58DnaQEJjjOZCN5YfLwRkjNbHwCk8RfC/4p+KP2Z7rxhf6po2m6XZat4Wv9SlMtzZQy53WkjDBII4XIyO+apfH7Vbj4rfEvwr+zHpkrfZjONb8YITuLW8bho4ZDjGCRwO+a0jaC1Azfgj8Ov2tNZ8B2fjez+L/AIQ8Hz63D9rOm6T4CUeUxcAM21x8pABAPGetei+E/h3+1ZpviiDVvG/7Stlq2mBl+12EfgaNPtEefmQMH+UkZGe2a721crFEhiXZDDHFtA2gomNq4XAIGPSnJJsJW3neNi+5GUD5T7cVm5cw07HzhrdnN8XP28tWtPC/xWOh2XgDwPFbJc2kcLq7SNmTCSRtgAZ3c9BWz+wQ0viDRvH3xP1bxVFrOqeIPHF3HdX8irHJNFDxEdpTA4GRjFe522m6RZ6vNrtpodjDd3AC3E0VkimRe4Y4y2e+adZWOlaZa/ZNH0WzsY2ZXeKzt1jUuFILEAdTmkDdykJCx27V59qUwhhtcgA9SBTRC7HbgjPGR2pzWDKpbz5OB3NAh4jjTasRJAIyWNS5B6Go7S2kIwDk9s1M0MkY/eEZ7YFACAZIHqaZMSp2AA545pyibcOB19KjnDmQA+tTIBYlmRhjaBntU4LE4O0VB5I7uaPs8TfK07KDwW6496SmouzQFggAEhxwKQeZuAIUc45FctrfxI+G/hbUE0bxV8R9J0i/ZPNNpqV2EYp2Y4zsB9T0ra0HUtD8S6FbeKPDGsxahYXkYNlf2koMNxhsPtfb82BnjirAvTeYjdVxUMm2XktinSWiSnmRvzpj2aRIZFYkqMjJoAUjeoReCOhqZUZ4uT90ZyGx/Kq0XmTrtbaAeCRU0dusfAdj+NAEyX9yjgh12gcRhAFz64GMn3OTXDfFP9nL4O/Gu8j1zxf4eay8QQEGx8VaLdNaajbsPukSrkMAcHa6spxyCMiu22J3qC70+G6ZQ0jbM/Ng9R3oA8oj1r9qv9nSMRa7an4x+GLNvNt9R0+28nxFpsK8nfAWEV2igEnbgtjAXmuN+DFhrWrXupf8MPftHeH00R7ya61DwB450qS4utEneQSOIl3RTxfMD8u6RfQivo6NZkCwxXsrKpHliZ9yxnsQnCjHr1rifiv+zr8IPjBfQa94o0efT/EFq4Nr4x8OOLbU7Zgcq6yLgPtOGCvlTjB4qozUQMz4d/DC3+A0Pir4tfFz4njW9duC114j8RXUe2OK2WFilvEgyyRjB5IJHXNY/wCx/wCEfEOtaPrP7QvjbTmi1Tx7P9ttGvIWRrawWTZDCAwyecNnpjrXkP7XGs/tK/BfwQfhv448V2njPwzc2E123imysWtNRtobXPmW16wKrLvOFGOoJGea9D+Hn7KFp8TPgVZ6z4y+J3iOPxRrGmW8ya9Dqk5XTX8sukKwBvLAIAHQ/WrnKLQH0Gz+VENkWCxxHu6Ff4qb5n+wv5VU0SIWemWukNq5vHtbSOCW5mPlbygxkDuT+uaubF9KxSsA3ew70gl55b9Kc0aspXHUUxbJCwAds545pgOEEYOQzcU8jIIPen7B6mkZAFJHXHFADFjVVIU49x1pBGF6MT/vUqiUsAduM0SHY4A9aAEG/PNKYUdhn86czcHgdPSow7A0AQMzCVolHI6U5kuNgMZG4dwDkflz+VMlIjm80HnPNSR2rSBvnfLjAAYg8+4OfyoSTd2B8t6jda/48/a9+JnxS0jwb4Z1TR9El07QdRk1+VZo47WFQ926A8Z27hjvX0V4c1f4UeEZ9I+DfhDVtKtJ4tIe+0nQ4LxC6WryYZo1C+pOQO1eDfH/AODPwM+F93Jo/g7wlqF54p8Z3zT2OhJrFy63F08gIvJo942ohwSDgEA1n6B8Cf8AhR/7UXwZ1rV9UOqeItc0zWINRuiBi3iEKSeQCMZClz1yeOtXK2gH1RGFJZW4IBxTJOUIx2qR0b7Q3HHejYvpUAVYmdWA2jGfSpx15p5VQOWNRoG8zp9M0ASBVHIGabJCJG3biPYU/IXiTr2xRQA3CxRkum4AHK+o9Kcsi28L3F5CkEMaGSRmG4eWBk7gOcYFKpkDAwjLg/KD3PauI+NGueKbXSbH4cfCHxJZaf4v1q9WSzsrrErXFkGH2iXa3UKu488cc0mru4GX8PNF0D4/+G/FPjjxh4luvE3hP4h2vkWWiala7VsLdCYJfLVxkMcl8jB3AEetTfDT4L/Er4f+GbL4eah+0JqGt+G9JVRp1vLpKpf7FJ2pNMrBHCj5chAQO7V6Dpmm2Oi6HZ6NpsFvGLaFVCW8YCKx/wBbheVGTk8AVM+WXaSgA/uwIP1AzVNpgRpvREjLsyxptAbBz7njrSjk0jkqpYDoKSKQuN23BHY0gJdg9TRsHqadEA4y3FO2L6UABVQDxTKk60hVQDxQAzPtTWiVm3E06igBrINp69KjWNmIGO9TUx5XSRSEyCwGMdfYUAVXSR7kRhGzuAAHBP0z/hXH/HH4z6d8DvDVps059V8Sa0/l+GvD9oczX5Y7RJtzmONWI3bjkjOMVd+NXxk8M/Anwwvi/wAUK8096/l6Lo8I3XN/N/CoT7wXdgZ469a4n4deCtJ+HCXn7Sn7VHiq1t/FF/IV3XRLR6RHjcsUYwWOVwAFGQ3rTUWwNn4BfA3VvCNze/Fb4r6muo+O9aAkvrgjP2W2b7sMI6IFBwxAzx1rF/aWkitPj58CtUiyFXxhqlrjGAfMswOT/wAAU/jXZfDP9o34F/F26k0P4cfE+yvrlQ7iwkU21xKi/fdI5ADIg7kc+griP2yri90nUPhLrsNqGk0z4tRQT542iWN0BP4IPzoaaA9tuCAxIHVe1RN90Y696lmklEhEiDLONuB227qh+4WfrkHikA2CQz27OwOd+2nS25MRFuD5gHyZPftTLIDa0Pbduz71YGQcjr2pN2AbYCK8Qxf8tkGZM9PwoliKHC802Ei0uvMjGC7YYn0q1dSRxxNcSISFUnC9TjsKE7gVUiedJEJC4U/MzYA47nnA964XwfpbeOPi1qnxN8UfDSzsxoVy2n+BNbgufOmnsiv71g2So5znAGRxV74+eNYvAvgFlm8N6nqI128i0kx6O4E9slyREZ+QcbQ+7OCOOh6VrfDH4ZeGvhD8PNM+HPhW2nSy0y0Qo1xOZXUyPvO8ngsSecAUwNx4YTI0kUQj3EF9nr7fXvSlFIORS0YJ6UARvbpsPzN09ar4aJwgXIJwSa0HiVIxIDnPaoXQP8+MYoAWCMbCc9s0tIkpA2gdaXHagB5RQMnA7DJxSeVIx2BCSegHeuY+NHjzWPhr8IfEfxH0O1t5rvRNOae1s7xTi4kClgnBB5xjgg89RXnms/tm6JoP7FWlftRX+gvcX+r+FYr600S1Vn828bbEU+9uVRJvB+bIGD2oA9n2qVyB645pgxnmqHw9n8Uax8OdF8R+NobS11DUNNinuY4G8uFS/wAwRC7HlV5bntWm62iKWXULRiBkKt5Hk+w+agBFjDkKqFsnGMGud+JnxH8LfB7wZd/EnxzdNb2NvMILKGNg095cn7kMS87izYXIBxnmr3jbx54M+HWiaj4m8Ya9bQ2Wl25lupTdx75MLu2IoJ3PxgDB5xXkfw28Na1+0L45s/2hvjNd29jpFhuHgLwrNdL5VpEDn7RKjE5dsZBYgD0oAvfB/wCGXinxl47b9p3466dG+uywn/hGdKbIh0K16ohQ7syyDADZ4Jziqnxh0vT/ABL+2X8MPBfjtfN0J/DWoT6Fp964WKfU4ZhgE4OZBGSdpBJOMA9K9j1HVtAnuxM+tac6YUBH1O3AAHqfM6fyrmPi34B+Efxn8PJ4a8fa3psjQ3ou7DU7LxBBDdWN0OlxBIsmUc8cDg4GauMkgON/bh8E+Bbv4Bah8QZfD2k6f4h8NywXHhbWLWzCXEV+Jg0Fuk4CswZlXMbBgenGazv207qbVvgd4E8aaxGFu7f4i+HLm7kU7fndkR8/8CkI/Crmnfsv/DSHxFYeIviT+0XqPjCHS/LOn6f4j8T2ssUJRcKzBXXJU4IY7iMZqj+3v4o8M6h+zZqNpYeKtBNxB4h0S4to7fVoHCiO+ikJwG7KtKTuB7xqIjNwJ2JHyny8HgjAX+tVhhztz14rOtviR8N7nSLG4T4haDtNlH5jSazAMMUBJHzdARTT8Rfhao3N8VfCwA5JPiKH/wCKqQNKyiAja4Oc79uMdqsYT1/Wuetvih8JIQ0B+LnhEKG3Fv8AhI7fj9afL8XPg6oLp8afCWByc+IIf8aTVwNqW3R1JVznHrT4StwixPJtVCNz7cgf41zifGv4JBws/wAZ/CXJ6L4kg/wrB+I37Q/wi8NeCtQuvCPx88G2viGa1lTR5bvW4THFcFSIXK45AcqfQ0JWAi8Hahb/ABU+ON58RvC3ji5j03wZPNoV/oH2TIub7ZuaVs9EVeQexr0yUmbdubh2DOF6MR0JrzL4a/HH4IeG/h9pi+Kv2gPAp1+W3Mmu3lr4hgj+0XDH5nk2nDPjj6cVrH9pz9mpOJ/2ifBg9x4iix/OmB2xQY4FCQtLGxjLbgDgKuTmuIf9p/8AZfCE/wDDR/gtuPurrcTE+wGefpV7T/jH8GvHPh7WZvAnxc0i+Gn6ZNLdXGhaiJZ7XEbHeFKYVhjI68igDsDDL5vlSxMwdEeONRhmUnG7moPKPlJ1diWDsDgJ6Aj1r5Z+Fvx8+KfiD4I6/wDAr4g+JriLxvYX+nLoGvwTBJbzTbqQvFOpbIfYvBwBzX1LY2B0/SLOzvrlbySKyhLztne8uBljtIGc+1AEMweP7q0+FldV3evzYqSUCUHK1DF+5fac/McdKAOI+Otr4h1Cw8KaHpvhO8v7HUPFlkdfntpFBt7VB5zPt28kSKM+qZFfOXi39mD44+GPgtB4CvPDk+rxR+PVi002b7YbDRBem5xt/v8AztnkLj+GvtWFDbSPJBIw3jDKW4Prx9OPxp7zSIZTFKyrJglFPy5HfGe9AHJfE74K/DH4w6Rp2hePPDs5tNMn8y1SK+lh2DyANuUIyM1xT/sQ/srgbf8AhB7yTPBJ1y7C/iQ5IH0r1sl5gqXEpcZ+bd396hnvYdDsrrWm0+edLGB5xa2i5kn2KW2IO7HGB7mgD44t/g78P/iN4h8b+BPh5+zr4UvLLwxrcmnR2ev+LryVtVuo4vMBQNJg54UbgVJODnpXtHhD9ir9nS58JafeeIvgRZ6fqsmnRS6lp8WoNNHG+/BVSp+UAdMVzX7HX7Omj6n4F0r4vfErw1qtp4vg8U32uXP2syAyzSuVTeu7BUJjjr65HFfQ0krurJJtZd25F2fc9MfSgDy2X9i39lJGUt8GrchmAI+1z/8AxdSr+xZ+yWD+7+CVlu/hZ5JTg/Qvg16TdySbUO8/eFPiVnG5pm+lAHmv/DFX7KkYZ1+BujOxHzAREF/bOePrXk3iz4L+Etb/AGjb74A/Cj9m7wDcW1n4YtdZubrX4bgqHlk2CIkTgDHrggda+p0gS4cW8sZdHO1k3AbgeCM9q+dfh5q3xy8GftDfFL4oah+zf4lvr/VdYhsfCt5EkXkJZRKCN3zEeVkZYkdM8UAW/wBnzwF+zJ8dbHXdP8Ufs3aDpfiXwnr8ul+ItIYmSJLiNNwlhYMB5RUcJgn3rvm/ZU/ZgjcOnwG8NcHP/HiT/wCzVU/Zi+CXiT4R6L4l1rx5cCXxR411yXWvEAtNsojcrhQSoAUBeDivR4x5Kn0H3ielAHAQfsxfszm4P/FifDH/AIK14q7D+zN+zREwKfAzwxkHg/2PHx+ddfu2zgKi8nBxU4ABztFAHHSfs8/s4Q8zfA7ws6D74/sKHJHcDC5r52+KWoeGfCvxf+IXgPwt4P8AhXpdl4K0CC9iTU9EjMt7ctE0jWoBO4FlG1cdGIORX1xKIxmVoA+3nyw23d7Z7fWvEf2e/gDqS/FT4lfE/wCO3wp01r/X/E6XOiahdypO7WCx7IkKEEFt3X2oA6f4L+E/hV8RPhP4f+Ims/ALw/pF5r2nrdT2ktgkjwzg7WjI2grlfmAOQAea6pfhF8HsgD4R+Gsk/eOjxZH6Vu3CHzRKVRXzndHCic4wTgDAyvHHagSMDkAUAYx+D3whxz8LPD2O/wDxJ4v/AImsT4p/CODUvhT4i0b4KeDfDeg6zrdoLaKZdMSAFCCsm9kwT8pJzXbfaZjxxzUjXEjytJu5eUsdo5UEYwue3rQB5R44/ZJ0fxf8QfhX8TY7+1stS+Gymx1a1t4meO9gCDy49wblVbJBOcV6rPEkJ2wIACfmAqZiXLF3JY4yw+UsR64pHA2HPpQBX2Acg9KgmhWRxKWbKnOAasHkYpPLVuCTzQBZpH+4fpRRQBAehqSOWSJN0bFT2YdRRRQAhk89BJKgLENk5PYcVB1oooAiviV2Af3hU8Pyxbh3FFFAAjBnCuoIJwQRwajvdTu5rRrqeTfJGhaJjxsx2GMcHuKKKAHtAs+nWkssjlpgxdt3dRkfrTZnMNrNcqBuiuNiccYMqj+RoooAbqB+z6ybJOUWGJwWJJyxGeanoooAB1FNjvZvtP3V3NIyNJtyxXHT6UUUAOnO4kmoxycUUUAPCAHNOT74+tFFAE9I/wBw/SiigCClXqPrRRQB/9k="
+        }
+      ],
+      "page_visual_candidate_count": 9
+    },
+    {
+      "question_id": "q2",
+      "bbox": [
+        72,
+        600,
+        639,
+        103
+      ],
+      "score": 1.0,
+      "layout_blocks": [
+        {
+          "label": "text",
+          "text": "12. 如图，正方形卡片 A 类，B 类和长方形卡片 C 类若干张，如果要拼一个长为  $ (3a+b) $，宽为  $ (a+3b) $ 的大长方形，则需要 C 类卡片张数为  $ \\underline{\\text{12}} $",
+          "bbox": [
+            73,
+            600,
+            617,
+            22
+          ],
+          "block_order": 9,
+          "reading_index": 10.0
+        },
+        {
+          "label": "text",
+          "text": "",
+          "bbox": [
+            72,
+            627,
+            639,
+            76
+          ],
+          "block_order": 10,
+          "reading_index": 11.0
+        }
+      ],
+      "question_no": 12,
+      "anchor_type": "strong",
+      "candidate_order": 1,
+      "reading_index": 10.0,
+      "layout_debug_dir": "D:\\02Code\\Cursor\\001工作区\\探索-作业试卷批改\\homework-grader\\backend\\storage\\layout_debug\\paddle_20260331-170123-494072_e5ed3b14",
+      "anchor_text": "12. 如图，正方形卡片 A 类，B 类和长方形卡片 C 类若干张，如果要拼一个长为  $ (3a+b) $，宽为  $ (a+3b) $ 的大长方形，则需要 C 类卡片张数为  $ \\underline{\\text{12}} $"
+    },
+    {
+      "question_id": "q3",
+      "bbox": [
+        67,
+        665,
+        951,
+        123
+      ],
+      "score": 1.0,
+      "layout_blocks": [
+        {
+          "label": "text",
+          "text": "13. 如图，BD 是  $ \\triangle ABC $ 的角平分线，延长 BD 至点 E，使 DE = AD，若  $ \\angle ADB = 60^\\circ $， $ \\angle BAC = 78^\\circ $，则  $ \\angle BEC = \\underline{108^\\circ} $。",
+          "bbox": [
+            67,
+            696,
+            677,
+            92
+          ],
+          "block_order": 11,
+          "reading_index": 12.0
+        },
+        {
+          "label": "image",
+          "text": "",
+          "bbox": [
+            767,
+            665,
+            251,
+            108
+          ],
+          "block_order": null,
+          "reading_index": 12.5
+        }
+      ],
+      "question_no": 13,
+      "anchor_type": "strong",
+      "candidate_order": 2,
+      "reading_index": 12.0,
+      "layout_debug_dir": "D:\\02Code\\Cursor\\001工作区\\探索-作业试卷批改\\homework-grader\\backend\\storage\\layout_debug\\paddle_20260331-170123-494072_e5ed3b14",
+      "anchor_text": "13. 如图，BD 是  $ \\triangle ABC $ 的角平分线，延长 BD 至点 E，使 DE = AD，若  $ \\angle ADB = 60^\\circ $， $ \\angle BAC = 78^\\circ $，则  $ \\angle BEC = \\underline{108^\\circ} $。"
+    },
+    {
+      "question_id": "q4",
+      "bbox": [
+        65,
+        785,
+        588,
+        43
+      ],
+      "score": 1.0,
+      "layout_blocks": [
+        {
+          "label": "text",
+          "text": "14. 若  $ a $， $ b $ 满足  $ 2a^2 + b^2 + 2ab - 4a + 4 = 0 $，则  $ a + 3b $ 的值为  $ \\underline{-2} $。",
+          "bbox": [
+            65,
+            785,
+            588,
+            43
+          ],
+          "block_order": 12,
+          "reading_index": 13.0
+        }
+      ],
+      "question_no": 14,
+      "anchor_type": "strong",
+      "candidate_order": 3,
+      "reading_index": 13.0,
+      "layout_debug_dir": "D:\\02Code\\Cursor\\001工作区\\探索-作业试卷批改\\homework-grader\\backend\\storage\\layout_debug\\paddle_20260331-170123-494072_e5ed3b14",
+      "anchor_text": "14. 若  $ a $， $ b $ 满足  $ 2a^2 + b^2 + 2ab - 4a + 4 = 0 $，则  $ a + 3b $ 的值为  $ \\underline{-2} $。"
+    },
+    {
+      "question_id": "q5",
+      "bbox": [
+        42,
+        831,
+        1027,
+        261
+      ],
+      "score": 1.0,
+      "layout_blocks": [
+        {
+          "label": "text",
+          "text": "15. 如图，直线  $ GH \\parallel MN $，一副三角板按如图 1 摆放，其中  $ \\angle EDF = \\angle ACB = 90^\\circ $， $ \\angle E = 45^\\circ $， $ \\angle BAC = 30^\\circ $。保持三角板 ABC 不动，现将三角板 DEF 绕点 D 以每秒  $ 2^\\circ $ 的速度顺时针旋转，如图 2，设旋转时间为 t 秒，且  $ 0 \\leq t \\leq 180 $，则经过  $ \\underline{15} $ 秒边 BC 与三角板的一条直角边（边 DE，DF）平行。",
+          "bbox": [
+            47,
+            831,
+            609,
+            218
+          ],
+          "block_order": 13,
+          "reading_index": 14.0
+        },
+        {
+          "label": "image",
+          "text": "",
+          "bbox": [
+            879,
+            847,
+            190,
+            118
+          ],
+          "block_order": null,
+          "reading_index": 14.5
+        },
+        {
+          "label": "image",
+          "text": "",
+          "bbox": [
+            665,
+            850,
+            192,
+            116
+          ],
+          "block_order": null,
+          "reading_index": 14.5
+        },
+        {
+          "label": "paragraph_title",
+          "text": "三、解答题：（本题共7小题，共55分）。",
+          "bbox": [
+            42,
+            1057,
+            420,
+            35
+          ],
+          "block_order": 14,
+          "reading_index": 15.0
+        }
+      ],
+      "question_no": 15,
+      "anchor_type": "strong",
+      "candidate_order": 4,
+      "reading_index": 14.0,
+      "layout_debug_dir": "D:\\02Code\\Cursor\\001工作区\\探索-作业试卷批改\\homework-grader\\backend\\storage\\layout_debug\\paddle_20260331-170123-494072_e5ed3b14",
+      "anchor_text": "15. 如图，直线  $ GH \\parallel MN $，一副三角板按如图 1 摆放，其中  $ \\angle EDF = \\angle ACB = 90^\\circ $， $ \\angle E = 45^\\circ $， $ \\angle BAC = 30^\\circ $。保持三角板 ABC 不动，现将三角板 DEF 绕点 D 以每秒  $ 2^\\circ $ 的速度顺时针旋转，如图 2，设旋转时间为 t 秒，且  $ 0 \\leq t \\leq 180 $，则经过  $ \\underline{15} $ 秒边 BC 与三角板的一条直角边（边 DE，DF）平行。"
+    },
+    {
+      "question_id": "q6",
+      "bbox": [
+        21,
+        1107,
+        789,
+        208
+      ],
+      "score": 1.0,
+      "layout_blocks": [
+        {
+          "label": "text",
+          "text": "16.（本题6分）计算：",
+          "bbox": [
+            38,
+            1107,
+            209,
+            29
+          ],
+          "block_order": 15,
+          "reading_index": 16.0
+        },
+        {
+          "label": "display_formula",
+          "text": " $$ \\begin{aligned}&(1)\\left(\\frac{1}{2}\\right)^{-2}-(\\pi-3)^{0}+|-2|+(-1)^{2003}；\\\\ & 原式 =4-1+2-1\\\\ &=4\\\\ \\end{aligned} $$ ",
+          "bbox": [
+            21,
+            1160,
+            315,
+            155
+          ],
+          "block_order": 16,
+          "reading_index": 17.0
+        },
+        {
+          "label": "display_formula",
+          "text": " $$ a\\cdot a^{3}+\\left(-2a^{2}\\right)^{3}+a^{8}\\div a^{2}. $$ ",
+          "bbox": [
+            558,
+            1167,
+            217,
+            38
+          ],
+          "block_order": 17,
+          "reading_index": 18.0
+        },
+        {
+          "label": "display_formula",
+          "text": " $$ \\begin{array}{l}  \\text{原式} = a^{4} + (-8a^{6}) + a^{6} \\\\ = a^{4} - 7a^{6} \\end{array} $$ ",
+          "bbox": [
+            525,
+            1205,
+            285,
+            98
+          ],
+          "block_order": 18,
+          "reading_index": 19.0
+        }
+      ],
+      "question_no": 16,
+      "anchor_type": "strong",
+      "candidate_order": 5,
+      "reading_index": 16.0,
+      "layout_debug_dir": "D:\\02Code\\Cursor\\001工作区\\探索-作业试卷批改\\homework-grader\\backend\\storage\\layout_debug\\paddle_20260331-170123-494072_e5ed3b14",
+      "anchor_text": "16.（本题6分）计算："
+    }
+  ]
+}

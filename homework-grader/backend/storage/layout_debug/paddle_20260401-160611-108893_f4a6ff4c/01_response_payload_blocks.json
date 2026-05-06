@@ -1,0 +1,517 @@
+{
+  "blocks": [
+    {
+      "label": "header_image",
+      "text": "",
+      "bbox_xyxy": [
+        327,
+        141,
+        448,
+        238
+      ],
+      "bbox": [
+        327,
+        141,
+        121,
+        97
+      ],
+      "block_order": null,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "header",
+      "text": "学科网\nWWW.ZXXK.COM",
+      "bbox_xyxy": [
+        455,
+        132,
+        757,
+        241
+      ],
+      "bbox": [
+        455,
+        132,
+        302,
+        109
+      ],
+      "block_order": null,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "header",
+      "text": "同步精品 上好课系列\nTONG BU JING PIN SHANG HAO KE XI LIE",
+      "bbox_xyxy": [
+        2177,
+        167,
+        2701,
+        280
+      ],
+      "bbox": [
+        2177,
+        167,
+        524,
+        113
+      ],
+      "block_order": null,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "image",
+      "text": "",
+      "bbox_xyxy": [
+        515,
+        483,
+        894,
+        600
+      ],
+      "bbox": [
+        515,
+        483,
+        379,
+        117
+      ],
+      "block_order": null,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "figure_title",
+      "text": "A",
+      "bbox_xyxy": [
+        691,
+        642,
+        742,
+        694
+      ],
+      "bbox": [
+        691,
+        642,
+        51,
+        52
+      ],
+      "block_order": null,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "image",
+      "text": "",
+      "bbox_xyxy": [
+        954,
+        385,
+        1359,
+        584
+      ],
+      "bbox": [
+        954,
+        385,
+        405,
+        199
+      ],
+      "block_order": null,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "image",
+      "text": "",
+      "bbox_xyxy": [
+        1412,
+        370,
+        1804,
+        580
+      ],
+      "bbox": [
+        1412,
+        370,
+        392,
+        210
+      ],
+      "block_order": null,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "figure_title",
+      "text": "B",
+      "bbox_xyxy": [
+        1133,
+        638,
+        1178,
+        688
+      ],
+      "bbox": [
+        1133,
+        638,
+        45,
+        50
+      ],
+      "block_order": null,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "image",
+      "text": "",
+      "bbox_xyxy": [
+        1850,
+        357,
+        2255,
+        576
+      ],
+      "bbox": [
+        1850,
+        357,
+        405,
+        219
+      ],
+      "block_order": null,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "figure_title",
+      "text": "C",
+      "bbox_xyxy": [
+        1584,
+        633,
+        1634,
+        684
+      ],
+      "bbox": [
+        1584,
+        633,
+        50,
+        51
+      ],
+      "block_order": null,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "figure_title",
+      "text": "D",
+      "bbox_xyxy": [
+        1997,
+        634,
+        2046,
+        684
+      ],
+      "bbox": [
+        1997,
+        634,
+        49,
+        50
+      ],
+      "block_order": null,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "text",
+      "text": "8. 如图所示，圆柱体的直径为 $ \\underline{1.20} $cm。",
+      "bbox_xyxy": [
+        501,
+        726,
+        1406,
+        793
+      ],
+      "bbox": [
+        501,
+        726,
+        905,
+        67
+      ],
+      "block_order": 1,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "image",
+      "text": "",
+      "bbox_xyxy": [
+        825,
+        841,
+        1338,
+        1197
+      ],
+      "bbox": [
+        825,
+        841,
+        513,
+        356
+      ],
+      "block_order": null,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "text",
+      "text": "9. 如图所示，小明用刻度尺测量铅笔长度时的正确读数方法是 $ \\underline{B} $（填“A”或“B”），铅笔的长度为 $ \\underline{7.4} $cm，他使用的刻度尺的量程是 $ \\underline{9cm} $。",
+      "bbox_xyxy": [
+        398,
+        1237,
+        2526,
+        1419
+      ],
+      "bbox": [
+        398,
+        1237,
+        2128,
+        182
+      ],
+      "block_order": 2,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "image",
+      "text": "",
+      "bbox_xyxy": [
+        1809,
+        1222,
+        1905,
+        1308
+      ],
+      "bbox": [
+        1809,
+        1222,
+        96,
+        86
+      ],
+      "block_order": null,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "image",
+      "text": "",
+      "bbox_xyxy": [
+        818,
+        1449,
+        1737,
+        1762
+      ],
+      "bbox": [
+        818,
+        1449,
+        919,
+        313
+      ],
+      "block_order": null,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "text",
+      "text": "10. 测量紧密排绕在铅笔上的细铜丝的直径，如图所示。以下说法中正确的是（D）",
+      "bbox_xyxy": [
+        484,
+        1805,
+        2284,
+        1874
+      ],
+      "bbox": [
+        484,
+        1805,
+        1800,
+        69
+      ],
+      "block_order": 3,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "image",
+      "text": "",
+      "bbox_xyxy": [
+        915,
+        1914,
+        1570,
+        2152
+      ],
+      "bbox": [
+        915,
+        1914,
+        655,
+        238
+      ],
+      "block_order": null,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "text",
+      "text": "A. 所用刻度尺的分度值为 1cm\nB. 读取图中刻度尺的示数时，视线应与尺面平行\nC. 测得图中细铜丝的总宽度为 18.90cm\nD. 实验中采用了累积法测量细铜丝的直径",
+      "bbox_xyxy": [
+        455,
+        2198,
+        1519,
+        2589
+      ],
+      "bbox": [
+        455,
+        2198,
+        1064,
+        391
+      ],
+      "block_order": 4,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "image",
+      "text": "",
+      "bbox_xyxy": [
+        357,
+        2634,
+        534,
+        2808
+      ],
+      "bbox": [
+        357,
+        2634,
+        177,
+        174
+      ],
+      "block_order": null,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "paragraph_title",
+      "text": "巩固提高综合练",
+      "bbox_xyxy": [
+        552,
+        2692,
+        989,
+        2773
+      ],
+      "bbox": [
+        552,
+        2692,
+        437,
+        81
+      ],
+      "block_order": 5,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "image",
+      "text": "",
+      "bbox_xyxy": [
+        1014,
+        2657,
+        1239,
+        2799
+      ],
+      "bbox": [
+        1014,
+        2657,
+        225,
+        142
+      ],
+      "block_order": null,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "text",
+      "text": "11. 测量跳远成绩时，下列测量工具合适的是（A）\nA. 分度值是 1cm 的 15m 的卷尺\nB. 分度值是 1mm 的米尺\nC. 分度值是 1cm 的 1.5m 的钢卷尺\nD. 分度值是 0.1mm 的游标卡尺",
+      "bbox_xyxy": [
+        383,
+        2853,
+        1611,
+        3420
+      ],
+      "bbox": [
+        383,
+        2853,
+        1228,
+        567
+      ],
+      "block_order": 6,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "text",
+      "text": "12. 如图所示，用 A、B 两把刻度尺测量同一木块的长度。则：A 刻度尺的分度值是___。B 刻",
+      "bbox_xyxy": [
+        361,
+        3459,
+        2641,
+        3556
+      ],
+      "bbox": [
+        361,
+        3459,
+        2280,
+        97
+      ],
+      "block_order": 7,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "footer_image",
+      "text": "",
+      "bbox_xyxy": [
+        841,
+        3704,
+        936,
+        3806
+      ],
+      "bbox": [
+        841,
+        3704,
+        95,
+        102
+      ],
+      "block_order": null,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "number",
+      "text": "2/5",
+      "bbox_xyxy": [
+        1297,
+        3630,
+        1392,
+        3686
+      ],
+      "bbox": [
+        1297,
+        3630,
+        95,
+        56
+      ],
+      "block_order": null,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    },
+    {
+      "label": "footer",
+      "text": "原创精品资源学科网独家享有版权，侵权必究！",
+      "bbox_xyxy": [
+        934,
+        3725,
+        2046,
+        3807
+      ],
+      "bbox": [
+        934,
+        3725,
+        1112,
+        82
+      ],
+      "block_order": null,
+      "score": null,
+      "source": "prunedResult.parsing_res_list"
+    }
+  ]
+}

@@ -1,0 +1,886 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>批改报告 — AI作业批改</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+
+<!-- 导航栏 -->
+<nav class="navbar">
+  <a class="logo" href="index.html">
+    <span class="logo-icon">📝</span>
+    AI作业批改
+  </a>
+  <div class="nav-links">
+    <a href="index.html">上传试卷</a>
+    <a href="history.html">历史记录</a>
+  </div>
+</nav>
+
+<div class="container">
+
+  <!-- 加载状态 -->
+  <div id="loadingState" style="text-align:center; padding:80px 20px;">
+    <div class="spinner" style="width:40px;height:40px;border-width:3px;margin:0 auto 16px;"></div>
+    <p style="color:var(--text-muted);">正在加载报告...</p>
+  </div>
+
+  <!-- 报告内容（隐藏，加载后显示）-->
+  <div id="reportContent" style="display:none;">
+
+    <!-- 顶部操作栏 -->
+    <div style="display:flex; align-items:center; gap:12px; margin-bottom:24px; flex-wrap:wrap;">
+      <a href="index.html" class="btn btn-ghost" style="padding:8px 16px; font-size:14px;">
+        ← 重新上传
+      </a>
+      <h1 style="font-size:22px; font-weight:700; flex:1;">批改报告</h1>
+      <button class="btn btn-outline" onclick="window.print()" style="font-size:14px;">
+        🖨️ 打印报告
+      </button>
+    </div>
+
+    <!-- 任务状态 -->
+    <div class="card" id="taskStatusCard" style="margin-bottom:20px;">
+      <h3 style="font-size:16px; font-weight:700; margin-bottom:8px;">任务进度</h3>
+      <div id="taskStatusText" style="color:var(--text-muted);">准备中...</div>
+    </div>
+
+    <!-- 原始试卷图（可折叠）-->
+    <div class="card" id="originalImageCard" style="margin-bottom:20px; display:none;">
+      <div style="display:flex; align-items:center; justify-content:space-between; cursor:pointer;"
+           onclick="toggleOriginal()">
+        <h3 style="font-size:15px; font-weight:600;">📄 原始试卷</h3>
+        <span id="originalChevron" style="font-size:18px; color:var(--text-muted);">▼</span>
+      </div>
+      <div id="originalImgWrap" style="margin-top:16px;">
+        <div id="originalImages" class="source-images"></div>
+      </div>
+    </div>
+
+    <!-- 整体报告概览 -->
+    <div class="card" id="overviewCard">
+      <h2 style="font-size:18px; font-weight:700; margin-bottom:20px;">📊 整体分析报告</h2>
+
+      <div class="report-header">
+        <!-- 环形图 -->
+        <div class="donut-chart" id="donutChart">
+          <svg width="140" height="140" viewBox="0 0 140 140">
+            <circle cx="70" cy="70" r="54" fill="none" stroke="#e2e8f0" stroke-width="16"/>
+            <circle id="donutArc" cx="70" cy="70" r="54" fill="none"
+                    stroke="#22c55e" stroke-width="16"
+                    stroke-dasharray="0 340" stroke-linecap="round"/>
+          </svg>
+          <div class="center-text">
+            <span class="center-pct" id="accuracyPct">-</span>
+            <span class="center-label">正确率</span>
+          </div>
+        </div>
+
+        <!-- 统计数据 -->
+        <div class="stats-grid">
+          <div class="stat-item correct">
+            <div class="stat-num" id="correctCount">-</div>
+            <div class="stat-label">✅ 正确</div>
+          </div>
+          <div class="stat-item wrong">
+            <div class="stat-num" id="wrongCount">-</div>
+            <div class="stat-label">❌ 错误</div>
+          </div>
+          <div class="stat-item partial">
+            <div class="stat-num" id="partialCount">-</div>
+            <div class="stat-label">🟡 部分正确</div>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top:16px; color:var(--text-muted); font-size:14px;" id="scoreSummary">-</div>
+
+      <!-- 错误类型 -->
+      <div style="margin-top:24px;">
+        <h4 style="font-size:14px; font-weight:600; color:var(--text-muted); margin-bottom:8px;">主要错误类型</h4>
+        <div class="tag-list" id="errorTypes">
+          <span style="color:var(--text-muted); font-size:14px;">暂无</span>
+        </div>
+      </div>
+
+      <!-- 薄弱知识点 -->
+      <div style="margin-top:16px;">
+        <h4 style="font-size:14px; font-weight:600; color:var(--text-muted); margin-bottom:8px;">薄弱知识点</h4>
+        <div class="tag-list" id="weakPoints">
+          <span style="color:var(--text-muted); font-size:14px;">暂无</span>
+        </div>
+      </div>
+
+      <div style="margin-top:16px;">
+        <h4 style="font-size:14px; font-weight:600; color:var(--text-muted); margin-bottom:8px;">知识点关系图</h4>
+        <div id="knowledgeGraph" class="knowledge-graph-wrap">
+          <span style="color:var(--text-muted); font-size:14px;">暂无</span>
+        </div>
+      </div>
+
+      <!-- 学习建议 -->
+      <div style="margin-top:16px;">
+        <h4 style="font-size:14px; font-weight:600; color:var(--text-muted); margin-bottom:8px;">学习建议</h4>
+        <div class="suggestion-box" id="suggestions">-</div>
+      </div>
+    </div>
+
+    <!-- 逐题批改详情 -->
+    <div style="margin-top:24px;">
+      <h2 style="font-size:18px; font-weight:700; margin-bottom:16px;">✍️ 逐题批改详情</h2>
+      <div id="questionsContainer">
+        <!-- 题目卡片由JS动态渲染 -->
+      </div>
+    </div>
+
+  </div><!-- /reportContent -->
+
+</div><!-- /container -->
+
+<!-- 图片放大 Modal -->
+<div class="modal-overlay" id="imgModal" onclick="closeModal()">
+  <div class="modal-stage" onclick="event.stopPropagation()">
+    <div class="modal-toolbar">
+      <button class="modal-toggle-btn" id="modalOverlayToggle" onclick="toggleModalOverlay()" style="display:none;">
+        隐藏检测框
+      </button>
+    </div>
+    <div class="modal-image-wrap" id="modalImageWrap">
+      <img class="modal-img" id="modalImg" src="" alt="" />
+      <div class="ocr-overlay-layer" id="modalOverlayLayer"></div>
+    </div>
+  </div>
+</div>
+
+<!-- Toast -->
+<div class="toast-wrap" id="toastWrap"></div>
+
+<script>
+  const API_BASE = location.origin;
+  const params = new URLSearchParams(location.search);
+  const taskId = params.get('task_id');
+  let pageState = null;
+  let eventSource = null;
+  let modalOverlayVisible = true;
+
+  if (!taskId) {
+    window.location.href = 'index.html';
+  }
+
+  // ── 页面初始化 ────────────────────────────────────────────────────────────
+  window.addEventListener('DOMContentLoaded', () => {
+    loadReport();
+  });
+
+  async function loadReport() {
+    try {
+      const resp = await fetch(`${API_BASE}/result/${taskId}/detail`);
+      if (!resp.ok) throw new Error('任务不存在');
+      const data = await resp.json();
+
+      if (data.status === 'failed') {
+        showError(data.message || '处理失败');
+        return;
+      }
+      pageState = normalizeTaskState(data);
+      renderReport(pageState);
+      if (pageState.status !== 'done') connectStream();
+    } catch (e) {
+      showError('加载失败：' + e.message);
+    }
+  }
+
+  function connectStream() {
+    if (eventSource) eventSource.close();
+    eventSource = new EventSource(`${API_BASE}/result/${taskId}/stream`);
+    eventSource.addEventListener('snapshot', (event) => {
+      pageState = normalizeTaskState(JSON.parse(event.data));
+      renderReport(pageState);
+    });
+    eventSource.addEventListener('split_done', (event) => {
+      const payload = JSON.parse(event.data);
+      pageState = {
+        ...(pageState || {}),
+        split_done: true,
+        questions: payload.questions || [],
+        status: payload.status || 'processing',
+      };
+      renderReport(pageState);
+    });
+    eventSource.addEventListener('question_done', (event) => {
+      const payload = JSON.parse(event.data);
+      if (!pageState) return;
+      upsertQuestion(payload.question);
+      pageState.progress = `已完成 ${payload.completed_questions}/${payload.total_questions} 道题`;
+      renderReport(pageState);
+    });
+    eventSource.addEventListener('report_done', (event) => {
+      pageState = normalizeTaskState(JSON.parse(event.data));
+      renderReport(pageState);
+      if (eventSource) {
+        eventSource.close();
+        eventSource = null;
+      }
+    });
+    eventSource.addEventListener('task_failed', (event) => {
+      const payload = JSON.parse(event.data);
+      showError(payload.message || '处理失败');
+      if (eventSource) {
+        eventSource.close();
+        eventSource = null;
+      }
+    });
+    eventSource.onerror = () => {
+      document.getElementById('taskStatusText').textContent = '流式连接已断开，正在等待重连...';
+    };
+  }
+
+  // ── 渲染报告 ──────────────────────────────────────────────────────────────
+  function renderReport(data) {
+    document.getElementById('loadingState').style.display = 'none';
+    document.getElementById('reportContent').style.display = 'block';
+
+    const report = data.report || {};
+    const questions = data.questions || [];
+    document.getElementById('taskStatusText').textContent = buildTaskStatusText(data);
+
+    // 原始图片
+    const sourceImages = Array.isArray(data.source_images) ? data.source_images : [];
+    if (sourceImages.length || data.original_image_base64) {
+      document.getElementById('originalImageCard').style.display = 'block';
+      document.getElementById('originalImages').innerHTML = renderSourceImages(
+        sourceImages,
+        data.original_image_base64,
+        data.questions || []
+      );
+    }
+
+    // 正确率环形图
+    const accuracyStr = report.accuracy || '0%';
+    const accuracyNum = parseInt(accuracyStr) || 0;
+    document.getElementById('accuracyPct').textContent = accuracyStr;
+
+    const circumference = 2 * Math.PI * 54;
+    const arc = document.getElementById('donutArc');
+    arc.style.strokeDasharray = `${circumference * accuracyNum / 100} ${circumference}`;
+    arc.style.stroke = accuracyNum >= 80 ? '#22c55e' : accuracyNum >= 60 ? '#f97316' : '#ef4444';
+
+    // 统计数字
+    document.getElementById('correctCount').textContent = report.correct_count ?? '-';
+    document.getElementById('wrongCount').textContent = report.wrong_count ?? '-';
+    document.getElementById('partialCount').textContent = report.partial_count ?? '-';
+    document.getElementById('scoreSummary').textContent =
+      `按小题计分：已得 ${report.earned_score ?? 0} / ${report.total_items ?? 0} 分，共 ${report.total_questions ?? questions.length} 道题`;
+
+    // 错误类型
+    const errorTypes = report.error_types || [];
+    document.getElementById('errorTypes').innerHTML = errorTypes.length
+      ? errorTypes.map(t => `<span class="tag error">${t}</span>`).join('')
+      : '<span style="color:var(--text-muted); font-size:14px;">无</span>';
+
+    // 薄弱知识点
+    const weakPoints = report.weak_points || [];
+    document.getElementById('weakPoints').innerHTML = weakPoints.length
+      ? weakPoints.map(p => `<span class="tag weak">${p}</span>`).join('')
+      : '<span style="color:var(--text-muted); font-size:14px;">无</span>';
+
+    document.getElementById('knowledgeGraph').innerHTML =
+      renderKnowledgeGraph(report.weak_knowledge_graph || {});
+
+    // 学习建议
+    document.getElementById('suggestions').innerHTML =
+      renderRichText(report.weak_knowledge_suggestions || report.suggestions || '暂无建议');
+
+    // 逐题详情
+    const container = document.getElementById('questionsContainer');
+    if (!data.split_done) {
+      container.innerHTML = '<div class="empty-state"><div class="empty-icon">⏳</div><p>正在切分题目，请稍候...</p></div>';
+      return;
+    }
+    if (questions.length === 0) {
+      container.innerHTML = '<div class="empty-state"><div class="empty-icon">🔍</div><p>未检测到题目</p></div>';
+      return;
+    }
+    container.innerHTML = questions.map((q, idx) => renderQuestionCard(q, idx)).join('');
+    renderMath(document.getElementById('reportContent'));
+  }
+
+  function renderQuestionCard(q, idx) {
+    const grading = q.grading || {};
+    const referenceAnswer = q.reference_answer || {};
+    const modelSolution = q.model_solution || {};
+    const postAnalysis = q.post_analysis || {};
+    const knowledgeMapping = q.knowledge_mapping || {};
+    const isUnanswered = Boolean(q.is_unanswered);
+    const allowReferenceDisplay = q.allow_reference_display !== false && !isUnanswered;
+    const result = grading.result || '未知';
+    const pending = q.status === 'pending';
+    const resultClass = result === '正确' ? 'correct'
+      : result === '错误' ? 'error'
+      : result === '部分正确' ? 'partial' : 'unknown';
+    const headerBadge = result === '正确'
+      ? '<span class="qcard-status status-correct">✅ 正确</span>'
+      : result === '错误'
+      ? '<span class="qcard-status status-error">❌ 错误</span>'
+      : result === '部分正确'
+      ? '<span class="qcard-status status-partial">🟡 部分正确</span>'
+      : pending
+      ? '<span class="qcard-status status-pending">⏳ 待处理</span>'
+      : `<span class="qcard-status status-pending">${escHtml(result)}</span>`;
+
+    const questionImage = q.image_base64 || q.bbox_image_base64 || '';
+    const imgSection = questionImage
+      ? `<div class="qcard-section">
+           <div class="qcard-section-title">题图</div>
+           <img class="qcard-img" src="data:image/jpeg;base64,${questionImage}"
+                alt="${q.question_id}" onclick="openModal(this.src)" />
+         </div>`
+      : '';
+
+    const optionsSection = Array.isArray(q.options) && q.options.length
+      ? `<div class="qcard-section">
+           <div class="qcard-section-title">选项</div>
+           <div class="qcard-section-content math-content">${q.options.map((opt, i) => `${String.fromCharCode(65 + i)}. ${renderRichText(opt)}`).join('<br>')}</div>
+         </div>`
+      : '';
+
+    const metaSection = `
+      <div class="qcard-section">
+        <div class="qcard-section-title">题目信息</div>
+        <div class="qcard-section-content qcard-meta-grid">
+          <span class="meta-pill">学科：${escHtml(q.subject || '未知')}</span>
+          <span class="meta-pill">题型：${escHtml(q.question_type || '未识别')}</span>
+          <span class="meta-pill">来源页：第 ${Number(q.source_index || 0) + 1} 张</span>
+          <span class="meta-pill">参考来源：${escHtml(formatReferenceSource(referenceAnswer.source || grading.reference_source))}</span>
+        </div>
+      </div>`;
+
+    const errorReasonSection = allowReferenceDisplay && grading.error_reason
+      ? `<div class="grading-field">
+           <div class="field-label">❌ 错因分析</div>
+           <div class="field-value">${renderRichText(grading.error_reason)}</div>
+         </div>`
+      : '';
+
+    const gradingSummarySection = `
+      <div class="grading-result ${resultClass}">
+        <div class="grading-summary-head">
+          ${headerBadge}
+          <span class="grading-score">分值 ${grading.score ?? 0}/${grading.max_score ?? 1}</span>
+        </div>
+        <div class="grading-field">
+          <div class="field-label">小题判定</div>
+          <div class="field-value">${renderRichText(formatSubResults(grading.sub_results))}</div>
+        </div>
+        ${errorReasonSection}
+        ${allowReferenceDisplay && grading.suggestion && postAnalysis.type !== 'improvement' ? `<div class="grading-field">
+          <div class="field-label">改进建议</div>
+          <div class="field-value">${renderRichText(grading.suggestion)}</div>
+        </div>` : ''}
+      </div>`;
+
+    const postAnalysisTitle = postAnalysis.type === 'improvement' ? '改进建议' : '错题讲解';
+    const questionTitle = escHtml((q.question_text || '题目识别中...').substring(0, 80))
+      + ((q.question_text || '').length > 80 ? '...' : '');
+
+    return `
+    <div class="question-card" id="qcard-${q.question_id}">
+      <div class="qcard-header" onclick="toggleCard('${q.question_id}')">
+        <span class="qcard-qid">${q.question_id.toUpperCase()}</span>
+        ${headerBadge}
+        <span class="qcard-text">${questionTitle}</span>
+        <span class="qcard-chevron ${idx === 0 ? 'open' : ''}" id="chevron-${q.question_id}">▼</span>
+      </div>
+      <div class="qcard-body ${idx === 0 ? 'open' : ''}" id="body-${q.question_id}">
+        <div class="qtab-nav">
+          <button class="qtab-btn active" id="tab-btn-${q.question_id}-answer" onclick="switchCardTab('${q.question_id}','answer')">作答情况</button>
+          <button class="qtab-btn" id="tab-btn-${q.question_id}-analysis" onclick="switchCardTab('${q.question_id}','analysis')">深度解析</button>
+          <button class="qtab-btn" id="tab-btn-${q.question_id}-knowledge" onclick="switchCardTab('${q.question_id}','knowledge')">知识点映射</button>
+        </div>
+
+        <div class="qtab-panel active" id="tab-panel-${q.question_id}-answer">
+          ${imgSection}
+          ${metaSection}
+          <div class="qcard-section">
+            <div class="qcard-section-title">题干</div>
+            <div class="qcard-section-content math-content">${renderRichText(q.question_text || '（未识别）')}</div>
+          </div>
+          ${optionsSection}
+          <div class="qcard-section">
+            <div class="qcard-section-title">学生答案</div>
+            <div class="qcard-section-content math-content">${renderRichText(q.student_answer || '（未作答）')}</div>
+          </div>
+          ${gradingSummarySection}
+        </div>
+
+        <div class="qtab-panel" id="tab-panel-${q.question_id}-analysis">
+          ${!allowReferenceDisplay ? `<div class="qcard-section">
+            <div class="qcard-section-title">深度解析</div>
+            <div class="qcard-section-content">检测到学生未作答，已隐藏参考答案与题目分析。</div>
+          </div>` : ''}
+          ${allowReferenceDisplay && postAnalysis.content ? `<div class="qcard-section">
+            <div class="qcard-section-title">${postAnalysisTitle}</div>
+            <div class="qcard-section-content math-content">${renderRichText(postAnalysis.content)}</div>
+          </div>` : (allowReferenceDisplay ? '<div class="qcard-empty">暂无深度解析</div>' : '')}
+          ${allowReferenceDisplay ? `<div class="qcard-section">
+            <div class="qcard-section-title">AI参考解题</div>
+            <div class="qcard-section-content math-content">
+              <div><strong>参考答案：</strong>${formatAnswerValue(referenceAnswer.value || modelSolution.answer || '-')}</div>
+              <div style="margin-top:8px;"><strong>参考解析：</strong>${renderRichText(modelSolution.explanation || grading.explanation || '暂无')}</div>
+            </div>
+          </div>` : ''}
+        </div>
+
+        <div class="qtab-panel" id="tab-panel-${q.question_id}-knowledge">
+          ${renderQuestionKnowledgeMapping(knowledgeMapping)}
+        </div>
+      </div>
+    </div>`;
+  }
+
+  function toggleCard(qid) {
+    const body = document.getElementById('body-' + qid);
+    const chevron = document.getElementById('chevron-' + qid);
+    body.classList.toggle('open');
+    chevron.classList.toggle('open');
+  }
+
+  function switchCardTab(qid, tabId) {
+    const tabs = ['answer', 'analysis', 'knowledge'];
+    tabs.forEach((item) => {
+      const btn = document.getElementById(`tab-btn-${qid}-${item}`);
+      const panel = document.getElementById(`tab-panel-${qid}-${item}`);
+      if (btn) btn.classList.toggle('active', item === tabId);
+      if (panel) panel.classList.toggle('active', item === tabId);
+    });
+    const activePanel = document.getElementById(`tab-panel-${qid}-${tabId}`);
+    renderMath(activePanel);
+  }
+
+  function toggleOriginal() {
+    const wrap = document.getElementById('originalImgWrap');
+    const chevron = document.getElementById('originalChevron');
+    wrap.style.display = wrap.style.display === 'none' ? 'block' : 'none';
+    chevron.textContent = wrap.style.display === 'none' ? '▶' : '▼';
+  }
+
+  // ── 图片放大 ──────────────────────────────────────────────────────────────
+  function openModal(src) {
+    document.getElementById('modalOverlayToggle').style.display = 'none';
+    document.getElementById('modalOverlayLayer').innerHTML = '';
+    document.getElementById('modalImg').src = src;
+    document.getElementById('imgModal').classList.add('open');
+  }
+
+  function openOriginalModal(sourceIndex) {
+    const sourceImages = Array.isArray(pageState?.source_images) ? pageState.source_images : [];
+    const sourceItem = sourceImages.find(item => Number(item.source_index || 0) === Number(sourceIndex || 0));
+    if (!sourceItem || !sourceItem.image_base64) return;
+    const overlayBySource = collectSourceOverlays(pageState?.questions || []);
+    const items = overlayBySource.get(Number(sourceItem.source_index || 0)) || [];
+    modalOverlayVisible = true;
+    const overlayLayer = document.getElementById('modalOverlayLayer');
+    overlayLayer.classList.remove('is-hidden');
+    overlayLayer.innerHTML = renderOverlayBoxes(items, sourceItem);
+    document.getElementById('modalOverlayToggle').textContent = '隐藏检测框';
+    document.getElementById('modalOverlayToggle').style.display = 'inline-flex';
+    document.getElementById('modalImg').src = `data:image/jpeg;base64,${sourceItem.image_base64}`;
+    document.getElementById('imgModal').classList.add('open');
+  }
+
+  function toggleModalOverlay() {
+    modalOverlayVisible = !modalOverlayVisible;
+    const layer = document.getElementById('modalOverlayLayer');
+    const btn = document.getElementById('modalOverlayToggle');
+    layer.classList.toggle('is-hidden', !modalOverlayVisible);
+    btn.textContent = modalOverlayVisible ? '隐藏检测框' : '显示检测框';
+  }
+
+  function closeModal() {
+    document.getElementById('imgModal').classList.remove('open');
+  }
+
+  function showError(msg) {
+    document.getElementById('loadingState').innerHTML = `
+      <div style="text-align:center; padding:80px 20px;">
+        <div style="font-size:48px; margin-bottom:16px;">⚠️</div>
+        <p style="font-size:16px; color:var(--error);">${msg}</p>
+        <a href="index.html" class="btn btn-primary" style="margin-top:20px;">返回重新上传</a>
+      </div>`;
+  }
+
+  function escHtml(str) {
+    return String(str)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/\n/g, '<br>');
+  }
+
+  function maybeWrapLatexLine(line) {
+    const s = String(line ?? '').trim();
+    if (!s) return s;
+    if (s.includes('$')) return s;
+    // 常见 LaTeX 特征：命令、上下标、分式/根号等
+    const hasLatexToken = /\\[a-zA-Z]+|\\pm|\\frac|\\sqrt|\\times|\\cdot|\\div|\\ge|\\le|\\neq|\\approx|\\sum|\\int|\\left|\\right/.test(s);
+    const hasScript = /[\^_]/.test(s);
+    if (!(hasLatexToken || hasScript)) return s;
+
+    // 含大量自然语言时不强行整行包裹，避免 KaTeX 报错影响阅读
+    const hasCjk = /[\u4e00-\u9fff]/.test(s);
+    if (hasCjk && s.length > 28) return s;
+
+    return `$${s}$`;
+  }
+
+  function normalizeMathText(str) {
+    const raw = String(str ?? '');
+    // 按行处理：像 “\pm 1” 这种单行兜底成 $...$
+    return raw
+      .split(/\r?\n/)
+      .map(maybeWrapLatexLine)
+      .join('\n');
+  }
+
+  function renderRichText(str) {
+    const normalized = normalizeMathText(str || '-');
+    return escHtml(normalized);
+  }
+
+  function formatReferenceSource(source) {
+    if (source === 'ground_truth') return '标准答案';
+    if (source === 'model_pre_solve') return '模型预答';
+    return source || '未知';
+  }
+
+  function formatAnswerValue(value) {
+    if (Array.isArray(value)) {
+      return value.length ? value.map(v => escHtml(v)).join('；') : '-';
+    }
+    return escHtml(value || '-');
+  }
+
+  function formatSubResults(subResults) {
+    if (!Array.isArray(subResults) || !subResults.length) return '-';
+    if (subResults.length === 1) return subResults[0];
+    return subResults.map((item, i) => `第${i + 1}小题 ${item}`).join('；');
+  }
+
+  function renderQuestionKnowledgeMapping(mapping) {
+    if (!mapping || !mapping.status || mapping.status === 'abstain') {
+      return '<div class="qcard-empty" style="margin:0;">暂无稳定映射结果</div>';
+    }
+    const primaryPoints = Array.isArray(mapping.primary_points) ? mapping.primary_points : [];
+    const testingPoints = Array.isArray(mapping.testing_points) ? mapping.testing_points : [];
+    const evidence = Array.isArray(mapping.evidence) ? mapping.evidence : [];
+    const confidenceText = mapping.confidence === 'high' ? '高'
+      : mapping.confidence === 'medium' ? '中'
+      : '低';
+    return `
+      <div class="km-header">
+        <span class="km-badge km-badge-blue">置信度: ${confidenceText}</span>
+        <span class="km-badge km-badge-slate">状态: ${escHtml(mapping.status || 'unknown')}</span>
+      </div>
+
+      <div class="km-grid">
+        <div class="km-col">
+          <div class="km-section">
+            <h3 class="km-title">主知识点</h3>
+            <div class="km-tags">
+              ${primaryPoints.length
+                ? primaryPoints.map(point => `<span class="km-tag km-tag-yellow">${escHtml(point.name || point.id)}</span>`).join('')
+                : '<span style="color:var(--text-muted); font-size:13px;">暂无</span>'}
+            </div>
+          </div>
+          <div class="km-section">
+            <h3 class="km-title">测试点细项</h3>
+            <div class="km-tags">
+              ${testingPoints.length
+                ? testingPoints.map(point => `<span class="km-tag km-tag-slate">${escHtml(point.name || point.id)}</span>`).join('')
+                : '<span style="color:var(--text-muted); font-size:13px;">暂无</span>'}
+            </div>
+          </div>
+        </div>
+
+        <div class="km-col">
+          <div class="km-section">
+            <h3 class="km-title">匹配理由</h3>
+            <p class="km-reason">${renderRichText(mapping.reasoning_summary || '暂无')}</p>
+          </div>
+          <div class="km-section">
+            <h3 class="km-title">证据片段</h3>
+            <ul class="km-evidence-list">
+              ${evidence.length
+                ? evidence.map(item => `
+                  <li class="km-evidence-item">
+                    <span class="km-evidence-dot"></span>
+                    <span class="km-evidence-text">${escHtml(item)}</span>
+                  </li>
+                `).join('')
+                : '<li class="km-evidence-item"><span style="color:var(--text-muted); font-size:13px;">暂无</span></li>'}
+            </ul>
+          </div>
+        </div>
+      </div>`;
+  }
+
+  function renderKnowledgeGraph(graph) {
+    const nodes = Array.isArray(graph.nodes) ? graph.nodes : [];
+    const edges = Array.isArray(graph.edges) ? graph.edges : [];
+    if (!nodes.length) {
+      return '<span style="color:var(--text-muted); font-size:14px;">暂无可展示的关系图</span>';
+    }
+
+    let graphMarkup = '';
+    if (nodes.length) {
+      const roleColumns = {
+        prereq: 120,
+        weak: 360,
+        testing: 600
+      };
+      const groups = { prereq: [], weak: [], testing: [], other: [] };
+      nodes.forEach(node => {
+        const role = groups[node.role] ? node.role : 'other';
+        groups[role].push(node);
+      });
+      if (groups.other.length) {
+        groups.other.forEach(node => groups.weak.push({ ...node, role: 'weak' }));
+        groups.other = [];
+      }
+
+      const positions = {};
+      const cardWidth = 160;
+      const cardHeight = 52;
+      const yGap = 86;
+      const columns = ['prereq', 'weak', 'testing'];
+      const maxRows = Math.max(...columns.map(key => Math.max(groups[key].length, 1)));
+      const height = Math.max(220, maxRows * yGap + 60);
+
+      columns.forEach((role) => {
+        const columnNodes = groups[role];
+        const totalHeight = Math.max(columnNodes.length, 1) * yGap;
+        const startY = Math.max(32, (height - totalHeight) / 2);
+        columnNodes.forEach((node, idx) => {
+          positions[node.id] = {
+            x: roleColumns[role],
+            y: startY + idx * yGap
+          };
+        });
+      });
+
+      const lineMarkup = edges.map(edge => {
+        const source = positions[edge.source];
+        const target = positions[edge.target];
+        if (!source || !target) return '';
+        return `<line x1="${source.x + cardWidth}" y1="${source.y + cardHeight / 2}" x2="${target.x}" y2="${target.y + cardHeight / 2}" class="knowledge-graph-line" />`;
+      }).join('');
+
+      const nodeMarkup = nodes.map(node => {
+        const pos = positions[node.id];
+        if (!pos) return '';
+        const cls = node.role === 'weak' ? 'weak'
+          : node.role === 'prereq' ? 'prereq'
+          : 'testing';
+        const label = truncateText(node.label || node.raw_id || '-', 12);
+        const subLabel = node.role === 'weak' ? '薄弱点'
+          : node.role === 'prereq' ? '前置点'
+          : '测试点';
+        return `
+          <g transform="translate(${pos.x},${pos.y})">
+            <rect class="knowledge-graph-node ${cls}" width="${cardWidth}" height="${cardHeight}" rx="12" ry="12"></rect>
+            <text x="${cardWidth / 2}" y="22" text-anchor="middle" class="knowledge-graph-label">${escapeSvgText(label)}</text>
+            <text x="${cardWidth / 2}" y="39" text-anchor="middle" class="knowledge-graph-sublabel">${escapeSvgText(subLabel)}</text>
+          </g>
+        `;
+      }).join('');
+
+      graphMarkup = `
+        <div class="knowledge-graph-legend">
+          <span><i class="legend-dot weak"></i> 薄弱知识点</span>
+          <span><i class="legend-dot prereq"></i> 前置知识点</span>
+          <span><i class="legend-dot testing"></i> 测试点</span>
+        </div>
+        <svg class="knowledge-graph-svg" viewBox="0 0 760 ${height}">
+          ${lineMarkup}
+          ${nodeMarkup}
+        </svg>
+      `;
+    }
+
+    return `
+      ${graphMarkup || '<div class="knowledge-graph-detail-empty">暂无可展示的知识点关系图</div>'}
+    `;
+  }
+
+  function truncateText(text, maxLen) {
+    const value = String(text || '');
+    return value.length > maxLen ? `${value.slice(0, maxLen)}…` : value;
+  }
+
+  function escapeSvgText(text) {
+    return String(text || '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
+  }
+
+  function renderSourceImages(sourceImages, fallbackImage, questions) {
+    const items = sourceImages.length
+      ? sourceImages
+      : (fallbackImage ? [{ source_index: 0, image_base64: fallbackImage, file_name: '原始试卷' }] : []);
+    const overlayBySource = collectSourceOverlays(questions || []);
+    return items.map(item => `
+      <div class="source-image-item">
+        <div class="source-image-frame">
+          <img src="data:image/jpeg;base64,${item.image_base64}" alt="原始试卷-${item.source_index}" onclick="openOriginalModal(${Number(item.source_index || 0)})" />
+          <div class="ocr-overlay-layer">
+            ${renderOverlayBoxes(overlayBySource.get(Number(item.source_index || 0)) || [], item)}
+          </div>
+        </div>
+        <div class="source-image-meta">第 ${Number(item.source_index || 0) + 1} 张${item.file_name ? ` · ${escHtml(item.file_name)}` : ''}</div>
+        ${renderSourceQuestionPreviews(Number(item.source_index || 0), questions || [])}
+      </div>
+    `).join('');
+  }
+
+  function renderSourceQuestionPreviews(sourceIndex, questions) {
+    return '';
+  }
+
+  function collectSourceOverlays(questions) {
+    const bySource = new Map();
+    (Array.isArray(questions) ? questions : []).forEach((q, qIndex) => {
+      const sourceIndexes = Array.isArray(q.source_indexes) ? q.source_indexes : [];
+      const bboxParts = Array.isArray(q.bbox_parts) ? q.bbox_parts : [];
+      let merged = false;
+      if (sourceIndexes.length && bboxParts.length && sourceIndexes.length === bboxParts.length) {
+        sourceIndexes.forEach((sourceIdx, idx) => {
+          const bbox = bboxParts[idx];
+          if (!Array.isArray(bbox) || bbox.length < 4) return;
+          const key = Number(sourceIdx || 0);
+          if (!bySource.has(key)) bySource.set(key, []);
+          bySource.get(key).push({
+            bbox,
+            label: q.question_id || `q${qIndex + 1}`,
+            type: 'question'
+          });
+        });
+        merged = true;
+      }
+      const layoutBlocks = Array.isArray(q.layout_blocks) ? q.layout_blocks : [];
+      layoutBlocks.forEach((block) => {
+        if (!block || !Array.isArray(block.bbox) || block.bbox.length < 4) return;
+        const key = Number(block.source_index ?? q.source_index ?? 0);
+        if (!bySource.has(key)) bySource.set(key, []);
+        bySource.get(key).push({
+          bbox: block.bbox,
+          label: String(block.label || '').toLowerCase(),
+          type: 'block'
+        });
+      });
+      if (!merged && Array.isArray(q.bbox) && q.bbox.length >= 4) {
+        const key = Number(q.source_index || sourceIndexes[0] || 0);
+        if (!bySource.has(key)) bySource.set(key, []);
+        bySource.get(key).push({
+          bbox: q.bbox,
+          label: q.question_id || `q${qIndex + 1}`,
+          type: 'question'
+        });
+      }
+    });
+    return bySource;
+  }
+
+  function renderOverlayBoxes(items, sourceItem) {
+    const pageW = Number(sourceItem.page_width || 0);
+    const pageH = Number(sourceItem.page_height || 0);
+    if (!items.length || pageW <= 0 || pageH <= 0) return '';
+    return items.map((item, idx) => {
+      const [x, y, w, h] = item.bbox.map(v => Number(v || 0));
+      if (w <= 0 || h <= 0) return '';
+      const leftPct = (x / pageW) * 100;
+      const topPct = (y / pageH) * 100;
+      const widthPct = (w / pageW) * 100;
+      const heightPct = (h / pageH) * 100;
+      const cssClass = item.type === 'block' ? 'ocr-overlay-box block' : 'ocr-overlay-box';
+      const showLabel = item.type !== 'block' || ['image', 'formula'].includes(String(item.label || '').toLowerCase());
+      return `
+        <div class="${cssClass}"
+             style="left:${leftPct}%;top:${topPct}%;width:${widthPct}%;height:${heightPct}%;">
+          ${showLabel ? `<span class="ocr-overlay-label ${item.type === 'block' ? 'block' : ''}">${escHtml(item.label || `q${idx + 1}`)}</span>` : ''}
+        </div>`;
+    }).join('');
+  }
+
+  function buildTaskStatusText(data) {
+    if (data.status === 'done') return '全部题目已完成，报告已生成。';
+    if (!data.split_done) return data.progress || '正在切分题目，请稍候...';
+    const completed = (data.questions || []).filter(q => q.status && q.status !== 'pending').length;
+    const total = (data.questions || []).length;
+    return `${data.progress || '正在处理'} 当前已完成 ${completed}/${total} 道题。`;
+  }
+
+  function upsertQuestion(question) {
+    if (!pageState) return;
+    const questions = Array.isArray(pageState.questions) ? pageState.questions.slice() : [];
+    const idx = questions.findIndex(item => item.question_id === question.question_id);
+    if (idx >= 0) {
+      questions[idx] = { ...questions[idx], ...question };
+    } else {
+      questions.push(question);
+    }
+    questions.sort((a, b) => {
+      if ((a.source_index || 0) !== (b.source_index || 0)) {
+        return (a.source_index || 0) - (b.source_index || 0);
+      }
+      return String(a.question_id).localeCompare(String(b.question_id), 'zh-Hans-CN', { numeric: true });
+    });
+    pageState.questions = questions;
+  }
+
+  function normalizeTaskState(data) {
+    return {
+      task_id: data.task_id,
+      status: data.status || 'processing',
+      progress: data.progress || data.progress_msg || '处理中...',
+      split_done: Boolean(data.split_done),
+      report_done: Boolean(data.report_done),
+      source_images: Array.isArray(data.source_images) ? data.source_images : [],
+      original_image_base64: data.original_image_base64 || '',
+      report: data.report || {},
+      questions: Array.isArray(data.questions) ? data.questions : [],
+    };
+  }
+
+  function renderMath(rootEl) {
+    if (!rootEl || typeof renderMathInElement !== 'function') return;
+    renderMathInElement(rootEl, {
+      delimiters: [
+        { left: '$$', right: '$$', display: true },
+        { left: '$', right: '$', display: false }
+      ],
+      throwOnError: false
+    });
+  }
+
+  function showToast(msg, type = 'info') {
+    const wrap = document.getElementById('toastWrap');
+    const el = document.createElement('div');
+    el.className = `toast ${type}`;
+    el.textContent = msg;
+    wrap.appendChild(el);
+    setTimeout(() => el.remove(), 4000);
+  }
+</script>
+
+</body>
+</html>

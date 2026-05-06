@@ -1,0 +1,9 @@
+{
+  "main_graph_node_types": [
+    "KNOWLEDGE_POINT",
+    "NODE"
+  ],
+  "default_focus_type": "KNOWLEDGE_POINT",
+  "testing_point_strategy": "expand_on_click",
+  "notes": "TESTING_POINT 默认不在主图全量展示，仅在选中知识点后展示子图。"
+}

@@ -1,0 +1,8 @@
+{
+  "main_graph_node_types": [
+    "KNOWLEDGE_POINT",
+    "NODE"
+  ],
+  "default_focus_type": "KNOWLEDGE_POINT",
+  "testing_point_strategy": "expand_on_click"
+}

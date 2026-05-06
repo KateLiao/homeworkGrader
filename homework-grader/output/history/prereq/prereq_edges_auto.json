@@ -1,0 +1,694 @@
+[
+  {
+    "from_kp_id": "1795",
+    "from_kp_name": "江南开发的原因",
+    "to_kp_id": "1796",
+    "to_kp_name": "江南开发的表现、影响",
+    "confidence": 0.9382,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.59"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "105461",
+    "from_kp_name": "孝文帝改革的背景",
+    "to_kp_id": "1800",
+    "to_kp_name": "孝文帝改革的措施",
+    "confidence": 0.9625,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.75"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "105461",
+    "from_kp_name": "孝文帝改革的背景",
+    "to_kp_id": "1801",
+    "to_kp_name": "孝文帝改革的影响",
+    "confidence": 0.9625,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.75"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "2063",
+    "from_kp_name": "洋务运动的背景、目的",
+    "to_kp_id": "2064",
+    "to_kp_name": "洋务运动的内容",
+    "confidence": 0.9382,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.59"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "2063",
+    "from_kp_name": "洋务运动的背景、目的",
+    "to_kp_id": "2066",
+    "to_kp_name": "洋务运动的评价",
+    "confidence": 0.9382,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.59"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "2064",
+    "from_kp_name": "洋务运动的内容",
+    "to_kp_id": "2066",
+    "to_kp_name": "洋务运动的评价",
+    "confidence": 0.9571,
+    "source": "rule",
+    "evidence": [
+      "operation_to_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.71"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "2072",
+    "from_kp_name": "戊戌变法的性质和影响",
+    "to_kp_id": "107650",
+    "to_kp_name": "戊戌变法的评价",
+    "confidence": 0.9382,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.59"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "2085",
+    "from_kp_name": "新文化运动的背景",
+    "to_kp_id": "105551",
+    "to_kp_name": "新文化运动的内容",
+    "confidence": 0.9625,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.75"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "2085",
+    "from_kp_name": "新文化运动的背景",
+    "to_kp_id": "105552",
+    "to_kp_name": "新文化运动的意义",
+    "confidence": 0.9625,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.75"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "105563",
+    "from_kp_name": "抗日战争胜利的原因",
+    "to_kp_id": "105564",
+    "to_kp_name": "抗日战争胜利的伟大意义",
+    "confidence": 0.955,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.70"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "2471",
+    "from_kp_name": "英国资产阶级革命的背景",
+    "to_kp_id": "2473",
+    "to_kp_name": "英国资产阶级革命的影响",
+    "confidence": 0.9727,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.82"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "2475",
+    "from_kp_name": "美国独立战争的背景",
+    "to_kp_id": "2477",
+    "to_kp_name": "美国独立战争的内容及影响",
+    "confidence": 0.95,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.67"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "2523",
+    "from_kp_name": "南北战争的背景",
+    "to_kp_id": "52643",
+    "to_kp_name": "南北战争的影响",
+    "confidence": 0.9571,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.71"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "2549",
+    "from_kp_name": "一战的背景",
+    "to_kp_id": "2551",
+    "to_kp_name": "一战的影响",
+    "confidence": 0.94,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.60"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "1708",
+    "from_kp_name": "百家争鸣的背景",
+    "to_kp_id": "105425",
+    "to_kp_name": "百家争鸣的影响",
+    "confidence": 0.8357,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.71"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "105428",
+    "from_kp_name": "墨子与墨家",
+    "to_kp_id": "105429",
+    "to_kp_name": "庄子与道家",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "1695",
+    "from_kp_name": "先秦的天文、历法成就",
+    "to_kp_id": "1696",
+    "to_kp_name": "先秦的医学成就",
+    "confidence": 0.7853,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.59"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "52680",
+    "from_kp_name": "陆上丝绸之路",
+    "to_kp_id": "52681",
+    "to_kp_name": "海上丝绸之路",
+    "confidence": 0.8833,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.83"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "105461",
+    "from_kp_name": "孝文帝改革的背景",
+    "to_kp_id": "105462",
+    "to_kp_name": "孝文帝改革的进程",
+    "confidence": 0.85,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.75"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "1800",
+    "from_kp_name": "孝文帝改革的措施",
+    "to_kp_id": "105462",
+    "to_kp_name": "孝文帝改革的进程",
+    "confidence": 0.85,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.75"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "1800",
+    "from_kp_name": "孝文帝改革的措施",
+    "to_kp_id": "1801",
+    "to_kp_name": "孝文帝改革的影响",
+    "confidence": 0.85,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.75"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "105462",
+    "from_kp_name": "孝文帝改革的进程",
+    "to_kp_id": "1801",
+    "to_kp_name": "孝文帝改革的影响",
+    "confidence": 0.85,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.75"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "1920",
+    "from_kp_name": "元朝的建立",
+    "to_kp_id": "106559",
+    "to_kp_name": "元朝的统一",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "1920",
+    "from_kp_name": "元朝的建立",
+    "to_kp_id": "106561",
+    "to_kp_name": "元朝的统治",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "106559",
+    "from_kp_name": "元朝的统一",
+    "to_kp_id": "106561",
+    "to_kp_name": "元朝的统治",
+    "confidence": 0.87,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "1904",
+    "from_kp_name": "辽宋夏金元时期农业的发展",
+    "to_kp_id": "1906",
+    "to_kp_name": "辽宋夏金元时期商业的繁荣",
+    "confidence": 0.85,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.75"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "2032",
+    "from_kp_name": "鸦片战争的背景",
+    "to_kp_id": "52627",
+    "to_kp_name": "鸦片战争的经过",
+    "confidence": 0.8357,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.71"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "2032",
+    "from_kp_name": "鸦片战争的背景",
+    "to_kp_id": "2033",
+    "to_kp_name": "鸦片战争失败的原因",
+    "confidence": 0.8,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "52627",
+    "from_kp_name": "鸦片战争的经过",
+    "to_kp_id": "2033",
+    "to_kp_name": "鸦片战争失败的原因",
+    "confidence": 0.8,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "105524",
+    "from_kp_name": "《南京条约》的内容",
+    "to_kp_id": "105525",
+    "to_kp_name": "《南京条约》的附件",
+    "confidence": 0.8611,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.78"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "105550",
+    "from_kp_name": "第二次鸦片战争的背景",
+    "to_kp_id": "2036",
+    "to_kp_name": "第二次鸦片战争的起因",
+    "confidence": 0.87,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "105550",
+    "from_kp_name": "第二次鸦片战争的背景",
+    "to_kp_id": "2037",
+    "to_kp_name": "第二次鸦片战争的经过",
+    "confidence": 0.87,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "2036",
+    "from_kp_name": "第二次鸦片战争的起因",
+    "to_kp_id": "2037",
+    "to_kp_name": "第二次鸦片战争的经过",
+    "confidence": 0.87,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "105535",
+    "from_kp_name": "中法战争的经过",
+    "to_kp_id": "105536",
+    "to_kp_name": "中法战争的影响",
+    "confidence": 0.8357,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.71"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "2048",
+    "from_kp_name": "《马关条约》的签订",
+    "to_kp_id": "107644",
+    "to_kp_name": "《马关条约》的影响",
+    "confidence": 0.8611,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.78"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "2071",
+    "from_kp_name": "戊戌变法的经过",
+    "to_kp_id": "2072",
+    "to_kp_name": "戊戌变法的性质和影响",
+    "confidence": 0.7853,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.59"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "2071",
+    "from_kp_name": "戊戌变法的经过",
+    "to_kp_id": "107650",
+    "to_kp_name": "戊戌变法的评价",
+    "confidence": 0.8357,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.71"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "105551",
+    "from_kp_name": "新文化运动的内容",
+    "to_kp_id": "105552",
+    "to_kp_name": "新文化运动的意义",
+    "confidence": 0.85,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.75"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "105498",
+    "from_kp_name": "五四运动的爆发",
+    "to_kp_id": "105500",
+    "to_kp_name": "五四运动的历史意义",
+    "confidence": 0.8,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "105561",
+    "from_kp_name": "中共坚持抗战",
+    "to_kp_id": "105562",
+    "to_kp_name": "全民坚持抗战",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "2471",
+    "from_kp_name": "英国资产阶级革命的背景",
+    "to_kp_id": "2472",
+    "to_kp_name": "英国资产阶级革命的经过",
+    "confidence": 0.8773,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.82"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "2472",
+    "from_kp_name": "英国资产阶级革命的经过",
+    "to_kp_id": "2473",
+    "to_kp_name": "英国资产阶级革命的影响",
+    "confidence": 0.8773,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.82"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "2493",
+    "from_kp_name": "第一次工业革命的兴起",
+    "to_kp_id": "2497",
+    "to_kp_name": "第一次工业革命的新发明与新能源",
+    "confidence": 0.806,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.64"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "2493",
+    "from_kp_name": "第一次工业革命的兴起",
+    "to_kp_id": "52642",
+    "to_kp_name": "第一次工业革命的特点、影响",
+    "confidence": 0.8283,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.70"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "2523",
+    "from_kp_name": "南北战争的背景",
+    "to_kp_id": "2524",
+    "to_kp_name": "南北战争的经过",
+    "confidence": 0.8357,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.71"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "2524",
+    "from_kp_name": "南北战争的经过",
+    "to_kp_id": "52643",
+    "to_kp_name": "南北战争的影响",
+    "confidence": 0.8357,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.71"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "2538",
+    "from_kp_name": "第二次工业革命中的发现和发明",
+    "to_kp_id": "2544",
+    "to_kp_name": "第二次工业革命的特点与影响",
+    "confidence": 0.787,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.59"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "2549",
+    "from_kp_name": "一战的背景",
+    "to_kp_id": "2550",
+    "to_kp_name": "一战的经过",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "2550",
+    "from_kp_name": "一战的经过",
+    "to_kp_id": "2551",
+    "to_kp_name": "一战的影响",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "2575",
+    "from_kp_name": "俄国二月革命",
+    "to_kp_id": "2577",
+    "to_kp_name": "俄国十月革命的过程",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "2649",
+    "from_kp_name": "20世纪50-60年代美国经济的发展",
+    "to_kp_id": "2651",
+    "to_kp_name": "20世纪70—80年代美国经济的发展",
+    "confidence": 0.9,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.88"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "2649",
+    "from_kp_name": "20世纪50-60年代美国经济的发展",
+    "to_kp_id": "2652",
+    "to_kp_name": "20世纪90年代美国经济",
+    "confidence": 0.8534,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.76"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "2651",
+    "from_kp_name": "20世纪70—80年代美国经济的发展",
+    "to_kp_id": "2652",
+    "to_kp_name": "20世纪90年代美国经济",
+    "confidence": 0.8534,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.76"
+    ],
+    "status": "review_needed"
+  }
+]

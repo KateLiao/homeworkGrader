@@ -1,0 +1,4102 @@
+[
+  {
+    "kp_id": "5",
+    "kp_name": "化学研究对象",
+    "chapter_id": "chemistry_node_5",
+    "book_id": "chemistry_node_1",
+    "section_title": "化学研究对象",
+    "full_path_title": "走进化学 / 化学研究对象",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "6",
+    "kp_name": "化学发展史",
+    "chapter_id": "chemistry_node_6",
+    "book_id": "chemistry_node_1",
+    "section_title": "化学发展史",
+    "full_path_title": "走进化学 / 化学发展史",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "6",
+    "kp_name": "化学发展史",
+    "chapter_id": "chemistry_node_2",
+    "book_id": "chemistry_node_1",
+    "section_title": "走进化学",
+    "full_path_title": "走进化学",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "5",
+    "kp_name": "化学研究对象",
+    "chapter_id": "chemistry_node_2",
+    "book_id": "chemistry_node_1",
+    "section_title": "走进化学",
+    "full_path_title": "走进化学",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "9",
+    "kp_name": "化学变化和物理变化",
+    "chapter_id": "chemistry_node_9",
+    "book_id": "chemistry_node_1",
+    "section_title": "化学变化和物理变化",
+    "full_path_title": "物质的变化和性质 / 化学变化和物理变化",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "12",
+    "kp_name": "化学性质和物理性质",
+    "chapter_id": "chemistry_node_12",
+    "book_id": "chemistry_node_1",
+    "section_title": "化学性质和物理性质",
+    "full_path_title": "物质的变化和性质 / 化学性质和物理性质",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "12",
+    "kp_name": "化学性质和物理性质",
+    "chapter_id": "chemistry_node_8",
+    "book_id": "chemistry_node_1",
+    "section_title": "物质的变化和性质",
+    "full_path_title": "物质的变化和性质",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "9",
+    "kp_name": "化学变化和物理变化",
+    "chapter_id": "chemistry_node_8",
+    "book_id": "chemistry_node_1",
+    "section_title": "物质的变化和性质",
+    "full_path_title": "物质的变化和性质",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "26",
+    "kp_name": "置换反应",
+    "chapter_id": "chemistry_node_20",
+    "book_id": "chemistry_node_1",
+    "section_title": "四种基本反应类型",
+    "full_path_title": "化学反应及质量守恒定律 / 四种基本反应类型",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "23",
+    "kp_name": "复分解反应",
+    "chapter_id": "chemistry_node_20",
+    "book_id": "chemistry_node_1",
+    "section_title": "四种基本反应类型",
+    "full_path_title": "化学反应及质量守恒定律 / 四种基本反应类型",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "22",
+    "kp_name": "分解反应",
+    "chapter_id": "chemistry_node_20",
+    "book_id": "chemistry_node_1",
+    "section_title": "四种基本反应类型",
+    "full_path_title": "化学反应及质量守恒定律 / 四种基本反应类型",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "21",
+    "kp_name": "化合反应",
+    "chapter_id": "chemistry_node_20",
+    "book_id": "chemistry_node_1",
+    "section_title": "四种基本反应类型",
+    "full_path_title": "化学反应及质量守恒定律 / 四种基本反应类型",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "27",
+    "kp_name": "氧化反应",
+    "chapter_id": "chemistry_node_27",
+    "book_id": "chemistry_node_1",
+    "section_title": "氧化反应",
+    "full_path_title": "化学反应及质量守恒定律 / 氧化反应",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "14",
+    "kp_name": "催化剂",
+    "chapter_id": "chemistry_node_14",
+    "book_id": "chemistry_node_1",
+    "section_title": "催化剂",
+    "full_path_title": "化学反应及质量守恒定律 / 催化剂",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "489",
+    "kp_name": "爆炸",
+    "chapter_id": "chemistry_node_478",
+    "book_id": "chemistry_node_1",
+    "section_title": "燃烧和灭火",
+    "full_path_title": "化学反应及质量守恒定律 / 燃烧和灭火",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "485",
+    "kp_name": "灭火",
+    "chapter_id": "chemistry_node_478",
+    "book_id": "chemistry_node_1",
+    "section_title": "燃烧和灭火",
+    "full_path_title": "化学反应及质量守恒定律 / 燃烧和灭火",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "479",
+    "kp_name": "燃烧",
+    "chapter_id": "chemistry_node_478",
+    "book_id": "chemistry_node_1",
+    "section_title": "燃烧和灭火",
+    "full_path_title": "化学反应及质量守恒定律 / 燃烧和灭火",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "38",
+    "kp_name": "质量守恒定律的应用",
+    "chapter_id": "chemistry_node_33",
+    "book_id": "chemistry_node_1",
+    "section_title": "质量守恒定律",
+    "full_path_title": "化学反应及质量守恒定律 / 质量守恒定律",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "34",
+    "kp_name": "质量守恒定律分析",
+    "chapter_id": "chemistry_node_33",
+    "book_id": "chemistry_node_1",
+    "section_title": "质量守恒定律",
+    "full_path_title": "化学反应及质量守恒定律 / 质量守恒定律",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "42",
+    "kp_name": "化学方程式",
+    "chapter_id": "chemistry_node_42",
+    "book_id": "chemistry_node_1",
+    "section_title": "化学方程式",
+    "full_path_title": "化学反应及质量守恒定律 / 化学方程式",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "56",
+    "kp_name": "化学方程式有关计算",
+    "chapter_id": "chemistry_node_42",
+    "book_id": "chemistry_node_1",
+    "section_title": "化学方程式",
+    "full_path_title": "化学反应及质量守恒定律 / 化学方程式",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "42",
+    "kp_name": "化学方程式",
+    "chapter_id": "chemistry_node_19",
+    "book_id": "chemistry_node_1",
+    "section_title": "化学反应及质量守恒定律",
+    "full_path_title": "化学反应及质量守恒定律",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "56",
+    "kp_name": "化学方程式有关计算",
+    "chapter_id": "chemistry_node_19",
+    "book_id": "chemistry_node_1",
+    "section_title": "化学反应及质量守恒定律",
+    "full_path_title": "化学反应及质量守恒定律",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "38",
+    "kp_name": "质量守恒定律的应用",
+    "chapter_id": "chemistry_node_19",
+    "book_id": "chemistry_node_1",
+    "section_title": "化学反应及质量守恒定律",
+    "full_path_title": "化学反应及质量守恒定律",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "34",
+    "kp_name": "质量守恒定律分析",
+    "chapter_id": "chemistry_node_19",
+    "book_id": "chemistry_node_1",
+    "section_title": "化学反应及质量守恒定律",
+    "full_path_title": "化学反应及质量守恒定律",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "489",
+    "kp_name": "爆炸",
+    "chapter_id": "chemistry_node_19",
+    "book_id": "chemistry_node_1",
+    "section_title": "化学反应及质量守恒定律",
+    "full_path_title": "化学反应及质量守恒定律",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "485",
+    "kp_name": "灭火",
+    "chapter_id": "chemistry_node_19",
+    "book_id": "chemistry_node_1",
+    "section_title": "化学反应及质量守恒定律",
+    "full_path_title": "化学反应及质量守恒定律",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "479",
+    "kp_name": "燃烧",
+    "chapter_id": "chemistry_node_19",
+    "book_id": "chemistry_node_1",
+    "section_title": "化学反应及质量守恒定律",
+    "full_path_title": "化学反应及质量守恒定律",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "14",
+    "kp_name": "催化剂",
+    "chapter_id": "chemistry_node_19",
+    "book_id": "chemistry_node_1",
+    "section_title": "化学反应及质量守恒定律",
+    "full_path_title": "化学反应及质量守恒定律",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "27",
+    "kp_name": "氧化反应",
+    "chapter_id": "chemistry_node_19",
+    "book_id": "chemistry_node_1",
+    "section_title": "化学反应及质量守恒定律",
+    "full_path_title": "化学反应及质量守恒定律",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "26",
+    "kp_name": "置换反应",
+    "chapter_id": "chemistry_node_19",
+    "book_id": "chemistry_node_1",
+    "section_title": "化学反应及质量守恒定律",
+    "full_path_title": "化学反应及质量守恒定律",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "23",
+    "kp_name": "复分解反应",
+    "chapter_id": "chemistry_node_19",
+    "book_id": "chemistry_node_1",
+    "section_title": "化学反应及质量守恒定律",
+    "full_path_title": "化学反应及质量守恒定律",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "22",
+    "kp_name": "分解反应",
+    "chapter_id": "chemistry_node_19",
+    "book_id": "chemistry_node_1",
+    "section_title": "化学反应及质量守恒定律",
+    "full_path_title": "化学反应及质量守恒定律",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "21",
+    "kp_name": "化合反应",
+    "chapter_id": "chemistry_node_19",
+    "book_id": "chemistry_node_1",
+    "section_title": "化学反应及质量守恒定律",
+    "full_path_title": "化学反应及质量守恒定律",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "42",
+    "kp_name": "化学方程式",
+    "chapter_id": "chemistry_node_1",
+    "book_id": "chemistry_node_1",
+    "section_title": "物质的化学变化",
+    "full_path_title": "物质的化学变化",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "56",
+    "kp_name": "化学方程式有关计算",
+    "chapter_id": "chemistry_node_1",
+    "book_id": "chemistry_node_1",
+    "section_title": "物质的化学变化",
+    "full_path_title": "物质的化学变化",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "38",
+    "kp_name": "质量守恒定律的应用",
+    "chapter_id": "chemistry_node_1",
+    "book_id": "chemistry_node_1",
+    "section_title": "物质的化学变化",
+    "full_path_title": "物质的化学变化",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "34",
+    "kp_name": "质量守恒定律分析",
+    "chapter_id": "chemistry_node_1",
+    "book_id": "chemistry_node_1",
+    "section_title": "物质的化学变化",
+    "full_path_title": "物质的化学变化",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "489",
+    "kp_name": "爆炸",
+    "chapter_id": "chemistry_node_1",
+    "book_id": "chemistry_node_1",
+    "section_title": "物质的化学变化",
+    "full_path_title": "物质的化学变化",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "485",
+    "kp_name": "灭火",
+    "chapter_id": "chemistry_node_1",
+    "book_id": "chemistry_node_1",
+    "section_title": "物质的化学变化",
+    "full_path_title": "物质的化学变化",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "479",
+    "kp_name": "燃烧",
+    "chapter_id": "chemistry_node_1",
+    "book_id": "chemistry_node_1",
+    "section_title": "物质的化学变化",
+    "full_path_title": "物质的化学变化",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "14",
+    "kp_name": "催化剂",
+    "chapter_id": "chemistry_node_1",
+    "book_id": "chemistry_node_1",
+    "section_title": "物质的化学变化",
+    "full_path_title": "物质的化学变化",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "27",
+    "kp_name": "氧化反应",
+    "chapter_id": "chemistry_node_1",
+    "book_id": "chemistry_node_1",
+    "section_title": "物质的化学变化",
+    "full_path_title": "物质的化学变化",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "26",
+    "kp_name": "置换反应",
+    "chapter_id": "chemistry_node_1",
+    "book_id": "chemistry_node_1",
+    "section_title": "物质的化学变化",
+    "full_path_title": "物质的化学变化",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "23",
+    "kp_name": "复分解反应",
+    "chapter_id": "chemistry_node_1",
+    "book_id": "chemistry_node_1",
+    "section_title": "物质的化学变化",
+    "full_path_title": "物质的化学变化",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "22",
+    "kp_name": "分解反应",
+    "chapter_id": "chemistry_node_1",
+    "book_id": "chemistry_node_1",
+    "section_title": "物质的化学变化",
+    "full_path_title": "物质的化学变化",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "21",
+    "kp_name": "化合反应",
+    "chapter_id": "chemistry_node_1",
+    "book_id": "chemistry_node_1",
+    "section_title": "物质的化学变化",
+    "full_path_title": "物质的化学变化",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "12",
+    "kp_name": "化学性质和物理性质",
+    "chapter_id": "chemistry_node_1",
+    "book_id": "chemistry_node_1",
+    "section_title": "物质的化学变化",
+    "full_path_title": "物质的化学变化",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "9",
+    "kp_name": "化学变化和物理变化",
+    "chapter_id": "chemistry_node_1",
+    "book_id": "chemistry_node_1",
+    "section_title": "物质的化学变化",
+    "full_path_title": "物质的化学变化",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "6",
+    "kp_name": "化学发展史",
+    "chapter_id": "chemistry_node_1",
+    "book_id": "chemistry_node_1",
+    "section_title": "物质的化学变化",
+    "full_path_title": "物质的化学变化",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "5",
+    "kp_name": "化学研究对象",
+    "chapter_id": "chemistry_node_1",
+    "book_id": "chemistry_node_1",
+    "section_title": "物质的化学变化",
+    "full_path_title": "物质的化学变化",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "80",
+    "kp_name": "分子、原子的关系",
+    "chapter_id": "chemistry_node_75",
+    "book_id": "chemistry_node_65",
+    "section_title": "分子",
+    "full_path_title": "构成物质的微粒 / 分子",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "76",
+    "kp_name": "物质的微粒性",
+    "chapter_id": "chemistry_node_75",
+    "book_id": "chemistry_node_65",
+    "section_title": "分子",
+    "full_path_title": "构成物质的微粒 / 分子",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "91",
+    "kp_name": "原子核外电子排布",
+    "chapter_id": "chemistry_node_83",
+    "book_id": "chemistry_node_65",
+    "section_title": "原子",
+    "full_path_title": "构成物质的微粒 / 原子",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "84",
+    "kp_name": "原子的构成",
+    "chapter_id": "chemistry_node_83",
+    "book_id": "chemistry_node_65",
+    "section_title": "原子",
+    "full_path_title": "构成物质的微粒 / 原子",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "99",
+    "kp_name": "离子",
+    "chapter_id": "chemistry_node_99",
+    "book_id": "chemistry_node_65",
+    "section_title": "离子",
+    "full_path_title": "构成物质的微粒 / 离子",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "99",
+    "kp_name": "离子",
+    "chapter_id": "chemistry_node_74",
+    "book_id": "chemistry_node_65",
+    "section_title": "构成物质的微粒",
+    "full_path_title": "构成物质的微粒",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "91",
+    "kp_name": "原子核外电子排布",
+    "chapter_id": "chemistry_node_74",
+    "book_id": "chemistry_node_65",
+    "section_title": "构成物质的微粒",
+    "full_path_title": "构成物质的微粒",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "84",
+    "kp_name": "原子的构成",
+    "chapter_id": "chemistry_node_74",
+    "book_id": "chemistry_node_65",
+    "section_title": "构成物质的微粒",
+    "full_path_title": "构成物质的微粒",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "80",
+    "kp_name": "分子、原子的关系",
+    "chapter_id": "chemistry_node_74",
+    "book_id": "chemistry_node_65",
+    "section_title": "构成物质的微粒",
+    "full_path_title": "构成物质的微粒",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "76",
+    "kp_name": "物质的微粒性",
+    "chapter_id": "chemistry_node_74",
+    "book_id": "chemistry_node_65",
+    "section_title": "构成物质的微粒",
+    "full_path_title": "构成物质的微粒",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "107",
+    "kp_name": "元素",
+    "chapter_id": "chemistry_node_107",
+    "book_id": "chemistry_node_65",
+    "section_title": "元素",
+    "full_path_title": "化学元素 / 元素",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "113",
+    "kp_name": "常见元素名称及符号",
+    "chapter_id": "chemistry_node_113",
+    "book_id": "chemistry_node_65",
+    "section_title": "常见元素名称及符号",
+    "full_path_title": "化学元素 / 常见元素名称及符号",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "118",
+    "kp_name": "元素周期表简介",
+    "chapter_id": "chemistry_node_118",
+    "book_id": "chemistry_node_65",
+    "section_title": "元素周期表简介",
+    "full_path_title": "化学元素 / 元素周期表简介",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "118",
+    "kp_name": "元素周期表简介",
+    "chapter_id": "chemistry_node_105",
+    "book_id": "chemistry_node_65",
+    "section_title": "化学元素",
+    "full_path_title": "化学元素",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "113",
+    "kp_name": "常见元素名称及符号",
+    "chapter_id": "chemistry_node_105",
+    "book_id": "chemistry_node_65",
+    "section_title": "化学元素",
+    "full_path_title": "化学元素",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "107",
+    "kp_name": "元素",
+    "chapter_id": "chemistry_node_105",
+    "book_id": "chemistry_node_65",
+    "section_title": "化学元素",
+    "full_path_title": "化学元素",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "139",
+    "kp_name": "化合价",
+    "chapter_id": "chemistry_node_126",
+    "book_id": "chemistry_node_65",
+    "section_title": "化学式与化合价",
+    "full_path_title": "物质组成的表示 / 化学式与化合价",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "132",
+    "kp_name": "化学式的简单计算",
+    "chapter_id": "chemistry_node_126",
+    "book_id": "chemistry_node_65",
+    "section_title": "化学式与化合价",
+    "full_path_title": "物质组成的表示 / 化学式与化合价",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "127",
+    "kp_name": "化学式",
+    "chapter_id": "chemistry_node_126",
+    "book_id": "chemistry_node_65",
+    "section_title": "化学式与化合价",
+    "full_path_title": "物质组成的表示 / 化学式与化合价",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "147",
+    "kp_name": "物质的量",
+    "chapter_id": "chemistry_node_147",
+    "book_id": "chemistry_node_65",
+    "section_title": "物质的量",
+    "full_path_title": "物质组成的表示 / 物质的量",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "147",
+    "kp_name": "物质的量",
+    "chapter_id": "chemistry_node_125",
+    "book_id": "chemistry_node_65",
+    "section_title": "物质组成的表示",
+    "full_path_title": "物质组成的表示",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "139",
+    "kp_name": "化合价",
+    "chapter_id": "chemistry_node_125",
+    "book_id": "chemistry_node_65",
+    "section_title": "物质组成的表示",
+    "full_path_title": "物质组成的表示",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "132",
+    "kp_name": "化学式的简单计算",
+    "chapter_id": "chemistry_node_125",
+    "book_id": "chemistry_node_65",
+    "section_title": "物质组成的表示",
+    "full_path_title": "物质组成的表示",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "127",
+    "kp_name": "化学式",
+    "chapter_id": "chemistry_node_125",
+    "book_id": "chemistry_node_65",
+    "section_title": "物质组成的表示",
+    "full_path_title": "物质组成的表示",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "147",
+    "kp_name": "物质的量",
+    "chapter_id": "chemistry_node_65",
+    "book_id": "chemistry_node_65",
+    "section_title": "物质的组成与结构",
+    "full_path_title": "物质的组成与结构",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "139",
+    "kp_name": "化合价",
+    "chapter_id": "chemistry_node_65",
+    "book_id": "chemistry_node_65",
+    "section_title": "物质的组成与结构",
+    "full_path_title": "物质的组成与结构",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "132",
+    "kp_name": "化学式的简单计算",
+    "chapter_id": "chemistry_node_65",
+    "book_id": "chemistry_node_65",
+    "section_title": "物质的组成与结构",
+    "full_path_title": "物质的组成与结构",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "127",
+    "kp_name": "化学式",
+    "chapter_id": "chemistry_node_65",
+    "book_id": "chemistry_node_65",
+    "section_title": "物质的组成与结构",
+    "full_path_title": "物质的组成与结构",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "118",
+    "kp_name": "元素周期表简介",
+    "chapter_id": "chemistry_node_65",
+    "book_id": "chemistry_node_65",
+    "section_title": "物质的组成与结构",
+    "full_path_title": "物质的组成与结构",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "113",
+    "kp_name": "常见元素名称及符号",
+    "chapter_id": "chemistry_node_65",
+    "book_id": "chemistry_node_65",
+    "section_title": "物质的组成与结构",
+    "full_path_title": "物质的组成与结构",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "107",
+    "kp_name": "元素",
+    "chapter_id": "chemistry_node_65",
+    "book_id": "chemistry_node_65",
+    "section_title": "物质的组成与结构",
+    "full_path_title": "物质的组成与结构",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "99",
+    "kp_name": "离子",
+    "chapter_id": "chemistry_node_65",
+    "book_id": "chemistry_node_65",
+    "section_title": "物质的组成与结构",
+    "full_path_title": "物质的组成与结构",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "91",
+    "kp_name": "原子核外电子排布",
+    "chapter_id": "chemistry_node_65",
+    "book_id": "chemistry_node_65",
+    "section_title": "物质的组成与结构",
+    "full_path_title": "物质的组成与结构",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "84",
+    "kp_name": "原子的构成",
+    "chapter_id": "chemistry_node_65",
+    "book_id": "chemistry_node_65",
+    "section_title": "物质的组成与结构",
+    "full_path_title": "物质的组成与结构",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "80",
+    "kp_name": "分子、原子的关系",
+    "chapter_id": "chemistry_node_65",
+    "book_id": "chemistry_node_65",
+    "section_title": "物质的组成与结构",
+    "full_path_title": "物质的组成与结构",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "76",
+    "kp_name": "物质的微粒性",
+    "chapter_id": "chemistry_node_65",
+    "book_id": "chemistry_node_65",
+    "section_title": "物质的组成与结构",
+    "full_path_title": "物质的组成与结构",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "52464",
+    "kp_name": "无机物的分类",
+    "chapter_id": "chemistry_node_52464",
+    "book_id": "chemistry_node_152",
+    "section_title": "无机物的分类",
+    "full_path_title": "化学物质的多样性 / 无机物的分类",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "68",
+    "kp_name": "化学物质的多样性",
+    "chapter_id": "chemistry_node_68",
+    "book_id": "chemistry_node_152",
+    "section_title": "化学物质的多样性",
+    "full_path_title": "化学物质的多样性",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "52464",
+    "kp_name": "无机物的分类",
+    "chapter_id": "chemistry_node_68",
+    "book_id": "chemistry_node_152",
+    "section_title": "化学物质的多样性",
+    "full_path_title": "化学物质的多样性",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "155",
+    "kp_name": "空气的组成",
+    "chapter_id": "chemistry_node_155",
+    "book_id": "chemistry_node_152",
+    "section_title": "空气的组成",
+    "full_path_title": "空气 / 空气的组成",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "164",
+    "kp_name": "空气的应用",
+    "chapter_id": "chemistry_node_164",
+    "book_id": "chemistry_node_152",
+    "section_title": "空气的应用",
+    "full_path_title": "空气 / 空气的应用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "164",
+    "kp_name": "空气的应用",
+    "chapter_id": "chemistry_node_153",
+    "book_id": "chemistry_node_152",
+    "section_title": "空气",
+    "full_path_title": "空气",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "155",
+    "kp_name": "空气的组成",
+    "chapter_id": "chemistry_node_153",
+    "book_id": "chemistry_node_152",
+    "section_title": "空气",
+    "full_path_title": "空气",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "169",
+    "kp_name": "氧气的性质",
+    "chapter_id": "chemistry_node_169",
+    "book_id": "chemistry_node_152",
+    "section_title": "氧气的性质",
+    "full_path_title": "氧气 / 氧气的性质",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "174",
+    "kp_name": "氧气的化学性质",
+    "chapter_id": "chemistry_node_169",
+    "book_id": "chemistry_node_152",
+    "section_title": "氧气的性质",
+    "full_path_title": "氧气 / 氧气的性质",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "188",
+    "kp_name": "实验室制取氧气",
+    "chapter_id": "chemistry_node_186",
+    "book_id": "chemistry_node_152",
+    "section_title": "氧气的制取",
+    "full_path_title": "氧气 / 氧气的制取",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "187",
+    "kp_name": "工业制取氧气",
+    "chapter_id": "chemistry_node_186",
+    "book_id": "chemistry_node_152",
+    "section_title": "氧气的制取",
+    "full_path_title": "氧气 / 氧气的制取",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "188",
+    "kp_name": "实验室制取氧气",
+    "chapter_id": "chemistry_node_168",
+    "book_id": "chemistry_node_152",
+    "section_title": "氧气",
+    "full_path_title": "氧气",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "187",
+    "kp_name": "工业制取氧气",
+    "chapter_id": "chemistry_node_168",
+    "book_id": "chemistry_node_152",
+    "section_title": "氧气",
+    "full_path_title": "氧气",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "169",
+    "kp_name": "氧气的性质",
+    "chapter_id": "chemistry_node_168",
+    "book_id": "chemistry_node_152",
+    "section_title": "氧气",
+    "full_path_title": "氧气",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "174",
+    "kp_name": "氧气的化学性质",
+    "chapter_id": "chemistry_node_168",
+    "book_id": "chemistry_node_152",
+    "section_title": "氧气",
+    "full_path_title": "氧气",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "197",
+    "kp_name": "碳的单质",
+    "chapter_id": "chemistry_node_197",
+    "book_id": "chemistry_node_152",
+    "section_title": "碳的单质",
+    "full_path_title": "碳和碳的氧化物 / 碳的单质",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "205",
+    "kp_name": "碳单质的化学性质",
+    "chapter_id": "chemistry_node_205",
+    "book_id": "chemistry_node_152",
+    "section_title": "碳单质的化学性质",
+    "full_path_title": "碳和碳的氧化物 / 碳单质的化学性质",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "234",
+    "kp_name": "一氧化碳",
+    "chapter_id": "chemistry_node_211",
+    "book_id": "chemistry_node_152",
+    "section_title": "二氧化碳和一氧化碳",
+    "full_path_title": "碳和碳的氧化物 / 二氧化碳和一氧化碳",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "224",
+    "kp_name": "二氧化碳",
+    "chapter_id": "chemistry_node_211",
+    "book_id": "chemistry_node_152",
+    "section_title": "二氧化碳和一氧化碳",
+    "full_path_title": "碳和碳的氧化物 / 二氧化碳和一氧化碳",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "212",
+    "kp_name": "二氧化碳的制取",
+    "chapter_id": "chemistry_node_211",
+    "book_id": "chemistry_node_152",
+    "section_title": "二氧化碳和一氧化碳",
+    "full_path_title": "碳和碳的氧化物 / 二氧化碳和一氧化碳",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "234",
+    "kp_name": "一氧化碳",
+    "chapter_id": "chemistry_node_195",
+    "book_id": "chemistry_node_152",
+    "section_title": "碳和碳的氧化物",
+    "full_path_title": "碳和碳的氧化物",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "224",
+    "kp_name": "二氧化碳",
+    "chapter_id": "chemistry_node_195",
+    "book_id": "chemistry_node_152",
+    "section_title": "碳和碳的氧化物",
+    "full_path_title": "碳和碳的氧化物",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "212",
+    "kp_name": "二氧化碳的制取",
+    "chapter_id": "chemistry_node_195",
+    "book_id": "chemistry_node_152",
+    "section_title": "碳和碳的氧化物",
+    "full_path_title": "碳和碳的氧化物",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "205",
+    "kp_name": "碳单质的化学性质",
+    "chapter_id": "chemistry_node_195",
+    "book_id": "chemistry_node_152",
+    "section_title": "碳和碳的氧化物",
+    "full_path_title": "碳和碳的氧化物",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "197",
+    "kp_name": "碳的单质",
+    "chapter_id": "chemistry_node_195",
+    "book_id": "chemistry_node_152",
+    "section_title": "碳和碳的氧化物",
+    "full_path_title": "碳和碳的氧化物",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "253",
+    "kp_name": "合金",
+    "chapter_id": "chemistry_node_247",
+    "book_id": "chemistry_node_152",
+    "section_title": "金属材料",
+    "full_path_title": "金属和金属矿物 / 金属材料",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "248",
+    "kp_name": "几种重要的金属",
+    "chapter_id": "chemistry_node_247",
+    "book_id": "chemistry_node_152",
+    "section_title": "金属材料",
+    "full_path_title": "金属和金属矿物 / 金属材料",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "269",
+    "kp_name": "有关金属性质的计算",
+    "chapter_id": "chemistry_node_258",
+    "book_id": "chemistry_node_152",
+    "section_title": "金属的化学性质",
+    "full_path_title": "金属和金属矿物 / 金属的化学性质",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "264",
+    "kp_name": "金属活动顺序表及应用",
+    "chapter_id": "chemistry_node_258",
+    "book_id": "chemistry_node_152",
+    "section_title": "金属的化学性质",
+    "full_path_title": "金属和金属矿物 / 金属的化学性质",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "263",
+    "kp_name": "金属与盐溶液反应",
+    "chapter_id": "chemistry_node_258",
+    "book_id": "chemistry_node_152",
+    "section_title": "金属的化学性质",
+    "full_path_title": "金属和金属矿物 / 金属的化学性质",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "260",
+    "kp_name": "金属与酸反应",
+    "chapter_id": "chemistry_node_258",
+    "book_id": "chemistry_node_152",
+    "section_title": "金属的化学性质",
+    "full_path_title": "金属和金属矿物 / 金属的化学性质",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "259",
+    "kp_name": "金属与氧气反应",
+    "chapter_id": "chemistry_node_258",
+    "book_id": "chemistry_node_152",
+    "section_title": "金属的化学性质",
+    "full_path_title": "金属和金属矿物 / 金属的化学性质",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "286",
+    "kp_name": "金属资源的保护",
+    "chapter_id": "chemistry_node_276",
+    "book_id": "chemistry_node_152",
+    "section_title": "金属资源的利用和保护",
+    "full_path_title": "金属和金属矿物 / 金属资源的利用和保护",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "281",
+    "kp_name": "金属的冶炼",
+    "chapter_id": "chemistry_node_276",
+    "book_id": "chemistry_node_152",
+    "section_title": "金属资源的利用和保护",
+    "full_path_title": "金属和金属矿物 / 金属资源的利用和保护",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "277",
+    "kp_name": "金属矿物",
+    "chapter_id": "chemistry_node_276",
+    "book_id": "chemistry_node_152",
+    "section_title": "金属资源的利用和保护",
+    "full_path_title": "金属和金属矿物 / 金属资源的利用和保护",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "286",
+    "kp_name": "金属资源的保护",
+    "chapter_id": "chemistry_node_246",
+    "book_id": "chemistry_node_152",
+    "section_title": "金属和金属矿物",
+    "full_path_title": "金属和金属矿物",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "281",
+    "kp_name": "金属的冶炼",
+    "chapter_id": "chemistry_node_246",
+    "book_id": "chemistry_node_152",
+    "section_title": "金属和金属矿物",
+    "full_path_title": "金属和金属矿物",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "277",
+    "kp_name": "金属矿物",
+    "chapter_id": "chemistry_node_246",
+    "book_id": "chemistry_node_152",
+    "section_title": "金属和金属矿物",
+    "full_path_title": "金属和金属矿物",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "269",
+    "kp_name": "有关金属性质的计算",
+    "chapter_id": "chemistry_node_246",
+    "book_id": "chemistry_node_152",
+    "section_title": "金属和金属矿物",
+    "full_path_title": "金属和金属矿物",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "264",
+    "kp_name": "金属活动顺序表及应用",
+    "chapter_id": "chemistry_node_246",
+    "book_id": "chemistry_node_152",
+    "section_title": "金属和金属矿物",
+    "full_path_title": "金属和金属矿物",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "263",
+    "kp_name": "金属与盐溶液反应",
+    "chapter_id": "chemistry_node_246",
+    "book_id": "chemistry_node_152",
+    "section_title": "金属和金属矿物",
+    "full_path_title": "金属和金属矿物",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "260",
+    "kp_name": "金属与酸反应",
+    "chapter_id": "chemistry_node_246",
+    "book_id": "chemistry_node_152",
+    "section_title": "金属和金属矿物",
+    "full_path_title": "金属和金属矿物",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "259",
+    "kp_name": "金属与氧气反应",
+    "chapter_id": "chemistry_node_246",
+    "book_id": "chemistry_node_152",
+    "section_title": "金属和金属矿物",
+    "full_path_title": "金属和金属矿物",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "253",
+    "kp_name": "合金",
+    "chapter_id": "chemistry_node_246",
+    "book_id": "chemistry_node_152",
+    "section_title": "金属和金属矿物",
+    "full_path_title": "金属和金属矿物",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "248",
+    "kp_name": "几种重要的金属",
+    "chapter_id": "chemistry_node_246",
+    "book_id": "chemistry_node_152",
+    "section_title": "金属和金属矿物",
+    "full_path_title": "金属和金属矿物",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "299",
+    "kp_name": "纯水与某些天然水",
+    "chapter_id": "chemistry_node_294",
+    "book_id": "chemistry_node_152",
+    "section_title": "水的净化",
+    "full_path_title": "水 / 水的净化",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "295",
+    "kp_name": "水的净化方法",
+    "chapter_id": "chemistry_node_294",
+    "book_id": "chemistry_node_152",
+    "section_title": "水的净化",
+    "full_path_title": "水 / 水的净化",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "313",
+    "kp_name": "水的性质",
+    "chapter_id": "chemistry_node_303",
+    "book_id": "chemistry_node_152",
+    "section_title": "水的组成",
+    "full_path_title": "水 / 水的组成",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "308",
+    "kp_name": "氢气",
+    "chapter_id": "chemistry_node_303",
+    "book_id": "chemistry_node_152",
+    "section_title": "水的组成",
+    "full_path_title": "水 / 水的组成",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "304",
+    "kp_name": "水的电解实验",
+    "chapter_id": "chemistry_node_303",
+    "book_id": "chemistry_node_152",
+    "section_title": "水的组成",
+    "full_path_title": "水 / 水的组成",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "513",
+    "kp_name": "水资源",
+    "chapter_id": "chemistry_node_513",
+    "book_id": "chemistry_node_152",
+    "section_title": "水资源",
+    "full_path_title": "水 / 水资源",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "513",
+    "kp_name": "水资源",
+    "chapter_id": "chemistry_node_293",
+    "book_id": "chemistry_node_152",
+    "section_title": "水",
+    "full_path_title": "水",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "313",
+    "kp_name": "水的性质",
+    "chapter_id": "chemistry_node_293",
+    "book_id": "chemistry_node_152",
+    "section_title": "水",
+    "full_path_title": "水",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "308",
+    "kp_name": "氢气",
+    "chapter_id": "chemistry_node_293",
+    "book_id": "chemistry_node_152",
+    "section_title": "水",
+    "full_path_title": "水",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "304",
+    "kp_name": "水的电解实验",
+    "chapter_id": "chemistry_node_293",
+    "book_id": "chemistry_node_152",
+    "section_title": "水",
+    "full_path_title": "水",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "299",
+    "kp_name": "纯水与某些天然水",
+    "chapter_id": "chemistry_node_293",
+    "book_id": "chemistry_node_152",
+    "section_title": "水",
+    "full_path_title": "水",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "295",
+    "kp_name": "水的净化方法",
+    "chapter_id": "chemistry_node_293",
+    "book_id": "chemistry_node_152",
+    "section_title": "水",
+    "full_path_title": "水",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "333",
+    "kp_name": "乳化现象与结晶现象",
+    "chapter_id": "chemistry_node_319",
+    "book_id": "chemistry_node_152",
+    "section_title": "溶液的形成",
+    "full_path_title": "溶液 / 溶液的形成",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "330",
+    "kp_name": "溶解时能量的变化",
+    "chapter_id": "chemistry_node_319",
+    "book_id": "chemistry_node_152",
+    "section_title": "溶液的形成",
+    "full_path_title": "溶液 / 溶液的形成",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "326",
+    "kp_name": "溶解性",
+    "chapter_id": "chemistry_node_319",
+    "book_id": "chemistry_node_152",
+    "section_title": "溶液的形成",
+    "full_path_title": "溶液 / 溶液的形成",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "320",
+    "kp_name": "溶解现象及溶液",
+    "chapter_id": "chemistry_node_319",
+    "book_id": "chemistry_node_152",
+    "section_title": "溶液的形成",
+    "full_path_title": "溶液 / 溶液的形成",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "341",
+    "kp_name": "物质的溶解度",
+    "chapter_id": "chemistry_node_336",
+    "book_id": "chemistry_node_152",
+    "section_title": "溶解度",
+    "full_path_title": "溶液 / 溶解度",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "337",
+    "kp_name": "饱和溶液",
+    "chapter_id": "chemistry_node_336",
+    "book_id": "chemistry_node_152",
+    "section_title": "溶解度",
+    "full_path_title": "溶液 / 溶解度",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "352",
+    "kp_name": "配制一定溶质质量分数的溶液",
+    "chapter_id": "chemistry_node_347",
+    "book_id": "chemistry_node_152",
+    "section_title": "溶液的浓度",
+    "full_path_title": "溶液 / 溶液的浓度",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "348",
+    "kp_name": "溶质的质量分数",
+    "chapter_id": "chemistry_node_347",
+    "book_id": "chemistry_node_152",
+    "section_title": "溶液的浓度",
+    "full_path_title": "溶液 / 溶液的浓度",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "357",
+    "kp_name": "有关溶液的计算",
+    "chapter_id": "chemistry_node_357",
+    "book_id": "chemistry_node_152",
+    "section_title": "有关溶液的计算",
+    "full_path_title": "溶液 / 有关溶液的计算",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "357",
+    "kp_name": "有关溶液的计算",
+    "chapter_id": "chemistry_node_318",
+    "book_id": "chemistry_node_152",
+    "section_title": "溶液",
+    "full_path_title": "溶液",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "352",
+    "kp_name": "配制一定溶质质量分数的溶液",
+    "chapter_id": "chemistry_node_318",
+    "book_id": "chemistry_node_152",
+    "section_title": "溶液",
+    "full_path_title": "溶液",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "348",
+    "kp_name": "溶质的质量分数",
+    "chapter_id": "chemistry_node_318",
+    "book_id": "chemistry_node_152",
+    "section_title": "溶液",
+    "full_path_title": "溶液",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "341",
+    "kp_name": "物质的溶解度",
+    "chapter_id": "chemistry_node_318",
+    "book_id": "chemistry_node_152",
+    "section_title": "溶液",
+    "full_path_title": "溶液",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "337",
+    "kp_name": "饱和溶液",
+    "chapter_id": "chemistry_node_318",
+    "book_id": "chemistry_node_152",
+    "section_title": "溶液",
+    "full_path_title": "溶液",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "333",
+    "kp_name": "乳化现象与结晶现象",
+    "chapter_id": "chemistry_node_318",
+    "book_id": "chemistry_node_152",
+    "section_title": "溶液",
+    "full_path_title": "溶液",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "330",
+    "kp_name": "溶解时能量的变化",
+    "chapter_id": "chemistry_node_318",
+    "book_id": "chemistry_node_152",
+    "section_title": "溶液",
+    "full_path_title": "溶液",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "326",
+    "kp_name": "溶解性",
+    "chapter_id": "chemistry_node_318",
+    "book_id": "chemistry_node_152",
+    "section_title": "溶液",
+    "full_path_title": "溶液",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "320",
+    "kp_name": "溶解现象及溶液",
+    "chapter_id": "chemistry_node_318",
+    "book_id": "chemistry_node_152",
+    "section_title": "溶液",
+    "full_path_title": "溶液",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "390",
+    "kp_name": "酸碱指示剂",
+    "chapter_id": "chemistry_node_363",
+    "book_id": "chemistry_node_152",
+    "section_title": "酸和碱",
+    "full_path_title": "生活中常见化合物 / 酸和碱",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "387",
+    "kp_name": "碱的化学性质",
+    "chapter_id": "chemistry_node_363",
+    "book_id": "chemistry_node_152",
+    "section_title": "酸和碱",
+    "full_path_title": "生活中常见化合物 / 酸和碱",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "377",
+    "kp_name": "常见碱主要性质及用途",
+    "chapter_id": "chemistry_node_363",
+    "book_id": "chemistry_node_152",
+    "section_title": "酸和碱",
+    "full_path_title": "生活中常见化合物 / 酸和碱",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "373",
+    "kp_name": "酸的化学性质",
+    "chapter_id": "chemistry_node_363",
+    "book_id": "chemistry_node_152",
+    "section_title": "酸和碱",
+    "full_path_title": "生活中常见化合物 / 酸和碱",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "364",
+    "kp_name": "常见酸主要性质及用途",
+    "chapter_id": "chemistry_node_363",
+    "book_id": "chemistry_node_152",
+    "section_title": "酸和碱",
+    "full_path_title": "生活中常见化合物 / 酸和碱",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "401",
+    "kp_name": "溶液的酸碱性和pH",
+    "chapter_id": "chemistry_node_394",
+    "book_id": "chemistry_node_152",
+    "section_title": "中和反应",
+    "full_path_title": "生活中常见化合物 / 中和反应",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "398",
+    "kp_name": "中和反应的应用",
+    "chapter_id": "chemistry_node_394",
+    "book_id": "chemistry_node_152",
+    "section_title": "中和反应",
+    "full_path_title": "生活中常见化合物 / 中和反应",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "395",
+    "kp_name": "中和反应原理",
+    "chapter_id": "chemistry_node_394",
+    "book_id": "chemistry_node_152",
+    "section_title": "中和反应",
+    "full_path_title": "生活中常见化合物 / 中和反应",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "418",
+    "kp_name": "化学肥料",
+    "chapter_id": "chemistry_node_405",
+    "book_id": "chemistry_node_152",
+    "section_title": "盐和化肥",
+    "full_path_title": "生活中常见化合物 / 盐和化肥",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "414",
+    "kp_name": "盐的性质",
+    "chapter_id": "chemistry_node_405",
+    "book_id": "chemistry_node_152",
+    "section_title": "盐和化肥",
+    "full_path_title": "生活中常见化合物 / 盐和化肥",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "406",
+    "kp_name": "常见盐",
+    "chapter_id": "chemistry_node_405",
+    "book_id": "chemistry_node_152",
+    "section_title": "盐和化肥",
+    "full_path_title": "生活中常见化合物 / 盐和化肥",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "418",
+    "kp_name": "化学肥料",
+    "chapter_id": "chemistry_node_362",
+    "book_id": "chemistry_node_152",
+    "section_title": "生活中常见化合物",
+    "full_path_title": "生活中常见化合物",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "414",
+    "kp_name": "盐的性质",
+    "chapter_id": "chemistry_node_362",
+    "book_id": "chemistry_node_152",
+    "section_title": "生活中常见化合物",
+    "full_path_title": "生活中常见化合物",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "406",
+    "kp_name": "常见盐",
+    "chapter_id": "chemistry_node_362",
+    "book_id": "chemistry_node_152",
+    "section_title": "生活中常见化合物",
+    "full_path_title": "生活中常见化合物",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "401",
+    "kp_name": "溶液的酸碱性和pH",
+    "chapter_id": "chemistry_node_362",
+    "book_id": "chemistry_node_152",
+    "section_title": "生活中常见化合物",
+    "full_path_title": "生活中常见化合物",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "398",
+    "kp_name": "中和反应的应用",
+    "chapter_id": "chemistry_node_362",
+    "book_id": "chemistry_node_152",
+    "section_title": "生活中常见化合物",
+    "full_path_title": "生活中常见化合物",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "395",
+    "kp_name": "中和反应原理",
+    "chapter_id": "chemistry_node_362",
+    "book_id": "chemistry_node_152",
+    "section_title": "生活中常见化合物",
+    "full_path_title": "生活中常见化合物",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "390",
+    "kp_name": "酸碱指示剂",
+    "chapter_id": "chemistry_node_362",
+    "book_id": "chemistry_node_152",
+    "section_title": "生活中常见化合物",
+    "full_path_title": "生活中常见化合物",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "387",
+    "kp_name": "碱的化学性质",
+    "chapter_id": "chemistry_node_362",
+    "book_id": "chemistry_node_152",
+    "section_title": "生活中常见化合物",
+    "full_path_title": "生活中常见化合物",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "377",
+    "kp_name": "常见碱主要性质及用途",
+    "chapter_id": "chemistry_node_362",
+    "book_id": "chemistry_node_152",
+    "section_title": "生活中常见化合物",
+    "full_path_title": "生活中常见化合物",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "373",
+    "kp_name": "酸的化学性质",
+    "chapter_id": "chemistry_node_362",
+    "book_id": "chemistry_node_152",
+    "section_title": "生活中常见化合物",
+    "full_path_title": "生活中常见化合物",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "364",
+    "kp_name": "常见酸主要性质及用途",
+    "chapter_id": "chemistry_node_362",
+    "book_id": "chemistry_node_152",
+    "section_title": "生活中常见化合物",
+    "full_path_title": "生活中常见化合物",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "426",
+    "kp_name": "甲烷",
+    "chapter_id": "chemistry_node_426",
+    "book_id": "chemistry_node_152",
+    "section_title": "甲烷",
+    "full_path_title": "几种简单的有机物 / 甲烷",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "427",
+    "kp_name": "乙醇",
+    "chapter_id": "chemistry_node_427",
+    "book_id": "chemistry_node_152",
+    "section_title": "乙醇",
+    "full_path_title": "几种简单的有机物 / 乙醇",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "428",
+    "kp_name": "乙酸",
+    "chapter_id": "chemistry_node_428",
+    "book_id": "chemistry_node_152",
+    "section_title": "乙酸",
+    "full_path_title": "几种简单的有机物 / 乙酸",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "428",
+    "kp_name": "乙酸",
+    "chapter_id": "chemistry_node_425",
+    "book_id": "chemistry_node_152",
+    "section_title": "几种简单的有机物",
+    "full_path_title": "几种简单的有机物",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "427",
+    "kp_name": "乙醇",
+    "chapter_id": "chemistry_node_425",
+    "book_id": "chemistry_node_152",
+    "section_title": "几种简单的有机物",
+    "full_path_title": "几种简单的有机物",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "426",
+    "kp_name": "甲烷",
+    "chapter_id": "chemistry_node_425",
+    "book_id": "chemistry_node_152",
+    "section_title": "几种简单的有机物",
+    "full_path_title": "几种简单的有机物",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "428",
+    "kp_name": "乙酸",
+    "chapter_id": "chemistry_node_152",
+    "book_id": "chemistry_node_152",
+    "section_title": "物质的性质与应用",
+    "full_path_title": "物质的性质与应用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "427",
+    "kp_name": "乙醇",
+    "chapter_id": "chemistry_node_152",
+    "book_id": "chemistry_node_152",
+    "section_title": "物质的性质与应用",
+    "full_path_title": "物质的性质与应用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "426",
+    "kp_name": "甲烷",
+    "chapter_id": "chemistry_node_152",
+    "book_id": "chemistry_node_152",
+    "section_title": "物质的性质与应用",
+    "full_path_title": "物质的性质与应用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "418",
+    "kp_name": "化学肥料",
+    "chapter_id": "chemistry_node_152",
+    "book_id": "chemistry_node_152",
+    "section_title": "物质的性质与应用",
+    "full_path_title": "物质的性质与应用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "414",
+    "kp_name": "盐的性质",
+    "chapter_id": "chemistry_node_152",
+    "book_id": "chemistry_node_152",
+    "section_title": "物质的性质与应用",
+    "full_path_title": "物质的性质与应用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "406",
+    "kp_name": "常见盐",
+    "chapter_id": "chemistry_node_152",
+    "book_id": "chemistry_node_152",
+    "section_title": "物质的性质与应用",
+    "full_path_title": "物质的性质与应用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "401",
+    "kp_name": "溶液的酸碱性和pH",
+    "chapter_id": "chemistry_node_152",
+    "book_id": "chemistry_node_152",
+    "section_title": "物质的性质与应用",
+    "full_path_title": "物质的性质与应用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "398",
+    "kp_name": "中和反应的应用",
+    "chapter_id": "chemistry_node_152",
+    "book_id": "chemistry_node_152",
+    "section_title": "物质的性质与应用",
+    "full_path_title": "物质的性质与应用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "395",
+    "kp_name": "中和反应原理",
+    "chapter_id": "chemistry_node_152",
+    "book_id": "chemistry_node_152",
+    "section_title": "物质的性质与应用",
+    "full_path_title": "物质的性质与应用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "390",
+    "kp_name": "酸碱指示剂",
+    "chapter_id": "chemistry_node_152",
+    "book_id": "chemistry_node_152",
+    "section_title": "物质的性质与应用",
+    "full_path_title": "物质的性质与应用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "387",
+    "kp_name": "碱的化学性质",
+    "chapter_id": "chemistry_node_152",
+    "book_id": "chemistry_node_152",
+    "section_title": "物质的性质与应用",
+    "full_path_title": "物质的性质与应用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "377",
+    "kp_name": "常见碱主要性质及用途",
+    "chapter_id": "chemistry_node_152",
+    "book_id": "chemistry_node_152",
+    "section_title": "物质的性质与应用",
+    "full_path_title": "物质的性质与应用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "373",
+    "kp_name": "酸的化学性质",
+    "chapter_id": "chemistry_node_152",
+    "book_id": "chemistry_node_152",
+    "section_title": "物质的性质与应用",
+    "full_path_title": "物质的性质与应用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "364",
+    "kp_name": "常见酸主要性质及用途",
+    "chapter_id": "chemistry_node_152",
+    "book_id": "chemistry_node_152",
+    "section_title": "物质的性质与应用",
+    "full_path_title": "物质的性质与应用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "357",
+    "kp_name": "有关溶液的计算",
+    "chapter_id": "chemistry_node_152",
+    "book_id": "chemistry_node_152",
+    "section_title": "物质的性质与应用",
+    "full_path_title": "物质的性质与应用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "352",
+    "kp_name": "配制一定溶质质量分数的溶液",
+    "chapter_id": "chemistry_node_152",
+    "book_id": "chemistry_node_152",
+    "section_title": "物质的性质与应用",
+    "full_path_title": "物质的性质与应用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "348",
+    "kp_name": "溶质的质量分数",
+    "chapter_id": "chemistry_node_152",
+    "book_id": "chemistry_node_152",
+    "section_title": "物质的性质与应用",
+    "full_path_title": "物质的性质与应用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "341",
+    "kp_name": "物质的溶解度",
+    "chapter_id": "chemistry_node_152",
+    "book_id": "chemistry_node_152",
+    "section_title": "物质的性质与应用",
+    "full_path_title": "物质的性质与应用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "337",
+    "kp_name": "饱和溶液",
+    "chapter_id": "chemistry_node_152",
+    "book_id": "chemistry_node_152",
+    "section_title": "物质的性质与应用",
+    "full_path_title": "物质的性质与应用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "333",
+    "kp_name": "乳化现象与结晶现象",
+    "chapter_id": "chemistry_node_152",
+    "book_id": "chemistry_node_152",
+    "section_title": "物质的性质与应用",
+    "full_path_title": "物质的性质与应用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "330",
+    "kp_name": "溶解时能量的变化",
+    "chapter_id": "chemistry_node_152",
+    "book_id": "chemistry_node_152",
+    "section_title": "物质的性质与应用",
+    "full_path_title": "物质的性质与应用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "326",
+    "kp_name": "溶解性",
+    "chapter_id": "chemistry_node_152",
+    "book_id": "chemistry_node_152",
+    "section_title": "物质的性质与应用",
+    "full_path_title": "物质的性质与应用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "320",
+    "kp_name": "溶解现象及溶液",
+    "chapter_id": "chemistry_node_152",
+    "book_id": "chemistry_node_152",
+    "section_title": "物质的性质与应用",
+    "full_path_title": "物质的性质与应用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "513",
+    "kp_name": "水资源",
+    "chapter_id": "chemistry_node_152",
+    "book_id": "chemistry_node_152",
+    "section_title": "物质的性质与应用",
+    "full_path_title": "物质的性质与应用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "313",
+    "kp_name": "水的性质",
+    "chapter_id": "chemistry_node_152",
+    "book_id": "chemistry_node_152",
+    "section_title": "物质的性质与应用",
+    "full_path_title": "物质的性质与应用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "308",
+    "kp_name": "氢气",
+    "chapter_id": "chemistry_node_152",
+    "book_id": "chemistry_node_152",
+    "section_title": "物质的性质与应用",
+    "full_path_title": "物质的性质与应用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "304",
+    "kp_name": "水的电解实验",
+    "chapter_id": "chemistry_node_152",
+    "book_id": "chemistry_node_152",
+    "section_title": "物质的性质与应用",
+    "full_path_title": "物质的性质与应用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "299",
+    "kp_name": "纯水与某些天然水",
+    "chapter_id": "chemistry_node_152",
+    "book_id": "chemistry_node_152",
+    "section_title": "物质的性质与应用",
+    "full_path_title": "物质的性质与应用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "295",
+    "kp_name": "水的净化方法",
+    "chapter_id": "chemistry_node_152",
+    "book_id": "chemistry_node_152",
+    "section_title": "物质的性质与应用",
+    "full_path_title": "物质的性质与应用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "286",
+    "kp_name": "金属资源的保护",
+    "chapter_id": "chemistry_node_152",
+    "book_id": "chemistry_node_152",
+    "section_title": "物质的性质与应用",
+    "full_path_title": "物质的性质与应用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "281",
+    "kp_name": "金属的冶炼",
+    "chapter_id": "chemistry_node_152",
+    "book_id": "chemistry_node_152",
+    "section_title": "物质的性质与应用",
+    "full_path_title": "物质的性质与应用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "277",
+    "kp_name": "金属矿物",
+    "chapter_id": "chemistry_node_152",
+    "book_id": "chemistry_node_152",
+    "section_title": "物质的性质与应用",
+    "full_path_title": "物质的性质与应用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "269",
+    "kp_name": "有关金属性质的计算",
+    "chapter_id": "chemistry_node_152",
+    "book_id": "chemistry_node_152",
+    "section_title": "物质的性质与应用",
+    "full_path_title": "物质的性质与应用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "264",
+    "kp_name": "金属活动顺序表及应用",
+    "chapter_id": "chemistry_node_152",
+    "book_id": "chemistry_node_152",
+    "section_title": "物质的性质与应用",
+    "full_path_title": "物质的性质与应用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "263",
+    "kp_name": "金属与盐溶液反应",
+    "chapter_id": "chemistry_node_152",
+    "book_id": "chemistry_node_152",
+    "section_title": "物质的性质与应用",
+    "full_path_title": "物质的性质与应用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "260",
+    "kp_name": "金属与酸反应",
+    "chapter_id": "chemistry_node_152",
+    "book_id": "chemistry_node_152",
+    "section_title": "物质的性质与应用",
+    "full_path_title": "物质的性质与应用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "259",
+    "kp_name": "金属与氧气反应",
+    "chapter_id": "chemistry_node_152",
+    "book_id": "chemistry_node_152",
+    "section_title": "物质的性质与应用",
+    "full_path_title": "物质的性质与应用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "253",
+    "kp_name": "合金",
+    "chapter_id": "chemistry_node_152",
+    "book_id": "chemistry_node_152",
+    "section_title": "物质的性质与应用",
+    "full_path_title": "物质的性质与应用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "248",
+    "kp_name": "几种重要的金属",
+    "chapter_id": "chemistry_node_152",
+    "book_id": "chemistry_node_152",
+    "section_title": "物质的性质与应用",
+    "full_path_title": "物质的性质与应用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "234",
+    "kp_name": "一氧化碳",
+    "chapter_id": "chemistry_node_152",
+    "book_id": "chemistry_node_152",
+    "section_title": "物质的性质与应用",
+    "full_path_title": "物质的性质与应用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "224",
+    "kp_name": "二氧化碳",
+    "chapter_id": "chemistry_node_152",
+    "book_id": "chemistry_node_152",
+    "section_title": "物质的性质与应用",
+    "full_path_title": "物质的性质与应用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "212",
+    "kp_name": "二氧化碳的制取",
+    "chapter_id": "chemistry_node_152",
+    "book_id": "chemistry_node_152",
+    "section_title": "物质的性质与应用",
+    "full_path_title": "物质的性质与应用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "205",
+    "kp_name": "碳单质的化学性质",
+    "chapter_id": "chemistry_node_152",
+    "book_id": "chemistry_node_152",
+    "section_title": "物质的性质与应用",
+    "full_path_title": "物质的性质与应用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "197",
+    "kp_name": "碳的单质",
+    "chapter_id": "chemistry_node_152",
+    "book_id": "chemistry_node_152",
+    "section_title": "物质的性质与应用",
+    "full_path_title": "物质的性质与应用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "188",
+    "kp_name": "实验室制取氧气",
+    "chapter_id": "chemistry_node_152",
+    "book_id": "chemistry_node_152",
+    "section_title": "物质的性质与应用",
+    "full_path_title": "物质的性质与应用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "187",
+    "kp_name": "工业制取氧气",
+    "chapter_id": "chemistry_node_152",
+    "book_id": "chemistry_node_152",
+    "section_title": "物质的性质与应用",
+    "full_path_title": "物质的性质与应用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "169",
+    "kp_name": "氧气的性质",
+    "chapter_id": "chemistry_node_152",
+    "book_id": "chemistry_node_152",
+    "section_title": "物质的性质与应用",
+    "full_path_title": "物质的性质与应用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "174",
+    "kp_name": "氧气的化学性质",
+    "chapter_id": "chemistry_node_152",
+    "book_id": "chemistry_node_152",
+    "section_title": "物质的性质与应用",
+    "full_path_title": "物质的性质与应用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "164",
+    "kp_name": "空气的应用",
+    "chapter_id": "chemistry_node_152",
+    "book_id": "chemistry_node_152",
+    "section_title": "物质的性质与应用",
+    "full_path_title": "物质的性质与应用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "155",
+    "kp_name": "空气的组成",
+    "chapter_id": "chemistry_node_152",
+    "book_id": "chemistry_node_152",
+    "section_title": "物质的性质与应用",
+    "full_path_title": "物质的性质与应用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "68",
+    "kp_name": "化学物质的多样性",
+    "chapter_id": "chemistry_node_152",
+    "book_id": "chemistry_node_152",
+    "section_title": "物质的性质与应用",
+    "full_path_title": "物质的性质与应用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "52464",
+    "kp_name": "无机物的分类",
+    "chapter_id": "chemistry_node_152",
+    "book_id": "chemistry_node_152",
+    "section_title": "物质的性质与应用",
+    "full_path_title": "物质的性质与应用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "443",
+    "kp_name": "糖类",
+    "chapter_id": "chemistry_node_431",
+    "book_id": "chemistry_node_429",
+    "section_title": "基本营养物质",
+    "full_path_title": "化学物质与健康 / 基本营养物质",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "439",
+    "kp_name": "油脂",
+    "chapter_id": "chemistry_node_431",
+    "book_id": "chemistry_node_429",
+    "section_title": "基本营养物质",
+    "full_path_title": "化学物质与健康 / 基本营养物质",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "436",
+    "kp_name": "维生素",
+    "chapter_id": "chemistry_node_431",
+    "book_id": "chemistry_node_429",
+    "section_title": "基本营养物质",
+    "full_path_title": "化学物质与健康 / 基本营养物质",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "432",
+    "kp_name": "蛋白质",
+    "chapter_id": "chemistry_node_431",
+    "book_id": "chemistry_node_429",
+    "section_title": "基本营养物质",
+    "full_path_title": "化学物质与健康 / 基本营养物质",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "454",
+    "kp_name": "合理饮食",
+    "chapter_id": "chemistry_node_448",
+    "book_id": "chemistry_node_429",
+    "section_title": "元素与人体健康",
+    "full_path_title": "化学物质与健康 / 元素与人体健康",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "451",
+    "kp_name": "人体内的微量元素",
+    "chapter_id": "chemistry_node_448",
+    "book_id": "chemistry_node_429",
+    "section_title": "元素与人体健康",
+    "full_path_title": "化学物质与健康 / 元素与人体健康",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "449",
+    "kp_name": "人体内的常量元素",
+    "chapter_id": "chemistry_node_448",
+    "book_id": "chemistry_node_429",
+    "section_title": "元素与人体健康",
+    "full_path_title": "化学物质与健康 / 元素与人体健康",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "457",
+    "kp_name": "对人体健康危害的物质",
+    "chapter_id": "chemistry_node_457",
+    "book_id": "chemistry_node_429",
+    "section_title": "对人体健康危害的物质",
+    "full_path_title": "化学物质与健康 / 对人体健康危害的物质",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "457",
+    "kp_name": "对人体健康危害的物质",
+    "chapter_id": "chemistry_node_430",
+    "book_id": "chemistry_node_429",
+    "section_title": "化学物质与健康",
+    "full_path_title": "化学物质与健康",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "454",
+    "kp_name": "合理饮食",
+    "chapter_id": "chemistry_node_430",
+    "book_id": "chemistry_node_429",
+    "section_title": "化学物质与健康",
+    "full_path_title": "化学物质与健康",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "451",
+    "kp_name": "人体内的微量元素",
+    "chapter_id": "chemistry_node_430",
+    "book_id": "chemistry_node_429",
+    "section_title": "化学物质与健康",
+    "full_path_title": "化学物质与健康",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "449",
+    "kp_name": "人体内的常量元素",
+    "chapter_id": "chemistry_node_430",
+    "book_id": "chemistry_node_429",
+    "section_title": "化学物质与健康",
+    "full_path_title": "化学物质与健康",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "443",
+    "kp_name": "糖类",
+    "chapter_id": "chemistry_node_430",
+    "book_id": "chemistry_node_429",
+    "section_title": "化学物质与健康",
+    "full_path_title": "化学物质与健康",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "439",
+    "kp_name": "油脂",
+    "chapter_id": "chemistry_node_430",
+    "book_id": "chemistry_node_429",
+    "section_title": "化学物质与健康",
+    "full_path_title": "化学物质与健康",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "436",
+    "kp_name": "维生素",
+    "chapter_id": "chemistry_node_430",
+    "book_id": "chemistry_node_429",
+    "section_title": "化学物质与健康",
+    "full_path_title": "化学物质与健康",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "432",
+    "kp_name": "蛋白质",
+    "chapter_id": "chemistry_node_430",
+    "book_id": "chemistry_node_429",
+    "section_title": "化学物质与健康",
+    "full_path_title": "化学物质与健康",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "461",
+    "kp_name": "有机化合物",
+    "chapter_id": "chemistry_node_461",
+    "book_id": "chemistry_node_429",
+    "section_title": "有机化合物",
+    "full_path_title": "化学合成材料 / 有机化合物",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "464",
+    "kp_name": "合成材料",
+    "chapter_id": "chemistry_node_464",
+    "book_id": "chemistry_node_429",
+    "section_title": "合成材料",
+    "full_path_title": "化学合成材料 / 合成材料",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "471",
+    "kp_name": "新型材料",
+    "chapter_id": "chemistry_node_471",
+    "book_id": "chemistry_node_429",
+    "section_title": "新型材料",
+    "full_path_title": "化学合成材料 / 新型材料",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "474",
+    "kp_name": "无机非金属材料",
+    "chapter_id": "chemistry_node_474",
+    "book_id": "chemistry_node_429",
+    "section_title": "无机非金属材料",
+    "full_path_title": "化学合成材料 / 无机非金属材料",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "474",
+    "kp_name": "无机非金属材料",
+    "chapter_id": "chemistry_node_460",
+    "book_id": "chemistry_node_429",
+    "section_title": "化学合成材料",
+    "full_path_title": "化学合成材料",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "471",
+    "kp_name": "新型材料",
+    "chapter_id": "chemistry_node_460",
+    "book_id": "chemistry_node_429",
+    "section_title": "化学合成材料",
+    "full_path_title": "化学合成材料",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "464",
+    "kp_name": "合成材料",
+    "chapter_id": "chemistry_node_460",
+    "book_id": "chemistry_node_429",
+    "section_title": "化学合成材料",
+    "full_path_title": "化学合成材料",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "461",
+    "kp_name": "有机化合物",
+    "chapter_id": "chemistry_node_460",
+    "book_id": "chemistry_node_429",
+    "section_title": "化学合成材料",
+    "full_path_title": "化学合成材料",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "508",
+    "kp_name": "化石燃料",
+    "chapter_id": "chemistry_node_493",
+    "book_id": "chemistry_node_429",
+    "section_title": "燃料的合理利用与开发",
+    "full_path_title": "化学与能源的开发利用 / 燃料的合理利用与开发",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "504",
+    "kp_name": "资源综合利用和新能源开发",
+    "chapter_id": "chemistry_node_493",
+    "book_id": "chemistry_node_429",
+    "section_title": "燃料的合理利用与开发",
+    "full_path_title": "化学与能源的开发利用 / 燃料的合理利用与开发",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "499",
+    "kp_name": "绿色能源",
+    "chapter_id": "chemistry_node_493",
+    "book_id": "chemistry_node_429",
+    "section_title": "燃料的合理利用与开发",
+    "full_path_title": "化学与能源的开发利用 / 燃料的合理利用与开发",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "494",
+    "kp_name": "化学反应中的能量变化",
+    "chapter_id": "chemistry_node_493",
+    "book_id": "chemistry_node_429",
+    "section_title": "燃料的合理利用与开发",
+    "full_path_title": "化学与能源的开发利用 / 燃料的合理利用与开发",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "524",
+    "kp_name": "海水制碱",
+    "chapter_id": "chemistry_node_516",
+    "book_id": "chemistry_node_429",
+    "section_title": "海洋资源",
+    "full_path_title": "化学与能源的开发利用 / 海洋资源",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "521",
+    "kp_name": "海水晒盐",
+    "chapter_id": "chemistry_node_516",
+    "book_id": "chemistry_node_429",
+    "section_title": "海洋资源",
+    "full_path_title": "化学与能源的开发利用 / 海洋资源",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "517",
+    "kp_name": "海洋化学资源",
+    "chapter_id": "chemistry_node_516",
+    "book_id": "chemistry_node_429",
+    "section_title": "海洋资源",
+    "full_path_title": "化学与能源的开发利用 / 海洋资源",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "524",
+    "kp_name": "海水制碱",
+    "chapter_id": "chemistry_node_477",
+    "book_id": "chemistry_node_429",
+    "section_title": "化学与能源的开发利用",
+    "full_path_title": "化学与能源的开发利用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "521",
+    "kp_name": "海水晒盐",
+    "chapter_id": "chemistry_node_477",
+    "book_id": "chemistry_node_429",
+    "section_title": "化学与能源的开发利用",
+    "full_path_title": "化学与能源的开发利用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "517",
+    "kp_name": "海洋化学资源",
+    "chapter_id": "chemistry_node_477",
+    "book_id": "chemistry_node_429",
+    "section_title": "化学与能源的开发利用",
+    "full_path_title": "化学与能源的开发利用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "508",
+    "kp_name": "化石燃料",
+    "chapter_id": "chemistry_node_477",
+    "book_id": "chemistry_node_429",
+    "section_title": "化学与能源的开发利用",
+    "full_path_title": "化学与能源的开发利用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "504",
+    "kp_name": "资源综合利用和新能源开发",
+    "chapter_id": "chemistry_node_477",
+    "book_id": "chemistry_node_429",
+    "section_title": "化学与能源的开发利用",
+    "full_path_title": "化学与能源的开发利用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "499",
+    "kp_name": "绿色能源",
+    "chapter_id": "chemistry_node_477",
+    "book_id": "chemistry_node_429",
+    "section_title": "化学与能源的开发利用",
+    "full_path_title": "化学与能源的开发利用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "494",
+    "kp_name": "化学反应中的能量变化",
+    "chapter_id": "chemistry_node_477",
+    "book_id": "chemistry_node_429",
+    "section_title": "化学与能源的开发利用",
+    "full_path_title": "化学与能源的开发利用",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "529",
+    "kp_name": "化学与环境",
+    "chapter_id": "chemistry_node_529",
+    "book_id": "chemistry_node_429",
+    "section_title": "化学与环境",
+    "full_path_title": "化学与环境",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "529",
+    "kp_name": "化学与环境",
+    "chapter_id": "chemistry_node_429",
+    "book_id": "chemistry_node_429",
+    "section_title": "化学与社会",
+    "full_path_title": "化学与社会",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "524",
+    "kp_name": "海水制碱",
+    "chapter_id": "chemistry_node_429",
+    "book_id": "chemistry_node_429",
+    "section_title": "化学与社会",
+    "full_path_title": "化学与社会",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "521",
+    "kp_name": "海水晒盐",
+    "chapter_id": "chemistry_node_429",
+    "book_id": "chemistry_node_429",
+    "section_title": "化学与社会",
+    "full_path_title": "化学与社会",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "517",
+    "kp_name": "海洋化学资源",
+    "chapter_id": "chemistry_node_429",
+    "book_id": "chemistry_node_429",
+    "section_title": "化学与社会",
+    "full_path_title": "化学与社会",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "508",
+    "kp_name": "化石燃料",
+    "chapter_id": "chemistry_node_429",
+    "book_id": "chemistry_node_429",
+    "section_title": "化学与社会",
+    "full_path_title": "化学与社会",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "504",
+    "kp_name": "资源综合利用和新能源开发",
+    "chapter_id": "chemistry_node_429",
+    "book_id": "chemistry_node_429",
+    "section_title": "化学与社会",
+    "full_path_title": "化学与社会",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "499",
+    "kp_name": "绿色能源",
+    "chapter_id": "chemistry_node_429",
+    "book_id": "chemistry_node_429",
+    "section_title": "化学与社会",
+    "full_path_title": "化学与社会",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "494",
+    "kp_name": "化学反应中的能量变化",
+    "chapter_id": "chemistry_node_429",
+    "book_id": "chemistry_node_429",
+    "section_title": "化学与社会",
+    "full_path_title": "化学与社会",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "474",
+    "kp_name": "无机非金属材料",
+    "chapter_id": "chemistry_node_429",
+    "book_id": "chemistry_node_429",
+    "section_title": "化学与社会",
+    "full_path_title": "化学与社会",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "471",
+    "kp_name": "新型材料",
+    "chapter_id": "chemistry_node_429",
+    "book_id": "chemistry_node_429",
+    "section_title": "化学与社会",
+    "full_path_title": "化学与社会",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "464",
+    "kp_name": "合成材料",
+    "chapter_id": "chemistry_node_429",
+    "book_id": "chemistry_node_429",
+    "section_title": "化学与社会",
+    "full_path_title": "化学与社会",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "461",
+    "kp_name": "有机化合物",
+    "chapter_id": "chemistry_node_429",
+    "book_id": "chemistry_node_429",
+    "section_title": "化学与社会",
+    "full_path_title": "化学与社会",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "457",
+    "kp_name": "对人体健康危害的物质",
+    "chapter_id": "chemistry_node_429",
+    "book_id": "chemistry_node_429",
+    "section_title": "化学与社会",
+    "full_path_title": "化学与社会",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "454",
+    "kp_name": "合理饮食",
+    "chapter_id": "chemistry_node_429",
+    "book_id": "chemistry_node_429",
+    "section_title": "化学与社会",
+    "full_path_title": "化学与社会",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "451",
+    "kp_name": "人体内的微量元素",
+    "chapter_id": "chemistry_node_429",
+    "book_id": "chemistry_node_429",
+    "section_title": "化学与社会",
+    "full_path_title": "化学与社会",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "449",
+    "kp_name": "人体内的常量元素",
+    "chapter_id": "chemistry_node_429",
+    "book_id": "chemistry_node_429",
+    "section_title": "化学与社会",
+    "full_path_title": "化学与社会",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "443",
+    "kp_name": "糖类",
+    "chapter_id": "chemistry_node_429",
+    "book_id": "chemistry_node_429",
+    "section_title": "化学与社会",
+    "full_path_title": "化学与社会",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "439",
+    "kp_name": "油脂",
+    "chapter_id": "chemistry_node_429",
+    "book_id": "chemistry_node_429",
+    "section_title": "化学与社会",
+    "full_path_title": "化学与社会",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "436",
+    "kp_name": "维生素",
+    "chapter_id": "chemistry_node_429",
+    "book_id": "chemistry_node_429",
+    "section_title": "化学与社会",
+    "full_path_title": "化学与社会",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "432",
+    "kp_name": "蛋白质",
+    "chapter_id": "chemistry_node_429",
+    "book_id": "chemistry_node_429",
+    "section_title": "化学与社会",
+    "full_path_title": "化学与社会",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "550",
+    "kp_name": "化学变化现象的观察及描述",
+    "chapter_id": "chemistry_node_538",
+    "book_id": "chemistry_node_536",
+    "section_title": "怎样进行化学实验",
+    "full_path_title": "实验基础 / 怎样进行化学实验",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "549",
+    "kp_name": "金属铜化学性质的探究",
+    "chapter_id": "chemistry_node_538",
+    "book_id": "chemistry_node_536",
+    "section_title": "怎样进行化学实验",
+    "full_path_title": "实验基础 / 怎样进行化学实验",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "545",
+    "kp_name": "探究人体吸入空气和呼出气体",
+    "chapter_id": "chemistry_node_538",
+    "book_id": "chemistry_node_536",
+    "section_title": "怎样进行化学实验",
+    "full_path_title": "实验基础 / 怎样进行化学实验",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "542",
+    "kp_name": "探究蜡烛及其燃烧",
+    "chapter_id": "chemistry_node_538",
+    "book_id": "chemistry_node_536",
+    "section_title": "怎样进行化学实验",
+    "full_path_title": "实验基础 / 怎样进行化学实验",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "52507",
+    "kp_name": "科学探究的基本环节的辨析",
+    "chapter_id": "chemistry_node_538",
+    "book_id": "chemistry_node_536",
+    "section_title": "怎样进行化学实验",
+    "full_path_title": "实验基础 / 怎样进行化学实验",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "541",
+    "kp_name": "常用危险化学品标志",
+    "chapter_id": "chemistry_node_538",
+    "book_id": "chemistry_node_536",
+    "section_title": "怎样进行化学实验",
+    "full_path_title": "实验基础 / 怎样进行化学实验",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "540",
+    "kp_name": "化学实验室安全规则",
+    "chapter_id": "chemistry_node_538",
+    "book_id": "chemistry_node_536",
+    "section_title": "怎样进行化学实验",
+    "full_path_title": "实验基础 / 怎样进行化学实验",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "539",
+    "kp_name": "实验安全问题及处理",
+    "chapter_id": "chemistry_node_538",
+    "book_id": "chemistry_node_536",
+    "section_title": "怎样进行化学实验",
+    "full_path_title": "实验基础 / 怎样进行化学实验",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "551",
+    "kp_name": "常用化学实验仪器",
+    "chapter_id": "chemistry_node_551",
+    "book_id": "chemistry_node_536",
+    "section_title": "常用化学实验仪器",
+    "full_path_title": "实验基础 / 常用化学实验仪器",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "579",
+    "kp_name": "振荡和搅拌",
+    "chapter_id": "chemistry_node_569",
+    "book_id": "chemistry_node_536",
+    "section_title": "基本实验操作",
+    "full_path_title": "实验基础 / 基本实验操作",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "577",
+    "kp_name": "物质的加热",
+    "chapter_id": "chemistry_node_569",
+    "book_id": "chemistry_node_536",
+    "section_title": "基本实验操作",
+    "full_path_title": "实验基础 / 基本实验操作",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "576",
+    "kp_name": "仪器的洗涤",
+    "chapter_id": "chemistry_node_569",
+    "book_id": "chemistry_node_536",
+    "section_title": "基本实验操作",
+    "full_path_title": "实验基础 / 基本实验操作",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "575",
+    "kp_name": "气密性检测",
+    "chapter_id": "chemistry_node_569",
+    "book_id": "chemistry_node_536",
+    "section_title": "基本实验操作",
+    "full_path_title": "实验基础 / 基本实验操作",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "574",
+    "kp_name": "仪器连接",
+    "chapter_id": "chemistry_node_569",
+    "book_id": "chemistry_node_536",
+    "section_title": "基本实验操作",
+    "full_path_title": "实验基础 / 基本实验操作",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "570",
+    "kp_name": "试剂的取用",
+    "chapter_id": "chemistry_node_569",
+    "book_id": "chemistry_node_536",
+    "section_title": "基本实验操作",
+    "full_path_title": "实验基础 / 基本实验操作",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "579",
+    "kp_name": "振荡和搅拌",
+    "chapter_id": "chemistry_node_537",
+    "book_id": "chemistry_node_536",
+    "section_title": "实验基础",
+    "full_path_title": "实验基础",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "577",
+    "kp_name": "物质的加热",
+    "chapter_id": "chemistry_node_537",
+    "book_id": "chemistry_node_536",
+    "section_title": "实验基础",
+    "full_path_title": "实验基础",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "576",
+    "kp_name": "仪器的洗涤",
+    "chapter_id": "chemistry_node_537",
+    "book_id": "chemistry_node_536",
+    "section_title": "实验基础",
+    "full_path_title": "实验基础",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "575",
+    "kp_name": "气密性检测",
+    "chapter_id": "chemistry_node_537",
+    "book_id": "chemistry_node_536",
+    "section_title": "实验基础",
+    "full_path_title": "实验基础",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "574",
+    "kp_name": "仪器连接",
+    "chapter_id": "chemistry_node_537",
+    "book_id": "chemistry_node_536",
+    "section_title": "实验基础",
+    "full_path_title": "实验基础",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "570",
+    "kp_name": "试剂的取用",
+    "chapter_id": "chemistry_node_537",
+    "book_id": "chemistry_node_536",
+    "section_title": "实验基础",
+    "full_path_title": "实验基础",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "551",
+    "kp_name": "常用化学实验仪器",
+    "chapter_id": "chemistry_node_537",
+    "book_id": "chemistry_node_536",
+    "section_title": "实验基础",
+    "full_path_title": "实验基础",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "550",
+    "kp_name": "化学变化现象的观察及描述",
+    "chapter_id": "chemistry_node_537",
+    "book_id": "chemistry_node_536",
+    "section_title": "实验基础",
+    "full_path_title": "实验基础",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "549",
+    "kp_name": "金属铜化学性质的探究",
+    "chapter_id": "chemistry_node_537",
+    "book_id": "chemistry_node_536",
+    "section_title": "实验基础",
+    "full_path_title": "实验基础",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "545",
+    "kp_name": "探究人体吸入空气和呼出气体",
+    "chapter_id": "chemistry_node_537",
+    "book_id": "chemistry_node_536",
+    "section_title": "实验基础",
+    "full_path_title": "实验基础",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "542",
+    "kp_name": "探究蜡烛及其燃烧",
+    "chapter_id": "chemistry_node_537",
+    "book_id": "chemistry_node_536",
+    "section_title": "实验基础",
+    "full_path_title": "实验基础",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "52507",
+    "kp_name": "科学探究的基本环节的辨析",
+    "chapter_id": "chemistry_node_537",
+    "book_id": "chemistry_node_536",
+    "section_title": "实验基础",
+    "full_path_title": "实验基础",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "541",
+    "kp_name": "常用危险化学品标志",
+    "chapter_id": "chemistry_node_537",
+    "book_id": "chemistry_node_536",
+    "section_title": "实验基础",
+    "full_path_title": "实验基础",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "540",
+    "kp_name": "化学实验室安全规则",
+    "chapter_id": "chemistry_node_537",
+    "book_id": "chemistry_node_536",
+    "section_title": "实验基础",
+    "full_path_title": "实验基础",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "539",
+    "kp_name": "实验安全问题及处理",
+    "chapter_id": "chemistry_node_537",
+    "book_id": "chemistry_node_536",
+    "section_title": "实验基础",
+    "full_path_title": "实验基础",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "80732",
+    "kp_name": "提纯",
+    "chapter_id": "chemistry_node_582",
+    "book_id": "chemistry_node_536",
+    "section_title": "物质的分离、提纯",
+    "full_path_title": "物质的鉴别、推断与分离、提纯 / 物质的分离、提纯",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "586",
+    "kp_name": "除杂",
+    "chapter_id": "chemistry_node_582",
+    "book_id": "chemistry_node_536",
+    "section_title": "物质的分离、提纯",
+    "full_path_title": "物质的鉴别、推断与分离、提纯 / 物质的分离、提纯",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "585",
+    "kp_name": "蒸馏",
+    "chapter_id": "chemistry_node_582",
+    "book_id": "chemistry_node_536",
+    "section_title": "物质的分离、提纯",
+    "full_path_title": "物质的鉴别、推断与分离、提纯 / 物质的分离、提纯",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "584",
+    "kp_name": "吸附",
+    "chapter_id": "chemistry_node_582",
+    "book_id": "chemistry_node_536",
+    "section_title": "物质的分离、提纯",
+    "full_path_title": "物质的鉴别、推断与分离、提纯 / 物质的分离、提纯",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "583",
+    "kp_name": "过滤",
+    "chapter_id": "chemistry_node_582",
+    "book_id": "chemistry_node_536",
+    "section_title": "物质的分离、提纯",
+    "full_path_title": "物质的鉴别、推断与分离、提纯 / 物质的分离、提纯",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "578",
+    "kp_name": "蒸发",
+    "chapter_id": "chemistry_node_582",
+    "book_id": "chemistry_node_536",
+    "section_title": "物质的分离、提纯",
+    "full_path_title": "物质的鉴别、推断与分离、提纯 / 物质的分离、提纯",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "592",
+    "kp_name": "物质的推断",
+    "chapter_id": "chemistry_node_587",
+    "book_id": "chemistry_node_536",
+    "section_title": "物质的鉴别与推断",
+    "full_path_title": "物质的鉴别、推断与分离、提纯 / 物质的鉴别与推断",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "588",
+    "kp_name": "物质的鉴别",
+    "chapter_id": "chemistry_node_587",
+    "book_id": "chemistry_node_536",
+    "section_title": "物质的鉴别与推断",
+    "full_path_title": "物质的鉴别、推断与分离、提纯 / 物质的鉴别与推断",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "592",
+    "kp_name": "物质的推断",
+    "chapter_id": "chemistry_node_580",
+    "book_id": "chemistry_node_536",
+    "section_title": "物质的鉴别、推断与分离、提纯",
+    "full_path_title": "物质的鉴别、推断与分离、提纯",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "588",
+    "kp_name": "物质的鉴别",
+    "chapter_id": "chemistry_node_580",
+    "book_id": "chemistry_node_536",
+    "section_title": "物质的鉴别、推断与分离、提纯",
+    "full_path_title": "物质的鉴别、推断与分离、提纯",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "80732",
+    "kp_name": "提纯",
+    "chapter_id": "chemistry_node_580",
+    "book_id": "chemistry_node_536",
+    "section_title": "物质的鉴别、推断与分离、提纯",
+    "full_path_title": "物质的鉴别、推断与分离、提纯",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "586",
+    "kp_name": "除杂",
+    "chapter_id": "chemistry_node_580",
+    "book_id": "chemistry_node_536",
+    "section_title": "物质的鉴别、推断与分离、提纯",
+    "full_path_title": "物质的鉴别、推断与分离、提纯",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "585",
+    "kp_name": "蒸馏",
+    "chapter_id": "chemistry_node_580",
+    "book_id": "chemistry_node_536",
+    "section_title": "物质的鉴别、推断与分离、提纯",
+    "full_path_title": "物质的鉴别、推断与分离、提纯",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "584",
+    "kp_name": "吸附",
+    "chapter_id": "chemistry_node_580",
+    "book_id": "chemistry_node_536",
+    "section_title": "物质的鉴别、推断与分离、提纯",
+    "full_path_title": "物质的鉴别、推断与分离、提纯",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "583",
+    "kp_name": "过滤",
+    "chapter_id": "chemistry_node_580",
+    "book_id": "chemistry_node_536",
+    "section_title": "物质的鉴别、推断与分离、提纯",
+    "full_path_title": "物质的鉴别、推断与分离、提纯",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "578",
+    "kp_name": "蒸发",
+    "chapter_id": "chemistry_node_580",
+    "book_id": "chemistry_node_536",
+    "section_title": "物质的鉴别、推断与分离、提纯",
+    "full_path_title": "物质的鉴别、推断与分离、提纯",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "598",
+    "kp_name": "气体制取",
+    "chapter_id": "chemistry_node_598",
+    "book_id": "chemistry_node_536",
+    "section_title": "气体制取",
+    "full_path_title": "气体制取和净化 / 气体制取",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "604",
+    "kp_name": "气体收集、净化及处理",
+    "chapter_id": "chemistry_node_604",
+    "book_id": "chemistry_node_536",
+    "section_title": "气体收集、净化及处理",
+    "full_path_title": "气体制取和净化 / 气体收集、净化及处理",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "604",
+    "kp_name": "气体收集、净化及处理",
+    "chapter_id": "chemistry_node_596",
+    "book_id": "chemistry_node_536",
+    "section_title": "气体制取和净化",
+    "full_path_title": "气体制取和净化",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "598",
+    "kp_name": "气体制取",
+    "chapter_id": "chemistry_node_596",
+    "book_id": "chemistry_node_536",
+    "section_title": "气体制取和净化",
+    "full_path_title": "气体制取和净化",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "602",
+    "kp_name": "气体制备综合考查",
+    "chapter_id": "chemistry_node_602",
+    "book_id": "chemistry_node_536",
+    "section_title": "气体制备综合考查",
+    "full_path_title": "气体制备综合考查",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "74856",
+    "kp_name": "实验的设计与评价",
+    "chapter_id": "chemistry_node_609",
+    "book_id": "chemistry_node_536",
+    "section_title": "实验和探究常考模块",
+    "full_path_title": "实验探究与设计 / 实验和探究常考模块",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "74855",
+    "kp_name": "实验的结果与测量",
+    "chapter_id": "chemistry_node_609",
+    "book_id": "chemistry_node_536",
+    "section_title": "实验和探究常考模块",
+    "full_path_title": "实验探究与设计 / 实验和探究常考模块",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "74854",
+    "kp_name": "实验的解释与结论",
+    "chapter_id": "chemistry_node_609",
+    "book_id": "chemistry_node_536",
+    "section_title": "实验和探究常考模块",
+    "full_path_title": "实验探究与设计 / 实验和探究常考模块",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "74853",
+    "kp_name": "实验的设计与操作",
+    "chapter_id": "chemistry_node_609",
+    "book_id": "chemistry_node_536",
+    "section_title": "实验和探究常考模块",
+    "full_path_title": "实验探究与设计 / 实验和探究常考模块",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "74852",
+    "kp_name": "实验的猜想与假设",
+    "chapter_id": "chemistry_node_609",
+    "book_id": "chemistry_node_536",
+    "section_title": "实验和探究常考模块",
+    "full_path_title": "实验探究与设计 / 实验和探究常考模块",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "612",
+    "kp_name": "实验探究的方法",
+    "chapter_id": "chemistry_node_612",
+    "book_id": "chemistry_node_536",
+    "section_title": "实验探究的方法",
+    "full_path_title": "实验探究与设计 / 实验探究的方法",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "612",
+    "kp_name": "实验探究的方法",
+    "chapter_id": "chemistry_node_608",
+    "book_id": "chemistry_node_536",
+    "section_title": "实验探究与设计",
+    "full_path_title": "实验探究与设计",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "74856",
+    "kp_name": "实验的设计与评价",
+    "chapter_id": "chemistry_node_608",
+    "book_id": "chemistry_node_536",
+    "section_title": "实验探究与设计",
+    "full_path_title": "实验探究与设计",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "74855",
+    "kp_name": "实验的结果与测量",
+    "chapter_id": "chemistry_node_608",
+    "book_id": "chemistry_node_536",
+    "section_title": "实验探究与设计",
+    "full_path_title": "实验探究与设计",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "74854",
+    "kp_name": "实验的解释与结论",
+    "chapter_id": "chemistry_node_608",
+    "book_id": "chemistry_node_536",
+    "section_title": "实验探究与设计",
+    "full_path_title": "实验探究与设计",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "74853",
+    "kp_name": "实验的设计与操作",
+    "chapter_id": "chemistry_node_608",
+    "book_id": "chemistry_node_536",
+    "section_title": "实验探究与设计",
+    "full_path_title": "实验探究与设计",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "74852",
+    "kp_name": "实验的猜想与假设",
+    "chapter_id": "chemistry_node_608",
+    "book_id": "chemistry_node_536",
+    "section_title": "实验探究与设计",
+    "full_path_title": "实验探究与设计",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "612",
+    "kp_name": "实验探究的方法",
+    "chapter_id": "chemistry_node_536",
+    "book_id": "chemistry_node_536",
+    "section_title": "科学探究与化学实验",
+    "full_path_title": "科学探究与化学实验",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "74856",
+    "kp_name": "实验的设计与评价",
+    "chapter_id": "chemistry_node_536",
+    "book_id": "chemistry_node_536",
+    "section_title": "科学探究与化学实验",
+    "full_path_title": "科学探究与化学实验",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "74855",
+    "kp_name": "实验的结果与测量",
+    "chapter_id": "chemistry_node_536",
+    "book_id": "chemistry_node_536",
+    "section_title": "科学探究与化学实验",
+    "full_path_title": "科学探究与化学实验",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "74854",
+    "kp_name": "实验的解释与结论",
+    "chapter_id": "chemistry_node_536",
+    "book_id": "chemistry_node_536",
+    "section_title": "科学探究与化学实验",
+    "full_path_title": "科学探究与化学实验",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "74853",
+    "kp_name": "实验的设计与操作",
+    "chapter_id": "chemistry_node_536",
+    "book_id": "chemistry_node_536",
+    "section_title": "科学探究与化学实验",
+    "full_path_title": "科学探究与化学实验",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "74852",
+    "kp_name": "实验的猜想与假设",
+    "chapter_id": "chemistry_node_536",
+    "book_id": "chemistry_node_536",
+    "section_title": "科学探究与化学实验",
+    "full_path_title": "科学探究与化学实验",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "602",
+    "kp_name": "气体制备综合考查",
+    "chapter_id": "chemistry_node_536",
+    "book_id": "chemistry_node_536",
+    "section_title": "科学探究与化学实验",
+    "full_path_title": "科学探究与化学实验",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "604",
+    "kp_name": "气体收集、净化及处理",
+    "chapter_id": "chemistry_node_536",
+    "book_id": "chemistry_node_536",
+    "section_title": "科学探究与化学实验",
+    "full_path_title": "科学探究与化学实验",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "598",
+    "kp_name": "气体制取",
+    "chapter_id": "chemistry_node_536",
+    "book_id": "chemistry_node_536",
+    "section_title": "科学探究与化学实验",
+    "full_path_title": "科学探究与化学实验",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "592",
+    "kp_name": "物质的推断",
+    "chapter_id": "chemistry_node_536",
+    "book_id": "chemistry_node_536",
+    "section_title": "科学探究与化学实验",
+    "full_path_title": "科学探究与化学实验",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "588",
+    "kp_name": "物质的鉴别",
+    "chapter_id": "chemistry_node_536",
+    "book_id": "chemistry_node_536",
+    "section_title": "科学探究与化学实验",
+    "full_path_title": "科学探究与化学实验",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "80732",
+    "kp_name": "提纯",
+    "chapter_id": "chemistry_node_536",
+    "book_id": "chemistry_node_536",
+    "section_title": "科学探究与化学实验",
+    "full_path_title": "科学探究与化学实验",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "586",
+    "kp_name": "除杂",
+    "chapter_id": "chemistry_node_536",
+    "book_id": "chemistry_node_536",
+    "section_title": "科学探究与化学实验",
+    "full_path_title": "科学探究与化学实验",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "585",
+    "kp_name": "蒸馏",
+    "chapter_id": "chemistry_node_536",
+    "book_id": "chemistry_node_536",
+    "section_title": "科学探究与化学实验",
+    "full_path_title": "科学探究与化学实验",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "584",
+    "kp_name": "吸附",
+    "chapter_id": "chemistry_node_536",
+    "book_id": "chemistry_node_536",
+    "section_title": "科学探究与化学实验",
+    "full_path_title": "科学探究与化学实验",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "583",
+    "kp_name": "过滤",
+    "chapter_id": "chemistry_node_536",
+    "book_id": "chemistry_node_536",
+    "section_title": "科学探究与化学实验",
+    "full_path_title": "科学探究与化学实验",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "578",
+    "kp_name": "蒸发",
+    "chapter_id": "chemistry_node_536",
+    "book_id": "chemistry_node_536",
+    "section_title": "科学探究与化学实验",
+    "full_path_title": "科学探究与化学实验",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "579",
+    "kp_name": "振荡和搅拌",
+    "chapter_id": "chemistry_node_536",
+    "book_id": "chemistry_node_536",
+    "section_title": "科学探究与化学实验",
+    "full_path_title": "科学探究与化学实验",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "577",
+    "kp_name": "物质的加热",
+    "chapter_id": "chemistry_node_536",
+    "book_id": "chemistry_node_536",
+    "section_title": "科学探究与化学实验",
+    "full_path_title": "科学探究与化学实验",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "576",
+    "kp_name": "仪器的洗涤",
+    "chapter_id": "chemistry_node_536",
+    "book_id": "chemistry_node_536",
+    "section_title": "科学探究与化学实验",
+    "full_path_title": "科学探究与化学实验",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "575",
+    "kp_name": "气密性检测",
+    "chapter_id": "chemistry_node_536",
+    "book_id": "chemistry_node_536",
+    "section_title": "科学探究与化学实验",
+    "full_path_title": "科学探究与化学实验",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "574",
+    "kp_name": "仪器连接",
+    "chapter_id": "chemistry_node_536",
+    "book_id": "chemistry_node_536",
+    "section_title": "科学探究与化学实验",
+    "full_path_title": "科学探究与化学实验",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "570",
+    "kp_name": "试剂的取用",
+    "chapter_id": "chemistry_node_536",
+    "book_id": "chemistry_node_536",
+    "section_title": "科学探究与化学实验",
+    "full_path_title": "科学探究与化学实验",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "551",
+    "kp_name": "常用化学实验仪器",
+    "chapter_id": "chemistry_node_536",
+    "book_id": "chemistry_node_536",
+    "section_title": "科学探究与化学实验",
+    "full_path_title": "科学探究与化学实验",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "550",
+    "kp_name": "化学变化现象的观察及描述",
+    "chapter_id": "chemistry_node_536",
+    "book_id": "chemistry_node_536",
+    "section_title": "科学探究与化学实验",
+    "full_path_title": "科学探究与化学实验",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "549",
+    "kp_name": "金属铜化学性质的探究",
+    "chapter_id": "chemistry_node_536",
+    "book_id": "chemistry_node_536",
+    "section_title": "科学探究与化学实验",
+    "full_path_title": "科学探究与化学实验",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "545",
+    "kp_name": "探究人体吸入空气和呼出气体",
+    "chapter_id": "chemistry_node_536",
+    "book_id": "chemistry_node_536",
+    "section_title": "科学探究与化学实验",
+    "full_path_title": "科学探究与化学实验",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "542",
+    "kp_name": "探究蜡烛及其燃烧",
+    "chapter_id": "chemistry_node_536",
+    "book_id": "chemistry_node_536",
+    "section_title": "科学探究与化学实验",
+    "full_path_title": "科学探究与化学实验",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "52507",
+    "kp_name": "科学探究的基本环节的辨析",
+    "chapter_id": "chemistry_node_536",
+    "book_id": "chemistry_node_536",
+    "section_title": "科学探究与化学实验",
+    "full_path_title": "科学探究与化学实验",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "541",
+    "kp_name": "常用危险化学品标志",
+    "chapter_id": "chemistry_node_536",
+    "book_id": "chemistry_node_536",
+    "section_title": "科学探究与化学实验",
+    "full_path_title": "科学探究与化学实验",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "540",
+    "kp_name": "化学实验室安全规则",
+    "chapter_id": "chemistry_node_536",
+    "book_id": "chemistry_node_536",
+    "section_title": "科学探究与化学实验",
+    "full_path_title": "科学探究与化学实验",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "539",
+    "kp_name": "实验安全问题及处理",
+    "chapter_id": "chemistry_node_536",
+    "book_id": "chemistry_node_536",
+    "section_title": "科学探究与化学实验",
+    "full_path_title": "科学探究与化学实验",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "69657",
+    "kp_name": "节约能源与绿色化学（理综）",
+    "chapter_id": "chemistry_node_69657",
+    "book_id": "chemistry_node_69656",
+    "section_title": "节约能源与绿色化学（理综）",
+    "full_path_title": "节约能源与绿色化学（理综）",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "69658",
+    "kp_name": "生活常识与科学应用（理综）",
+    "chapter_id": "chemistry_node_69658",
+    "book_id": "chemistry_node_69656",
+    "section_title": "生活常识与科学应用（理综）",
+    "full_path_title": "生活常识与科学应用（理综）",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "69659",
+    "kp_name": "物理变化与化学变化（理综）",
+    "chapter_id": "chemistry_node_69659",
+    "book_id": "chemistry_node_69656",
+    "section_title": "物理变化与化学变化（理综）",
+    "full_path_title": "物理变化与化学变化（理综）",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "69660",
+    "kp_name": "实验操作与注意事项（理综）",
+    "chapter_id": "chemistry_node_69660",
+    "book_id": "chemistry_node_69656",
+    "section_title": "实验操作与注意事项（理综）",
+    "full_path_title": "实验操作与注意事项（理综）",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "69661",
+    "kp_name": "分子动理论（理综）",
+    "chapter_id": "chemistry_node_69661",
+    "book_id": "chemistry_node_69656",
+    "section_title": "分子动理论（理综）",
+    "full_path_title": "分子动理论（理综）",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "69662",
+    "kp_name": "物质的分类（理综）",
+    "chapter_id": "chemistry_node_69662",
+    "book_id": "chemistry_node_69656",
+    "section_title": "物质的分类（理综）",
+    "full_path_title": "物质的分类（理综）",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "69663",
+    "kp_name": "观索现象与总结规律（理综）",
+    "chapter_id": "chemistry_node_69663",
+    "book_id": "chemistry_node_69656",
+    "section_title": "观索现象与总结规律（理综）",
+    "full_path_title": "观索现象与总结规律（理综）",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "69663",
+    "kp_name": "观索现象与总结规律（理综）",
+    "chapter_id": "chemistry_node_69656",
+    "book_id": "chemistry_node_69656",
+    "section_title": "物化综合试题",
+    "full_path_title": "物化综合试题",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "69662",
+    "kp_name": "物质的分类（理综）",
+    "chapter_id": "chemistry_node_69656",
+    "book_id": "chemistry_node_69656",
+    "section_title": "物化综合试题",
+    "full_path_title": "物化综合试题",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "69661",
+    "kp_name": "分子动理论（理综）",
+    "chapter_id": "chemistry_node_69656",
+    "book_id": "chemistry_node_69656",
+    "section_title": "物化综合试题",
+    "full_path_title": "物化综合试题",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "69660",
+    "kp_name": "实验操作与注意事项（理综）",
+    "chapter_id": "chemistry_node_69656",
+    "book_id": "chemistry_node_69656",
+    "section_title": "物化综合试题",
+    "full_path_title": "物化综合试题",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "69659",
+    "kp_name": "物理变化与化学变化（理综）",
+    "chapter_id": "chemistry_node_69656",
+    "book_id": "chemistry_node_69656",
+    "section_title": "物化综合试题",
+    "full_path_title": "物化综合试题",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "69658",
+    "kp_name": "生活常识与科学应用（理综）",
+    "chapter_id": "chemistry_node_69656",
+    "book_id": "chemistry_node_69656",
+    "section_title": "物化综合试题",
+    "full_path_title": "物化综合试题",
+    "score": 1.0,
+    "source": "tree"
+  },
+  {
+    "kp_id": "69657",
+    "kp_name": "节约能源与绿色化学（理综）",
+    "chapter_id": "chemistry_node_69656",
+    "book_id": "chemistry_node_69656",
+    "section_title": "物化综合试题",
+    "full_path_title": "物化综合试题",
+    "score": 1.0,
+    "source": "tree"
+  }
+]

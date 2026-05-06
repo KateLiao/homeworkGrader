@@ -1,0 +1,8 @@
+{
+  "chapter_total": 193,
+  "qwen_success_count": 193,
+  "fallback_count": 0,
+  "avg_nodes_per_chapter": 12.47,
+  "avg_kp_per_chapter": 4.98,
+  "avg_tp_per_chapter": 4.04
+}

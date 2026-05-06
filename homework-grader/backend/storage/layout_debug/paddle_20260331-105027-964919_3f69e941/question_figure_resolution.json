@@ -1,0 +1,106 @@
+{
+  "p1_q3": {
+    "triggered": false,
+    "trigger_reasons": [
+      "当前题块未挂接 image/table",
+      "视觉提取未识别到配图"
+    ],
+    "candidate_count": 0,
+    "prefiltered_candidates": [],
+    "matched": false,
+    "candidate_id": "",
+    "confidence": 0.0,
+    "reason": "",
+    "needs_stitch": false,
+    "reocr_performed": false
+  },
+  "p1_q2": {
+    "triggered": false,
+    "trigger_reasons": [
+      "当前题块未挂接 image/table",
+      "视觉提取未识别到配图"
+    ],
+    "candidate_count": 0,
+    "prefiltered_candidates": [],
+    "matched": false,
+    "candidate_id": "",
+    "confidence": 0.0,
+    "reason": "",
+    "needs_stitch": false,
+    "reocr_performed": false
+  },
+  "p1_q1": {
+    "triggered": false,
+    "trigger_reasons": [
+      "当前题块未挂接 image/table",
+      "视觉提取未识别到配图"
+    ],
+    "candidate_count": 0,
+    "prefiltered_candidates": [],
+    "matched": false,
+    "candidate_id": "",
+    "confidence": 0.0,
+    "reason": "",
+    "needs_stitch": false,
+    "reocr_performed": false
+  },
+  "p1_q4": {
+    "triggered": false,
+    "trigger_reasons": [
+      "当前题块未挂接 image/table",
+      "视觉提取未识别到配图"
+    ],
+    "candidate_count": 0,
+    "prefiltered_candidates": [],
+    "matched": false,
+    "candidate_id": "",
+    "confidence": 0.0,
+    "reason": "",
+    "needs_stitch": false,
+    "reocr_performed": false
+  },
+  "p1_q5": {
+    "triggered": false,
+    "trigger_reasons": [
+      "题干命中figure提示",
+      "当前题块未挂接 image/table"
+    ],
+    "candidate_count": 0,
+    "prefiltered_candidates": [],
+    "matched": false,
+    "candidate_id": "",
+    "confidence": 0.0,
+    "reason": "",
+    "needs_stitch": false,
+    "reocr_performed": false
+  },
+  "p1_q6": {
+    "triggered": false,
+    "trigger_reasons": [
+      "题干命中figure提示"
+    ],
+    "candidate_count": 0,
+    "prefiltered_candidates": [],
+    "matched": false,
+    "candidate_id": "",
+    "confidence": 0.0,
+    "reason": "",
+    "needs_stitch": false,
+    "reocr_performed": false
+  },
+  "p1_q7": {
+    "triggered": false,
+    "trigger_reasons": [
+      "当前题块未挂接 image/table",
+      "视觉提取未识别到配图"
+    ],
+    "candidate_count": 0,
+    "prefiltered_candidates": [],
+    "matched": false,
+    "candidate_id": "",
+    "confidence": 0.0,
+    "reason": "",
+    "needs_stitch": false,
+    "reocr_performed": false
+  }
+}

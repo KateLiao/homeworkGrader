@@ -1,0 +1,905 @@
+[
+  {
+    "chapter_id": "chinese_node_52393",
+    "book_id": "chinese_node_52391",
+    "section_title": "中国古代作者",
+    "full_path_title": "课文 / 中国古代作者",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_52394",
+    "book_id": "chinese_node_52391",
+    "section_title": "中国现当代作者",
+    "full_path_title": "课文 / 中国现当代作者",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_52395",
+    "book_id": "chinese_node_52391",
+    "section_title": "外国作者",
+    "full_path_title": "课文 / 外国作者",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_52392",
+    "book_id": "chinese_node_52391",
+    "section_title": "课文",
+    "full_path_title": "课文",
+    "level": 1
+  },
+  {
+    "chapter_id": "chinese_node_52403",
+    "book_id": "chinese_node_52391",
+    "section_title": "诗",
+    "full_path_title": "诗歌鉴赏 / 诗",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_52404",
+    "book_id": "chinese_node_52391",
+    "section_title": "词",
+    "full_path_title": "诗歌鉴赏 / 词",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_52405",
+    "book_id": "chinese_node_52391",
+    "section_title": "曲",
+    "full_path_title": "诗歌鉴赏 / 曲",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_81050",
+    "book_id": "chinese_node_52391",
+    "section_title": "考点分类",
+    "full_path_title": "诗歌鉴赏 / 考点分类",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_52402",
+    "book_id": "chinese_node_52391",
+    "section_title": "诗歌鉴赏",
+    "full_path_title": "诗歌鉴赏",
+    "level": 1
+  },
+  {
+    "chapter_id": "chinese_node_52426",
+    "book_id": "chinese_node_52391",
+    "section_title": "中国诗歌",
+    "full_path_title": "现代诗歌 / 中国诗歌",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_52427",
+    "book_id": "chinese_node_52391",
+    "section_title": "外国诗歌",
+    "full_path_title": "现代诗歌 / 外国诗歌",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_52425",
+    "book_id": "chinese_node_52391",
+    "section_title": "现代诗歌",
+    "full_path_title": "现代诗歌",
+    "level": 1
+  },
+  {
+    "chapter_id": "chinese_node_52408",
+    "book_id": "chinese_node_52391",
+    "section_title": "记叙文",
+    "full_path_title": "现代文阅读 / 记叙文",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_52416",
+    "book_id": "chinese_node_52391",
+    "section_title": "说明文",
+    "full_path_title": "现代文阅读 / 说明文",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_52419",
+    "book_id": "chinese_node_52391",
+    "section_title": "议论文",
+    "full_path_title": "现代文阅读 / 议论文",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_74589",
+    "book_id": "chinese_node_52391",
+    "section_title": "非连续性文本",
+    "full_path_title": "现代文阅读 / 非连续性文本",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_52407",
+    "book_id": "chinese_node_52391",
+    "section_title": "现代文阅读",
+    "full_path_title": "现代文阅读",
+    "level": 1
+  },
+  {
+    "chapter_id": "chinese_node_70056",
+    "book_id": "chinese_node_52391",
+    "section_title": "文言题材",
+    "full_path_title": "文言文阅读 / 文言题材",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_52063",
+    "book_id": "chinese_node_52391",
+    "section_title": "文言考点",
+    "full_path_title": "文言文阅读 / 文言考点",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_52396",
+    "book_id": "chinese_node_52391",
+    "section_title": "文言文阅读",
+    "full_path_title": "文言文阅读",
+    "level": 1
+  },
+  {
+    "chapter_id": "chinese_node_71059",
+    "book_id": "chinese_node_52391",
+    "section_title": "《朝花夕拾》",
+    "full_path_title": "整本书阅读 / 《朝花夕拾》",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_71060",
+    "book_id": "chinese_node_52391",
+    "section_title": "《西游记》",
+    "full_path_title": "整本书阅读 / 《西游记》",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_71061",
+    "book_id": "chinese_node_52391",
+    "section_title": "《骆驼祥子》",
+    "full_path_title": "整本书阅读 / 《骆驼祥子》",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_71062",
+    "book_id": "chinese_node_52391",
+    "section_title": "《海底两万里》",
+    "full_path_title": "整本书阅读 / 《海底两万里》",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_71063",
+    "book_id": "chinese_node_52391",
+    "section_title": "《红星照耀中国》",
+    "full_path_title": "整本书阅读 / 《红星照耀中国》",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_71064",
+    "book_id": "chinese_node_52391",
+    "section_title": "《昆虫记》",
+    "full_path_title": "整本书阅读 / 《昆虫记》",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_71065",
+    "book_id": "chinese_node_52391",
+    "section_title": "《傅雷家书》",
+    "full_path_title": "整本书阅读 / 《傅雷家书》",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_71066",
+    "book_id": "chinese_node_52391",
+    "section_title": "《钢铁是怎样炼成的》",
+    "full_path_title": "整本书阅读 / 《钢铁是怎样炼成的》",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_71067",
+    "book_id": "chinese_node_52391",
+    "section_title": "《水浒传》",
+    "full_path_title": "整本书阅读 / 《水浒传》",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_71068",
+    "book_id": "chinese_node_52391",
+    "section_title": "《三国演义》",
+    "full_path_title": "整本书阅读 / 《三国演义》",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_71069",
+    "book_id": "chinese_node_52391",
+    "section_title": "《红楼梦》",
+    "full_path_title": "整本书阅读 / 《红楼梦》",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_71070",
+    "book_id": "chinese_node_52391",
+    "section_title": "《儒林外史》",
+    "full_path_title": "整本书阅读 / 《儒林外史》",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_71071",
+    "book_id": "chinese_node_52391",
+    "section_title": "《简·爱》",
+    "full_path_title": "整本书阅读 / 《简·爱》",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_71072",
+    "book_id": "chinese_node_52391",
+    "section_title": "《艾青诗选》",
+    "full_path_title": "整本书阅读 / 《艾青诗选》",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_87247",
+    "book_id": "chinese_node_52391",
+    "section_title": "《经典常谈》",
+    "full_path_title": "整本书阅读 / 《经典常谈》",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_71073",
+    "book_id": "chinese_node_52391",
+    "section_title": "《猎人笔记》",
+    "full_path_title": "整本书阅读 / 《猎人笔记》",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_71074",
+    "book_id": "chinese_node_52391",
+    "section_title": "《红岩》",
+    "full_path_title": "整本书阅读 / 《红岩》",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_71075",
+    "book_id": "chinese_node_52391",
+    "section_title": "《平凡的世界》",
+    "full_path_title": "整本书阅读 / 《平凡的世界》",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_71076",
+    "book_id": "chinese_node_52391",
+    "section_title": "《名人传》",
+    "full_path_title": "整本书阅读 / 《名人传》",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_71077",
+    "book_id": "chinese_node_52391",
+    "section_title": "《聊斋志异》",
+    "full_path_title": "整本书阅读 / 《聊斋志异》",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_71078",
+    "book_id": "chinese_node_52391",
+    "section_title": "《格列佛游记》",
+    "full_path_title": "整本书阅读 / 《格列佛游记》",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_71079",
+    "book_id": "chinese_node_52391",
+    "section_title": "《围城》",
+    "full_path_title": "整本书阅读 / 《围城》",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_74577",
+    "book_id": "chinese_node_52391",
+    "section_title": "《鲁滨逊漂流记》",
+    "full_path_title": "整本书阅读 / 《鲁滨逊漂流记》",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_74570",
+    "book_id": "chinese_node_52391",
+    "section_title": "《伊索寓言》",
+    "full_path_title": "整本书阅读 / 《伊索寓言》",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_71080",
+    "book_id": "chinese_node_52391",
+    "section_title": "其他名著",
+    "full_path_title": "整本书阅读 / 其他名著",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_65857",
+    "book_id": "chinese_node_52391",
+    "section_title": "整本书阅读",
+    "full_path_title": "整本书阅读",
+    "level": 1
+  },
+  {
+    "chapter_id": "chinese_node_52391",
+    "book_id": "chinese_node_52391",
+    "section_title": "阅读与鉴赏",
+    "full_path_title": "阅读与鉴赏",
+    "level": 0
+  },
+  {
+    "chapter_id": "chinese_node_52430",
+    "book_id": "chinese_node_52428",
+    "section_title": "青春",
+    "full_path_title": "成长与人生 / 青春",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_52431",
+    "book_id": "chinese_node_52428",
+    "section_title": "责任",
+    "full_path_title": "成长与人生 / 责任",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_52432",
+    "book_id": "chinese_node_52428",
+    "section_title": "奋斗",
+    "full_path_title": "成长与人生 / 奋斗",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_52433",
+    "book_id": "chinese_node_52428",
+    "section_title": "竞争",
+    "full_path_title": "成长与人生 / 竞争",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_52434",
+    "book_id": "chinese_node_52428",
+    "section_title": "合作",
+    "full_path_title": "成长与人生 / 合作",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_52429",
+    "book_id": "chinese_node_52428",
+    "section_title": "成长与人生",
+    "full_path_title": "成长与人生",
+    "level": 1
+  },
+  {
+    "chapter_id": "chinese_node_52437",
+    "book_id": "chinese_node_52428",
+    "section_title": "传统美德",
+    "full_path_title": "道德与社会 / 传统美德",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_52438",
+    "book_id": "chinese_node_52428",
+    "section_title": "道德法律",
+    "full_path_title": "道德与社会 / 道德法律",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_52439",
+    "book_id": "chinese_node_52428",
+    "section_title": "为人处世",
+    "full_path_title": "道德与社会 / 为人处世",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_52436",
+    "book_id": "chinese_node_52428",
+    "section_title": "道德与社会",
+    "full_path_title": "道德与社会",
+    "level": 1
+  },
+  {
+    "chapter_id": "chinese_node_52442",
+    "book_id": "chinese_node_52428",
+    "section_title": "环境保护",
+    "full_path_title": "人与自然 / 环境保护",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_52443",
+    "book_id": "chinese_node_52428",
+    "section_title": "师法自然",
+    "full_path_title": "人与自然 / 师法自然",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_52444",
+    "book_id": "chinese_node_52428",
+    "section_title": "敬畏自然",
+    "full_path_title": "人与自然 / 敬畏自然",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_52445",
+    "book_id": "chinese_node_52428",
+    "section_title": "绿色科技",
+    "full_path_title": "人与自然 / 绿色科技",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_52446",
+    "book_id": "chinese_node_52428",
+    "section_title": "天人合一",
+    "full_path_title": "人与自然 / 天人合一",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_52441",
+    "book_id": "chinese_node_52428",
+    "section_title": "人与自然",
+    "full_path_title": "人与自然",
+    "level": 1
+  },
+  {
+    "chapter_id": "chinese_node_52449",
+    "book_id": "chinese_node_52428",
+    "section_title": "与时俱进",
+    "full_path_title": "科技与文教 / 与时俱进",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_52450",
+    "book_id": "chinese_node_52428",
+    "section_title": "同生共荣",
+    "full_path_title": "科技与文教 / 同生共荣",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_52451",
+    "book_id": "chinese_node_52428",
+    "section_title": "因材施教",
+    "full_path_title": "科技与文教 / 因材施教",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_52448",
+    "book_id": "chinese_node_52428",
+    "section_title": "科技与文教",
+    "full_path_title": "科技与文教",
+    "level": 1
+  },
+  {
+    "chapter_id": "chinese_node_52454",
+    "book_id": "chinese_node_52428",
+    "section_title": "两者的辩证",
+    "full_path_title": "传承与创新 / 两者的辩证",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_52455",
+    "book_id": "chinese_node_52428",
+    "section_title": "文化积淀",
+    "full_path_title": "传承与创新 / 文化积淀",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_52456",
+    "book_id": "chinese_node_52428",
+    "section_title": "突破",
+    "full_path_title": "传承与创新 / 突破",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_52453",
+    "book_id": "chinese_node_52428",
+    "section_title": "传承与创新",
+    "full_path_title": "传承与创新",
+    "level": 1
+  },
+  {
+    "chapter_id": "chinese_node_52459",
+    "book_id": "chinese_node_52428",
+    "section_title": "生活体验",
+    "full_path_title": "哲理与生活 / 生活体验",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_52460",
+    "book_id": "chinese_node_52428",
+    "section_title": "人生感悟",
+    "full_path_title": "哲理与生活 / 人生感悟",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_52461",
+    "book_id": "chinese_node_52428",
+    "section_title": "价值理念",
+    "full_path_title": "哲理与生活 / 价值理念",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_52462",
+    "book_id": "chinese_node_52428",
+    "section_title": "道德境界",
+    "full_path_title": "哲理与生活 / 道德境界",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_52458",
+    "book_id": "chinese_node_52428",
+    "section_title": "哲理与生活",
+    "full_path_title": "哲理与生活",
+    "level": 1
+  },
+  {
+    "chapter_id": "chinese_node_70047",
+    "book_id": "chinese_node_52428",
+    "section_title": "全命题作文",
+    "full_path_title": "全命题作文",
+    "level": 1
+  },
+  {
+    "chapter_id": "chinese_node_70048",
+    "book_id": "chinese_node_52428",
+    "section_title": "半命题作文",
+    "full_path_title": "半命题作文",
+    "level": 1
+  },
+  {
+    "chapter_id": "chinese_node_70049",
+    "book_id": "chinese_node_52428",
+    "section_title": "话题作文",
+    "full_path_title": "话题作文",
+    "level": 1
+  },
+  {
+    "chapter_id": "chinese_node_70050",
+    "book_id": "chinese_node_52428",
+    "section_title": "材料作文",
+    "full_path_title": "材料作文",
+    "level": 1
+  },
+  {
+    "chapter_id": "chinese_node_70051",
+    "book_id": "chinese_node_52428",
+    "section_title": "情境作文（联想与想象）",
+    "full_path_title": "情境作文（联想与想象）",
+    "level": 1
+  },
+  {
+    "chapter_id": "chinese_node_70052",
+    "book_id": "chinese_node_52428",
+    "section_title": "应用文",
+    "full_path_title": "应用文",
+    "level": 1
+  },
+  {
+    "chapter_id": "chinese_node_70929",
+    "book_id": "chinese_node_52428",
+    "section_title": "小作文",
+    "full_path_title": "小作文",
+    "level": 1
+  },
+  {
+    "chapter_id": "chinese_node_52428",
+    "book_id": "chinese_node_52428",
+    "section_title": "写作",
+    "full_path_title": "写作",
+    "level": 0
+  },
+  {
+    "chapter_id": "chinese_node_50680",
+    "book_id": "chinese_node_65851",
+    "section_title": "字音",
+    "full_path_title": "汉字 / 字音",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_50681",
+    "book_id": "chinese_node_65851",
+    "section_title": "字形",
+    "full_path_title": "汉字 / 字形",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_70930",
+    "book_id": "chinese_node_65851",
+    "section_title": "字义",
+    "full_path_title": "汉字 / 字义",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_90203",
+    "book_id": "chinese_node_65851",
+    "section_title": "汉字",
+    "full_path_title": "汉字",
+    "level": 1
+  },
+  {
+    "chapter_id": "chinese_node_47833",
+    "book_id": "chinese_node_65851",
+    "section_title": "一般词语",
+    "full_path_title": "词语 / 一般词语",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_49058",
+    "book_id": "chinese_node_65851",
+    "section_title": "成语和熟语",
+    "full_path_title": "词语 / 成语和熟语",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_50685",
+    "book_id": "chinese_node_65851",
+    "section_title": "关联词语",
+    "full_path_title": "词语 / 关联词语",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_51506",
+    "book_id": "chinese_node_65851",
+    "section_title": "词义辨析",
+    "full_path_title": "词语 / 词义辨析",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_68379",
+    "book_id": "chinese_node_65851",
+    "section_title": "词类（词性）",
+    "full_path_title": "词语 / 词类（词性）",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_51507",
+    "book_id": "chinese_node_65851",
+    "section_title": "短语的结构",
+    "full_path_title": "词语 / 短语的结构",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_65853",
+    "book_id": "chinese_node_65851",
+    "section_title": "词语",
+    "full_path_title": "词语",
+    "level": 1
+  },
+  {
+    "chapter_id": "chinese_node_51556",
+    "book_id": "chinese_node_65851",
+    "section_title": "标点符号",
+    "full_path_title": "句子 / 标点符号",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_51532",
+    "book_id": "chinese_node_65851",
+    "section_title": "修辞手法",
+    "full_path_title": "句子 / 修辞手法",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_51549",
+    "book_id": "chinese_node_65851",
+    "section_title": "病句辨析与修改",
+    "full_path_title": "句子 / 病句辨析与修改",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_68397",
+    "book_id": "chinese_node_65851",
+    "section_title": "单句的类型",
+    "full_path_title": "句子 / 单句的类型",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_51516",
+    "book_id": "chinese_node_65851",
+    "section_title": "单句的成分",
+    "full_path_title": "句子 / 单句的成分",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_51523",
+    "book_id": "chinese_node_65851",
+    "section_title": "复句的类型",
+    "full_path_title": "句子 / 复句的类型",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_51515",
+    "book_id": "chinese_node_65851",
+    "section_title": "句子",
+    "full_path_title": "句子",
+    "level": 1
+  },
+  {
+    "chapter_id": "chinese_node_51570",
+    "book_id": "chinese_node_65851",
+    "section_title": "语言表达的要求",
+    "full_path_title": "语言表达与应用 / 语言表达的要求",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_51572",
+    "book_id": "chinese_node_65851",
+    "section_title": "准确、鲜明、生动",
+    "full_path_title": "语言表达与应用 / 准确、鲜明、生动",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_51571",
+    "book_id": "chinese_node_65851",
+    "section_title": "简明、连贯、得体",
+    "full_path_title": "语言表达与应用 / 简明、连贯、得体",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_65856",
+    "book_id": "chinese_node_65851",
+    "section_title": "选用、变换句式",
+    "full_path_title": "语言表达与应用 / 选用、变换句式",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_51548",
+    "book_id": "chinese_node_65851",
+    "section_title": "仿写、续写、补写句子",
+    "full_path_title": "语言表达与应用 / 仿写、续写、补写句子",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_70426",
+    "book_id": "chinese_node_65851",
+    "section_title": "衔接与排序",
+    "full_path_title": "语言表达与应用 / 衔接与排序",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_51573",
+    "book_id": "chinese_node_65851",
+    "section_title": "图文转换",
+    "full_path_title": "语言表达与应用 / 图文转换",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_51577",
+    "book_id": "chinese_node_65851",
+    "section_title": "语言应用场景",
+    "full_path_title": "语言表达与应用 / 语言应用场景",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_65855",
+    "book_id": "chinese_node_65851",
+    "section_title": "压缩语段、扩展语句",
+    "full_path_title": "语言表达与应用 / 压缩语段、扩展语句",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_51605",
+    "book_id": "chinese_node_65851",
+    "section_title": "文段综合",
+    "full_path_title": "语言表达与应用 / 文段综合",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_51603",
+    "book_id": "chinese_node_65851",
+    "section_title": "情境补写",
+    "full_path_title": "语言表达与应用 / 情境补写",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_51604",
+    "book_id": "chinese_node_65851",
+    "section_title": "文段修改",
+    "full_path_title": "语言表达与应用 / 文段修改",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_51569",
+    "book_id": "chinese_node_65851",
+    "section_title": "语言表达与应用",
+    "full_path_title": "语言表达与应用",
+    "level": 1
+  },
+  {
+    "chapter_id": "chinese_node_51607",
+    "book_id": "chinese_node_65851",
+    "section_title": "中国古代文学",
+    "full_path_title": "文章作者 / 中国古代文学",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_51771",
+    "book_id": "chinese_node_65851",
+    "section_title": "中国现当代文学",
+    "full_path_title": "文章作者 / 中国现当代文学",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_51880",
+    "book_id": "chinese_node_65851",
+    "section_title": "外国文学",
+    "full_path_title": "文章作者 / 外国文学",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_51606",
+    "book_id": "chinese_node_65851",
+    "section_title": "文章作者",
+    "full_path_title": "文章作者",
+    "level": 1
+  },
+  {
+    "chapter_id": "chinese_node_53851",
+    "book_id": "chinese_node_65851",
+    "section_title": "文学常识综合",
+    "full_path_title": "文学文化常识 / 文学常识综合",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_52052",
+    "book_id": "chinese_node_65851",
+    "section_title": "文化常识综合",
+    "full_path_title": "文学文化常识 / 文化常识综合",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_52051",
+    "book_id": "chinese_node_65851",
+    "section_title": "文学文化常识",
+    "full_path_title": "文学文化常识",
+    "level": 1
+  },
+  {
+    "chapter_id": "chinese_node_53853",
+    "book_id": "chinese_node_65851",
+    "section_title": "名句名篇默写",
+    "full_path_title": "名句名篇默写",
+    "level": 1
+  },
+  {
+    "chapter_id": "chinese_node_65851",
+    "book_id": "chinese_node_65851",
+    "section_title": "基础知识积累与运用",
+    "full_path_title": "基础知识积累与运用",
+    "level": 0
+  },
+  {
+    "chapter_id": "chinese_node_75537",
+    "book_id": "chinese_node_75535",
+    "section_title": "新冠肺炎",
+    "full_path_title": "2020年热点话题 / 新冠肺炎",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_75538",
+    "book_id": "chinese_node_75535",
+    "section_title": "垃圾分类",
+    "full_path_title": "2020年热点话题 / 垃圾分类",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_75539",
+    "book_id": "chinese_node_75535",
+    "section_title": "地摊经济",
+    "full_path_title": "2020年热点话题 / 地摊经济",
+    "level": 2
+  },
+  {
+    "chapter_id": "chinese_node_75536",
+    "book_id": "chinese_node_75535",
+    "section_title": "2020年热点话题",
+    "full_path_title": "2020年热点话题",
+    "level": 1
+  },
+  {
+    "chapter_id": "chinese_node_75535",
+    "book_id": "chinese_node_75535",
+    "section_title": "热点话题聚焦",
+    "full_path_title": "热点话题聚焦",
+    "level": 0
+  }
+]

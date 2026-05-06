@@ -1,0 +1,113 @@
+{
+  "visual_candidates": [
+    {
+      "candidate_id": "visual_1",
+      "page_index": 0,
+      "label": "image",
+      "bbox": [
+        779,
+        330,
+        165,
+        143
+      ],
+      "block_order": null,
+      "reading_index": null,
+      "figure_title_question_no": null,
+      "caption_text": "",
+      "context_before_texts": [
+        "4. 下列说法正确的是 (D)\nA. “我市明天下雨的概率为0.6”，意味着我市明天有60%的时间下雨\nB. 任意投掷一枚硬币1000次，出现正面向上的次数不一定是500次\nC. 从一副完整的扑克牌中随机抽取一张牌恰好是红桃K，这是必然事件\nD. “某彩票中奖概率是0.0001”，表示买10000张这种彩票一定会有1张中奖"
+      ],
+      "context_after_texts": [
+        "5. 下列运算中，不能用平方差公式运算的是（B）\nA.  $ (-b-c)(-b+c) $\nB.  $ -(x+y)(-x-y) $\nC.  $ (x+y)(x-y) $\nD.  $ (x+y)(2x-2y) $",
+        "6. 如图，已知  $ l_{1} \\parallel l_{2} $， $ AB \\parallel CD $， $ CE \\perp l_{2} $ 于点 E， $ FG \\perp l_{2} $ 于点 G，则下列说法中，错误的是（ ）\n\nA.  $ CE \\parallel FG $\n\nB.  $ \\angle CFG + \\angle EGF = 180^\\circ $\n\nC. A，B 两点间的距离就是线段 AB 的长度\n\nD. 点 C 到直线  $ l_{2} $ 的距离就是线段 CD 的长度"
+      ],
+      "nearby_text_markdown": "4. 下列说法正确的是 (D)\nA. “我市明天下雨的概率为0.6”，意味着我市明天有60%的时间下雨\nB. 任意投掷一枚硬币1000次，出现正面向上的次数不一定是500次\nC. 从一副完整的扑克牌中随机抽取一张牌恰好是红桃K，这是必然事件\nD. “某彩票中奖概率是0.0001”，表示买10000张这种彩票一定会有1张中奖\n\n5. 下列运算中，不能用平方差公式运算的是（B）\nA.  $ (-b-c)(-b+c) $\nB.  $ -(x+y)(-x-y) $\nC.  $ (x+y)(x-y) $\nD.  $ (x+y)(2x-2y) $\n\n6. 如图，已知  $ l_{1} \\parallel l_{2} $， $ AB \\parallel CD $， $ CE \\perp l_{2} $ 于点 E， $ FG \\perp l_{2} $ 于点 G，则下列说法中，错误的是（ ）\n\nA.  $ CE \\parallel FG $\n\nB.  $ \\angle CFG + \\angle EGF = 180^\\circ $\n\nC. A，B 两点间的距离就是线段 AB 的长度\n\nD. 点 C 到直线  $ l_{2} $ 的距离就是线段 CD 的长度",
+      "question_no_hint": 3,
+      "image_base64_length": 9776
+    },
+    {
+      "candidate_id": "visual_2",
+      "page_index": 0,
+      "label": "image",
+      "bbox": [
+        219,
+        868,
+        240,
+        139
+      ],
+      "block_order": null,
+      "reading_index": null,
+      "figure_title_question_no": null,
+      "caption_text": "6. 如图，已知  $ l_{1} \\parallel l_{2} $， $ AB \\parallel CD $， $ CE \\perp l_{2} $ 于点 E， $ FG \\perp l_{2} $ 于点 G，则下列说法中，错误的是（ ）\n\nA.  $ CE \\parallel FG $\n\nB.  $ \\angle CFG + \\angle EGF = 180^\\circ $\n\nC. A，B 两点间的距离就是线段 AB 的长度\n\nD. 点 C 到直线  $ l_{2} $ 的距离就是线段 CD 的长度",
+      "context_before_texts": [
+        "5. 下列运算中，不能用平方差公式运算的是（B）\nA.  $ (-b-c)(-b+c) $\nB.  $ -(x+y)(-x-y) $\nC.  $ (x+y)(x-y) $\nD.  $ (x+y)(2x-2y) $",
+        "6. 如图，已知  $ l_{1} \\parallel l_{2} $， $ AB \\parallel CD $， $ CE \\perp l_{2} $ 于点 E， $ FG \\perp l_{2} $ 于点 G，则下列说法中，错误的是（ ）\n\nA.  $ CE \\parallel FG $\n\nB.  $ \\angle CFG + \\angle EGF = 180^\\circ $\n\nC. A，B 两点间的距离就是线段 AB 的长度\n\nD. 点 C 到直线  $ l_{2} $ 的距离就是线段 CD 的长度",
+        "第 3 题"
+      ],
+      "context_after_texts": [
+        "7. 将一副三角板按如图所示方式摆放在一张对边平行的长方形纸片上，其中含 $ 30^{\\circ} $角的直角三角板的斜边与纸片一边贴合，含 $ 45^{\\circ} $角的直角三角板的一个顶点与含 $ 30^{\\circ} $角的直角三角板的直角顶点重合，且两个直角三角板的一条直角边贴合，而含 $ 45^{\\circ} $角的直角三角板的另一个顶点恰好落在纸片的另一边上，那么 $ \\angle1 $的度数是(A)\nA.  $ 10^{\\circ} $ B.  $ 15^{\\circ} $ C.  $ 30^{\\circ} $ D.  $ 45^{\\circ} $",
+        "8. 如图，大正方形与小正方形的面积之差是 8，则阴影部分的面积是 (B)\nA. 8 B. 4 C. 2 D. 1",
+        "9. 已知 $ (x-2021)(x-2025)=15 $，则 $ (x-2022)(x-2024) $的值是(B)"
+      ],
+      "nearby_text_markdown": "5. 下列运算中，不能用平方差公式运算的是（B）\nA.  $ (-b-c)(-b+c) $\nB.  $ -(x+y)(-x-y) $\nC.  $ (x+y)(x-y) $\nD.  $ (x+y)(2x-2y) $\n\n6. 如图，已知  $ l_{1} \\parallel l_{2} $， $ AB \\parallel CD $， $ CE \\perp l_{2} $ 于点 E， $ FG \\perp l_{2} $ 于点 G，则下列说法中，错误的是（ ）\n\nA.  $ CE \\parallel FG $\n\nB.  $ \\angle CFG + \\angle EGF = 180^\\circ $\n\nC. A，B 两点间的距离就是线段 AB 的长度\n\nD. 点 C 到直线  $ l_{2} $ 的距离就是线段 CD 的长度\n\n第 3 题\n\n6. 如图，已知  $ l_{1} \\parallel l_{2} $， $ AB \\parallel CD $， $ CE \\perp l_{2} $ 于点 E， $ FG \\perp l_{2} $ 于点 G，则下列说法中，错误的是（ ）\n\nA.  $ CE \\parallel FG $\n\nB.  $ \\angle CFG + \\angle EGF = 180^\\circ $\n\nC. A，B 两点间的距离就是线段 AB 的长度\n\nD. 点 C 到直线  $ l_{2} $ 的距离就是线段 CD 的长度\n\n7. 将一副三角板按如图所示方式摆放在一张对边平行的长方形纸片上，其中含 $ 30^{\\circ} $角的直角三角板的斜边与纸片一边贴合，含 $ 45^{\\circ} $角的直角三角板的一个顶点与含 $ 30^{\\circ} $角的直角三角板的直角顶点重合，且两个直角三角板的一条直角边贴合，而含 $ 45^{\\circ} $角的直角三角板的另一个顶点恰好落在纸片的另一边上，那么 $ \\angle1 $的度数是(A)\nA.  $ 10^{\\circ} $ B.  $ 15^{\\circ} $ C.  $ 30^{\\circ} $ D.  $ 45^{\\circ} $\n\n8. 如图，大正方形与小正方形的面积之差是 8，则阴影部分的面积是 (B)\nA. 8 B. 4 C. 2 D. 1\n\n9. 已知 $ (x-2021)(x-2025)=15 $，则 $ (x-2022)(x-2024) $的值是(B)",
+      "question_no_hint": 6,
+      "image_base64_length": 14276
+    },
+    {
+      "candidate_id": "visual_3",
+      "page_index": 0,
+      "label": "image",
+      "bbox": [
+        636,
+        874,
+        240,
+        111
+      ],
+      "block_order": null,
+      "reading_index": null,
+      "figure_title_question_no": null,
+      "caption_text": "6. 如图，已知  $ l_{1} \\parallel l_{2} $， $ AB \\parallel CD $， $ CE \\perp l_{2} $ 于点 E， $ FG \\perp l_{2} $ 于点 G，则下列说法中，错误的是（ ）\n\nA.  $ CE \\parallel FG $\n\nB.  $ \\angle CFG + \\angle EGF = 180^\\circ $\n\nC. A，B 两点间的距离就是线段 AB 的长度\n\nD. 点 C 到直线  $ l_{2} $ 的距离就是线段 CD 的长度",
+      "context_before_texts": [
+        "5. 下列运算中，不能用平方差公式运算的是（B）\nA.  $ (-b-c)(-b+c) $\nB.  $ -(x+y)(-x-y) $\nC.  $ (x+y)(x-y) $\nD.  $ (x+y)(2x-2y) $",
+        "6. 如图，已知  $ l_{1} \\parallel l_{2} $， $ AB \\parallel CD $， $ CE \\perp l_{2} $ 于点 E， $ FG \\perp l_{2} $ 于点 G，则下列说法中，错误的是（ ）\n\nA.  $ CE \\parallel FG $\n\nB.  $ \\angle CFG + \\angle EGF = 180^\\circ $\n\nC. A，B 两点间的距离就是线段 AB 的长度\n\nD. 点 C 到直线  $ l_{2} $ 的距离就是线段 CD 的长度",
+        "第 3 题"
+      ],
+      "context_after_texts": [
+        "7. 将一副三角板按如图所示方式摆放在一张对边平行的长方形纸片上，其中含 $ 30^{\\circ} $角的直角三角板的斜边与纸片一边贴合，含 $ 45^{\\circ} $角的直角三角板的一个顶点与含 $ 30^{\\circ} $角的直角三角板的直角顶点重合，且两个直角三角板的一条直角边贴合，而含 $ 45^{\\circ} $角的直角三角板的另一个顶点恰好落在纸片的另一边上，那么 $ \\angle1 $的度数是(A)\nA.  $ 10^{\\circ} $ B.  $ 15^{\\circ} $ C.  $ 30^{\\circ} $ D.  $ 45^{\\circ} $",
+        "8. 如图，大正方形与小正方形的面积之差是 8，则阴影部分的面积是 (B)\nA. 8 B. 4 C. 2 D. 1",
+        "9. 已知 $ (x-2021)(x-2025)=15 $，则 $ (x-2022)(x-2024) $的值是(B)"
+      ],
+      "nearby_text_markdown": "5. 下列运算中，不能用平方差公式运算的是（B）\nA.  $ (-b-c)(-b+c) $\nB.  $ -(x+y)(-x-y) $\nC.  $ (x+y)(x-y) $\nD.  $ (x+y)(2x-2y) $\n\n6. 如图，已知  $ l_{1} \\parallel l_{2} $， $ AB \\parallel CD $， $ CE \\perp l_{2} $ 于点 E， $ FG \\perp l_{2} $ 于点 G，则下列说法中，错误的是（ ）\n\nA.  $ CE \\parallel FG $\n\nB.  $ \\angle CFG + \\angle EGF = 180^\\circ $\n\nC. A，B 两点间的距离就是线段 AB 的长度\n\nD. 点 C 到直线  $ l_{2} $ 的距离就是线段 CD 的长度\n\n第 3 题\n\n6. 如图，已知  $ l_{1} \\parallel l_{2} $， $ AB \\parallel CD $， $ CE \\perp l_{2} $ 于点 E， $ FG \\perp l_{2} $ 于点 G，则下列说法中，错误的是（ ）\n\nA.  $ CE \\parallel FG $\n\nB.  $ \\angle CFG + \\angle EGF = 180^\\circ $\n\nC. A，B 两点间的距离就是线段 AB 的长度\n\nD. 点 C 到直线  $ l_{2} $ 的距离就是线段 CD 的长度\n\n7. 将一副三角板按如图所示方式摆放在一张对边平行的长方形纸片上，其中含 $ 30^{\\circ} $角的直角三角板的斜边与纸片一边贴合，含 $ 45^{\\circ} $角的直角三角板的一个顶点与含 $ 30^{\\circ} $角的直角三角板的直角顶点重合，且两个直角三角板的一条直角边贴合，而含 $ 45^{\\circ} $角的直角三角板的另一个顶点恰好落在纸片的另一边上，那么 $ \\angle1 $的度数是(A)\nA.  $ 10^{\\circ} $ B.  $ 15^{\\circ} $ C.  $ 30^{\\circ} $ D.  $ 45^{\\circ} $\n\n8. 如图，大正方形与小正方形的面积之差是 8，则阴影部分的面积是 (B)\nA. 8 B. 4 C. 2 D. 1\n\n9. 已知 $ (x-2021)(x-2025)=15 $，则 $ (x-2022)(x-2024) $的值是(B)",
+      "question_no_hint": 7,
+      "image_base64_length": 13296
+    },
+    {
+      "candidate_id": "visual_4",
+      "page_index": 0,
+      "label": "image",
+      "bbox": [
+        813,
+        1175,
+        208,
+        141
+      ],
+      "block_order": null,
+      "reading_index": null,
+      "figure_title_question_no": null,
+      "caption_text": "第 8 题",
+      "context_before_texts": [
+        "第 3 题",
+        "第7题",
+        "第6题"
+      ],
+      "context_after_texts": [
+        "8. 如图，大正方形与小正方形的面积之差是 8，则阴影部分的面积是 (B)\nA. 8 B. 4 C. 2 D. 1",
+        "9. 已知 $ (x-2021)(x-2025)=15 $，则 $ (x-2022)(x-2024) $的值是(B)",
+        "第 8 题"
+      ],
+      "nearby_text_markdown": "第 3 题\n\n第7题\n\n第6题\n\n第 8 题\n\n8. 如图，大正方形与小正方形的面积之差是 8，则阴影部分的面积是 (B)\nA. 8 B. 4 C. 2 D. 1\n\n9. 已知 $ (x-2021)(x-2025)=15 $，则 $ (x-2022)(x-2024) $的值是(B)\n\n第 8 题",
+      "question_no_hint": 8,
+      "image_base64_length": 12636
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "p1_q1": {
+    "triggered": false,
+    "trigger_reasons": [
+      "视觉提取未识别到配图"
+    ],
+    "candidate_count": 0,
+    "prefiltered_candidates": [],
+    "matched": false,
+    "candidate_id": "",
+    "confidence": 0.0,
+    "reason": "",
+    "needs_stitch": false,
+    "reocr_performed": false
+  },
+  "p1_q3": {
+    "triggered": false,
+    "trigger_reasons": [
+      "当前题块未挂接 image/table",
+      "视觉提取未识别到配图"
+    ],
+    "candidate_count": 0,
+    "prefiltered_candidates": [],
+    "matched": false,
+    "candidate_id": "",
+    "confidence": 0.0,
+    "reason": "",
+    "needs_stitch": false,
+    "reocr_performed": false
+  },
+  "p1_q2": {
+    "triggered": false,
+    "trigger_reasons": [
+      "当前题块未挂接 image/table",
+      "视觉提取未识别到配图"
+    ],
+    "candidate_count": 0,
+    "prefiltered_candidates": [],
+    "matched": false,
+    "candidate_id": "",
+    "confidence": 0.0,
+    "reason": "",
+    "needs_stitch": false,
+    "reocr_performed": false
+  },
+  "p1_q4": {
+    "triggered": false,
+    "trigger_reasons": [
+      "当前题块未挂接 image/table",
+      "视觉提取未识别到配图"
+    ],
+    "candidate_count": 0,
+    "prefiltered_candidates": [],
+    "matched": false,
+    "candidate_id": "",
+    "confidence": 0.0,
+    "reason": "",
+    "needs_stitch": false,
+    "reocr_performed": false
+  },
+  "p1_q5": {
+    "triggered": false,
+    "trigger_reasons": [
+      "题干命中figure提示"
+    ],
+    "candidate_count": 0,
+    "prefiltered_candidates": [],
+    "matched": false,
+    "candidate_id": "",
+    "confidence": 0.0,
+    "reason": "",
+    "needs_stitch": false,
+    "reocr_performed": false
+  },
+  "p1_q6": {
+    "triggered": false,
+    "trigger_reasons": [
+      "当前题块未挂接 image/table",
+      "视觉提取未识别到配图"
+    ],
+    "candidate_count": 0,
+    "prefiltered_candidates": [],
+    "matched": false,
+    "candidate_id": "",
+    "confidence": 0.0,
+    "reason": "",
+    "needs_stitch": false,
+    "reocr_performed": false
+  },
+  "p1_q7": {
+    "triggered": false,
+    "trigger_reasons": [
+      "当前题块未挂接 image/table",
+      "视觉提取未识别到配图"
+    ],
+    "candidate_count": 0,
+    "prefiltered_candidates": [],
+    "matched": false,
+    "candidate_id": "",
+    "confidence": 0.0,
+    "reason": "",
+    "needs_stitch": false,
+    "reocr_performed": false
+  },
+  "p1_q8": {
+    "triggered": true,
+    "trigger_reasons": [
+      "题干命中figure提示",
+      "当前题块未挂接 image/table",
+      "OCR 报告有配图但版式未挂接 image/table，以版式为准仍尝试补配"
+    ],
+    "candidate_count": 4,
+    "prefiltered_candidates": [
+      {
+        "candidate_id": "visual_2",
+        "page_index": 0,
+        "label": "image",
+        "bbox": [
+          862,
+          1746,
+          614,
+          393
+        ],
+        "question_no_hint": 4,
+        "prefilter_score": 65.361
+      },
+      {
+        "candidate_id": "visual_1",
+        "page_index": 0,
+        "label": "image",
+        "bbox": [
+          398,
+          569,
+          146,
+          139
+        ],
+        "question_no_hint": 1,
+        "prefilter_score": 50.883
+      },
+      {
+        "candidate_id": "visual_1",
+        "page_index": 1,
+        "label": "image",
+        "bbox": [
+          1850,
+          357,
+          405,
+          219
+        ],
+        "question_no_hint": 9,
+        "prefilter_score": 32.0
+      },
+      {
+        "candidate_id": "visual_2",
+        "page_index": 1,
+        "label": "image",
+        "bbox": [
+          1412,
+          370,
+          392,
+          210
+        ],
+        "question_no_hint": 9,
+        "prefilter_score": 32.0
+      }
+    ],
+    "matched": true,
+    "candidate_id": "visual_1",
+    "confidence": 0.95,
+    "reason": "题干为第7题‘小明用刻度尺测量铅笔的长度，其中正确的是’，候选3与候选4均为第9题图，但题干明确为第7题；然而当前题目图片中仅显示文字‘7. 如图所示……（B）’，未附图；而候选3和4的图内容完全一致（铅笔+刻度尺+视线垂直），且caption明确提及‘小明用刻度尺测量铅笔长度时的正确读数方法是B’，与题干语义高度一致；结合题号线索：题干是第7题，但附近有第8、9题，且第9题图描述与本题完全匹配（测量铅笔长度、正确读数方法为B），极可能该图被跨题复用或排版错位；考虑到题干‘如图所示’且无图，而候选3/4是唯一展示‘铅笔+刻度尺+读数视角’的图，且标注为第9题但内容直接对应题干描述，故判定匹配；因两个候选图内容相同，优先选page_index=1中第一个出现的visual_1（candidate_id=visual_1, page_index=1）",
+    "needs_stitch": false,
+    "reocr_performed": false
+  }
+}

@@ -1,0 +1,108 @@
+[
+  {
+    "from_kp_id": "155",
+    "from_kp_name": "空气的组成",
+    "to_kp_id": "164",
+    "to_kp_name": "空气的应用",
+    "confidence": 0.94,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.60"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "539",
+    "from_kp_name": "实验安全问题及处理",
+    "to_kp_id": "52507",
+    "to_kp_name": "科学探究的基本环节的辨析",
+    "confidence": 0.85,
+    "source": "rule",
+    "evidence": [
+      "operation_to_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "539",
+    "from_kp_name": "实验安全问题及处理",
+    "to_kp_id": "542",
+    "to_kp_name": "探究蜡烛及其燃烧",
+    "confidence": 0.8676,
+    "source": "rule",
+    "evidence": [
+      "operation_to_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "539",
+    "from_kp_name": "实验安全问题及处理",
+    "to_kp_id": "545",
+    "to_kp_name": "探究人体吸入空气和呼出气体",
+    "confidence": 0.85,
+    "source": "rule",
+    "evidence": [
+      "operation_to_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "540",
+    "from_kp_name": "化学实验室安全规则",
+    "to_kp_id": "52507",
+    "to_kp_name": "科学探究的基本环节的辨析",
+    "confidence": 0.8643,
+    "source": "rule",
+    "evidence": [
+      "operation_to_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "540",
+    "from_kp_name": "化学实验室安全规则",
+    "to_kp_id": "542",
+    "to_kp_name": "探究蜡烛及其燃烧",
+    "confidence": 0.85,
+    "source": "rule",
+    "evidence": [
+      "operation_to_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "540",
+    "from_kp_name": "化学实验室安全规则",
+    "to_kp_id": "545",
+    "to_kp_name": "探究人体吸入空气和呼出气体",
+    "confidence": 0.85,
+    "source": "rule",
+    "evidence": [
+      "operation_to_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  }
+]

@@ -1,0 +1,724 @@
+[
+  {
+    "from_kp_id": "52785",
+    "from_kp_name": "世界气候类型的分布与特征",
+    "to_kp_id": "52792",
+    "to_kp_name": "影响气候的主要因素",
+    "confidence": 0.8929,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "53148",
+    "from_kp_name": "我国的气温分布",
+    "to_kp_id": "53162",
+    "to_kp_name": "影响我国气候的主要因素",
+    "confidence": 0.9,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "53158",
+    "from_kp_name": "我国气候的主要特征及分布",
+    "to_kp_id": "53162",
+    "to_kp_name": "影响我国气候的主要因素",
+    "confidence": 0.9413,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.61"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "53355",
+    "from_kp_name": "黄土高原的位置范围",
+    "to_kp_id": "53362",
+    "to_kp_name": "黄土高原的成因",
+    "confidence": 0.9437,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.62"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "104859",
+    "from_kp_name": "人类太空探索的进展",
+    "to_kp_id": "104860",
+    "to_kp_name": "人类太空探索的意义",
+    "confidence": 0.8611,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.78"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "52719",
+    "from_kp_name": "地球自转的特征",
+    "to_kp_id": "52722",
+    "to_kp_name": "地球自转产生的现象",
+    "confidence": 0.8,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "52719",
+    "from_kp_name": "地球自转的特征",
+    "to_kp_id": "52728",
+    "to_kp_name": "地球公转的特征",
+    "confidence": 0.8929,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "52722",
+    "from_kp_name": "地球自转产生的现象",
+    "to_kp_id": "52731",
+    "to_kp_name": "地球公转产生的现象",
+    "confidence": 0.9,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.89"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "52728",
+    "from_kp_name": "地球公转的特征",
+    "to_kp_id": "52731",
+    "to_kp_name": "地球公转产生的现象",
+    "confidence": 0.8,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "71542",
+    "from_kp_name": "河流及分类",
+    "to_kp_id": "71543",
+    "to_kp_name": "湖泊及分类",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "52767",
+    "from_kp_name": "气温的变化",
+    "to_kp_id": "52771",
+    "to_kp_name": "气温的分布",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "52775",
+    "from_kp_name": "降水的变化",
+    "to_kp_id": "52779",
+    "to_kp_name": "降水的分布",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "52801",
+    "from_kp_name": "世界人口的增长",
+    "to_kp_id": "52806",
+    "to_kp_name": "世界人口的分布",
+    "confidence": 0.8357,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.71"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "52898",
+    "from_kp_name": "日本的经济",
+    "to_kp_id": "52902",
+    "to_kp_name": "日本的文化",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "52966",
+    "from_kp_name": "撒哈拉以南非洲的位置范围",
+    "to_kp_id": "52969",
+    "to_kp_name": "撒哈拉以南非洲的自然地理环境",
+    "confidence": 0.7962,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "52966",
+    "from_kp_name": "撒哈拉以南非洲的位置范围",
+    "to_kp_id": "52973",
+    "to_kp_name": "撒哈拉以南非洲的社会经济状况",
+    "confidence": 0.7962,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "53058",
+    "from_kp_name": "美国的人口",
+    "to_kp_id": "53062",
+    "to_kp_name": "美国的农业",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "53058",
+    "from_kp_name": "美国的人口",
+    "to_kp_id": "53066",
+    "to_kp_name": "美国的工业",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "53062",
+    "from_kp_name": "美国的农业",
+    "to_kp_id": "53066",
+    "to_kp_name": "美国的工业",
+    "confidence": 0.87,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "53089",
+    "from_kp_name": "极地地区的自然环境",
+    "to_kp_id": "53098",
+    "to_kp_name": "极地地区的环境保护",
+    "confidence": 0.8611,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.78"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "53135",
+    "from_kp_name": "我国的地形特征",
+    "to_kp_id": "53143",
+    "to_kp_name": "我国的地势特征",
+    "confidence": 0.8929,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "53202",
+    "from_kp_name": "我国土地资源及现状",
+    "to_kp_id": "53210",
+    "to_kp_name": "我国土地资源的利用保护",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "107682",
+    "from_kp_name": "我国矿产资源及现状",
+    "to_kp_id": "107687",
+    "to_kp_name": "我国矿产资源的开发及保护",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "53227",
+    "from_kp_name": "我国的海洋资源",
+    "to_kp_id": "53228",
+    "to_kp_name": "我国海洋资源的利用保护",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "53277",
+    "from_kp_name": "我国的国内贸易",
+    "to_kp_id": "53278",
+    "to_kp_name": "我国的国际贸易",
+    "confidence": 0.8929,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "53280",
+    "from_kp_name": "我国城市的环境问题及其优化",
+    "to_kp_id": "53281",
+    "to_kp_name": "我国农牧区的环境问题及其治理",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "53284",
+    "from_kp_name": "四大地理区域的分界线",
+    "to_kp_id": "53285",
+    "to_kp_name": "四大地理区域",
+    "confidence": 0.85,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.75"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "53287",
+    "from_kp_name": "我国北方地区的位置范围",
+    "to_kp_id": "53288",
+    "to_kp_name": "我国北方地区的自然地理环境",
+    "confidence": 0.7833,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.58"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "53287",
+    "from_kp_name": "我国北方地区的位置范围",
+    "to_kp_id": "53293",
+    "to_kp_name": "我国北方地区的社会经济状况",
+    "confidence": 0.7833,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.58"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "53302",
+    "from_kp_name": "我国南方地区的位置范围",
+    "to_kp_id": "53303",
+    "to_kp_name": "我国南方地区的自然地理环境",
+    "confidence": 0.7833,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.58"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "53302",
+    "from_kp_name": "我国南方地区的位置范围",
+    "to_kp_id": "53308",
+    "to_kp_name": "我国南方地区的水田农业区",
+    "confidence": 0.7935,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.61"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "53314",
+    "from_kp_name": "我国西北地区的位置范围",
+    "to_kp_id": "53315",
+    "to_kp_name": "我国西北地区的自然地理环境",
+    "confidence": 0.7833,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.58"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "53314",
+    "from_kp_name": "我国西北地区的位置范围",
+    "to_kp_id": "53319",
+    "to_kp_name": "我国西北地区的社会经济状况",
+    "confidence": 0.7833,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.58"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "53339",
+    "from_kp_name": "东北三省的位置范围",
+    "to_kp_id": "53344",
+    "to_kp_name": "东北三省的农业",
+    "confidence": 0.8,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "53339",
+    "from_kp_name": "东北三省的位置范围",
+    "to_kp_id": "53348",
+    "to_kp_name": "东北三省的工业",
+    "confidence": 0.8,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "53344",
+    "from_kp_name": "东北三省的农业",
+    "to_kp_id": "53348",
+    "to_kp_name": "东北三省的工业",
+    "confidence": 0.8929,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "53355",
+    "from_kp_name": "黄土高原的位置范围",
+    "to_kp_id": "53359",
+    "to_kp_name": "黄土高原的文化",
+    "confidence": 0.8,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "53359",
+    "from_kp_name": "黄土高原的文化",
+    "to_kp_id": "53362",
+    "to_kp_name": "黄土高原的成因",
+    "confidence": 0.8357,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.71"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "53376",
+    "from_kp_name": "长江三角洲地区的位置范围",
+    "to_kp_id": "71487",
+    "to_kp_name": "长江三角洲地区的自然地理环境",
+    "confidence": 0.7962,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "53376",
+    "from_kp_name": "长江三角洲地区的位置范围",
+    "to_kp_id": "71491",
+    "to_kp_name": "长江三角洲地区的社会经济状况",
+    "confidence": 0.7962,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "53391",
+    "from_kp_name": "珠江三角洲地区的位置范围",
+    "to_kp_id": "53392",
+    "to_kp_name": "珠江三角洲地区的自然地理环境",
+    "confidence": 0.7962,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "53391",
+    "from_kp_name": "珠江三角洲地区的位置范围",
+    "to_kp_id": "53395",
+    "to_kp_name": "珠江三角洲地区的社会经济状况",
+    "confidence": 0.7962,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.62"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "53401",
+    "from_kp_name": "四川盆地和川西高原山地的位置范围",
+    "to_kp_id": "53405",
+    "to_kp_name": "四川盆地和川西高原山地的自然地理环境",
+    "confidence": 0.8324,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.71"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "53401",
+    "from_kp_name": "四川盆地和川西高原山地的位置范围",
+    "to_kp_id": "53414",
+    "to_kp_name": "四川盆地和川西高原山地的社会经济状况",
+    "confidence": 0.8324,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.71"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "53405",
+    "from_kp_name": "四川盆地和川西高原山地的自然地理环境",
+    "to_kp_id": "53414",
+    "to_kp_name": "四川盆地和川西高原山地的社会经济状况",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "53460",
+    "from_kp_name": "新疆维吾尔自治区的位置范围",
+    "to_kp_id": "53461",
+    "to_kp_name": "新疆维吾尔自治区的自然地理环境",
+    "confidence": 0.8071,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.64"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "53460",
+    "from_kp_name": "新疆维吾尔自治区的位置范围",
+    "to_kp_id": "53464",
+    "to_kp_name": "新疆维吾尔自治区的社会经济状况",
+    "confidence": 0.8071,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.64"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "53460",
+    "from_kp_name": "新疆维吾尔自治区的位置范围",
+    "to_kp_id": "53469",
+    "to_kp_name": "新疆维吾尔自治区的生态保护",
+    "confidence": 0.8269,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.69"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "53461",
+    "from_kp_name": "新疆维吾尔自治区的自然地理环境",
+    "to_kp_id": "53464",
+    "to_kp_name": "新疆维吾尔自治区的社会经济状况",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "53461",
+    "from_kp_name": "新疆维吾尔自治区的自然地理环境",
+    "to_kp_id": "53469",
+    "to_kp_name": "新疆维吾尔自治区的生态保护",
+    "confidence": 0.8071,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.64"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "53464",
+    "from_kp_name": "新疆维吾尔自治区的社会经济状况",
+    "to_kp_id": "53469",
+    "to_kp_name": "新疆维吾尔自治区的生态保护",
+    "confidence": 0.8071,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.64"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "53483",
+    "from_kp_name": "贵州省的自然地理环境",
+    "to_kp_id": "53487",
+    "to_kp_name": "贵州省的自然灾害和环境问题",
+    "confidence": 0.8283,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.70"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "53496",
+    "from_kp_name": "山东省的自然地理环境",
+    "to_kp_id": "53500",
+    "to_kp_name": "山东省的自然资源",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "53521",
+    "from_kp_name": "三江源地区的位置、范围",
+    "to_kp_id": "53527",
+    "to_kp_name": "三江源地区的保护",
+    "confidence": 0.8026,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.63"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "53523",
+    "from_kp_name": "三江源地区的自然地理环境",
+    "to_kp_id": "53527",
+    "to_kp_name": "三江源地区的保护",
+    "confidence": 0.79,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.60"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "53554",
+    "from_kp_name": "福建省泰宁县的位置范围",
+    "to_kp_id": "53555",
+    "to_kp_name": "福建省泰宁县的自然地理环境",
+    "confidence": 0.7833,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.58"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "53554",
+    "from_kp_name": "福建省泰宁县的位置范围",
+    "to_kp_id": "53558",
+    "to_kp_name": "福建省泰宁县的旅游业",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "53555",
+    "from_kp_name": "福建省泰宁县的自然地理环境",
+    "to_kp_id": "53558",
+    "to_kp_name": "福建省泰宁县的旅游业",
+    "confidence": 0.7935,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.61"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "53563",
+    "from_kp_name": "我国发展的成就",
+    "to_kp_id": "53564",
+    "to_kp_name": "我国发展中面临的问题",
+    "confidence": 0.7853,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.59"
+    ],
+    "status": "review_needed"
+  }
+]

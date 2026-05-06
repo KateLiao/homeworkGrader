@@ -1,0 +1,690 @@
+﻿kp_id,kp_name,chapter_id,book_id,grade,volume,section_title,full_path_title,score,source,reason
+86101,数学常识,7_math_volume1_bnu_c2,7_math_volume1_bnu,7,上册,第二章 有理数及其运算,第二章 有理数及其运算,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+86101,数学常识,7_math_volume1_bnu_c2-1,7_math_volume1_bnu,7,上册,1 认识有理数,第二章 有理数及其运算 / 1 认识有理数,0.6416,auto_match_rule,char=0.50;path:parent_only;path_contains_parent_node;seq=0.67;substring;title:parent_only
+86101,数学常识,7_math_volume1_bnu_c2-2,7_math_volume1_bnu,7,上册,2 有理数的加减运算,第二章 有理数及其运算 / 2 有理数的加减运算,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+3272,正数和负数,7_math_volume1_bnu_c2,7_math_volume1_bnu,7,上册,第二章 有理数及其运算,第二章 有理数及其运算,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+3272,正数和负数,7_math_volume1_bnu_c2-1,7_math_volume1_bnu,7,上册,1 认识有理数,第二章 有理数及其运算 / 1 认识有理数,0.6416,auto_match_rule,char=0.50;path:parent_only;path_contains_parent_node;seq=0.67;substring;title:parent_only
+3272,正数和负数,7_math_volume1_bnu_c2-2,7_math_volume1_bnu,7,上册,2 有理数的加减运算,第二章 有理数及其运算 / 2 有理数的加减运算,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+3276,有理数的初步认识,7_math_volume1_bnu_c2-2,7_math_volume1_bnu,7,上册,2 有理数的加减运算,第二章 有理数及其运算 / 2 有理数的加减运算,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+3281,数轴,7_math_volume1_bnu_c2,7_math_volume1_bnu,7,上册,第二章 有理数及其运算,第二章 有理数及其运算,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+3281,数轴,7_math_volume1_bnu_c2-1,7_math_volume1_bnu,7,上册,1 认识有理数,第二章 有理数及其运算 / 1 认识有理数,0.6416,auto_match_rule,char=0.50;path:parent_only;path_contains_parent_node;seq=0.67;substring;title:parent_only
+3288,相反数,7_math_volume1_bnu_c2,7_math_volume1_bnu,7,上册,第二章 有理数及其运算,第二章 有理数及其运算,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+3288,相反数,7_math_volume1_bnu_c2-1,7_math_volume1_bnu,7,上册,1 认识有理数,第二章 有理数及其运算 / 1 认识有理数,0.6416,auto_match_rule,char=0.50;path:parent_only;path_contains_parent_node;seq=0.67;substring;title:parent_only
+3294,绝对值,7_math_volume1_bnu_c2,7_math_volume1_bnu,7,上册,第二章 有理数及其运算,第二章 有理数及其运算,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+3294,绝对值,7_math_volume1_bnu_c2-1,7_math_volume1_bnu,7,上册,1 认识有理数,第二章 有理数及其运算 / 1 认识有理数,0.6416,auto_match_rule,char=0.50;path:parent_only;path_contains_parent_node;seq=0.67;substring;title:parent_only
+3294,绝对值,7_math_volume1_bnu_c2-2,7_math_volume1_bnu,7,上册,2 有理数的加减运算,第二章 有理数及其运算 / 2 有理数的加减运算,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+3301,有理数比较大小,7_math_volume1_bnu_c2-2,7_math_volume1_bnu,7,上册,2 有理数的加减运算,第二章 有理数及其运算 / 2 有理数的加减运算,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+3305,有理数的加法法则,7_math_volume1_bnu_c2-3,7_math_volume1_bnu,7,上册,3 有理数的乘除运算,第二章 有理数及其运算 / 3 有理数的乘除运算,0.4104,auto_match_rule,char=0.46;path:tail_path;title:tail_path
+3309,有理数加法运算律,7_math_volume1_bnu_c2-3,7_math_volume1_bnu,7,上册,3 有理数的乘除运算,第二章 有理数及其运算 / 3 有理数的乘除运算,0.4489,auto_match_rule,char=0.46;path:parent_self;title:parent_self
+3311,有理数的减法法则,7_math_volume1_bnu_c2-3,7_math_volume1_bnu,7,上册,3 有理数的乘除运算,第二章 有理数及其运算 / 3 有理数的乘除运算,0.4104,auto_match_rule,char=0.46;path:tail_path;title:tail_path
+3319,有理数的乘法法则,7_math_volume1_bnu_c2-4,7_math_volume1_bnu,7,上册,4 有理数的乘方,第二章 有理数及其运算 / 4 有理数的乘方,0.5758,auto_match_rule,char=0.56;path:self;path:tail_path;seq=0.67;title:self
+3324,倒数,7_math_volume1_bnu_c2-4,7_math_volume1_bnu,7,上册,4 有理数的乘方,第二章 有理数及其运算 / 4 有理数的乘方,0.6405,auto_match_rule,char=0.56;path:parent_self;path:tail_path;seq=0.62;seq=0.67;title:parent_self
+3324,倒数,7_math_volume1_bnu_c2-2,7_math_volume1_bnu,7,上册,2 有理数的加减运算,第二章 有理数及其运算 / 2 有理数的加减运算,0.4773,auto_match_rule,char=0.50;path:tail_path;title:tail_path
+3327,有理数乘法运算律,7_math_volume1_bnu_c2-4,7_math_volume1_bnu,7,上册,4 有理数的乘方,第二章 有理数及其运算 / 4 有理数的乘方,0.5436,auto_match_rule,char=0.62;path:tail_path;seq=0.77;title:parent_only
+3329,有理数的除法法则,7_math_volume1_bnu_c2-4,7_math_volume1_bnu,7,上册,4 有理数的乘方,第二章 有理数及其运算 / 4 有理数的乘方,0.5436,auto_match_rule,char=0.62;path:tail_path;seq=0.77;title:parent_only
+3334,有理数的乘方,7_math_volume1_bnu_c2-3,7_math_volume1_bnu,7,上册,3 有理数的乘除运算,第二章 有理数及其运算 / 3 有理数的乘除运算,0.7113,auto_match_rule,char=0.50;char=0.80;path:tail_path;path_contains_parent_node;title:tail_path
+3347,计算器——有理数,7_math_volume1_bnu_c2-4,7_math_volume1_bnu,7,上册,4 有理数的乘方,第二章 有理数及其运算 / 4 有理数的乘方,0.5542,auto_match_rule,char=0.62;path:tail_path;seq=0.77;title:parent_only
+3355,科学记数法—表示较大的数,7_math_volume1_bnu_c2-3,7_math_volume1_bnu,7,上册,3 有理数的乘除运算,第二章 有理数及其运算 / 3 有理数的乘除运算,0.6526,auto_match_rule,char=0.67;path:parent_only;path_contains_parent_node;seq=0.80;substring;title:parent_only
+3355,科学记数法—表示较大的数,7_math_volume1_bnu_c2-4,7_math_volume1_bnu,7,上册,4 有理数的乘方,第二章 有理数及其运算 / 4 有理数的乘方,0.5082,auto_match_rule,char=0.62;path:parent_only;path:tail_path;seq=0.77;title:parent_only
+3355,科学记数法—表示较大的数,7_math_volume1_bnu_c2-1,7_math_volume1_bnu,7,上册,1 认识有理数,第二章 有理数及其运算 / 1 认识有理数,0.3544,auto_match_rule,path:tail_path;title:parent_only
+3596,科学记数法—表示较小的数,7_math_volume1_bnu_c2-3,7_math_volume1_bnu,7,上册,3 有理数的乘除运算,第二章 有理数及其运算 / 3 有理数的乘除运算,0.6526,auto_match_rule,char=0.67;path:parent_only;path_contains_parent_node;seq=0.80;substring;title:parent_only
+3596,科学记数法—表示较小的数,7_math_volume1_bnu_c2-4,7_math_volume1_bnu,7,上册,4 有理数的乘方,第二章 有理数及其运算 / 4 有理数的乘方,0.5082,auto_match_rule,char=0.62;path:parent_only;path:tail_path;seq=0.77;title:parent_only
+3596,科学记数法—表示较小的数,7_math_volume1_bnu_c2-1,7_math_volume1_bnu,7,上册,1 认识有理数,第二章 有理数及其运算 / 1 认识有理数,0.3544,auto_match_rule,path:tail_path;title:parent_only
+3358,近似数,7_math_volume1_bnu_c2-3,7_math_volume1_bnu,7,上册,3 有理数的乘除运算,第二章 有理数及其运算 / 3 有理数的乘除运算,0.7328,auto_match_rule,char=0.47;char=0.55;path:parent_only;path:parent_self;path:tail_path;path_contains_parent_node;seq=0.63;seq=0.67;substring;title:parent_self
+3358,近似数,7_math_volume1_bnu_c2-4,7_math_volume1_bnu,7,上册,4 有理数的乘方,第二章 有理数及其运算 / 4 有理数的乘方,0.6043,auto_match_rule,char=0.50;path:parent_self;path:tail_path;seq=0.61;seq=0.62;title:parent_self
+3358,近似数,7_math_volume1_bnu_c2-2,7_math_volume1_bnu,7,上册,2 有理数的加减运算,第二章 有理数及其运算 / 2 有理数的加减运算,0.4546,auto_match_rule,char=0.46;path:tail_path;title:tail_path
+3364,算术平方根,8_math_volume1_bnu_new_c2,8_math_volume1_bnu_new,8,上册,第二章 实数,第二章 实数,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+3364,算术平方根,8_math_volume1_bnu_new_c2-1,8_math_volume1_bnu_new,8,上册,1 认识实数,第二章 实数 / 1 认识实数,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+3371,平方根,8_math_volume1_bnu_new_c2,8_math_volume1_bnu_new,8,上册,第二章 实数,第二章 实数,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+3371,平方根,8_math_volume1_bnu_new_c2-1,8_math_volume1_bnu_new,8,上册,1 认识实数,第二章 实数 / 1 认识实数,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+3379,立方根,8_math_volume1_bnu_new_c2,8_math_volume1_bnu_new,8,上册,第二章 实数,第二章 实数,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+3379,立方根,8_math_volume1_bnu_new_c2-1,8_math_volume1_bnu_new,8,上册,1 认识实数,第二章 实数 / 1 认识实数,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+3385,计算器——平方根和立方根,8_math_volume1_bnu_new_c2,8_math_volume1_bnu_new,8,上册,第二章 实数,第二章 实数,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+3385,计算器——平方根和立方根,8_math_volume1_bnu_new_c2-1,8_math_volume1_bnu_new,8,上册,1 认识实数,第二章 实数 / 1 认识实数,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+3389,无理数,7_math_volume1_bnu_c2-1,7_math_volume1_bnu,7,上册,1 认识有理数,第二章 有理数及其运算 / 1 认识有理数,0.3166,auto_match_rule,path:parent_self;path:self;title:self
+3389,无理数,8_math_volume1_bnu_new_c2-1,8_math_volume1_bnu_new,8,上册,1 认识实数,第二章 实数 / 1 认识实数,0.3122,auto_match_rule,path:parent_self;path:tail_path;title:parent_self
+3398,无理数的估算,7_math_volume1_bnu_c2-2,7_math_volume1_bnu,7,上册,2 有理数的加减运算,第二章 有理数及其运算 / 2 有理数的加减运算,0.4005,auto_match_rule,path:parent_self;path:self;title:self
+3398,无理数的估算,7_math_volume1_bnu_c2-3,7_math_volume1_bnu,7,上册,3 有理数的乘除运算,第二章 有理数及其运算 / 3 有理数的乘除运算,0.4005,auto_match_rule,path:parent_self;path:self;title:self
+3398,无理数的估算,7_math_volume1_bnu_c2-5,7_math_volume1_bnu,7,上册,5 有理数的混合运算,第二章 有理数及其运算 / 5 有理数的混合运算,0.4005,auto_match_rule,path:parent_self;path:self;title:self
+3393,实数的分类,8_math_volume1_bnu_new_c6,8_math_volume1_bnu_new,8,上册,第六章 数据的分析,第六章 数据的分析,0.4002,auto_match_rule,path:self;title:self
+3394,实数的性质,9_math_volume2_bnu_c2-2,9_math_volume2_bnu,9,下册,2 二次函数的图象与性质,第二章 二次函数 / 2 二次函数的图象与性质,0.3884,auto_match_rule,path:parent_self;path:self;title:self
+3412,代数式,8_math_volume2_bnu_2026_c1,8_math_volume2_bnu_2026,8,下册,第一章 三角形的证明及其应用,第一章 三角形的证明及其应用,0.3355,auto_match_rule,path:parent_self;title:parent_self
+3412,代数式,7_math_volume1_bnu_c3,7_math_volume1_bnu,7,上册,第三章 整式及其加减,第三章 整式及其加减,0.3062,auto_match_rule,path:parent_self;title:parent_self
+107001,正（反）比例关系,9_math_volume1_bnu_c6,9_math_volume1_bnu,9,上册,第六章 反比例函数,第六章 反比例函数,0.3694,auto_match_rule,path:self;title:self
+3417,代数式的概念及意义,8_math_volume2_bnu_2026_c1,8_math_volume2_bnu_2026,8,下册,第一章 三角形的证明及其应用,第一章 三角形的证明及其应用,0.2873,auto_match_rule,path:parent_self;title:parent_self
+3421,代数式求值,7_math_volume1_bnu_c3-1,7_math_volume1_bnu,7,上册,1 代数式,第三章 整式及其加减 / 1 代数式,0.4327,auto_match_rule,char=0.50;path:parent_self;path:self;seq=0.67;title:self
+3421,代数式求值,8_math_volume2_bnu_2026_c1,8_math_volume2_bnu_2026,8,下册,第一章 三角形的证明及其应用,第一章 三角形的证明及其应用,0.3055,auto_match_rule,path:parent_self;title:parent_self
+3426,单项式,7_math_volume1_bnu_c3,7_math_volume1_bnu,7,上册,第三章 整式及其加减,第三章 整式及其加减,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+3426,单项式,7_math_volume1_bnu_c3-2,7_math_volume1_bnu,7,上册,2 整式的加减,第三章 整式及其加减 / 2 整式的加减,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+3426,单项式,7_math_volume2_bnu_c1,7_math_volume2_bnu,7,下册,第一章 整式的乘除,第一章 整式的乘除,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+3431,多项式,7_math_volume1_bnu_c3,7_math_volume1_bnu,7,上册,第三章 整式及其加减,第三章 整式及其加减,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+3431,多项式,7_math_volume1_bnu_c3-2,7_math_volume1_bnu,7,上册,2 整式的加减,第三章 整式及其加减 / 2 整式的加减,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+3431,多项式,7_math_volume2_bnu_c1,7_math_volume2_bnu,7,下册,第一章 整式的乘除,第一章 整式的乘除,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+3438,整式的判断,7_math_volume1_bnu_c3-2,7_math_volume1_bnu,7,上册,2 整式的加减,第三章 整式及其加减 / 2 整式的加减,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+3440,数字类规律探索,7_math_volume1_bnu_c3,7_math_volume1_bnu,7,上册,第三章 整式及其加减,第三章 整式及其加减,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+3440,数字类规律探索,7_math_volume1_bnu_c3-2,7_math_volume1_bnu,7,上册,2 整式的加减,第三章 整式及其加减 / 2 整式的加减,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+3440,数字类规律探索,7_math_volume2_bnu_c1,7_math_volume2_bnu,7,下册,第一章 整式的乘除,第一章 整式的乘除,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+3441,图形类规律探索,7_math_volume1_bnu_c3,7_math_volume1_bnu,7,上册,第三章 整式及其加减,第三章 整式及其加减,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+3441,图形类规律探索,7_math_volume1_bnu_c3-2,7_math_volume1_bnu,7,上册,2 整式的加减,第三章 整式及其加减 / 2 整式的加减,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+3441,图形类规律探索,7_math_volume2_bnu_c1,7_math_volume2_bnu,7,下册,第一章 整式的乘除,第一章 整式的乘除,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+3443,同类项,7_math_volume1_bnu_c3-2,7_math_volume1_bnu,7,上册,2 整式的加减,第三章 整式及其加减 / 2 整式的加减,0.711,auto_match_rule,char=0.56;path:parent_only;path:parent_self;path_contains_parent_node;seq=0.71;substring;title:parent_self
+3443,同类项,7_math_volume1_bnu_c3,7_math_volume1_bnu,7,上册,第三章 整式及其加减,第三章 整式及其加减,0.4414,auto_match_rule,path:parent_self;title:parent_self
+3443,同类项,7_math_volume1_bnu_c3-1,7_math_volume1_bnu,7,上册,1 代数式,第三章 整式及其加减 / 1 代数式,0.3659,auto_match_rule,title:tail_path
+3446,合并同类项,7_math_volume1_bnu_c3-2,7_math_volume1_bnu,7,上册,2 整式的加减,第三章 整式及其加减 / 2 整式的加减,0.7016,auto_match_rule,char=0.83;path:parent_only;path_contains_parent_node;seq=0.91;substring;title:parent_only
+3446,合并同类项,7_math_volume1_bnu_c3,7_math_volume1_bnu,7,上册,第三章 整式及其加减,第三章 整式及其加减,0.3949,auto_match_rule,path:parent_only;title:parent_only
+3446,合并同类项,7_math_volume1_bnu_c3-1,7_math_volume1_bnu,7,上册,1 代数式,第三章 整式及其加减 / 1 代数式,0.3258,auto_match_rule,title:tail_path
+3448,去括号,7_math_volume1_bnu_c3-2,7_math_volume1_bnu,7,上册,2 整式的加减,第三章 整式及其加减 / 2 整式的加减,0.711,auto_match_rule,char=0.56;path:parent_only;path:parent_self;path_contains_parent_node;seq=0.71;substring;title:parent_self
+3448,去括号,7_math_volume1_bnu_c3,7_math_volume1_bnu,7,上册,第三章 整式及其加减,第三章 整式及其加减,0.4414,auto_match_rule,path:parent_self;title:parent_self
+3448,去括号,7_math_volume1_bnu_c3-1,7_math_volume1_bnu,7,上册,1 代数式,第三章 整式及其加减 / 1 代数式,0.3659,auto_match_rule,title:tail_path
+3450,添括号,7_math_volume1_bnu_c3-2,7_math_volume1_bnu,7,上册,2 整式的加减,第三章 整式及其加减 / 2 整式的加减,0.711,auto_match_rule,char=0.56;path:parent_only;path:parent_self;path_contains_parent_node;seq=0.71;substring;title:parent_self
+3450,添括号,7_math_volume1_bnu_c3,7_math_volume1_bnu,7,上册,第三章 整式及其加减,第三章 整式及其加减,0.4414,auto_match_rule,path:parent_self;title:parent_self
+3450,添括号,7_math_volume1_bnu_c3-1,7_math_volume1_bnu,7,上册,1 代数式,第三章 整式及其加减 / 1 代数式,0.3659,auto_match_rule,title:tail_path
+3452,整式的加减及运用,7_math_volume1_bnu_c2-2,7_math_volume1_bnu,7,上册,2 有理数的加减运算,第二章 有理数及其运算 / 2 有理数的加减运算,0.3765,auto_match_rule,path:tail_path;title:tail_path
+3472,幂的混合运算,7_math_volume2_bnu_c1,7_math_volume2_bnu,7,下册,第一章 整式的乘除,第一章 整式的乘除,0.6416,auto_match_rule,char=0.62;path:parent_only;path_contains_parent_node;seq=0.77;substring;title:parent_only
+3472,幂的混合运算,7_math_volume2_bnu_c1-2,7_math_volume2_bnu,7,下册,2 整式的乘法,第一章 整式的乘除 / 2 整式的乘法,0.6262,auto_match_rule,char=0.45;char=0.57;path:parent_only;path_contains_parent_node;seq=0.73;substring;title:parent_only
+3473,单项式乘单项式,7_math_volume2_bnu_c1-4,7_math_volume2_bnu,7,下册,4 整式的除法,第一章 整式的乘除 / 4 整式的除法,0.6262,auto_match_rule,char=0.45;char=0.57;path:parent_only;path_contains_parent_node;seq=0.73;substring;title:parent_only
+3476,单项式乘多项式,7_math_volume2_bnu_c1-4,7_math_volume2_bnu,7,下册,4 整式的除法,第一章 整式的乘除 / 4 整式的除法,0.6262,auto_match_rule,char=0.45;char=0.57;path:parent_only;path_contains_parent_node;seq=0.73;substring;title:parent_only
+3489,单项式除以单项式,7_math_volume2_bnu_c1-2,7_math_volume2_bnu,7,下册,2 整式的乘法,第一章 整式的乘除 / 2 整式的乘法,0.6262,auto_match_rule,char=0.45;char=0.57;path:parent_only;path_contains_parent_node;seq=0.73;substring;title:parent_only
+3492,多项式除以单项式,7_math_volume2_bnu_c1-2,7_math_volume2_bnu,7,下册,2 整式的乘法,第一章 整式的乘除 / 2 整式的乘法,0.6262,auto_match_rule,char=0.45;char=0.57;path:parent_only;path_contains_parent_node;seq=0.73;substring;title:parent_only
+3498,平方差公式,8_math_volume1_bnu_new_c6-1,8_math_volume1_bnu_new,8,上册,1 平均数与方差,第六章 数据的分析 / 1 平均数与方差,0.357,auto_match_rule,path:self;path:tail_path;title:self
+3503,完全平方公式,7_math_volume1_bnu_c3-1,7_math_volume1_bnu,7,上册,1 代数式,第三章 整式及其加减 / 1 代数式,0.2868,auto_match_rule,path:tail_path;title:tail_path
+105626,实数范围内分解因式,8_math_volume2_bnu_2026_c4-1,8_math_volume2_bnu_2026,8,下册,1 因式分解,第四章 因式分解 / 1 因式分解,0.72,chapter_recall_qwen,chapter_recall_related
+105626,实数范围内分解因式,9_math_volume1_bnu_c2-4,9_math_volume1_bnu,9,上册,4 用因式分解法求解一元二次方程,第二章 一元二次方程 / 4 用因式分解法求解一元二次方程,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+3531,因式分解在有理数简算中的应用,8_math_volume2_bnu_2026_c4-1,8_math_volume2_bnu_2026,8,下册,1 因式分解,第四章 因式分解 / 1 因式分解,0.725,chapter_recall_qwen,chapter_recall_related
+3532,十字相乘法,8_math_volume2_bnu_2026_c4-1,8_math_volume2_bnu_2026,8,下册,1 因式分解,第四章 因式分解 / 1 因式分解,0.6922,auto_match_rule,char=0.80;path:parent_only;path_contains_parent_node;seq=0.89;substring;title:parent_only
+3532,十字相乘法,8_math_volume2_bnu_2026_c4,8_math_volume2_bnu_2026,8,下册,第四章 因式分解,第四章 因式分解,0.6416,auto_match_rule,char=0.57;path:parent_only;path_contains_parent_node;seq=0.73;substring;title:parent_only
+3532,十字相乘法,9_math_volume1_bnu_c2-4,9_math_volume1_bnu,9,上册,4 用因式分解法求解一元二次方程,第二章 一元二次方程 / 4 用因式分解法求解一元二次方程,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+3533,分组分解法,9_math_volume1_bnu_c2-4,9_math_volume1_bnu,9,上册,4 用因式分解法求解一元二次方程,第二章 一元二次方程 / 4 用因式分解法求解一元二次方程,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+3534,因式分解的应用,8_math_volume2_bnu_2026_c4,8_math_volume2_bnu_2026,8,下册,第四章 因式分解,第四章 因式分解,0.6416,auto_match_rule,char=0.57;path:parent_only;path_contains_parent_node;seq=0.73;substring;title:parent_only
+3541,分式的定义,8_math_volume2_bnu_2026_c5-2,8_math_volume2_bnu_2026,8,下册,2 分式的运算,第五章 分式与分式方程 / 2 分式的运算,0.3768,auto_match_rule,path:self;path:tail_path;title:self
+3545,分式有无意义的条件,8_math_volume2_bnu_2026_c5-1,8_math_volume2_bnu_2026,8,下册,1 分式及其基本性质,第五章 分式与分式方程 / 1 分式及其基本性质,0.3697,auto_match_rule,path:tail_path;title:parent_only
+3545,分式有无意义的条件,8_math_volume2_bnu_2026_c5-2,8_math_volume2_bnu_2026,8,下册,2 分式的运算,第五章 分式与分式方程 / 2 分式的运算,0.2926,auto_match_rule,path:self;path:tail_path;title:self
+3545,分式有无意义的条件,9_math_volume2_bnu_c3-5,9_math_volume2_bnu,9,下册,5 确定圆的条件,第三章 圆 / 5 确定圆的条件,0.2807,auto_match_rule,path:self;title:self
+3548,分式值为零的条件,8_math_volume2_bnu_2026_c5-1,8_math_volume2_bnu_2026,8,下册,1 分式及其基本性质,第五章 分式与分式方程 / 1 分式及其基本性质,0.375,auto_match_rule,path:tail_path;title:parent_only
+3548,分式值为零的条件,8_math_volume2_bnu_2026_c5-2,8_math_volume2_bnu_2026,8,下册,2 分式的运算,第五章 分式与分式方程 / 2 分式的运算,0.3093,auto_match_rule,path:self;path:tail_path;title:self
+3548,分式值为零的条件,9_math_volume2_bnu_c3-5,9_math_volume2_bnu,9,下册,5 确定圆的条件,第三章 圆 / 5 确定圆的条件,0.2984,auto_match_rule,path:self;title:self
+3563,约分,8_math_volume2_bnu_2026_c5-1,8_math_volume2_bnu_2026,8,下册,1 分式及其基本性质,第五章 分式与分式方程 / 1 分式及其基本性质,0.4582,auto_match_rule,path:parent_self;path:tail_path;title:parent_self
+3563,约分,8_math_volume2_bnu_2026_c2-1,8_math_volume2_bnu_2026,8,下册,1 不等式及其基本性质,第二章 不等式与不等式组 / 1 不等式及其基本性质,0.3295,auto_match_rule,path:parent_self;path:tail_path;title:parent_self
+3563,约分,8_math_volume2_bnu_2026_c5-2,8_math_volume2_bnu_2026,8,下册,2 分式的运算,第五章 分式与分式方程 / 2 分式的运算,0.3292,auto_match_rule,path:parent_self;path:tail_path;title:parent_self
+3561,最简分式,8_math_volume2_bnu_2026_c5-3,8_math_volume2_bnu_2026,8,下册,3 分式方程,第五章 分式与分式方程 / 3 分式方程,0.3534,auto_match_rule,path:parent_self;path:self;path:tail_path;title:self
+3565,最简公分母,8_math_volume2_bnu_2026_c5-1,8_math_volume2_bnu_2026,8,下册,1 分式及其基本性质,第五章 分式与分式方程 / 1 分式及其基本性质,0.4002,auto_match_rule,path:parent_self;path:tail_path;title:parent_self
+3565,最简公分母,8_math_volume2_bnu_2026_c2-1,8_math_volume2_bnu_2026,8,下册,1 不等式及其基本性质,第二章 不等式与不等式组 / 1 不等式及其基本性质,0.29,auto_match_rule,path:parent_self;path:tail_path;title:parent_self
+3565,最简公分母,8_math_volume2_bnu_2026_c5-2,8_math_volume2_bnu_2026,8,下册,2 分式的运算,第五章 分式与分式方程 / 2 分式的运算,0.2839,auto_match_rule,path:parent_self;path:tail_path;title:parent_self
+3567,通分,8_math_volume2_bnu_2026_c5-1,8_math_volume2_bnu_2026,8,下册,1 分式及其基本性质,第五章 分式与分式方程 / 1 分式及其基本性质,0.4582,auto_match_rule,path:parent_self;path:tail_path;title:parent_self
+3567,通分,8_math_volume2_bnu_2026_c2-1,8_math_volume2_bnu_2026,8,下册,1 不等式及其基本性质,第二章 不等式与不等式组 / 1 不等式及其基本性质,0.3295,auto_match_rule,path:parent_self;path:tail_path;title:parent_self
+3567,通分,8_math_volume2_bnu_2026_c5-2,8_math_volume2_bnu_2026,8,下册,2 分式的运算,第五章 分式与分式方程 / 2 分式的运算,0.3292,auto_match_rule,path:parent_self;path:tail_path;title:parent_self
+3570,分式的乘除,7_math_volume2_bnu_c1,7_math_volume2_bnu,7,下册,第一章 整式的乘除,第一章 整式的乘除,0.5504,auto_match_rule,path:self;seq=0.62;title:self
+3576,分式的加减法则,7_math_volume1_bnu_c3-2,7_math_volume1_bnu,7,上册,2 整式的加减,第三章 整式及其加减 / 2 整式的加减,0.4388,auto_match_rule,path:parent_self;path:self;seq=0.62;title:self
+3583,分式加减乘除混合运算,7_math_volume1_bnu_c2-5,7_math_volume1_bnu,7,上册,5 有理数的混合运算,第二章 有理数及其运算 / 5 有理数的混合运算,0.3698,auto_match_rule,path:parent_self;title:parent_self
+3583,分式加减乘除混合运算,7_math_volume1_bnu_c2-2,7_math_volume1_bnu,7,上册,2 有理数的加减运算,第二章 有理数及其运算 / 2 有理数的加减运算,0.3441,auto_match_rule,path:parent_self;path:self;title:self
+3584,分式化简求值,8_math_volume2_bnu_2026_c5-3,8_math_volume2_bnu_2026,8,下册,3 分式方程,第五章 分式与分式方程 / 3 分式方程,0.327,auto_match_rule,path:parent_self;path:self;path:tail_path;title:self
+105627,分式最值,8_math_volume2_bnu_2026_c5-3,8_math_volume2_bnu_2026,8,下册,3 分式方程,第五章 分式与分式方程 / 3 分式方程,0.3744,auto_match_rule,path:parent_self;path:self;path:tail_path;title:self
+105627,分式最值,8_math_volume2_bnu_2026_c5,8_math_volume2_bnu_2026,8,下册,第五章 分式与分式方程,第五章 分式与分式方程,0.3451,auto_match_rule,path:parent_self;title:parent_self
+3587,零指数幂,8_math_volume2_bnu_2026_c5-2,8_math_volume2_bnu_2026,8,下册,2 分式的运算,第五章 分式与分式方程 / 2 分式的运算,0.7016,auto_match_rule,char=0.83;path:parent_only;path_contains_parent_node;seq=0.91;substring;title:parent_only
+3587,零指数幂,8_math_volume2_bnu_2026_c5,8_math_volume2_bnu_2026,8,下册,第五章 分式与分式方程,第五章 分式与分式方程,0.3213,auto_match_rule,path:tail_path;title:tail_path
+3590,负整数指数幂,8_math_volume2_bnu_2026_c5-2,8_math_volume2_bnu_2026,8,下册,2 分式的运算,第五章 分式与分式方程 / 2 分式的运算,0.7016,auto_match_rule,char=0.83;path:parent_only;path_contains_parent_node;seq=0.91;substring;title:parent_only
+3590,负整数指数幂,8_math_volume2_bnu_2026_c5,8_math_volume2_bnu_2026,8,下册,第五章 分式与分式方程,第五章 分式与分式方程,0.2947,auto_match_rule,path:tail_path;title:tail_path
+3593,分数指数幂,8_math_volume2_bnu_2026_c5-2,8_math_volume2_bnu_2026,8,下册,2 分式的运算,第五章 分式与分式方程 / 2 分式的运算,0.7016,auto_match_rule,char=0.83;path:parent_only;path_contains_parent_node;seq=0.91;substring;title:parent_only
+3593,分数指数幂,8_math_volume2_bnu_2026_c5,8_math_volume2_bnu_2026,8,下册,第五章 分式与分式方程,第五章 分式与分式方程,0.3133,auto_match_rule,path:tail_path;title:tail_path
+3593,分数指数幂,8_math_volume2_bnu_2026_c5-3,8_math_volume2_bnu_2026,8,下册,3 分式方程,第五章 分式与分式方程 / 3 分式方程,0.2884,auto_match_rule,path:tail_path;title:parent_only
+3594,整数指数幂的运算,7_math_volume1_bnu_c2-2,7_math_volume1_bnu,7,上册,2 有理数的加减运算,第二章 有理数及其运算 / 2 有理数的加减运算,0.3701,auto_match_rule,path:parent_self;path:self;title:self
+3606,二次根式有意义的条件,9_math_volume2_bnu_c2-2,9_math_volume2_bnu,9,下册,2 二次函数的图象与性质,第二章 二次函数 / 2 二次函数的图象与性质,0.3187,auto_match_rule,path:tail_path;title:parent_only
+3609,二次根式的性质和化简,9_math_volume2_bnu_c2-2,9_math_volume2_bnu,9,下册,2 二次函数的图象与性质,第二章 二次函数 / 2 二次函数的图象与性质,0.3666,auto_match_rule,path:self;path:tail_path;title:self
+3613,二次根式的乘法,7_math_volume2_bnu_c1-2,7_math_volume2_bnu,7,下册,2 整式的乘法,第一章 整式的乘除 / 2 整式的乘法,0.5325,auto_match_rule,path:parent_self;path:self;seq=0.62;title:self
+3613,二次根式的乘法,7_math_volume2_bnu_c1-4,7_math_volume2_bnu,7,下册,4 整式的除法,第一章 整式的乘除 / 4 整式的除法,0.4555,auto_match_rule,path:parent_self;title:parent_self
+3615,二次根式的除法,7_math_volume2_bnu_c1-4,7_math_volume2_bnu,7,下册,4 整式的除法,第一章 整式的乘除 / 4 整式的除法,0.5325,auto_match_rule,path:parent_self;path:self;seq=0.62;title:self
+3615,二次根式的除法,7_math_volume2_bnu_c1-2,7_math_volume2_bnu,7,下册,2 整式的乘法,第一章 整式的乘除 / 2 整式的乘法,0.4555,auto_match_rule,path:parent_self;title:parent_self
+3617,二次根式的乘除混合运算,7_math_volume1_bnu_c2-3,7_math_volume1_bnu,7,上册,3 有理数的乘除运算,第二章 有理数及其运算 / 3 有理数的乘除运算,0.3937,auto_match_rule,path:self;title:self
+3617,二次根式的乘除混合运算,7_math_volume1_bnu_c2-5,7_math_volume1_bnu,7,上册,5 有理数的混合运算,第二章 有理数及其运算 / 5 有理数的混合运算,0.3937,auto_match_rule,path:self;title:self
+3618,最简二次根式,7_math_volume2_bnu_c1,7_math_volume2_bnu,7,下册,第一章 整式的乘除,第一章 整式的乘除,0.3814,auto_match_rule,path:parent_self;title:parent_self
+3618,最简二次根式,7_math_volume2_bnu_c1-2,7_math_volume2_bnu,7,下册,2 整式的乘法,第一章 整式的乘除 / 2 整式的乘法,0.3312,auto_match_rule,path:parent_self;title:parent_self
+3623,同类二次根式,7_math_volume1_bnu_c3-2,7_math_volume1_bnu,7,上册,2 整式的加减,第三章 整式及其加减 / 2 整式的加减,0.3685,auto_match_rule,path:parent_self;path:tail_path;title:parent_self
+3623,同类二次根式,9_math_volume2_bnu_c2-3,9_math_volume2_bnu,9,下册,3 确定二次函数的表达式,第二章 二次函数 / 3 确定二次函数的表达式,0.2979,auto_match_rule,path:parent_self;path:self;title:self
+3626,二次根式的加减运算,7_math_volume1_bnu_c2-2,7_math_volume1_bnu,7,上册,2 有理数的加减运算,第二章 有理数及其运算 / 2 有理数的加减运算,0.4348,auto_match_rule,path:self;title:self
+3626,二次根式的加减运算,7_math_volume1_bnu_c3-2,7_math_volume1_bnu,7,上册,2 整式的加减,第三章 整式及其加减 / 2 整式的加减,0.3774,auto_match_rule,path:self;path:tail_path;title:self
+3627,二次根式的混合运算,7_math_volume1_bnu_c2-5,7_math_volume1_bnu,7,上册,5 有理数的混合运算,第二章 有理数及其运算 / 5 有理数的混合运算,0.4348,auto_match_rule,path:self;title:self
+3627,二次根式的混合运算,7_math_volume1_bnu_c2-2,7_math_volume1_bnu,7,上册,2 有理数的加减运算,第二章 有理数及其运算 / 2 有理数的加减运算,0.3743,auto_match_rule,path:parent_self;title:parent_self
+3628,分母有理化,8_math_volume1_bnu_new_c2-3,8_math_volume1_bnu_new,8,上册,3 二次根式,第二章 实数 / 3 二次根式,0.3944,auto_match_rule,char=0.50;seq=0.67;title:parent_only
+3628,分母有理化,7_math_volume1_bnu_c3-2,7_math_volume1_bnu,7,上册,2 整式的加减,第三章 整式及其加减 / 2 整式的加减,0.3632,auto_match_rule,path:tail_path;seq=0.62;title:parent_only
+3628,分母有理化,7_math_volume1_bnu_c2-2,7_math_volume1_bnu,7,上册,2 有理数的加减运算,第二章 有理数及其运算 / 2 有理数的加减运算,0.3014,auto_match_rule,path:parent_self;title:parent_self
+3629,二次根式的化简求值,7_math_volume1_bnu_c3-2,7_math_volume1_bnu,7,上册,2 整式的加减,第三章 整式及其加减 / 2 整式的加减,0.353,auto_match_rule,path:tail_path;seq=0.62;title:parent_only
+3629,二次根式的化简求值,9_math_volume2_bnu_c2-4,9_math_volume2_bnu,9,下册,4 二次函数的应用,第二章 二次函数 / 4 二次函数的应用,0.2866,auto_match_rule,path:parent_self;path:self;title:self
+3632,比较二次根式的大小,7_math_volume1_bnu_c3-2,7_math_volume1_bnu,7,上册,2 整式的加减,第三章 整式及其加减 / 2 整式的加减,0.353,auto_match_rule,path:tail_path;seq=0.62;title:parent_only
+3632,比较二次根式的大小,9_math_volume2_bnu_c2-4,9_math_volume2_bnu,9,下册,4 二次函数的应用,第二章 二次函数 / 4 二次函数的应用,0.2866,auto_match_rule,path:parent_self;path:self;title:self
+3634,二次根式的应用,9_math_volume2_bnu_c2-4,9_math_volume2_bnu,9,下册,4 二次函数的应用,第二章 二次函数 / 4 二次函数的应用,0.553,auto_match_rule,char=0.50;path:parent_self;path:self;path:tail_path;seq=0.67;title:self
+3634,二次根式的应用,8_math_volume1_bnu_new_c5-3,8_math_volume1_bnu_new,8,上册,3 二元一次方程组的应用,第五章 二元一次方程组 / 3 二元一次方程组的应用,0.446,auto_match_rule,path:parent_self;path:self;title:self
+3652,等式的性质,7_math_volume1_bnu_c5-2,7_math_volume1_bnu,7,上册,2 一元一次方程的解法,第五章 一元一次方程 / 2 一元一次方程的解法,0.6772,auto_match_rule,char=0.46;path:parent_only;path:parent_self;path_contains_parent_node;seq=0.67;substring;title:parent_self
+3652,等式的性质,7_math_volume1_bnu_c5-3,7_math_volume1_bnu,7,上册,3 一元一次方程的应用,第五章 一元一次方程 / 3 一元一次方程的应用,0.6772,auto_match_rule,char=0.46;path:parent_only;path:parent_self;path_contains_parent_node;seq=0.67;substring;title:parent_self
+3652,等式的性质,7_math_volume1_bnu_c5,7_math_volume1_bnu,7,上册,第五章 一元一次方程,第五章 一元一次方程,0.6521,auto_match_rule,char=0.62;path:parent_only;path_contains_parent_node;seq=0.80;substring;title:parent_only
+105632,等式的性质1,7_math_volume1_bnu_c5,7_math_volume1_bnu,7,上册,第五章 一元一次方程,第五章 一元一次方程,0.5525,auto_match_rule,path:tail_path;path_contains_parent_node;title:tail_path
+105632,等式的性质1,7_math_volume1_bnu_c5-2,7_math_volume1_bnu,7,上册,2 一元一次方程的解法,第五章 一元一次方程 / 2 一元一次方程的解法,0.5508,auto_match_rule,path:tail_path;path_contains_parent_node;title:tail_path
+105632,等式的性质1,7_math_volume1_bnu_c5-3,7_math_volume1_bnu,7,上册,3 一元一次方程的应用,第五章 一元一次方程 / 3 一元一次方程的应用,0.5508,auto_match_rule,path:tail_path;path_contains_parent_node;title:tail_path
+105633,等式的性质2,7_math_volume1_bnu_c5-2,7_math_volume1_bnu,7,上册,2 一元一次方程的解法,第五章 一元一次方程 / 2 一元一次方程的解法,0.5906,auto_match_rule,char=0.54;path:tail_path;path_contains_parent_node;title:tail_path
+105633,等式的性质2,7_math_volume1_bnu_c5,7_math_volume1_bnu,7,上册,第五章 一元一次方程,第五章 一元一次方程,0.5525,auto_match_rule,path:tail_path;path_contains_parent_node;title:tail_path
+105633,等式的性质2,7_math_volume1_bnu_c5-3,7_math_volume1_bnu,7,上册,3 一元一次方程的应用,第五章 一元一次方程 / 3 一元一次方程的应用,0.5508,auto_match_rule,path:tail_path;path_contains_parent_node;title:tail_path
+3695,代入消元法,8_math_volume1_bnu_new_c5-2,8_math_volume1_bnu_new,8,上册,2 二元一次方程组的解法,第五章 二元一次方程组 / 2 二元一次方程组的解法,0.7095,auto_match_rule,char=0.50;char=0.64;path:parent_self;path:tail_path;seq=0.67;seq=0.71;title:parent_self
+3695,代入消元法,8_math_volume1_bnu_new_c5-1,8_math_volume1_bnu_new,8,上册,1 认识二元一次方程组,第五章 二元一次方程组 / 1 认识二元一次方程组,0.6189,auto_match_rule,char=0.47;path:parent_self;path:tail_path;seq=0.61;seq=0.68;title:parent_self
+3695,代入消元法,8_math_volume1_bnu_new_c5,8_math_volume1_bnu_new,8,上册,第五章 二元一次方程组,第五章 二元一次方程组,0.5991,auto_match_rule,char=0.47;path:parent_self;seq=0.61;title:parent_self
+3698,加减消元法,8_math_volume1_bnu_new_c5-2,8_math_volume1_bnu_new,8,上册,2 二元一次方程组的解法,第五章 二元一次方程组 / 2 二元一次方程组的解法,0.7095,auto_match_rule,char=0.50;char=0.64;path:parent_self;path:tail_path;seq=0.67;seq=0.71;title:parent_self
+3698,加减消元法,8_math_volume1_bnu_new_c5-1,8_math_volume1_bnu_new,8,上册,1 认识二元一次方程组,第五章 二元一次方程组 / 1 认识二元一次方程组,0.6189,auto_match_rule,char=0.47;path:parent_self;path:tail_path;seq=0.61;seq=0.68;title:parent_self
+3698,加减消元法,8_math_volume1_bnu_new_c5,8_math_volume1_bnu_new,8,上册,第五章 二元一次方程组,第五章 二元一次方程组,0.5991,auto_match_rule,char=0.47;path:parent_self;seq=0.61;title:parent_self
+3699,二元一次方程组的特殊解法,7_math_volume1_bnu_c5-2,7_math_volume1_bnu,7,上册,2 一元一次方程的解法,第五章 一元一次方程 / 2 一元一次方程的解法,0.6554,auto_match_rule,char=0.47;char=0.62;path:parent_self;path:self;seq=0.65;seq=0.73;title:self
+3699,二元一次方程组的特殊解法,8_math_volume1_bnu_new_c5-3,8_math_volume1_bnu_new,8,上册,3 二元一次方程组的应用,第五章 二元一次方程组 / 3 二元一次方程组的应用,0.6446,auto_match_rule,char=0.53;path:parent_self;path:self;seq=0.70;seq=0.71;title:self
+3704,方程组相同解问题,8_math_volume1_bnu_new_c5-3,8_math_volume1_bnu_new,8,上册,3 二元一次方程组的应用,第五章 二元一次方程组 / 3 二元一次方程组的应用,0.6986,auto_match_rule,char=0.50;char=0.62;path:parent_self;path:tail_path;seq=0.67;seq=0.69;title:parent_self
+3704,方程组相同解问题,8_math_volume1_bnu_new_c5-2,8_math_volume1_bnu_new,8,上册,2 二元一次方程组的解法,第五章 二元一次方程组 / 2 二元一次方程组的解法,0.6295,auto_match_rule,char=0.53;path:parent_self;path:tail_path;seq=0.60;seq=0.65;title:parent_self
+3724,三元一次方程组的定义及解,8_math_volume1_bnu_new_c5-2,8_math_volume1_bnu_new,8,上册,2 二元一次方程组的解法,第五章 二元一次方程组 / 2 二元一次方程组的解法,0.715,auto_match_rule,char=0.47;char=0.53;path:parent_self;path:self;path:tail_path;path_contains_parent_node;seq=0.62;seq=0.68;seq=0.70;title:self
+3724,三元一次方程组的定义及解,8_math_volume1_bnu_new_c5-3,8_math_volume1_bnu_new,8,上册,3 二元一次方程组的应用,第五章 二元一次方程组 / 3 二元一次方程组的应用,0.6433,auto_match_rule,path:parent_self;path:self;path:tail_path;path_contains_parent_node;seq=0.61;seq=0.63;title:self
+3725,三元一次方程组的应用,7_math_volume1_bnu_c5-3,7_math_volume1_bnu,7,上册,3 一元一次方程的应用,第五章 一元一次方程 / 3 一元一次方程的应用,0.7292,auto_match_rule,char=0.53;char=0.73;path:parent_self;path:self;seq=0.70;seq=0.80;title:self
+3727,一元二次方程的相关概念,9_math_volume1_bnu_c2-6,9_math_volume1_bnu,9,上册,6 应用一元二次方程,第二章 一元二次方程 / 6 应用一元二次方程,0.6687,auto_match_rule,char=0.67;path_contains_parent_node;seq=0.80;substring;title:parent_only
+3737,解一元二次方程——直接开平方法,9_math_volume1_bnu_c2-2,9_math_volume1_bnu,9,上册,2 用配方法求解一元二次方程,第二章 一元二次方程 / 2 用配方法求解一元二次方程,0.6416,auto_match_rule,char=0.47;char=0.58;path:parent_only;path_contains_parent_node;seq=0.70;substring;title:parent_only
+3739,配方法的应用,9_math_volume1_bnu_c2-3,9_math_volume1_bnu,9,上册,3 用公式法求解一元二次方程,第二章 一元二次方程 / 3 用公式法求解一元二次方程,0.6962,auto_match_rule,char=0.47;char=0.56;path:parent_only;path:parent_self;path:tail_path;path_contains_parent_node;seq=0.62;substring;title:parent_self
+3739,配方法的应用,7_math_volume1_bnu_c5-3,7_math_volume1_bnu,7,上册,3 一元一次方程的应用,第五章 一元一次方程 / 3 一元一次方程的应用,0.6897,auto_match_rule,char=0.47;char=0.62;path:parent_self;path:tail_path;seq=0.67;seq=0.70;title:parent_self
+3748,换元法解一元二次方程,9_math_volume1_bnu_c2-2,9_math_volume1_bnu,9,上册,2 用配方法求解一元二次方程,第二章 一元二次方程 / 2 用配方法求解一元二次方程,0.714,auto_match_rule,char=0.47;char=0.50;char=0.62;path:parent_only;path:self;path:tail_path;path_contains_parent_node;seq=0.70;substring;title:self
+3748,换元法解一元二次方程,9_math_volume1_bnu_c2-3,9_math_volume1_bnu,9,上册,3 用公式法求解一元二次方程,第二章 一元二次方程 / 3 用公式法求解一元二次方程,0.6995,auto_match_rule,char=0.47;char=0.57;path:parent_only;path:self;path:tail_path;path_contains_parent_node;seq=0.70;substring;title:self
+3748,换元法解一元二次方程,9_math_volume1_bnu_c2-4,9_math_volume1_bnu,9,上册,4 用因式分解法求解一元二次方程,第二章 一元二次方程 / 4 用因式分解法求解一元二次方程,0.6617,auto_match_rule,char=0.53;path:parent_only;path:self;path:tail_path;path_contains_parent_node;seq=0.64;substring;title:self
+3768,分式方程的定义,8_math_volume2_bnu_2026_c5-2,8_math_volume2_bnu_2026,8,下册,2 分式的运算,第五章 分式与分式方程 / 2 分式的运算,0.5803,auto_match_rule,path:parent_only;path:parent_self;path:self;path_contains_parent_node;substring;title:self
+3769,解分式方程（化为一元一次）,8_math_volume2_bnu_2026_c5-2,8_math_volume2_bnu_2026,8,下册,2 分式的运算,第五章 分式与分式方程 / 2 分式的运算,0.5299,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+107002,解分式方程（化为一元二次）,8_math_volume2_bnu_2026_c5,8_math_volume2_bnu_2026,8,下册,第五章 分式与分式方程,第五章 分式与分式方程,0.6416,auto_match_rule,char=0.50;path:parent_only;path_contains_parent_node;substring;title:parent_only
+107002,解分式方程（化为一元二次）,8_math_volume2_bnu_2026_c5-2,8_math_volume2_bnu_2026,8,下册,2 分式的运算,第五章 分式与分式方程 / 2 分式的运算,0.5299,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+3772,分式方程的解,8_math_volume2_bnu_2026_c5-2,8_math_volume2_bnu_2026,8,下册,2 分式的运算,第五章 分式与分式方程 / 2 分式的运算,0.5941,auto_match_rule,path:parent_only;path:parent_self;path:self;path_contains_parent_node;substring;title:self
+3777,分式方程的应用,8_math_volume2_bnu_2026_c5-2,8_math_volume2_bnu_2026,8,下册,2 分式的运算,第五章 分式与分式方程 / 2 分式的运算,0.5803,auto_match_rule,path:parent_only;path:parent_self;path:self;path_contains_parent_node;substring;title:self
+86104,二项方程,8_math_volume2_bnu_2026_c2,8_math_volume2_bnu_2026,8,下册,第二章 不等式与不等式组,第二章 不等式与不等式组,0.4416,auto_match_rule,char=0.45;path:parent_self;title:parent_self
+86104,二项方程,9_math_volume1_bnu_c2,9_math_volume1_bnu,9,上册,第二章 一元二次方程,第二章 一元二次方程,0.4128,auto_match_rule,path:self;title:self
+86104,二项方程,8_math_volume2_bnu_2026_c5-3,8_math_volume2_bnu_2026,8,下册,3 分式方程,第五章 分式与分式方程 / 3 分式方程,0.3793,auto_match_rule,path:parent_self;path:self;title:self
+53753,无理方程,8_math_volume2_bnu_2026_c2,8_math_volume2_bnu_2026,8,下册,第二章 不等式与不等式组,第二章 不等式与不等式组,0.3919,auto_match_rule,path:parent_self;title:parent_self
+53753,无理方程,8_math_volume2_bnu_2026_c5-3,8_math_volume2_bnu_2026,8,下册,3 分式方程,第五章 分式与分式方程 / 3 分式方程,0.3793,auto_match_rule,path:parent_self;path:self;title:self
+53753,无理方程,7_math_volume1_bnu_c5-1,7_math_volume1_bnu,7,上册,1 认识方程,第五章 一元一次方程 / 1 认识方程,0.3195,auto_match_rule,path:parent_self;path:self;title:self
+53755,二元二次方程组及其解法,8_math_volume1_bnu_new_c5-2,8_math_volume1_bnu_new,8,上册,2 二元一次方程组的解法,第五章 二元一次方程组 / 2 二元一次方程组的解法,0.578,auto_match_rule,char=0.47;char=0.62;path:self;seq=0.73;title:self
+53755,二元二次方程组及其解法,9_math_volume1_bnu_c2,9_math_volume1_bnu,9,上册,第二章 一元二次方程,第二章 一元二次方程,0.5182,auto_match_rule,path:self;seq=0.60;title:self
+53755,二元二次方程组及其解法,8_math_volume1_bnu_new_c5,8_math_volume1_bnu_new,8,上册,第五章 二元一次方程组,第五章 二元一次方程组,0.5171,auto_match_rule,path:self;title:self
+3798,一元一次不等式的应用,8_math_volume2_bnu_2026_c2-4,8_math_volume2_bnu_2026,8,下册,4 一元一次不等式组,第二章 不等式与不等式组 / 4 一元一次不等式组,0.7451,auto_match_rule,char=0.46;char=0.50;char=0.55;path:parent_only;path:self;path:tail_path;path_contains_parent_node;seq=0.65;seq=0.74;substring;title:self
+3803,一元一次不等式组的定义,8_math_volume2_bnu_2026_c2-2,8_math_volume2_bnu_2026,8,下册,2 一元一次不等式,第二章 不等式与不等式组 / 2 一元一次不等式,0.6599,auto_match_rule,char=0.50;char=0.55;path:self;path:tail_path;seq=0.64;seq=0.74;title:self
+3804,解一元一次不等式组,8_math_volume2_bnu_2026_c2-2,8_math_volume2_bnu_2026,8,下册,2 一元一次不等式,第二章 不等式与不等式组 / 2 一元一次不等式,0.7339,auto_match_rule,char=0.50;char=0.57;char=0.67;path:self;path:tail_path;seq=0.67;seq=0.82;title:self
+3812,一元一次不等式组的应用,8_math_volume2_bnu_2026_c2-2,8_math_volume2_bnu_2026,8,下册,2 一元一次不等式,第二章 不等式与不等式组 / 2 一元一次不等式,0.6599,auto_match_rule,char=0.50;char=0.55;path:self;path:tail_path;seq=0.64;seq=0.74;title:self
+3824,有序数对,8_math_volume1_bnu_new_c3-2,8_math_volume1_bnu_new,8,上册,2 平面直角坐标系,第三章 位置与坐标 / 2 平面直角坐标系,0.7238,auto_match_rule,char=0.47;char=0.58;path:parent_only;path:parent_self;path_contains_parent_node;seq=0.74;substring;title:parent_self
+3824,有序数对,9_math_volume2_bnu_c1-1,9_math_volume2_bnu,9,下册,1 锐角三角函数,第一章 直角三角形的边角关系 / 1 锐角三角函数,0.2832,auto_match_rule,path_contains_root_node;title:tail_path
+3830,点所在的象限,8_math_volume1_bnu_new_c3-2,8_math_volume1_bnu_new,8,上册,2 平面直角坐标系,第三章 位置与坐标 / 2 平面直角坐标系,0.7132,auto_match_rule,char=0.47;char=0.88;path:parent_only;path_contains_parent_node;seq=0.93;substring;title:parent_only
+3830,点所在的象限,8_math_volume1_bnu_new_c4-3,8_math_volume1_bnu_new,8,上册,3 一次函数的图象,第四章 一次函数 / 3 一次函数的图象,0.3406,auto_match_rule,path:tail_path;path_contains_root_node;title:tail_path
+3830,点所在的象限,9_math_volume2_bnu_c2-2,9_math_volume2_bnu,9,下册,2 二次函数的图象与性质,第二章 二次函数 / 2 二次函数的图象与性质,0.3101,auto_match_rule,path:tail_path;path_contains_root_node;title:tail_path
+3849,常量与变量,7_math_volume2_bnu_c6-4,7_math_volume2_bnu,7,下册,4 用图象表示变量之间的关系,第六章 变量之间的关系 / 4 用图象表示变量之间的关系,0.4821,auto_match_rule,char=0.52;char=0.65;path:child_sample;title:child_sample
+3861,函数的三种表示方法,9_math_volume2_bnu_c2-3,9_math_volume2_bnu,9,下册,3 确定二次函数的表达式,第二章 二次函数 / 3 确定二次函数的表达式,0.3746,auto_match_rule,path:parent_self;path:self;path_contains_root_node;title:self
+3861,函数的三种表示方法,7_math_volume1_bnu_c6-3,7_math_volume1_bnu,7,上册,3 数据的表示,第六章 数据的收集与整理 / 3 数据的表示,0.3661,auto_match_rule,path:parent_self;path:self;title:self
+3909,一次函数的实际应用,8_math_volume1_bnu_new_c4-2,8_math_volume1_bnu_new,8,上册,2 认识一次函数,第四章 一次函数 / 2 认识一次函数,0.6916,auto_match_rule,char=0.57;path:parent_only;path_contains_parent_node;path_contains_root_node;seq=0.73;substring;title:parent_only
+3919,二次函数的定义,9_math_volume2_bnu_c2-4,9_math_volume2_bnu,9,下册,4 二次函数的应用,第二章 二次函数 / 4 二次函数的应用,0.7339,auto_match_rule,char=0.50;path:parent_self;path:self;path_contains_parent_node;path_contains_root_node;seq=0.67;title:self
+3956,二次函数图象的平移,9_math_volume2_bnu_c2-1,9_math_volume2_bnu,9,下册,1 二次函数,第二章 二次函数 / 1 二次函数,0.7422,auto_match_rule,char=0.50;char=0.80;path:parent_only;path_contains_parent_node;path_contains_root_node;seq=0.89;substring;title:parent_only
+3971,图象法确定一元二次方程的近似根,9_math_volume2_bnu_c2-1,9_math_volume2_bnu,9,下册,1 二次函数,第二章 二次函数 / 1 二次函数,0.7422,auto_match_rule,char=0.50;char=0.80;path:parent_only;path_contains_parent_node;path_contains_root_node;seq=0.89;substring;title:parent_only
+3976,二次函数与不等式,9_math_volume2_bnu_c2-1,9_math_volume2_bnu,9,下册,1 二次函数,第二章 二次函数 / 1 二次函数,0.7441,auto_match_rule,char=0.80;path_contains_parent_node;path_contains_root_node;seq=0.89;substring;title:parent_only
+3976,二次函数与不等式,9_math_volume2_bnu_c2-2,9_math_volume2_bnu,9,下册,2 二次函数的图象与性质,第二章 二次函数 / 2 二次函数的图象与性质,0.6916,auto_match_rule,path:parent_only;path_contains_parent_node;path_contains_root_node;substring;title:parent_only
+4028,反比例函数与几何综合,9_math_volume1_bnu_c6-2,9_math_volume1_bnu,9,上册,2 反比例函数的图象与性质,第六章 反比例函数 / 2 反比例函数的图象与性质,0.6916,auto_match_rule,path:parent_only;path_contains_parent_node;path_contains_root_node;substring;title:parent_only
+4040,几何体的展开图,9_math_volume1_bnu_c4-8,9_math_volume1_bnu,9,上册,8 图形的位似,第四章 图形的相似 / 8 图形的位似,0.3125,auto_match_rule,path:parent_self;path:tail_path;title:parent_self
+4040,几何体的展开图,9_math_volume1_bnu_c4-7,9_math_volume1_bnu,9,上册,7 相似三角形的性质,第四章 图形的相似 / 7 相似三角形的性质,0.2998,auto_match_rule,path:tail_path;title:tail_path
+4049,点、线、面、体,7_math_volume1_bnu_c4-1,7_math_volume1_bnu,7,上册,1 线段、射线、直线,第四章 基本平面图形 / 1 线段、射线、直线,0.3094,auto_match_rule,path:parent_self;path:self;title:self
+4049,点、线、面、体,9_math_volume1_bnu_c4-7,9_math_volume1_bnu,9,上册,7 相似三角形的性质,第四章 图形的相似 / 7 相似三角形的性质,0.2902,auto_match_rule,path:tail_path;title:tail_path
+4053,截一个几何体,9_math_volume1_bnu_c4-7,9_math_volume1_bnu,9,上册,7 相似三角形的性质,第四章 图形的相似 / 7 相似三角形的性质,0.3014,auto_match_rule,path:tail_path;title:tail_path
+4066,两点确定一条直线,7_math_volume1_bnu_c4-1,7_math_volume1_bnu,7,上册,1 线段、射线、直线,第四章 基本平面图形 / 1 线段、射线、直线,0.5005,auto_match_rule,char=0.83;path:tail_path;seq=0.71;title:parent_only
+4066,两点确定一条直线,7_math_volume2_bnu_c2-1,7_math_volume2_bnu,7,下册,1 两条直线的位置关系,第二章 相交线与平行线 / 1 两条直线的位置关系,0.3301,auto_match_rule,path:parent_self;path:self;title:self
+4066,两点确定一条直线,9_math_volume2_bnu_c3-5,9_math_volume2_bnu,9,下册,5 确定圆的条件,第三章 圆 / 5 确定圆的条件,0.2984,auto_match_rule,path:self;title:self
+4074,线段的和与差,7_math_volume1_bnu_c4-1,7_math_volume1_bnu,7,上册,1 线段、射线、直线,第四章 基本平面图形 / 1 线段、射线、直线,0.4951,auto_match_rule,char=0.83;path:tail_path;seq=0.71;title:parent_only
+4081,两点之间线段最短,7_math_volume1_bnu_c4-1,7_math_volume1_bnu,7,上册,1 线段、射线、直线,第四章 基本平面图形 / 1 线段、射线、直线,0.4829,auto_match_rule,char=0.83;path:tail_path;seq=0.71;title:parent_only
+4082,两点间的距离,7_math_volume1_bnu_c4-1,7_math_volume1_bnu,7,上册,1 线段、射线、直线,第四章 基本平面图形 / 1 线段、射线、直线,0.4901,auto_match_rule,char=0.83;path:tail_path;seq=0.71;title:parent_only
+4083,最短路径问题,7_math_volume1_bnu_c4-1,7_math_volume1_bnu,7,上册,1 线段、射线、直线,第四章 基本平面图形 / 1 线段、射线、直线,0.4901,auto_match_rule,char=0.83;path:tail_path;seq=0.71;title:parent_only
+4089,角的概念,8_math_volume1_bnu_new_c1-2,8_math_volume1_bnu_new,8,上册,2 一定是直角三角形吗,第一章 勾股定理 / 2 一定是直角三角形吗,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+4089,角的概念,8_math_volume1_bnu_new_c3-2,8_math_volume1_bnu_new,8,上册,2 平面直角坐标系,第三章 位置与坐标 / 2 平面直角坐标系,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+4094,钟面角,8_math_volume1_bnu_new_c1-2,8_math_volume1_bnu_new,8,上册,2 一定是直角三角形吗,第一章 勾股定理 / 2 一定是直角三角形吗,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+4094,钟面角,8_math_volume1_bnu_new_c3-2,8_math_volume1_bnu_new,8,上册,2 平面直角坐标系,第三章 位置与坐标 / 2 平面直角坐标系,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+4098,方向角,8_math_volume1_bnu_new_c1-2,8_math_volume1_bnu_new,8,上册,2 一定是直角三角形吗,第一章 勾股定理 / 2 一定是直角三角形吗,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+4098,方向角,8_math_volume1_bnu_new_c3-2,8_math_volume1_bnu_new,8,上册,2 平面直角坐标系,第三章 位置与坐标 / 2 平面直角坐标系,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+4101,角的度量,8_math_volume1_bnu_new_c1-2,8_math_volume1_bnu_new,8,上册,2 一定是直角三角形吗,第一章 勾股定理 / 2 一定是直角三角形吗,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+4101,角的度量,8_math_volume1_bnu_new_c3-2,8_math_volume1_bnu_new,8,上册,2 平面直角坐标系,第三章 位置与坐标 / 2 平面直角坐标系,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+4104,角的比较,8_math_volume1_bnu_new_c1-2,8_math_volume1_bnu_new,8,上册,2 一定是直角三角形吗,第一章 勾股定理 / 2 一定是直角三角形吗,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+4104,角的比较,8_math_volume1_bnu_new_c3-2,8_math_volume1_bnu_new,8,上册,2 平面直角坐标系,第三章 位置与坐标 / 2 平面直角坐标系,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+4105,角的运算,8_math_volume1_bnu_new_c1-2,8_math_volume1_bnu_new,8,上册,2 一定是直角三角形吗,第一章 勾股定理 / 2 一定是直角三角形吗,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+4105,角的运算,8_math_volume1_bnu_new_c3-2,8_math_volume1_bnu_new,8,上册,2 平面直角坐标系,第三章 位置与坐标 / 2 平面直角坐标系,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+4110,角平分线,8_math_volume1_bnu_new_c1-2,8_math_volume1_bnu_new,8,上册,2 一定是直角三角形吗,第一章 勾股定理 / 2 一定是直角三角形吗,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+4114,余角和补角,8_math_volume1_bnu_new_c1-2,8_math_volume1_bnu_new,8,上册,2 一定是直角三角形吗,第一章 勾股定理 / 2 一定是直角三角形吗,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+4114,余角和补角,8_math_volume1_bnu_new_c3-2,8_math_volume1_bnu_new,8,上册,2 平面直角坐标系,第三章 位置与坐标 / 2 平面直角坐标系,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+4114,余角和补角,8_math_volume2_bnu_2026_c1,8_math_volume2_bnu_2026,8,下册,第一章 三角形的证明及其应用,第一章 三角形的证明及其应用,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+4125,垂线,7_math_volume2_bnu_c2,7_math_volume2_bnu,7,下册,第二章 相交线与平行线,第二章 相交线与平行线,0.5068,auto_match_rule,path:tail_path;title:tail_path
+4125,垂线,7_math_volume2_bnu_c2-3,7_math_volume2_bnu,7,下册,3 平行线的性质,第二章 相交线与平行线 / 3 平行线的性质,0.4325,auto_match_rule,path:tail_path;title:tail_path
+4125,垂线,7_math_volume2_bnu_c2-2,7_math_volume2_bnu,7,下册,2 探索直线平行的条件,第二章 相交线与平行线 / 2 探索直线平行的条件,0.3885,auto_match_rule,path:tail_path;title:tail_path
+4128,垂线段最短,7_math_volume2_bnu_c2,7_math_volume2_bnu,7,下册,第二章 相交线与平行线,第二章 相交线与平行线,0.448,auto_match_rule,path:tail_path;title:tail_path
+4128,垂线段最短,7_math_volume2_bnu_c2-3,7_math_volume2_bnu,7,下册,3 平行线的性质,第二章 相交线与平行线 / 3 平行线的性质,0.3885,auto_match_rule,path:tail_path;title:tail_path
+4128,垂线段最短,7_math_volume2_bnu_c2-2,7_math_volume2_bnu,7,下册,2 探索直线平行的条件,第二章 相交线与平行线 / 2 探索直线平行的条件,0.3531,auto_match_rule,path:tail_path;title:tail_path
+4133,对顶角,7_math_volume2_bnu_c2,7_math_volume2_bnu,7,下册,第二章 相交线与平行线,第二章 相交线与平行线,0.4854,auto_match_rule,path:tail_path;title:tail_path
+4133,对顶角,7_math_volume2_bnu_c2-3,7_math_volume2_bnu,7,下册,3 平行线的性质,第二章 相交线与平行线 / 3 平行线的性质,0.4166,auto_match_rule,path:tail_path;title:tail_path
+4133,对顶角,7_math_volume2_bnu_c2-2,7_math_volume2_bnu,7,下册,2 探索直线平行的条件,第二章 相交线与平行线 / 2 探索直线平行的条件,0.3758,auto_match_rule,path:tail_path;title:tail_path
+4137,邻补角,7_math_volume2_bnu_c2,7_math_volume2_bnu,7,下册,第二章 相交线与平行线,第二章 相交线与平行线,0.4854,auto_match_rule,path:tail_path;title:tail_path
+4137,邻补角,7_math_volume2_bnu_c2-3,7_math_volume2_bnu,7,下册,3 平行线的性质,第二章 相交线与平行线 / 3 平行线的性质,0.4166,auto_match_rule,path:tail_path;title:tail_path
+4137,邻补角,7_math_volume2_bnu_c2-2,7_math_volume2_bnu,7,下册,2 探索直线平行的条件,第二章 相交线与平行线 / 2 探索直线平行的条件,0.3758,auto_match_rule,path:tail_path;title:tail_path
+4141,同位角、内错角、同旁内角,7_math_volume2_bnu_c2,7_math_volume2_bnu,7,下册,第二章 相交线与平行线,第二章 相交线与平行线,0.3774,auto_match_rule,path:tail_path;title:tail_path
+4141,同位角、内错角、同旁内角,7_math_volume2_bnu_c2-3,7_math_volume2_bnu,7,下册,3 平行线的性质,第二章 相交线与平行线 / 3 平行线的性质,0.3335,auto_match_rule,path:tail_path;title:tail_path
+4141,同位角、内错角、同旁内角,7_math_volume2_bnu_c2-1,7_math_volume2_bnu,7,下册,1 两条直线的位置关系,第二章 相交线与平行线 / 1 两条直线的位置关系,0.319,auto_match_rule,path:parent_self;path:tail_path;title:parent_self
+4150,平行公理及推论,7_math_volume2_bnu_c2-3,7_math_volume2_bnu,7,下册,3 平行线的性质,第二章 相交线与平行线 / 3 平行线的性质,0.4022,auto_match_rule,path:tail_path;title:parent_only
+4176,三角形的认识,9_math_volume1_bnu_c3,9_math_volume1_bnu,9,上册,第三章 概率的进一步认识,第三章 概率的进一步认识,0.4087,auto_match_rule,path:self;title:self
+4182,三角形的稳定性,8_math_volume2_bnu_2026_c1,8_math_volume2_bnu_2026,8,下册,第一章 三角形的证明及其应用,第一章 三角形的证明及其应用,0.725,chapter_recall_qwen,chapter_recall_related
+4191,三角形的高,8_math_volume2_bnu_2026_c6-3,8_math_volume2_bnu_2026,8,下册,3 三角形的中位线,第六章 平行四边形 / 3 三角形的中位线,0.4279,auto_match_rule,path:self;seq=0.62;title:self
+4198,三角形的重心,7_math_volume2_bnu_c4,7_math_volume2_bnu,7,下册,第四章 三角形,第四章 三角形,0.4367,auto_match_rule,path:self;title:self
+4264,角平分线的性质定理,7_math_volume2_bnu_c2-3,7_math_volume2_bnu,7,下册,3 平行线的性质,第二章 相交线与平行线 / 3 平行线的性质,0.4432,auto_match_rule,char=0.45;path:self;seq=0.62;title:self
+4264,角平分线的性质定理,9_math_volume1_bnu_c1-1,9_math_volume1_bnu,9,上册,1 菱形的性质与判定,第一章 特殊平行四边形 / 1 菱形的性质与判定,0.4155,auto_match_rule,title:tail_path
+4267,角平分线的判定定理,9_math_volume1_bnu_c1-1,9_math_volume1_bnu,9,上册,1 菱形的性质与判定,第一章 特殊平行四边形 / 1 菱形的性质与判定,0.4155,auto_match_rule,title:tail_path
+4267,角平分线的判定定理,9_math_volume1_bnu_c1-2,9_math_volume1_bnu,9,上册,2 矩形的性质与判定,第一章 特殊平行四边形 / 2 矩形的性质与判定,0.4155,auto_match_rule,title:tail_path
+4269,角平分线性质的实际应用,9_math_volume1_bnu_c1-1,9_math_volume1_bnu,9,上册,1 菱形的性质与判定,第一章 特殊平行四边形 / 1 菱形的性质与判定,0.3886,auto_match_rule,char=0.46;seq=0.63;title:parent_only
+4269,角平分线性质的实际应用,9_math_volume1_bnu_c1-2,9_math_volume1_bnu,9,上册,2 矩形的性质与判定,第一章 特殊平行四边形 / 2 矩形的性质与判定,0.3886,auto_match_rule,char=0.46;seq=0.63;title:parent_only
+4273,线段垂直平分线的性质,7_math_volume2_bnu_c2-3,7_math_volume2_bnu,7,下册,3 平行线的性质,第二章 相交线与平行线 / 3 平行线的性质,0.4764,auto_match_rule,char=0.45;path:parent_self;path:self;title:self
+4273,线段垂直平分线的性质,9_math_volume1_bnu_c4-7,9_math_volume1_bnu,9,上册,7 相似三角形的性质,第四章 图形的相似 / 7 相似三角形的性质,0.3698,auto_match_rule,path:tail_path;title:tail_path
+4276,线段垂直平分线的判定,7_math_volume2_bnu_c4-2,7_math_volume2_bnu,7,下册,2 全等三角形,第四章 三角形 / 2 全等三角形,0.3485,auto_match_rule,path:tail_path;title:tail_path
+4276,线段垂直平分线的判定,8_math_volume2_bnu_2026_c1-5,8_math_volume2_bnu_2026,8,下册,5 角平分线,第一章 三角形的证明及其应用 / 5 角平分线,0.3371,auto_match_rule,path:tail_path;title:parent_only
+4278,作已知线段的垂直平分线,7_math_volume2_bnu_c4-2,7_math_volume2_bnu,7,下册,2 全等三角形,第四章 三角形 / 2 全等三角形,0.3344,auto_match_rule,path:tail_path;title:tail_path
+4278,作已知线段的垂直平分线,8_math_volume2_bnu_2026_c1-5,8_math_volume2_bnu_2026,8,下册,5 角平分线,第一章 三角形的证明及其应用 / 5 角平分线,0.3322,auto_match_rule,path:tail_path;title:parent_only
+4289,等腰三角形的判定,7_math_volume2_bnu_c4-2,7_math_volume2_bnu,7,下册,2 全等三角形,第四章 三角形 / 2 全等三角形,0.4986,auto_match_rule,char=0.57;seq=0.73;title:parent_only
+4302,大（小）边对大（小）角定理,8_math_volume2_bnu_2026_c1-2,8_math_volume2_bnu_2026,8,下册,2 等腰三角形,第一章 三角形的证明及其应用 / 2 等腰三角形,0.7016,auto_match_rule,char=0.83;path:parent_only;path_contains_parent_node;seq=0.91;substring;title:parent_only
+4302,大（小）边对大（小）角定理,7_math_volume2_bnu_c4-2,7_math_volume2_bnu,7,下册,2 全等三角形,第四章 三角形 / 2 全等三角形,0.4707,auto_match_rule,char=0.57;path:tail_path;seq=0.73;title:parent_only
+4302,大（小）边对大（小）角定理,8_math_volume2_bnu_2026_c1-1,8_math_volume2_bnu_2026,8,下册,1 三角形内角和定理,第一章 三角形的证明及其应用 / 1 三角形内角和定理,0.4448,auto_match_rule,path:parent_self;path:tail_path;title:parent_self
+4417,斜边的中线等于斜边的一半,8_math_volume2_bnu_2026_c1-3,8_math_volume2_bnu_2026,8,下册,3 直角三角形,第一章 三角形的证明及其应用 / 3 直角三角形,0.6969,auto_match_rule,char=0.80;path:parent_only;path_contains_parent_node;seq=0.91;substring;title:parent_only
+4417,斜边的中线等于斜边的一半,9_math_volume2_bnu_c1-4,9_math_volume2_bnu,9,下册,4 解直角三角形,第一章 直角三角形的边角关系 / 4 解直角三角形,0.6603,auto_match_rule,char=0.67;path:parent_only;path_contains_parent_node;seq=0.83;substring;title:parent_only
+4417,斜边的中线等于斜边的一半,8_math_volume1_bnu_new_c1-2,8_math_volume1_bnu_new,8,上册,2 一定是直角三角形吗,第一章 勾股定理 / 2 一定是直角三角形吗,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;seq=0.67;substring;title:parent_only
+4340,勾股定理的应用,8_math_volume1_bnu_new_c1-1,8_math_volume1_bnu_new,8,上册,1 探索勾股定理,第一章 勾股定理 / 1 探索勾股定理,0.4821,auto_match_rule,path:parent_self;path:self;title:self
+4363,认识多边形,7_math_volume2_bnu_c4-1,7_math_volume2_bnu,7,下册,1 认识三角形,第四章 三角形 / 1 认识三角形,0.4244,auto_match_rule,path:parent_self;path:self;path:tail_path;title:self
+4368,多边形的对角线,8_math_volume2_bnu_2026_c6-3,8_math_volume2_bnu_2026,8,下册,3 三角形的中位线,第六章 平行四边形 / 3 三角形的中位线,0.3909,auto_match_rule,path:parent_self;path:self;path:tail_path;title:self
+4368,多边形的对角线,9_math_volume1_bnu_c4-3,9_math_volume1_bnu,9,上册,3 相似多边形,第四章 图形的相似 / 3 相似多边形,0.3597,auto_match_rule,path:self;path:tail_path;title:self
+4371,多边形的内角和,8_math_volume2_bnu_2026_c1-1,8_math_volume2_bnu_2026,8,下册,1 三角形内角和定理,第一章 三角形的证明及其应用 / 1 三角形内角和定理,0.3962,auto_match_rule,path:parent_self;path:self;title:self
+4371,多边形的内角和,9_math_volume1_bnu_c4-3,9_math_volume1_bnu,9,上册,3 相似多边形,第四章 图形的相似 / 3 相似多边形,0.3666,auto_match_rule,path:self;path:tail_path;title:self
+4377,多边形的外角和,9_math_volume1_bnu_c4-3,9_math_volume1_bnu,9,上册,3 相似多边形,第四章 图形的相似 / 3 相似多边形,0.363,auto_match_rule,path:self;path:tail_path;title:self
+4377,多边形的外角和,8_math_volume2_bnu_2026_c1-1,8_math_volume2_bnu_2026,8,下册,1 三角形内角和定理,第一章 三角形的证明及其应用 / 1 三角形内角和定理,0.3414,auto_match_rule,path:parent_self;title:parent_self
+4381,平面镶嵌,8_math_volume2_bnu_2026_c1-1,8_math_volume2_bnu_2026,8,下册,1 三角形内角和定理,第一章 三角形的证明及其应用 / 1 三角形内角和定理,0.3423,auto_match_rule,path:parent_self;title:parent_self
+4381,平面镶嵌,7_math_volume1_bnu_c4-3,7_math_volume1_bnu,7,上册,3 多边形和圆的初步认识,第四章 基本平面图形 / 3 多边形和圆的初步认识,0.3359,auto_match_rule,path:parent_self;path:tail_path;title:parent_self
+4403,三角形中位线,8_math_volume2_bnu_2026_c1,8_math_volume2_bnu_2026,8,下册,第一章 三角形的证明及其应用,第一章 三角形的证明及其应用,0.72,chapter_recall_qwen,chapter_recall_related
+4403,三角形中位线,8_math_volume2_bnu_2026_c6,8_math_volume2_bnu_2026,8,下册,第六章 平行四边形,第六章 平行四边形,0.6416,auto_match_rule,char=0.62;path:parent_only;path_contains_parent_node;seq=0.77;substring;title:parent_only
+4409,矩形的性质,9_math_volume1_bnu_c1,9_math_volume1_bnu,9,上册,第一章 特殊平行四边形,第一章 特殊平行四边形,0.6128,auto_match_rule,char=0.50;path:parent_self;seq=0.61;title:parent_self
+4420,矩形的判定,8_math_volume2_bnu_2026_c6-2,8_math_volume2_bnu_2026,8,下册,2 平行四边形的判定,第六章 平行四边形 / 2 平行四边形的判定,0.674,auto_match_rule,char=0.50;char=0.67;path:parent_self;seq=0.73;title:parent_self
+4420,矩形的判定,9_math_volume1_bnu_c1,9_math_volume1_bnu,9,上册,第一章 特殊平行四边形,第一章 特殊平行四边形,0.6128,auto_match_rule,char=0.50;path:parent_self;seq=0.61;title:parent_self
+4424,矩形的判定与性质综合,9_math_volume1_bnu_c1-1,9_math_volume1_bnu,9,上册,1 菱形的性质与判定,第一章 特殊平行四边形 / 1 菱形的性质与判定,0.5741,auto_match_rule,char=0.58;char=0.59;path:parent_self;path:self;title:self
+4424,矩形的判定与性质综合,9_math_volume1_bnu_c1,9_math_volume1_bnu,9,上册,第一章 特殊平行四边形,第一章 特殊平行四边形,0.5648,auto_match_rule,char=0.64;path:parent_only;seq=0.78;title:parent_only
+4428,菱形的性质,9_math_volume1_bnu_c1,9_math_volume1_bnu,9,上册,第一章 特殊平行四边形,第一章 特殊平行四边形,0.6128,auto_match_rule,char=0.50;path:parent_self;seq=0.61;title:parent_self
+4434,菱形的判定,8_math_volume2_bnu_2026_c6-2,8_math_volume2_bnu_2026,8,下册,2 平行四边形的判定,第六章 平行四边形 / 2 平行四边形的判定,0.674,auto_match_rule,char=0.50;char=0.67;path:parent_self;seq=0.73;title:parent_self
+4434,菱形的判定,9_math_volume1_bnu_c1,9_math_volume1_bnu,9,上册,第一章 特殊平行四边形,第一章 特殊平行四边形,0.6128,auto_match_rule,char=0.50;path:parent_self;seq=0.61;title:parent_self
+4438,菱形的判定与性质综合,9_math_volume1_bnu_c1-2,9_math_volume1_bnu,9,上册,2 矩形的性质与判定,第一章 特殊平行四边形 / 2 矩形的性质与判定,0.5741,auto_match_rule,char=0.58;char=0.59;path:parent_self;path:self;title:self
+4438,菱形的判定与性质综合,9_math_volume1_bnu_c1,9_math_volume1_bnu,9,上册,第一章 特殊平行四边形,第一章 特殊平行四边形,0.5648,auto_match_rule,char=0.64;path:parent_only;seq=0.78;title:parent_only
+4442,正方形的性质,9_math_volume1_bnu_c1,9_math_volume1_bnu,9,上册,第一章 特殊平行四边形,第一章 特殊平行四边形,0.5821,auto_match_rule,char=0.47;path:parent_self;title:parent_self
+4450,正方形的判定,8_math_volume2_bnu_2026_c6-2,8_math_volume2_bnu_2026,8,下册,2 平行四边形的判定,第六章 平行四边形 / 2 平行四边形的判定,0.6411,auto_match_rule,char=0.47;char=0.62;path:parent_self;seq=0.70;title:parent_self
+4450,正方形的判定,9_math_volume1_bnu_c1,9_math_volume1_bnu,9,上册,第一章 特殊平行四边形,第一章 特殊平行四边形,0.5821,auto_match_rule,char=0.47;path:parent_self;title:parent_self
+4454,正方形的判定与性质综合,9_math_volume1_bnu_c1,9_math_volume1_bnu,9,上册,第一章 特殊平行四边形,第一章 特殊平行四边形,0.5648,auto_match_rule,char=0.64;path:parent_only;seq=0.78;title:parent_only
+4454,正方形的判定与性质综合,9_math_volume1_bnu_c1-1,9_math_volume1_bnu,9,上册,1 菱形的性质与判定,第一章 特殊平行四边形 / 1 菱形的性质与判定,0.55,auto_match_rule,char=0.54;char=0.57;path:parent_self;path:self;title:self
+4459,四边形综合,8_math_volume2_bnu_2026_c6-1,8_math_volume2_bnu_2026,8,下册,1 平行四边形的性质,第六章 平行四边形 / 1 平行四边形的性质,0.492,auto_match_rule,char=0.46;path:parent_self;title:parent_self
+4465,梯形,8_math_volume2_bnu_2026_c6,8_math_volume2_bnu_2026,8,下册,第六章 平行四边形,第六章 平行四边形,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+4465,梯形,8_math_volume2_bnu_2026_c6-1,8_math_volume2_bnu_2026,8,下册,1 平行四边形的性质,第六章 平行四边形 / 1 平行四边形的性质,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+4465,梯形,8_math_volume2_bnu_2026_c6-2,8_math_volume2_bnu_2026,8,下册,2 平行四边形的判定,第六章 平行四边形 / 2 平行四边形的判定,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+4487,垂径定理,7_math_volume1_bnu_c4-3,7_math_volume1_bnu,7,上册,3 多边形和圆的初步认识,第四章 基本平面图形 / 3 多边形和圆的初步认识,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+4487,垂径定理,9_math_volume2_bnu_c3,9_math_volume2_bnu,9,下册,第三章 圆,第三章 圆,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+4492,垂径定理的推论,7_math_volume1_bnu_c4-3,7_math_volume1_bnu,7,上册,3 多边形和圆的初步认识,第四章 基本平面图形 / 3 多边形和圆的初步认识,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+4492,垂径定理的推论,9_math_volume2_bnu_c3,9_math_volume2_bnu,9,下册,第三章 圆,第三章 圆,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+4494,垂径定理的实际应用,7_math_volume1_bnu_c4-3,7_math_volume1_bnu,7,上册,3 多边形和圆的初步认识,第四章 基本平面图形 / 3 多边形和圆的初步认识,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+4494,垂径定理的实际应用,9_math_volume2_bnu_c3,9_math_volume2_bnu,9,下册,第三章 圆,第三章 圆,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+4498,圆心角,7_math_volume1_bnu_c4-3,7_math_volume1_bnu,7,上册,3 多边形和圆的初步认识,第四章 基本平面图形 / 3 多边形和圆的初步认识,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+4495,弧、弦、圆心角的关系,9_math_volume2_bnu_c3-4,9_math_volume2_bnu,9,下册,4 圆周角和圆心角的关系,第三章 圆 / 4 圆周角和圆心角的关系,0.6951,auto_match_rule,char=0.50;path:tail_path;path_contains_parent_node;seq=0.60;seq=0.64;title:tail_path
+4495,弧、弦、圆心角的关系,9_math_volume2_bnu_c3-6,9_math_volume2_bnu,9,下册,6 直线和圆的位置关系,第三章 圆 / 6 直线和圆的位置关系,0.4188,auto_match_rule,path:parent_self;path:self;path:tail_path;path_contains_parent_node;title:self
+4495,弧、弦、圆心角的关系,9_math_volume2_bnu_c1,9_math_volume2_bnu,9,下册,第一章 直角三角形的边角关系,第一章 直角三角形的边角关系,0.3636,auto_match_rule,path:tail_path;title:tail_path
+4501,圆周角,7_math_volume1_bnu_c4-3,7_math_volume1_bnu,7,上册,3 多边形和圆的初步认识,第四章 基本平面图形 / 3 多边形和圆的初步认识,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+4508,点和圆的位置关系,7_math_volume2_bnu_c2-1,7_math_volume2_bnu,7,下册,1 两条直线的位置关系,第二章 相交线与平行线 / 1 两条直线的位置关系,0.4483,auto_match_rule,char=0.50;path:tail_path;title:tail_path
+4512,三角形的外接圆,9_math_volume2_bnu_c3-6,9_math_volume2_bnu,9,下册,6 直线和圆的位置关系,第三章 圆 / 6 直线和圆的位置关系,0.5708,auto_match_rule,char=0.45;char=0.47;path:tail_path;title:tail_path
+4512,三角形的外接圆,7_math_volume2_bnu_c2-1,7_math_volume2_bnu,7,下册,1 两条直线的位置关系,第二章 相交线与平行线 / 1 两条直线的位置关系,0.4241,auto_match_rule,path:tail_path;title:tail_path
+4518,确定圆的条件,7_math_volume2_bnu_c2-1,7_math_volume2_bnu,7,下册,1 两条直线的位置关系,第二章 相交线与平行线 / 1 两条直线的位置关系,0.4692,auto_match_rule,char=0.50;path:tail_path;title:tail_path
+4524,直线和圆的位置关系,7_math_volume2_bnu_c2-1,7_math_volume2_bnu,7,下册,1 两条直线的位置关系,第二章 相交线与平行线 / 1 两条直线的位置关系,0.542,auto_match_rule,char=0.58;path:self;seq=0.74;title:self
+4531,切线的判定定理,9_math_volume2_bnu_c3-6,9_math_volume2_bnu,9,下册,6 直线和圆的位置关系,第三章 圆 / 6 直线和圆的位置关系,0.5657,auto_match_rule,char=0.50;path:tail_path;title:tail_path
+4531,切线的判定定理,7_math_volume2_bnu_c2-1,7_math_volume2_bnu,7,下册,1 两条直线的位置关系,第二章 相交线与平行线 / 1 两条直线的位置关系,0.431,auto_match_rule,path:tail_path;title:tail_path
+4535,切线的性质定理,9_math_volume2_bnu_c3-6,9_math_volume2_bnu,9,下册,6 直线和圆的位置关系,第三章 圆 / 6 直线和圆的位置关系,0.5555,auto_match_rule,char=0.47;path:tail_path;title:tail_path
+4535,切线的性质定理,7_math_volume2_bnu_c2-1,7_math_volume2_bnu,7,下册,1 两条直线的位置关系,第二章 相交线与平行线 / 1 两条直线的位置关系,0.4241,auto_match_rule,path:tail_path;title:tail_path
+4538,切线的性质和判定的综合应用,7_math_volume2_bnu_c2-1,7_math_volume2_bnu,7,下册,1 两条直线的位置关系,第二章 相交线与平行线 / 1 两条直线的位置关系,0.3904,auto_match_rule,char=0.54;path:parent_only;seq=0.67;title:parent_only
+4539,切线长定理,9_math_volume2_bnu_c3-6,9_math_volume2_bnu,9,下册,6 直线和圆的位置关系,第三章 圆 / 6 直线和圆的位置关系,0.5913,auto_match_rule,char=0.50;path:tail_path;title:tail_path
+4539,切线长定理,7_math_volume2_bnu_c2-1,7_math_volume2_bnu,7,下册,1 两条直线的位置关系,第二章 相交线与平行线 / 1 两条直线的位置关系,0.4496,auto_match_rule,path:tail_path;title:tail_path
+4542,三角形内切圆,9_math_volume2_bnu_c3-6,9_math_volume2_bnu,9,下册,6 直线和圆的位置关系,第三章 圆 / 6 直线和圆的位置关系,0.5831,auto_match_rule,char=0.45;char=0.47;path:tail_path;title:tail_path
+4547,三角形内切圆与外接圆综合,9_math_volume2_bnu_c3-6,9_math_volume2_bnu,9,下册,6 直线和圆的位置关系,第三章 圆 / 6 直线和圆的位置关系,0.518,auto_match_rule,char=0.50;char=0.67;path:parent_only;path:tail_path;seq=0.62;seq=0.76;title:parent_only
+4547,三角形内切圆与外接圆综合,7_math_volume2_bnu_c2-1,7_math_volume2_bnu,7,下册,1 两条直线的位置关系,第二章 相交线与平行线 / 1 两条直线的位置关系,0.4008,auto_match_rule,char=0.54;path:tail_path;seq=0.67;title:parent_only
+4554,圆内接四边形,9_math_volume2_bnu_c3-6,9_math_volume2_bnu,9,下册,6 直线和圆的位置关系,第三章 圆 / 6 直线和圆的位置关系,0.5679,auto_match_rule,char=0.47;path:tail_path;title:tail_path
+4554,圆内接四边形,9_math_volume2_bnu_c3-8,9_math_volume2_bnu,9,下册,8 圆内接正多边形,第三章 圆 / 8 圆内接正多边形,0.5596,auto_match_rule,char=0.56;path:self;seq=0.71;title:self
+4554,圆内接四边形,7_math_volume2_bnu_c2-1,7_math_volume2_bnu,7,下册,1 两条直线的位置关系,第二章 相交线与平行线 / 1 两条直线的位置关系,0.4331,auto_match_rule,path:tail_path;title:tail_path
+4558,圆和圆的位置关系,9_math_volume2_bnu_c3-4,9_math_volume2_bnu,9,下册,4 圆周角和圆心角的关系,第三章 圆 / 4 圆周角和圆心角的关系,0.4979,auto_match_rule,char=0.45;path:self;seq=0.63;title:self
+4566,圆的综合问题,9_math_volume2_bnu_c3-6,9_math_volume2_bnu,9,下册,6 直线和圆的位置关系,第三章 圆 / 6 直线和圆的位置关系,0.5781,auto_match_rule,char=0.50;path:tail_path;title:tail_path
+4566,圆的综合问题,7_math_volume2_bnu_c2-1,7_math_volume2_bnu,7,下册,1 两条直线的位置关系,第二章 相交线与平行线 / 1 两条直线的位置关系,0.44,auto_match_rule,path:tail_path;title:tail_path
+4566,圆的综合问题,8_math_volume1_bnu_new_c8,8_math_volume1_bnu_new,8,上册,综合与实践,综合与实践,0.3099,auto_match_rule,path:self;title:self
+4569,正多边形的中心角,9_math_volume2_bnu_c3-4,9_math_volume2_bnu,9,下册,4 圆周角和圆心角的关系,第三章 圆 / 4 圆周角和圆心角的关系,0.3791,auto_match_rule,path:tail_path;title:tail_path
+4572,正多边形和圆的综合,7_math_volume1_bnu_c4-3,7_math_volume1_bnu,7,上册,3 多边形和圆的初步认识,第四章 基本平面图形 / 3 多边形和圆的初步认识,0.4511,auto_match_rule,path:parent_self;path:self;path:tail_path;seq=0.60;title:self
+4572,正多边形和圆的综合,9_math_volume1_bnu_c4-3,9_math_volume1_bnu,9,上册,3 相似多边形,第四章 图形的相似 / 3 相似多边形,0.3177,auto_match_rule,path:full_path;path:self;title:self
+4582,弧长公式,8_math_volume2_bnu_2026_c4-3,8_math_volume2_bnu_2026,8,下册,3 公式法,第四章 因式分解 / 3 公式法,0.3206,auto_match_rule,path:self;title:self
+4582,弧长公式,7_math_volume2_bnu_c1-3,7_math_volume2_bnu,7,下册,3 乘法公式,第一章 整式的乘除 / 3 乘法公式,0.2843,auto_match_rule,path:self;title:self
+4599,圆锥侧面上最短路径问题,9_math_volume2_bnu_c3-9,9_math_volume2_bnu,9,下册,9 弧长及扇形的面积,第三章 圆 / 9 弧长及扇形的面积,0.4772,auto_match_rule,char=0.60;path:parent_only;path:tail_path;seq=0.75;title:parent_only
+4602,命题,9_math_volume1_bnu_c1-1,9_math_volume1_bnu,9,上册,1 菱形的性质与判定,第一章 特殊平行四边形 / 1 菱形的性质与判定,0.3906,auto_match_rule,path:tail_path;title:tail_path
+4602,命题,9_math_volume1_bnu_c1-2,9_math_volume1_bnu,9,上册,2 矩形的性质与判定,第一章 特殊平行四边形 / 2 矩形的性质与判定,0.3906,auto_match_rule,path:tail_path;title:tail_path
+4602,命题,9_math_volume1_bnu_c1-3,9_math_volume1_bnu,9,上册,3 正方形的性质与判定,第一章 特殊平行四边形 / 3 正方形的性质与判定,0.3733,auto_match_rule,path:tail_path;title:tail_path
+4612,逆命题,9_math_volume1_bnu_c1-1,9_math_volume1_bnu,9,上册,1 菱形的性质与判定,第一章 特殊平行四边形 / 1 菱形的性质与判定,0.3733,auto_match_rule,path:tail_path;title:tail_path
+4612,逆命题,9_math_volume1_bnu_c1-2,9_math_volume1_bnu,9,上册,2 矩形的性质与判定,第一章 特殊平行四边形 / 2 矩形的性质与判定,0.3733,auto_match_rule,path:tail_path;title:tail_path
+4612,逆命题,9_math_volume1_bnu_c1-3,9_math_volume1_bnu,9,上册,3 正方形的性质与判定,第一章 特殊平行四边形 / 3 正方形的性质与判定,0.3575,auto_match_rule,path:tail_path;title:tail_path
+4615,定理与逆定理,9_math_volume1_bnu_c1-1,9_math_volume1_bnu,9,上册,1 菱形的性质与判定,第一章 特殊平行四边形 / 1 菱形的性质与判定,0.408,auto_match_rule,path:tail_path;title:tail_path
+4615,定理与逆定理,9_math_volume1_bnu_c1-2,9_math_volume1_bnu,9,上册,2 矩形的性质与判定,第一章 特殊平行四边形 / 2 矩形的性质与判定,0.408,auto_match_rule,path:tail_path;title:tail_path
+4618,举反例,9_math_volume1_bnu_c1-1,9_math_volume1_bnu,9,上册,1 菱形的性质与判定,第一章 特殊平行四边形 / 1 菱形的性质与判定,0.362,auto_match_rule,path:tail_path;title:tail_path
+4618,举反例,9_math_volume1_bnu_c1-2,9_math_volume1_bnu,9,上册,2 矩形的性质与判定,第一章 特殊平行四边形 / 2 矩形的性质与判定,0.362,auto_match_rule,path:tail_path;title:tail_path
+4618,举反例,9_math_volume1_bnu_c1-3,9_math_volume1_bnu,9,上册,3 正方形的性质与判定,第一章 特殊平行四边形 / 3 正方形的性质与判定,0.3474,auto_match_rule,path:tail_path;title:tail_path
+4620,反证法,9_math_volume1_bnu_c1-1,9_math_volume1_bnu,9,上册,1 菱形的性质与判定,第一章 特殊平行四边形 / 1 菱形的性质与判定,0.3673,auto_match_rule,path:tail_path;title:tail_path
+4620,反证法,9_math_volume1_bnu_c1-2,9_math_volume1_bnu,9,上册,2 矩形的性质与判定,第一章 特殊平行四边形 / 2 矩形的性质与判定,0.3673,auto_match_rule,path:tail_path;title:tail_path
+4623,推理与论证,9_math_volume1_bnu_c1-1,9_math_volume1_bnu,9,上册,1 菱形的性质与判定,第一章 特殊平行四边形 / 1 菱形的性质与判定,0.3431,auto_match_rule,path:tail_path;title:tail_path
+4623,推理与论证,9_math_volume1_bnu_c1-2,9_math_volume1_bnu,9,上册,2 矩形的性质与判定,第一章 特殊平行四边形 / 2 矩形的性质与判定,0.3431,auto_match_rule,path:tail_path;title:tail_path
+4623,推理与论证,9_math_volume1_bnu_c1-3,9_math_volume1_bnu,9,上册,3 正方形的性质与判定,第一章 特殊平行四边形 / 3 正方形的性质与判定,0.3299,auto_match_rule,path:tail_path;title:tail_path
+4069,作线段(尺规作图),9_math_volume1_bnu_c1-1,9_math_volume1_bnu,9,上册,1 菱形的性质与判定,第一章 特殊平行四边形 / 1 菱形的性质与判定,0.3147,auto_match_rule,path:tail_path;title:tail_path
+4069,作线段(尺规作图),9_math_volume1_bnu_c1-2,9_math_volume1_bnu,9,上册,2 矩形的性质与判定,第一章 特殊平行四边形 / 2 矩形的性质与判定,0.3147,auto_match_rule,path:tail_path;title:tail_path
+4069,作线段(尺规作图),9_math_volume1_bnu_c1-3,9_math_volume1_bnu,9,上册,3 正方形的性质与判定,第一章 特殊平行四边形 / 3 正方形的性质与判定,0.3035,auto_match_rule,path:tail_path;title:tail_path
+4235,尺规作图——作角,9_math_volume1_bnu_c4-7,9_math_volume1_bnu,9,上册,7 相似三角形的性质,第四章 图形的相似 / 7 相似三角形的性质,0.329,auto_match_rule,path:tail_path;title:tail_path
+4235,尺规作图——作角,9_math_volume1_bnu_c1-1,9_math_volume1_bnu,9,上册,1 菱形的性质与判定,第一章 特殊平行四边形 / 1 菱形的性质与判定,0.3269,auto_match_rule,path:tail_path;title:tail_path
+4239,尺规作图——作三角形,7_math_volume2_bnu_c4,7_math_volume2_bnu,7,下册,第四章 三角形,第四章 三角形,0.725,chapter_recall_qwen,chapter_recall_related
+4239,尺规作图——作三角形,9_math_volume1_bnu_c4-7,9_math_volume1_bnu,9,上册,7 相似三角形的性质,第四章 图形的相似 / 7 相似三角形的性质,0.3387,auto_match_rule,path:tail_path;title:tail_path
+4270,作角平分线(尺规作图),9_math_volume1_bnu_c1-1,9_math_volume1_bnu,9,上册,1 菱形的性质与判定,第一章 特殊平行四边形 / 1 菱形的性质与判定,0.3021,auto_match_rule,path:tail_path;title:tail_path
+4270,作角平分线(尺规作图),9_math_volume1_bnu_c1-2,9_math_volume1_bnu,9,上册,2 矩形的性质与判定,第一章 特殊平行四边形 / 2 矩形的性质与判定,0.3021,auto_match_rule,path:tail_path;title:tail_path
+4279,作垂线(尺规作图),9_math_volume1_bnu_c1-1,9_math_volume1_bnu,9,上册,1 菱形的性质与判定,第一章 特殊平行四边形 / 1 菱形的性质与判定,0.3147,auto_match_rule,path:tail_path;title:tail_path
+4279,作垂线(尺规作图),9_math_volume1_bnu_c1-2,9_math_volume1_bnu,9,上册,2 矩形的性质与判定,第一章 特殊平行四边形 / 2 矩形的性质与判定,0.3147,auto_match_rule,path:tail_path;title:tail_path
+4279,作垂线(尺规作图),9_math_volume1_bnu_c1-3,9_math_volume1_bnu,9,上册,3 正方形的性质与判定,第一章 特殊平行四边形 / 3 正方形的性质与判定,0.3035,auto_match_rule,path:tail_path;title:tail_path
+4297,作等腰三角形(尺规作图),8_math_volume2_bnu_2026_c1-2,8_math_volume2_bnu_2026,8,下册,2 等腰三角形,第一章 三角形的证明及其应用 / 2 等腰三角形,0.4497,auto_match_rule,char=0.50;path:self;path:tail_path;seq=0.62;title:self
+4297,作等腰三角形(尺规作图),7_math_volume2_bnu_c4-2,7_math_volume2_bnu,7,下册,2 全等三角形,第四章 三角形 / 2 全等三角形,0.3519,auto_match_rule,path:self;title:self
+4297,作等腰三角形(尺规作图),7_math_volume2_bnu_c4,7_math_volume2_bnu,7,下册,第四章 三角形,第四章 三角形,0.3275,auto_match_rule,path:self;title:self
+4522,画圆(尺规作图),9_math_volume1_bnu_c1-1,9_math_volume1_bnu,9,上册,1 菱形的性质与判定,第一章 特殊平行四边形 / 1 菱形的性质与判定,0.3221,auto_match_rule,path:tail_path;title:tail_path
+4522,画圆(尺规作图),9_math_volume1_bnu_c1-2,9_math_volume1_bnu,9,上册,2 矩形的性质与判定,第一章 特殊平行四边形 / 2 矩形的性质与判定,0.3221,auto_match_rule,path:tail_path;title:tail_path
+4522,画圆(尺规作图),9_math_volume1_bnu_c1-3,9_math_volume1_bnu,9,上册,3 正方形的性质与判定,第一章 特殊平行四边形 / 3 正方形的性质与判定,0.3104,auto_match_rule,path:tail_path;title:tail_path
+86114,过圆外一点作圆的切线(尺规作图),,,,,,,0.0,unmapped,no_candidate_after_rule_and_qwen
+4579,尺规作图——正多边形,9_math_volume1_bnu_c4-3,9_math_volume1_bnu,9,上册,3 相似多边形,第四章 图形的相似 / 3 相似多边形,0.355,auto_match_rule,path:self;path:tail_path;title:self
+4579,尺规作图——正多边形,9_math_volume1_bnu_c1-3,9_math_volume1_bnu,9,上册,3 正方形的性质与判定,第一章 特殊平行四边形 / 3 正方形的性质与判定,0.325,auto_match_rule,path:tail_path;title:tail_path
+86116,格点作图题,9_math_volume1_bnu_c1-1,9_math_volume1_bnu,9,上册,1 菱形的性质与判定,第一章 特殊平行四边形 / 1 菱形的性质与判定,0.3347,auto_match_rule,path:tail_path;title:tail_path
+86116,格点作图题,9_math_volume1_bnu_c1-2,9_math_volume1_bnu,9,上册,2 矩形的性质与判定,第一章 特殊平行四边形 / 2 矩形的性质与判定,0.3347,auto_match_rule,path:tail_path;title:tail_path
+86116,格点作图题,9_math_volume1_bnu_c1-3,9_math_volume1_bnu,9,上册,3 正方形的性质与判定,第一章 特殊平行四边形 / 3 正方形的性质与判定,0.3221,auto_match_rule,path:tail_path;title:tail_path
+86117,无刻度直尺作图,9_math_volume1_bnu_c1-1,9_math_volume1_bnu,9,上册,1 菱形的性质与判定,第一章 特殊平行四边形 / 1 菱形的性质与判定,0.3104,auto_match_rule,path:tail_path;title:tail_path
+86117,无刻度直尺作图,9_math_volume1_bnu_c1-2,9_math_volume1_bnu,9,上册,2 矩形的性质与判定,第一章 特殊平行四边形 / 2 矩形的性质与判定,0.3104,auto_match_rule,path:tail_path;title:tail_path
+86117,无刻度直尺作图,9_math_volume1_bnu_c1-3,9_math_volume1_bnu,9,上册,3 正方形的性质与判定,第一章 特殊平行四边形 / 3 正方形的性质与判定,0.2996,auto_match_rule,path:tail_path;title:tail_path
+4629,生活中的平移现象,8_math_volume2_bnu_2026_c3-2,8_math_volume2_bnu_2026,8,下册,2 图形的旋转,第三章 图形的平移与旋转 / 2 图形的旋转,0.5359,auto_match_rule,path_contains_parent_node;title:tail_path
+4637,平移的性质,8_math_volume2_bnu_2026_c3-2,8_math_volume2_bnu_2026,8,下册,2 图形的旋转,第三章 图形的平移与旋转 / 2 图形的旋转,0.5566,auto_match_rule,path_contains_parent_node;title:tail_path
+4648,平移综合题(几何变换),8_math_volume2_bnu_2026_c3,8_math_volume2_bnu_2026,8,下册,第三章 图形的平移与旋转,第三章 图形的平移与旋转,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+4648,平移综合题(几何变换),8_math_volume2_bnu_2026_c3-1,8_math_volume2_bnu_2026,8,下册,1 图形的平移,第三章 图形的平移与旋转 / 1 图形的平移,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+4648,平移综合题(几何变换),8_math_volume2_bnu_2026_c3-2,8_math_volume2_bnu_2026,8,下册,2 图形的旋转,第三章 图形的平移与旋转 / 2 图形的旋转,0.5305,auto_match_rule,path_contains_parent_node;title:tail_path
+4676,轴对称综合题(几何变换),8_math_volume1_bnu_new_c3-3,8_math_volume1_bnu_new,8,上册,3 轴对称与坐标变化,第三章 位置与坐标 / 3 轴对称与坐标变化,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+4676,轴对称综合题(几何变换),7_math_volume2_bnu_c5,7_math_volume2_bnu,7,下册,第五章 图形的轴对称,第五章 图形的轴对称,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+4676,轴对称综合题(几何变换),7_math_volume2_bnu_c5-1,7_math_volume2_bnu,7,下册,1 轴对称及其性质,第五章 图形的轴对称 / 1 轴对称及其性质,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+4679,生活中的旋转现象,8_math_volume2_bnu_2026_c3-1,8_math_volume2_bnu_2026,8,下册,1 图形的平移,第三章 图形的平移与旋转 / 1 图形的平移,0.5359,auto_match_rule,path_contains_parent_node;title:tail_path
+4682,旋转三要素,8_math_volume2_bnu_2026_c3-1,8_math_volume2_bnu_2026,8,下册,1 图形的平移,第三章 图形的平移与旋转 / 1 图形的平移,0.5535,auto_match_rule,path_contains_parent_node;title:tail_path
+4685,旋转中的规律性问题,8_math_volume2_bnu_2026_c3,8_math_volume2_bnu_2026,8,下册,第三章 图形的平移与旋转,第三章 图形的平移与旋转,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+4685,旋转中的规律性问题,8_math_volume2_bnu_2026_c3-2,8_math_volume2_bnu_2026,8,下册,2 图形的旋转,第三章 图形的平移与旋转 / 2 图形的旋转,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+4685,旋转中的规律性问题,8_math_volume2_bnu_2026_c3-1,8_math_volume2_bnu_2026,8,下册,1 图形的平移,第三章 图形的平移与旋转 / 1 图形的平移,0.5305,auto_match_rule,path_contains_parent_node;title:tail_path
+4687,旋转的性质,8_math_volume2_bnu_2026_c3-1,8_math_volume2_bnu_2026,8,下册,1 图形的平移,第三章 图形的平移与旋转 / 1 图形的平移,0.5566,auto_match_rule,path_contains_parent_node;title:tail_path
+4691,画旋转图形,8_math_volume2_bnu_2026_c3-1,8_math_volume2_bnu_2026,8,下册,1 图形的平移,第三章 图形的平移与旋转 / 1 图形的平移,0.5603,auto_match_rule,path_contains_parent_node;title:tail_path
+4695,旋转对称图形,8_math_volume2_bnu_2026_c3,8_math_volume2_bnu_2026,8,下册,第三章 图形的平移与旋转,第三章 图形的平移与旋转,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+4695,旋转对称图形,8_math_volume2_bnu_2026_c3-1,8_math_volume2_bnu_2026,8,下册,1 图形的平移,第三章 图形的平移与旋转 / 1 图形的平移,0.552,auto_match_rule,path_contains_parent_node;title:tail_path
+4703,旋转综合题(几何变换),8_math_volume2_bnu_2026_c3,8_math_volume2_bnu_2026,8,下册,第三章 图形的平移与旋转,第三章 图形的平移与旋转,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+4703,旋转综合题(几何变换),8_math_volume2_bnu_2026_c3-2,8_math_volume2_bnu_2026,8,下册,2 图形的旋转,第三章 图形的平移与旋转 / 2 图形的旋转,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+4703,旋转综合题(几何变换),8_math_volume2_bnu_2026_c3-1,8_math_volume2_bnu_2026,8,下册,1 图形的平移,第三章 图形的平移与旋转 / 1 图形的平移,0.5305,auto_match_rule,path_contains_parent_node;title:tail_path
+4706,成中心对称,7_math_volume2_bnu_c5,7_math_volume2_bnu,7,下册,第五章 图形的轴对称,第五章 图形的轴对称,0.4539,auto_match_rule,path:tail_path;title:tail_path
+4706,成中心对称,7_math_volume2_bnu_c5-2,7_math_volume2_bnu,7,下册,2 简单的轴对称图形,第五章 图形的轴对称 / 2 简单的轴对称图形,0.3596,auto_match_rule,path:tail_path;title:tail_path
+4706,成中心对称,7_math_volume2_bnu_c5-1,7_math_volume2_bnu,7,下册,1 轴对称及其性质,第五章 图形的轴对称 / 1 轴对称及其性质,0.3531,auto_match_rule,path:parent_self;path:self;path:tail_path;title:self
+4708,中心对称的性质,7_math_volume2_bnu_c5-1,7_math_volume2_bnu,7,下册,1 轴对称及其性质,第五章 图形的轴对称 / 1 轴对称及其性质,0.5033,auto_match_rule,path:parent_self;path:self;path:tail_path;title:self
+4708,中心对称的性质,7_math_volume2_bnu_c5,7_math_volume2_bnu,7,下册,第五章 图形的轴对称,第五章 图形的轴对称,0.4196,auto_match_rule,path:tail_path;title:tail_path
+4712,中心对称图形,7_math_volume2_bnu_c5-2,7_math_volume2_bnu,7,下册,2 简单的轴对称图形,第五章 图形的轴对称 / 2 简单的轴对称图形,0.4837,auto_match_rule,path:parent_self;path:self;path:tail_path;title:self
+4717,关于原点对称的点的坐标,7_math_volume2_bnu_c5,7_math_volume2_bnu,7,下册,第五章 图形的轴对称,第五章 图形的轴对称,0.3514,auto_match_rule,path:tail_path;title:tail_path
+4717,关于原点对称的点的坐标,8_math_volume1_bnu_new_c3-3,8_math_volume1_bnu_new,8,上册,3 轴对称与坐标变化,第三章 位置与坐标 / 3 轴对称与坐标变化,0.2996,auto_match_rule,path:self;title:self
+4717,关于原点对称的点的坐标,7_math_volume2_bnu_c5-1,7_math_volume2_bnu,7,下册,1 轴对称及其性质,第五章 图形的轴对称 / 1 轴对称及其性质,0.2952,auto_match_rule,path:tail_path;title:parent_only
+4721,图形的变换,7_math_volume2_bnu_c5,7_math_volume2_bnu,7,下册,第五章 图形的轴对称,第五章 图形的轴对称,0.4539,auto_match_rule,path:tail_path;title:tail_path
+4730,比例的性质,9_math_volume1_bnu_c4-7,9_math_volume1_bnu,9,上册,7 相似三角形的性质,第四章 图形的相似 / 7 相似三角形的性质,0.5051,auto_match_rule,path:parent_self;path:tail_path;title:parent_self
+4732,比例线段,9_math_volume1_bnu_c4-7,9_math_volume1_bnu,9,上册,7 相似三角形的性质,第四章 图形的相似 / 7 相似三角形的性质,0.5009,auto_match_rule,path:parent_self;path:tail_path;title:parent_self
+4732,比例线段,9_math_volume1_bnu_c4-2,9_math_volume1_bnu,9,上册,2 平行线分线段成比例,第四章 图形的相似 / 2 平行线分线段成比例,0.3811,auto_match_rule,path:parent_self;path:self;path:tail_path;title:self
+4733,成比例线段,9_math_volume1_bnu_c4-7,9_math_volume1_bnu,9,上册,7 相似三角形的性质,第四章 图形的相似 / 7 相似三角形的性质,0.4838,auto_match_rule,path:parent_self;path:tail_path;title:parent_self
+86118,黄金分割,9_math_volume1_bnu_c4-7,9_math_volume1_bnu,9,上册,7 相似三角形的性质,第四章 图形的相似 / 7 相似三角形的性质,0.5009,auto_match_rule,path:parent_self;path:tail_path;title:parent_self
+86118,黄金分割,9_math_volume1_bnu_c4-8,9_math_volume1_bnu,9,上册,8 图形的位似,第四章 图形的相似 / 8 图形的位似,0.3704,auto_match_rule,path:tail_path;title:tail_path
+86118,黄金分割,9_math_volume1_bnu_c4,9_math_volume1_bnu,9,上册,第四章 图形的相似,第四章 图形的相似,0.3577,auto_match_rule,path:tail_path;title:tail_path
+4749,平行线分线段成比例定理,9_math_volume1_bnu_c4-7,9_math_volume1_bnu,9,上册,7 相似三角形的性质,第四章 图形的相似 / 7 相似三角形的性质,0.4252,auto_match_rule,path:parent_only;path:tail_path;title:parent_only
+4749,平行线分线段成比例定理,9_math_volume1_bnu_c4-1,9_math_volume1_bnu,9,上册,1 成比例线段,第四章 图形的相似 / 1 成比例线段,0.4105,auto_match_rule,char=0.45;path:parent_self;path:self;path:tail_path;title:self
+4765,位似图形,9_math_volume1_bnu_c4-3,9_math_volume1_bnu,9,上册,3 相似多边形,第四章 图形的相似 / 3 相似多边形,0.4804,auto_match_rule,path:tail_path;title:tail_path
+4776,相似三角形的综合问题,9_math_volume1_bnu_c4-8,9_math_volume1_bnu,9,上册,8 图形的位似,第四章 图形的相似 / 8 图形的位似,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+4776,相似三角形的综合问题,9_math_volume1_bnu_c4-7,9_math_volume1_bnu,9,上册,7 相似三角形的性质,第四章 图形的相似 / 7 相似三角形的性质,0.5833,auto_match_rule,char=0.46;path:parent_self;path:self;path:tail_path;seq=0.63;title:self
+4779,正弦,9_math_volume2_bnu_c1-3,9_math_volume2_bnu,9,下册,3 三角函数的计算,第一章 直角三角形的边角关系 / 3 三角函数的计算,0.4345,auto_match_rule,path:parent_self;path:tail_path;title:parent_self
+4779,正弦,9_math_volume2_bnu_c1-5,9_math_volume2_bnu,9,下册,5 三角函数的应用,第一章 直角三角形的边角关系 / 5 三角函数的应用,0.4345,auto_match_rule,path:parent_self;path:tail_path;title:parent_self
+4783,余弦,9_math_volume2_bnu_c1-3,9_math_volume2_bnu,9,下册,3 三角函数的计算,第一章 直角三角形的边角关系 / 3 三角函数的计算,0.4345,auto_match_rule,path:parent_self;path:tail_path;title:parent_self
+4783,余弦,9_math_volume2_bnu_c1-5,9_math_volume2_bnu,9,下册,5 三角函数的应用,第一章 直角三角形的边角关系 / 5 三角函数的应用,0.4345,auto_match_rule,path:parent_self;path:tail_path;title:parent_self
+4787,正切,9_math_volume2_bnu_c1-3,9_math_volume2_bnu,9,下册,3 三角函数的计算,第一章 直角三角形的边角关系 / 3 三角函数的计算,0.4345,auto_match_rule,path:parent_self;path:tail_path;title:parent_self
+4787,正切,9_math_volume2_bnu_c1-5,9_math_volume2_bnu,9,下册,5 三角函数的应用,第一章 直角三角形的边角关系 / 5 三角函数的应用,0.4345,auto_match_rule,path:parent_self;path:tail_path;title:parent_self
+4818,平行投影,9_math_volume1_bnu_c5-2,9_math_volume1_bnu,9,上册,2 视图,第五章 投影与视图 / 2 视图,0.544,auto_match_rule,path_contains_parent_node;title:tail_path
+4823,中心投影,9_math_volume1_bnu_c5-2,9_math_volume1_bnu,9,上册,2 视图,第五章 投影与视图 / 2 视图,0.544,auto_match_rule,path_contains_parent_node;title:tail_path
+4830,正投影,9_math_volume1_bnu_c5-2,9_math_volume1_bnu,9,上册,2 视图,第五章 投影与视图 / 2 视图,0.5556,auto_match_rule,path_contains_parent_node;title:tail_path
+4833,视点、视角和盲区,9_math_volume1_bnu_c5-1,9_math_volume1_bnu,9,上册,1 投影,第五章 投影与视图 / 1 投影,0.6526,auto_match_rule,char=0.67;path:parent_only;path_contains_parent_node;seq=0.80;substring;title:parent_only
+4833,视点、视角和盲区,9_math_volume1_bnu_c5,9_math_volume1_bnu,9,上册,第五章 投影与视图,第五章 投影与视图,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+4833,视点、视角和盲区,9_math_volume1_bnu_c5-2,9_math_volume1_bnu,9,上册,2 视图,第五章 投影与视图 / 2 视图,0.5138,auto_match_rule,path_contains_parent_node;title:tail_path
+4839,判断几何体的三视图,9_math_volume1_bnu_c5-1,9_math_volume1_bnu,9,上册,1 投影,第五章 投影与视图 / 1 投影,0.3037,auto_match_rule,path:tail_path;title:tail_path
+4844,画三视图,9_math_volume1_bnu_c5-1,9_math_volume1_bnu,9,上册,1 投影,第五章 投影与视图 / 1 投影,0.4001,auto_match_rule,path:tail_path;title:tail_path
+4848,由三视图还原几何体,9_math_volume1_bnu_c5-1,9_math_volume1_bnu,9,上册,1 投影,第五章 投影与视图 / 1 投影,0.3037,auto_match_rule,path:tail_path;title:tail_path
+4849,三视图的相关计算,9_math_volume2_bnu_c1-3,9_math_volume2_bnu,9,下册,3 三角函数的计算,第一章 直角三角形的边角关系 / 3 三角函数的计算,0.3685,auto_match_rule,path:parent_self;path:self;title:self
+4857,课题学习制作立体模型,9_math_volume1_bnu_c5-2,9_math_volume1_bnu,9,上册,2 视图,第五章 投影与视图 / 2 视图,0.4471,auto_match_rule,char=0.50;path:parent_only;path:tail_path;seq=0.67;title:parent_only
+4857,课题学习制作立体模型,9_math_volume1_bnu_c5,9_math_volume1_bnu,9,上册,第五章 投影与视图,第五章 投影与视图,0.3791,auto_match_rule,path:tail_path;title:tail_path
+4868,全面调查与抽样调查,7_math_volume1_bnu_c6,7_math_volume1_bnu,7,上册,第六章 数据的收集与整理,第六章 数据的收集与整理,0.5264,auto_match_rule,path:tail_path;title:tail_path
+4868,全面调查与抽样调查,7_math_volume1_bnu_c6-2,7_math_volume1_bnu,7,上册,2 数据的收集,第六章 数据的收集与整理 / 2 数据的收集,0.4224,auto_match_rule,path:tail_path;title:tail_path
+4868,全面调查与抽样调查,7_math_volume1_bnu_c6-3,7_math_volume1_bnu,7,上册,3 数据的表示,第六章 数据的收集与整理 / 3 数据的表示,0.3526,auto_match_rule,path:tail_path;title:tail_path
+4871,总体、个体、样本、样本容量,7_math_volume1_bnu_c6,7_math_volume1_bnu,7,上册,第六章 数据的收集与整理,第六章 数据的收集与整理,0.4567,auto_match_rule,path:tail_path;title:tail_path
+4871,总体、个体、样本、样本容量,7_math_volume1_bnu_c6-2,7_math_volume1_bnu,7,上册,2 数据的收集,第六章 数据的收集与整理 / 2 数据的收集,0.3683,auto_match_rule,path:tail_path;title:tail_path
+4871,总体、个体、样本、样本容量,7_math_volume1_bnu_c6-3,7_math_volume1_bnu,7,上册,3 数据的表示,第六章 数据的收集与整理 / 3 数据的表示,0.3105,auto_match_rule,path:tail_path;title:tail_path
+4873,抽样调查的可靠性,7_math_volume1_bnu_c6,7_math_volume1_bnu,7,上册,第六章 数据的收集与整理,第六章 数据的收集与整理,0.5286,auto_match_rule,path:tail_path;title:tail_path
+4873,抽样调查的可靠性,7_math_volume1_bnu_c6-2,7_math_volume1_bnu,7,上册,2 数据的收集,第六章 数据的收集与整理 / 2 数据的收集,0.4463,auto_match_rule,path:tail_path;title:tail_path
+4873,抽样调查的可靠性,7_math_volume1_bnu_c6-3,7_math_volume1_bnu,7,上册,3 数据的表示,第六章 数据的收集与整理 / 3 数据的表示,0.377,auto_match_rule,path:tail_path;title:tail_path
+4875,用样本估计总体,7_math_volume1_bnu_c6,7_math_volume1_bnu,7,上册,第六章 数据的收集与整理,第六章 数据的收集与整理,0.5325,auto_match_rule,path:tail_path;title:tail_path
+4875,用样本估计总体,7_math_volume1_bnu_c6-2,7_math_volume1_bnu,7,上册,2 数据的收集,第六章 数据的收集与整理 / 2 数据的收集,0.4261,auto_match_rule,path:tail_path;title:tail_path
+4881,统计表,7_math_volume1_bnu_c6,7_math_volume1_bnu,7,上册,第六章 数据的收集与整理,第六章 数据的收集与整理,0.6401,auto_match_rule,char=0.50;path:tail_path;seq=0.62;title:tail_path
+4881,统计表,7_math_volume1_bnu_c6-2,7_math_volume1_bnu,7,上册,2 数据的收集,第六章 数据的收集与整理 / 2 数据的收集,0.5094,auto_match_rule,path:tail_path;title:tail_path
+4881,统计表,7_math_volume1_bnu_c6-3,7_math_volume1_bnu,7,上册,3 数据的表示,第六章 数据的收集与整理 / 3 数据的表示,0.5035,auto_match_rule,char=0.47;path:tail_path;title:tail_path
+4884,条形统计图,7_math_volume1_bnu_c6,7_math_volume1_bnu,7,上册,第六章 数据的收集与整理,第六章 数据的收集与整理,0.586,auto_match_rule,path:tail_path;title:tail_path
+4884,条形统计图,7_math_volume1_bnu_c6-2,7_math_volume1_bnu,7,上册,2 数据的收集,第六章 数据的收集与整理 / 2 数据的收集,0.4676,auto_match_rule,path:tail_path;title:tail_path
+4884,条形统计图,7_math_volume1_bnu_c6-3,7_math_volume1_bnu,7,上册,3 数据的表示,第六章 数据的收集与整理 / 3 数据的表示,0.3886,auto_match_rule,path:tail_path;title:tail_path
+4888,扇形统计图,7_math_volume1_bnu_c6,7_math_volume1_bnu,7,上册,第六章 数据的收集与整理,第六章 数据的收集与整理,0.586,auto_match_rule,path:tail_path;title:tail_path
+4888,扇形统计图,7_math_volume1_bnu_c6-2,7_math_volume1_bnu,7,上册,2 数据的收集,第六章 数据的收集与整理 / 2 数据的收集,0.4676,auto_match_rule,path:tail_path;title:tail_path
+4888,扇形统计图,7_math_volume1_bnu_c6-3,7_math_volume1_bnu,7,上册,3 数据的表示,第六章 数据的收集与整理 / 3 数据的表示,0.3886,auto_match_rule,path:tail_path;title:tail_path
+4895,折线统计图,7_math_volume1_bnu_c6,7_math_volume1_bnu,7,上册,第六章 数据的收集与整理,第六章 数据的收集与整理,0.586,auto_match_rule,path:tail_path;title:tail_path
+4895,折线统计图,7_math_volume1_bnu_c6-2,7_math_volume1_bnu,7,上册,2 数据的收集,第六章 数据的收集与整理 / 2 数据的收集,0.4676,auto_match_rule,path:tail_path;title:tail_path
+4895,折线统计图,7_math_volume1_bnu_c6-3,7_math_volume1_bnu,7,上册,3 数据的表示,第六章 数据的收集与整理 / 3 数据的表示,0.3886,auto_match_rule,path:tail_path;title:tail_path
+4900,象形统计图,7_math_volume1_bnu_c6,7_math_volume1_bnu,7,上册,第六章 数据的收集与整理,第六章 数据的收集与整理,0.586,auto_match_rule,path:tail_path;title:tail_path
+4900,象形统计图,7_math_volume1_bnu_c6-2,7_math_volume1_bnu,7,上册,2 数据的收集,第六章 数据的收集与整理 / 2 数据的收集,0.4676,auto_match_rule,path:tail_path;title:tail_path
+4900,象形统计图,7_math_volume1_bnu_c6-3,7_math_volume1_bnu,7,上册,3 数据的表示,第六章 数据的收集与整理 / 3 数据的表示,0.3886,auto_match_rule,path:tail_path;title:tail_path
+4902,统计图的选择,7_math_volume1_bnu_c6,7_math_volume1_bnu,7,上册,第六章 数据的收集与整理,第六章 数据的收集与整理,0.5723,auto_match_rule,path:tail_path;title:tail_path
+4902,统计图的选择,7_math_volume1_bnu_c6-2,7_math_volume1_bnu,7,上册,2 数据的收集,第六章 数据的收集与整理 / 2 数据的收集,0.4813,auto_match_rule,path:tail_path;title:tail_path
+4902,统计图的选择,7_math_volume1_bnu_c6-3,7_math_volume1_bnu,7,上册,3 数据的表示,第六章 数据的收集与整理 / 3 数据的表示,0.4041,auto_match_rule,path:tail_path;title:tail_path
+4905,借助调查做决策,7_math_volume1_bnu_c6,7_math_volume1_bnu,7,上册,第六章 数据的收集与整理,第六章 数据的收集与整理,0.5406,auto_match_rule,path:tail_path;title:tail_path
+4905,借助调查做决策,7_math_volume1_bnu_c6-2,7_math_volume1_bnu,7,上册,2 数据的收集,第六章 数据的收集与整理 / 2 数据的收集,0.4326,auto_match_rule,path:tail_path;title:tail_path
+4905,借助调查做决策,7_math_volume1_bnu_c6-3,7_math_volume1_bnu,7,上册,3 数据的表示,第六章 数据的收集与整理 / 3 数据的表示,0.3617,auto_match_rule,path:tail_path;title:tail_path
+4909,统计与预测,7_math_volume1_bnu_c6,7_math_volume1_bnu,7,上册,第六章 数据的收集与整理,第六章 数据的收集与整理,0.5971,auto_match_rule,char=0.47;path:tail_path;title:tail_path
+4909,统计与预测,7_math_volume1_bnu_c6-2,7_math_volume1_bnu,7,上册,2 数据的收集,第六章 数据的收集与整理 / 2 数据的收集,0.4766,auto_match_rule,path:tail_path;title:tail_path
+4909,统计与预测,7_math_volume1_bnu_c6-3,7_math_volume1_bnu,7,上册,3 数据的表示,第六章 数据的收集与整理 / 3 数据的表示,0.3947,auto_match_rule,path:tail_path;title:tail_path
+4916,频数分布表,7_math_volume1_bnu_c6,7_math_volume1_bnu,7,上册,第六章 数据的收集与整理,第六章 数据的收集与整理,0.6007,auto_match_rule,path:tail_path;title:tail_path
+4923,频数分布直方图,7_math_volume1_bnu_c6,7_math_volume1_bnu,7,上册,第六章 数据的收集与整理,第六章 数据的收集与整理,0.5834,auto_match_rule,char=0.47;path:tail_path;title:tail_path
+4923,频数分布直方图,7_math_volume1_bnu_c6-2,7_math_volume1_bnu,7,上册,2 数据的收集,第六章 数据的收集与整理 / 2 数据的收集,0.4902,auto_match_rule,path:tail_path;title:tail_path
+4928,频数分布折线图,7_math_volume1_bnu_c6,7_math_volume1_bnu,7,上册,第六章 数据的收集与整理,第六章 数据的收集与整理,0.5623,auto_match_rule,path:tail_path;title:tail_path
+4928,频数分布折线图,7_math_volume1_bnu_c6-2,7_math_volume1_bnu,7,上册,2 数据的收集,第六章 数据的收集与整理 / 2 数据的收集,0.4733,auto_match_rule,path:tail_path;title:tail_path
+4934,算术平均数,7_math_volume1_bnu_c6-2,7_math_volume1_bnu,7,上册,2 数据的收集,第六章 数据的收集与整理 / 2 数据的收集,0.3648,auto_match_rule,seq=0.62;title:parent_only
+4934,算术平均数,7_math_volume1_bnu_c6,7_math_volume1_bnu,7,上册,第六章 数据的收集与整理,第六章 数据的收集与整理,0.3241,auto_match_rule,path:parent_self;title:parent_self
+4939,加权平均数,7_math_volume1_bnu_c6-2,7_math_volume1_bnu,7,上册,2 数据的收集,第六章 数据的收集与整理 / 2 数据的收集,0.3648,auto_match_rule,seq=0.62;title:parent_only
+4939,加权平均数,7_math_volume1_bnu_c6,7_math_volume1_bnu,7,上册,第六章 数据的收集与整理,第六章 数据的收集与整理,0.3241,auto_match_rule,path:parent_self;title:parent_self
+4944,用计算器求平均数,8_math_volume1_bnu_new_c6-1,8_math_volume1_bnu_new,8,上册,1 平均数与方差,第六章 数据的分析 / 1 平均数与方差,0.3549,auto_match_rule,path:parent_self;path:self;path:tail_path;title:self
+4944,用计算器求平均数,7_math_volume1_bnu_c6-2,7_math_volume1_bnu,7,上册,2 数据的收集,第六章 数据的收集与整理 / 2 数据的收集,0.3487,auto_match_rule,seq=0.62;title:parent_only
+4944,用计算器求平均数,7_math_volume1_bnu_c6,7_math_volume1_bnu,7,上册,第六章 数据的收集与整理,第六章 数据的收集与整理,0.2996,auto_match_rule,path:parent_only;title:parent_only
+4945,中位数,7_math_volume1_bnu_c6-2,7_math_volume1_bnu,7,上册,2 数据的收集,第六章 数据的收集与整理 / 2 数据的收集,0.4141,auto_match_rule,path:parent_self;title:parent_self
+4945,中位数,7_math_volume1_bnu_c6,7_math_volume1_bnu,7,上册,第六章 数据的收集与整理,第六章 数据的收集与整理,0.3645,auto_match_rule,path:parent_self;title:parent_self
+4949,众数,7_math_volume1_bnu_c6-2,7_math_volume1_bnu,7,上册,2 数据的收集,第六章 数据的收集与整理 / 2 数据的收集,0.4294,auto_match_rule,path:parent_self;title:parent_self
+4949,众数,7_math_volume1_bnu_c6,7_math_volume1_bnu,7,上册,第六章 数据的收集与整理,第六章 数据的收集与整理,0.3773,auto_match_rule,path:parent_self;title:parent_self
+4949,众数,8_math_volume1_bnu_new_c6,8_math_volume1_bnu_new,8,上册,第六章 数据的分析,第六章 数据的分析,0.3621,auto_match_rule,path:tail_path;title:tail_path
+4953,统计量的选择,7_math_volume1_bnu_c6-2,7_math_volume1_bnu,7,上册,2 数据的收集,第六章 数据的收集与整理 / 2 数据的收集,0.359,auto_match_rule,seq=0.62;title:parent_only
+4953,统计量的选择,7_math_volume1_bnu_c6,7_math_volume1_bnu,7,上册,第六章 数据的收集与整理,第六章 数据的收集与整理,0.3096,auto_match_rule,path:parent_self;title:parent_self
+4953,统计量的选择,7_math_volume1_bnu_c6-3,7_math_volume1_bnu,7,上册,3 数据的表示,第六章 数据的收集与整理 / 3 数据的表示,0.2993,auto_match_rule,title:parent_only
+86123,四分位数,8_math_volume1_bnu_new_c6,8_math_volume1_bnu_new,8,上册,第六章 数据的分析,第六章 数据的分析,0.3992,auto_match_rule,path:parent_self;title:parent_self
+86123,四分位数,7_math_volume1_bnu_c6-2,7_math_volume1_bnu,7,上册,2 数据的收集,第六章 数据的收集与整理 / 2 数据的收集,0.3819,auto_match_rule,path:parent_self;title:parent_self
+4957,方差,8_math_volume1_bnu_new_c6,8_math_volume1_bnu_new,8,上册,第六章 数据的分析,第六章 数据的分析,0.3504,auto_match_rule,path:tail_path;title:tail_path
+4957,方差,7_math_volume1_bnu_c6-2,7_math_volume1_bnu,7,上册,2 数据的收集,第六章 数据的收集与整理 / 2 数据的收集,0.2889,auto_match_rule,path:parent_self;title:parent_self
+4962,极差,8_math_volume1_bnu_new_c6,8_math_volume1_bnu_new,8,上册,第六章 数据的分析,第六章 数据的分析,0.3504,auto_match_rule,path:tail_path;title:tail_path
+4962,极差,7_math_volume1_bnu_c6-2,7_math_volume1_bnu,7,上册,2 数据的收集,第六章 数据的收集与整理 / 2 数据的收集,0.2889,auto_match_rule,path:parent_self;title:parent_self
+4962,极差,7_math_volume1_bnu_c6-3,7_math_volume1_bnu,7,上册,3 数据的表示,第六章 数据的收集与整理 / 3 数据的表示,0.2857,auto_match_rule,path:parent_self;title:parent_self
+4965,标准差,8_math_volume1_bnu_new_c6,8_math_volume1_bnu_new,8,上册,第六章 数据的分析,第六章 数据的分析,0.3312,auto_match_rule,path:tail_path;title:tail_path
+4967,平均差,8_math_volume1_bnu_new_c6,8_math_volume1_bnu_new,8,上册,第六章 数据的分析,第六章 数据的分析,0.3312,auto_match_rule,path:tail_path;title:tail_path
+86126,离差平方和,8_math_volume1_bnu_new_c6,8_math_volume1_bnu_new,8,上册,第六章 数据的分析,第六章 数据的分析,0.2988,auto_match_rule,path:tail_path;title:tail_path
+4973,事件的分类,7_math_volume2_bnu_c3-3,7_math_volume2_bnu,7,下册,3 等可能事件的概率,第三章 概率初步 / 3 等可能事件的概率,0.3507,auto_match_rule,path:parent_self;path:self;title:self
+5013,归纳与类比,9_math_volume1_bnu_c7-2,9_math_volume1_bnu,9,上册,猜想、证明与拓广,综合与实践 / 猜想、证明与拓广,0.4338,auto_match_rule,path:parent_self;title:parent_self
+86129,向量的相关概念,7_math_volume2_bnu_c6,7_math_volume2_bnu,7,下册,第六章 变量之间的关系,第六章 变量之间的关系,0.3003,auto_match_rule,path:self;title:self
+86129,向量的相关概念,8_math_volume2_bnu_2026_c5-2,8_math_volume2_bnu_2026,8,下册,2 分式的运算,第五章 分式与分式方程 / 2 分式的运算,0.2857,auto_match_rule,title:parent_only
+53760,实数与向量相乘,7_math_volume1_bnu_c2-3,7_math_volume1_bnu,7,上册,3 有理数的乘除运算,第二章 有理数及其运算 / 3 有理数的乘除运算,0.3026,auto_match_rule,path:parent_self;title:parent_self
+53760,实数与向量相乘,8_math_volume2_bnu_2026_c5-2,8_math_volume2_bnu_2026,8,下册,2 分式的运算,第五章 分式与分式方程 / 2 分式的运算,0.2969,auto_match_rule,title:parent_only
+53760,实数与向量相乘,8_math_volume1_bnu_new_c2,8_math_volume1_bnu_new,8,上册,第二章 实数,第二章 实数,0.2827,auto_match_rule,path:self;title:self
+53761,向量的线性运算,8_math_volume2_bnu_2026_c5-2,8_math_volume2_bnu_2026,8,下册,2 分式的运算,第五章 分式与分式方程 / 2 分式的运算,0.3075,auto_match_rule,path:self;title:self
+53761,向量的线性运算,7_math_volume1_bnu_c2-2,7_math_volume1_bnu,7,上册,2 有理数的加减运算,第二章 有理数及其运算 / 2 有理数的加减运算,0.2962,auto_match_rule,path:parent_self;path:self;title:self
+53761,向量的线性运算,7_math_volume1_bnu_c2-3,7_math_volume1_bnu,7,上册,3 有理数的乘除运算,第二章 有理数及其运算 / 3 有理数的乘除运算,0.2962,auto_match_rule,path:parent_self;path:self;title:self
+74363,数的整除,8_math_volume1_bnu_new_c2-1,8_math_volume1_bnu_new,8,上册,1 认识实数,第二章 实数 / 1 认识实数,0.4222,auto_match_rule,path:parent_self;title:parent_self
+74363,数的整除,8_math_volume1_bnu_new_c4-2,8_math_volume1_bnu_new,8,上册,2 认识一次函数,第四章 一次函数 / 2 认识一次函数,0.3545,auto_match_rule,path:parent_self;title:parent_self
+74363,数的整除,7_math_volume1_bnu_c2-1,7_math_volume1_bnu,7,上册,1 认识有理数,第二章 有理数及其运算 / 1 认识有理数,0.3525,auto_match_rule,path:parent_self;title:parent_self
+77860,因数与倍数,8_math_volume1_bnu_new_c2-1,8_math_volume1_bnu_new,8,上册,1 认识实数,第二章 实数 / 1 认识实数,0.3919,auto_match_rule,path:parent_self;title:parent_self
+77860,因数与倍数,8_math_volume1_bnu_new_c4-2,8_math_volume1_bnu_new,8,上册,2 认识一次函数,第四章 一次函数 / 2 认识一次函数,0.333,auto_match_rule,path:parent_self;title:parent_self
+77860,因数与倍数,7_math_volume1_bnu_c2-1,7_math_volume1_bnu,7,上册,1 认识有理数,第二章 有理数及其运算 / 1 认识有理数,0.3304,auto_match_rule,path:parent_self;title:parent_self
+77875,分数的意义、读写及分类,8_math_volume1_bnu_new_c2-1,8_math_volume1_bnu_new,8,上册,1 认识实数,第二章 实数 / 1 认识实数,0.2926,auto_match_rule,title:parent_only
+77876,分数大小的比较,8_math_volume1_bnu_new_c2-1,8_math_volume1_bnu_new,8,上册,1 认识实数,第二章 实数 / 1 认识实数,0.331,auto_match_rule,path:parent_self;title:parent_self
+77876,分数大小的比较,8_math_volume1_bnu_new_c4-2,8_math_volume1_bnu_new,8,上册,2 认识一次函数,第四章 一次函数 / 2 认识一次函数,0.2878,auto_match_rule,path:parent_self;title:parent_self
+77876,分数大小的比较,7_math_volume1_bnu_c2-1,7_math_volume1_bnu,7,上册,1 认识有理数,第二章 有理数及其运算 / 1 认识有理数,0.2844,auto_match_rule,path:parent_self;title:parent_self
+77877,真分数、假分数、带分数的认识,8_math_volume1_bnu_new_c2-1,8_math_volume1_bnu_new,8,上册,1 认识实数,第二章 实数 / 1 认识实数,0.2902,auto_match_rule,path:parent_only;title:parent_only
+77878,假分数与带分数或整数的互化,8_math_volume1_bnu_new_c2-1,8_math_volume1_bnu_new,8,上册,1 认识实数,第二章 实数 / 1 认识实数,0.2902,auto_match_rule,path:parent_only;title:parent_only
+77879,分数的基本性质,8_math_volume2_bnu_2026_c5-1,8_math_volume2_bnu_2026,8,下册,1 分式及其基本性质,第五章 分式与分式方程 / 1 分式及其基本性质,0.4528,auto_match_rule,char=0.45;path:parent_self;path:self;seq=0.62;title:self
+77879,分数的基本性质,8_math_volume1_bnu_new_c2-1,8_math_volume1_bnu_new,8,上册,1 认识实数,第二章 实数 / 1 认识实数,0.331,auto_match_rule,path:parent_self;title:parent_self
+77879,分数的基本性质,9_math_volume2_bnu_c2-2,9_math_volume2_bnu,9,下册,2 二次函数的图象与性质,第二章 二次函数 / 2 二次函数的图象与性质,0.3301,auto_match_rule,path:self;title:self
+77880,约分的认识及应用,9_math_volume2_bnu_c2-4,9_math_volume2_bnu,9,下册,4 二次函数的应用,第二章 二次函数 / 4 二次函数的应用,0.3325,auto_match_rule,path:parent_self;title:parent_self
+77880,约分的认识及应用,8_math_volume1_bnu_new_c4-4,8_math_volume1_bnu_new,8,上册,4 一次函数的应用,第四章 一次函数 / 4 一次函数的应用,0.3293,auto_match_rule,path:parent_self;title:parent_self
+77880,约分的认识及应用,8_math_volume2_bnu_2026_c1,8_math_volume2_bnu_2026,8,下册,第一章 三角形的证明及其应用,第一章 三角形的证明及其应用,0.3256,auto_match_rule,path:self;title:self
+77881,通分的认识及应用,9_math_volume2_bnu_c2-4,9_math_volume2_bnu,9,下册,4 二次函数的应用,第二章 二次函数 / 4 二次函数的应用,0.3325,auto_match_rule,path:parent_self;title:parent_self
+77881,通分的认识及应用,8_math_volume1_bnu_new_c4-4,8_math_volume1_bnu_new,8,上册,4 一次函数的应用,第四章 一次函数 / 4 一次函数的应用,0.3293,auto_match_rule,path:parent_self;title:parent_self
+77881,通分的认识及应用,8_math_volume2_bnu_2026_c1,8_math_volume2_bnu_2026,8,下册,第一章 三角形的证明及其应用,第一章 三角形的证明及其应用,0.3256,auto_match_rule,path:self;title:self
+77882,最简分数,8_math_volume1_bnu_new_c2-1,8_math_volume1_bnu_new,8,上册,1 认识实数,第二章 实数 / 1 认识实数,0.3919,auto_match_rule,path:parent_self;title:parent_self
+77882,最简分数,8_math_volume1_bnu_new_c4-2,8_math_volume1_bnu_new,8,上册,2 认识一次函数,第四章 一次函数 / 2 认识一次函数,0.333,auto_match_rule,path:parent_self;title:parent_self
+77882,最简分数,7_math_volume1_bnu_c2-1,7_math_volume1_bnu,7,上册,1 认识有理数,第二章 有理数及其运算 / 1 认识有理数,0.3304,auto_match_rule,path:parent_self;title:parent_self
+77883,分数化小数,8_math_volume1_bnu_new_c2-1,8_math_volume1_bnu_new,8,上册,1 认识实数,第二章 实数 / 1 认识实数,0.3761,auto_match_rule,path:parent_self;title:parent_self
+77883,分数化小数,8_math_volume1_bnu_new_c4-2,8_math_volume1_bnu_new,8,上册,2 认识一次函数,第四章 一次函数 / 2 认识一次函数,0.3213,auto_match_rule,path:parent_self;title:parent_self
+77883,分数化小数,7_math_volume1_bnu_c2-1,7_math_volume1_bnu,7,上册,1 认识有理数,第二章 有理数及其运算 / 1 认识有理数,0.3184,auto_match_rule,path:parent_self;title:parent_self
+77884,倒数的认识,8_math_volume1_bnu_new_c2-1,8_math_volume1_bnu_new,8,上册,1 认识实数,第二章 实数 / 1 认识实数,0.3884,auto_match_rule,path:parent_self;title:parent_self
+77884,倒数的认识,8_math_volume1_bnu_new_c4-2,8_math_volume1_bnu_new,8,上册,2 认识一次函数,第四章 一次函数 / 2 认识一次函数,0.3297,auto_match_rule,path:parent_self;title:parent_self
+77884,倒数的认识,7_math_volume1_bnu_c2-1,7_math_volume1_bnu,7,上册,1 认识有理数,第二章 有理数及其运算 / 1 认识有理数,0.327,auto_match_rule,path:parent_self;title:parent_self
+77862,百分数的认识,8_math_volume1_bnu_new_c2-1,8_math_volume1_bnu_new,8,上册,1 认识实数,第二章 实数 / 1 认识实数,0.3884,auto_match_rule,path:parent_self;title:parent_self
+77862,百分数的认识,8_math_volume1_bnu_new_c6,8_math_volume1_bnu_new,8,上册,第六章 数据的分析,第六章 数据的分析,0.3351,auto_match_rule,path:parent_self;title:parent_self
+77862,百分数的认识,8_math_volume1_bnu_new_c4-2,8_math_volume1_bnu_new,8,上册,2 认识一次函数,第四章 一次函数 / 2 认识一次函数,0.3297,auto_match_rule,path:parent_self;title:parent_self
+77898,分数的加、减法,7_math_volume1_bnu_c2-2,7_math_volume1_bnu,7,上册,2 有理数的加减运算,第二章 有理数及其运算 / 2 有理数的加减运算,0.417,auto_match_rule,path:parent_self;path:self;title:self
+77898,分数的加、减法,8_math_volume2_bnu_2026_c5-2,8_math_volume2_bnu_2026,8,下册,2 分式的运算,第五章 分式与分式方程 / 2 分式的运算,0.3386,auto_match_rule,seq=0.62;title:parent_only
+77898,分数的加、减法,7_math_volume1_bnu_c3-2,7_math_volume1_bnu,7,上册,2 整式的加减,第三章 整式及其加减 / 2 整式的加减,0.3132,auto_match_rule,path:self;title:self
+77899,求一个数占另一个数几分之几,8_math_volume2_bnu_2026_c5-2,8_math_volume2_bnu_2026,8,下册,2 分式的运算,第五章 分式与分式方程 / 2 分式的运算,0.3284,auto_match_rule,path:parent_only;seq=0.62;title:parent_only
+74365,分数乘法,8_math_volume2_bnu_2026_c5-2,8_math_volume2_bnu_2026,8,下册,2 分式的运算,第五章 分式与分式方程 / 2 分式的运算,0.3698,auto_match_rule,path:parent_self;title:parent_self
+74365,分数乘法,7_math_volume1_bnu_c2-3,7_math_volume1_bnu,7,上册,3 有理数的乘除运算,第二章 有理数及其运算 / 3 有理数的乘除运算,0.3503,auto_match_rule,path:parent_self;title:parent_self
+74365,分数乘法,7_math_volume1_bnu_c2-2,7_math_volume1_bnu,7,上册,2 有理数的加减运算,第二章 有理数及其运算 / 2 有理数的加减运算,0.3174,auto_match_rule,path:parent_self;title:parent_self
+74366,分数除法,8_math_volume2_bnu_2026_c5-2,8_math_volume2_bnu_2026,8,下册,2 分式的运算,第五章 分式与分式方程 / 2 分式的运算,0.3698,auto_match_rule,path:parent_self;title:parent_self
+74366,分数除法,7_math_volume1_bnu_c2-3,7_math_volume1_bnu,7,上册,3 有理数的乘除运算,第二章 有理数及其运算 / 3 有理数的乘除运算,0.3503,auto_match_rule,path:parent_self;title:parent_self
+74366,分数除法,7_math_volume1_bnu_c2-2,7_math_volume1_bnu,7,上册,2 有理数的加减运算,第二章 有理数及其运算 / 2 有理数的加减运算,0.3174,auto_match_rule,path:parent_self;title:parent_self
+77900,分数的乘、除法的混合运算,7_math_volume1_bnu_c2-3,7_math_volume1_bnu,7,上册,3 有理数的乘除运算,第二章 有理数及其运算 / 3 有理数的乘除运算,0.4671,auto_match_rule,path:parent_self;path:self;title:self
+77900,分数的乘、除法的混合运算,7_math_volume1_bnu_c2-5,7_math_volume1_bnu,7,上册,5 有理数的混合运算,第二章 有理数及其运算 / 5 有理数的混合运算,0.4671,auto_match_rule,path:parent_self;path:self;title:self
+77900,分数的乘、除法的混合运算,8_math_volume2_bnu_2026_c5-2,8_math_volume2_bnu_2026,8,下册,2 分式的运算,第五章 分式与分式方程 / 2 分式的运算,0.3345,auto_match_rule,seq=0.62;title:parent_only
+77901,分数的四则混合运算,7_math_volume1_bnu_c2-5,7_math_volume1_bnu,7,上册,5 有理数的混合运算,第二章 有理数及其运算 / 5 有理数的混合运算,0.4889,auto_match_rule,char=0.50;path:self;seq=0.67;title:self
+77901,分数的四则混合运算,8_math_volume2_bnu_2026_c5-2,8_math_volume2_bnu_2026,8,下册,2 分式的运算,第五章 分式与分式方程 / 2 分式的运算,0.3682,auto_match_rule,path:self;title:self
+74367,百分数的运算,8_math_volume2_bnu_2026_c5-2,8_math_volume2_bnu_2026,8,下册,2 分式的运算,第五章 分式与分式方程 / 2 分式的运算,0.4544,auto_match_rule,char=0.50;path:self;seq=0.67;title:self
+74367,百分数的运算,7_math_volume1_bnu_c2-2,7_math_volume1_bnu,7,上册,2 有理数的加减运算,第二章 有理数及其运算 / 2 有理数的加减运算,0.3707,auto_match_rule,path:self;title:self
+74367,百分数的运算,7_math_volume1_bnu_c2-3,7_math_volume1_bnu,7,上册,3 有理数的乘除运算,第二章 有理数及其运算 / 3 有理数的乘除运算,0.3707,auto_match_rule,path:self;title:self
+74371,圆柱和圆锥,,,,,,,0.0,unmapped,no_candidate_after_rule_and_qwen
+77989,统计,9_math_volume1_bnu_c3-2,9_math_volume1_bnu,9,上册,2 用频率估计概率,第三章 概率的进一步认识 / 2 用频率估计概率,0.3053,auto_match_rule,path:parent_self;title:parent_self
+81165,十进制整数及表示方法,8_math_volume1_bnu_new_c2,8_math_volume1_bnu_new,8,上册,第二章 实数,第二章 实数,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+81165,十进制整数及表示方法,8_math_volume1_bnu_new_c2-1,8_math_volume1_bnu_new,8,上册,1 认识实数,第二章 实数 / 1 认识实数,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+81165,十进制整数及表示方法,8_math_volume1_bnu_new_c2-2,8_math_volume1_bnu_new,8,上册,2 平方根与立方根,第二章 实数 / 2 平方根与立方根,0.464,auto_match_rule,path:parent_only;path:parent_self;path:self;path_contains_parent_node;substring;title:self
+81166,整除性,8_math_volume1_bnu_new_c2,8_math_volume1_bnu_new,8,上册,第二章 实数,第二章 实数,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+81166,整除性,8_math_volume1_bnu_new_c2-1,8_math_volume1_bnu_new,8,上册,1 认识实数,第二章 实数 / 1 认识实数,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+81166,整除性,8_math_volume1_bnu_new_c2-2,8_math_volume1_bnu_new,8,上册,2 平方根与立方根,第二章 实数 / 2 平方根与立方根,0.4282,auto_match_rule,path:parent_only;path:parent_self;path_contains_parent_node;substring
+81167,素数和合数，最大公约数与最小公倍数,8_math_volume1_bnu_new_c2,8_math_volume1_bnu_new,8,上册,第二章 实数,第二章 实数,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+81167,素数和合数，最大公约数与最小公倍数,8_math_volume1_bnu_new_c2-1,8_math_volume1_bnu_new,8,上册,1 认识实数,第二章 实数 / 1 认识实数,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+81167,素数和合数，最大公约数与最小公倍数,8_math_volume1_bnu_new_c2-2,8_math_volume1_bnu_new,8,上册,2 平方根与立方根,第二章 实数 / 2 平方根与立方根,0.4569,auto_match_rule,path:parent_only;path:parent_self;path_contains_parent_node;substring;title:parent_self
+81168,奇数和偶数，奇偶性分析,8_math_volume1_bnu_new_c2,8_math_volume1_bnu_new,8,上册,第二章 实数,第二章 实数,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+81168,奇数和偶数，奇偶性分析,8_math_volume1_bnu_new_c2-1,8_math_volume1_bnu_new,8,上册,1 认识实数,第二章 实数 / 1 认识实数,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+81168,奇数和偶数，奇偶性分析,8_math_volume1_bnu_new_c2-2,8_math_volume1_bnu_new,8,上册,2 平方根与立方根,第二章 实数 / 2 平方根与立方根,0.4282,auto_match_rule,path:parent_only;path:parent_self;path:self;path_contains_parent_node;substring
+81169,带余除法和利用余数分类,8_math_volume1_bnu_new_c2,8_math_volume1_bnu_new,8,上册,第二章 实数,第二章 实数,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+81169,带余除法和利用余数分类,8_math_volume1_bnu_new_c2-1,8_math_volume1_bnu_new,8,上册,1 认识实数,第二章 实数 / 1 认识实数,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+81169,带余除法和利用余数分类,8_math_volume1_bnu_new_c2-2,8_math_volume1_bnu_new,8,上册,2 平方根与立方根,第二章 实数 / 2 平方根与立方根,0.4282,auto_match_rule,path:parent_only;path:parent_self;path:self;path_contains_parent_node;substring
+81170,完全平方数,8_math_volume1_bnu_new_c2,8_math_volume1_bnu_new,8,上册,第二章 实数,第二章 实数,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+81170,完全平方数,8_math_volume1_bnu_new_c2-1,8_math_volume1_bnu_new,8,上册,1 认识实数,第二章 实数 / 1 认识实数,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+81170,完全平方数,8_math_volume1_bnu_new_c2-2,8_math_volume1_bnu_new,8,上册,2 平方根与立方根,第二章 实数 / 2 平方根与立方根,0.5328,auto_match_rule,path:parent_only;path:parent_self;path:self;path_contains_parent_node;substring;title:self
+81171,因数分解的表示法，约数个数的计算,8_math_volume1_bnu_new_c2,8_math_volume1_bnu_new,8,上册,第二章 实数,第二章 实数,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+81171,因数分解的表示法，约数个数的计算,8_math_volume1_bnu_new_c2-1,8_math_volume1_bnu_new,8,上册,1 认识实数,第二章 实数 / 1 认识实数,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+81171,因数分解的表示法，约数个数的计算,8_math_volume1_bnu_new_c2-2,8_math_volume1_bnu_new,8,上册,2 平方根与立方根,第二章 实数 / 2 平方根与立方根,0.4282,auto_match_rule,path:parent_only;path:parent_self;path:self;path_contains_parent_node;substring
+81172,有理数的表示法，有理数四则运算的封闭性,8_math_volume1_bnu_new_c2,8_math_volume1_bnu_new,8,上册,第二章 实数,第二章 实数,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+81172,有理数的表示法，有理数四则运算的封闭性,8_math_volume1_bnu_new_c2-1,8_math_volume1_bnu_new,8,上册,1 认识实数,第二章 实数 / 1 认识实数,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+81173,整数问题的综合应用,8_math_volume1_bnu_new_c2,8_math_volume1_bnu_new,8,上册,第二章 实数,第二章 实数,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+81173,整数问题的综合应用,8_math_volume1_bnu_new_c2-1,8_math_volume1_bnu_new,8,上册,1 认识实数,第二章 实数 / 1 认识实数,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+81173,整数问题的综合应用,8_math_volume1_bnu_new_c2-2,8_math_volume1_bnu_new,8,上册,2 平方根与立方根,第二章 实数 / 2 平方根与立方根,0.4282,auto_match_rule,path:parent_only;path:parent_self;path:self;path_contains_parent_node;substring
+81176,综合除法,7_math_volume1_bnu_c3-1,7_math_volume1_bnu,7,上册,1 代数式,第三章 整式及其加减 / 1 代数式,0.6777,auto_match_rule,char=0.75;path:parent_only;path_contains_parent_node;seq=0.86;substring;title:parent_only
+81176,综合除法,8_math_volume1_bnu_new_c8,8_math_volume1_bnu_new,8,上册,综合与实践,综合与实践,0.3841,auto_match_rule,path:self;title:self
+81176,综合除法,8_math_volume2_bnu_2026_c7,8_math_volume2_bnu_2026,8,下册,综合与实践,综合与实践,0.3841,auto_match_rule,path:self;title:self
+81177,余式定理,7_math_volume1_bnu_c3-1,7_math_volume1_bnu,7,上册,1 代数式,第三章 整式及其加减 / 1 代数式,0.6777,auto_match_rule,char=0.75;path:parent_only;path_contains_parent_node;seq=0.86;substring;title:parent_only
+81177,余式定理,8_math_volume1_bnu_new_c1,8_math_volume1_bnu_new,8,上册,第一章 勾股定理,第一章 勾股定理,0.3099,auto_match_rule,path:self;title:self
+81177,余式定理,9_math_volume2_bnu_c3-3,9_math_volume2_bnu,9,下册,*3 垂径定理,第三章 圆 / *3 垂径定理,0.281,auto_match_rule,path:self;title:self
+81178,拆项、添项、配方、待定系数法,7_math_volume1_bnu_c3-1,7_math_volume1_bnu,7,上册,1 代数式,第三章 整式及其加减 / 1 代数式,0.6777,auto_match_rule,char=0.75;path:parent_only;path_contains_parent_node;seq=0.86;substring;title:parent_only
+81179,部分分式,7_math_volume1_bnu_c3-1,7_math_volume1_bnu,7,上册,1 代数式,第三章 整式及其加减 / 1 代数式,0.6777,auto_match_rule,char=0.75;path:parent_only;path_contains_parent_node;seq=0.86;substring;title:parent_only
+81179,部分分式,8_math_volume2_bnu_2026_c4-1,8_math_volume2_bnu_2026,8,下册,1 因式分解,第四章 因式分解 / 1 因式分解,0.2964,auto_match_rule,path:parent_self;title:parent_self
+81179,部分分式,8_math_volume2_bnu_2026_c5-3,8_math_volume2_bnu_2026,8,下册,3 分式方程,第五章 分式与分式方程 / 3 分式方程,0.2935,auto_match_rule,path:self;title:self
+81180,对称式和轮换对称式,7_math_volume1_bnu_c3-1,7_math_volume1_bnu,7,上册,1 代数式,第三章 整式及其加减 / 1 代数式,0.6777,auto_match_rule,char=0.75;path:parent_only;path_contains_parent_node;seq=0.86;substring;title:parent_only
+81182,恒等式，恒等变形,,,,,,,0.0,unmapped,no_candidate_after_rule_and_qwen
+81184,恒等式的证明,8_math_volume1_bnu_new_c7-3,8_math_volume1_bnu_new,8,上册,3 平行线的证明,第七章 证明 / 3 平行线的证明,0.3362,auto_match_rule,path:self;title:self
+81184,恒等式的证明,8_math_volume1_bnu_new_c7,8_math_volume1_bnu_new,8,上册,第七章 证明,第七章 证明,0.3099,auto_match_rule,path:self;title:self
+81186,含字母系数的一元一次、二次方程的解法,7_math_volume1_bnu_c5-2,7_math_volume1_bnu,7,上册,2 一元一次方程的解法,第五章 一元一次方程 / 2 一元一次方程的解法,0.6634,auto_match_rule,char=0.50;path:parent_only;path:parent_self;path_contains_parent_node;seq=0.60;substring;title:parent_self
+81186,含字母系数的一元一次、二次方程的解法,8_math_volume1_bnu_new_c5-2,8_math_volume1_bnu_new,8,上册,2 二元一次方程组的解法,第五章 二元一次方程组 / 2 二元一次方程组的解法,0.6422,auto_match_rule,char=0.53;path:parent_only;path:parent_self;path_contains_parent_node;substring;title:parent_self
+81188,含绝对值的一元一次、二次方程的解法,7_math_volume1_bnu_c5-2,7_math_volume1_bnu,7,上册,2 一元一次方程的解法,第五章 一元一次方程 / 2 一元一次方程的解法,0.6766,auto_match_rule,char=0.53;path:parent_only;path:parent_self;path_contains_parent_node;seq=0.62;substring;title:parent_self
+81188,含绝对值的一元一次、二次方程的解法,8_math_volume1_bnu_new_c5-2,8_math_volume1_bnu_new,8,上册,2 二元一次方程组的解法,第五章 二元一次方程组 / 2 二元一次方程组的解法,0.6543,auto_match_rule,char=0.45;char=0.56;path:parent_only;path:parent_self;path_contains_parent_node;substring;title:parent_self
+81189,一次不定方程,8_math_volume1_bnu_new_c5,8_math_volume1_bnu_new,8,上册,第五章 二元一次方程组,第五章 二元一次方程组,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+81189,一次不定方程,8_math_volume1_bnu_new_c5-1,8_math_volume1_bnu_new,8,上册,1 认识二元一次方程组,第五章 二元一次方程组 / 1 认识二元一次方程组,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+81189,一次不定方程,8_math_volume1_bnu_new_c5-2,8_math_volume1_bnu_new,8,上册,2 二元一次方程组的解法,第五章 二元一次方程组 / 2 二元一次方程组的解法,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+81190,非一次不定方程（组）,8_math_volume1_bnu_new_c5,8_math_volume1_bnu_new,8,上册,第五章 二元一次方程组,第五章 二元一次方程组,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+81190,非一次不定方程（组）,8_math_volume1_bnu_new_c5-1,8_math_volume1_bnu_new,8,上册,1 认识二元一次方程组,第五章 二元一次方程组 / 1 认识二元一次方程组,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+81190,非一次不定方程（组）,8_math_volume1_bnu_new_c5-2,8_math_volume1_bnu_new,8,上册,2 二元一次方程组的解法,第五章 二元一次方程组 / 2 二元一次方程组的解法,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+81191,高次方程和无理方程,8_math_volume1_bnu_new_c5,8_math_volume1_bnu_new,8,上册,第五章 二元一次方程组,第五章 二元一次方程组,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+81191,高次方程和无理方程,8_math_volume1_bnu_new_c5-1,8_math_volume1_bnu_new,8,上册,1 认识二元一次方程组,第五章 二元一次方程组 / 1 认识二元一次方程组,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+81191,高次方程和无理方程,8_math_volume1_bnu_new_c5-2,8_math_volume1_bnu_new,8,上册,2 二元一次方程组的解法,第五章 二元一次方程组 / 2 二元一次方程组的解法,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+81192,二元二次方程组,8_math_volume1_bnu_new_c5,8_math_volume1_bnu_new,8,上册,第五章 二元一次方程组,第五章 二元一次方程组,0.7491,auto_match_rule,char=0.60;path:parent_self;path_contains_parent_node;seq=0.63;title:parent_self
+81192,二元二次方程组,8_math_volume1_bnu_new_c5-1,8_math_volume1_bnu_new,8,上册,1 认识二元一次方程组,第五章 二元一次方程组 / 1 认识二元一次方程组,0.6932,auto_match_rule,char=0.60;path:parent_only;path:parent_self;path_contains_parent_node;seq=0.63;substring;title:parent_self
+81193,列方程（组）解应用题,8_math_volume1_bnu_new_c5,8_math_volume1_bnu_new,8,上册,第五章 二元一次方程组,第五章 二元一次方程组,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+81193,列方程（组）解应用题,8_math_volume1_bnu_new_c5-1,8_math_volume1_bnu_new,8,上册,1 认识二元一次方程组,第五章 二元一次方程组 / 1 认识二元一次方程组,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+81193,列方程（组）解应用题,8_math_volume1_bnu_new_c5-2,8_math_volume1_bnu_new,8,上册,2 二元一次方程组的解法,第五章 二元一次方程组 / 2 二元一次方程组的解法,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+81195,含字母系数的一元一次不等式的解法,8_math_volume2_bnu_2026_c2-1,8_math_volume2_bnu_2026,8,下册,1 不等式及其基本性质,第二章 不等式与不等式组 / 1 不等式及其基本性质,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+81195,含字母系数的一元一次不等式的解法,8_math_volume2_bnu_2026_c2-2,8_math_volume2_bnu_2026,8,下册,2 一元一次不等式,第二章 不等式与不等式组 / 2 一元一次不等式,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+81196,含绝对值的一元一次不等式,8_math_volume2_bnu_2026_c2-2,8_math_volume2_bnu_2026,8,下册,2 一元一次不等式,第二章 不等式与不等式组 / 2 一元一次不等式,0.6716,auto_match_rule,char=0.50;path:parent_only;path:parent_self;path:self;path_contains_parent_node;seq=0.70;substring;title:self
+81196,含绝对值的一元一次不等式,8_math_volume2_bnu_2026_c2-4,8_math_volume2_bnu_2026,8,下册,4 一元一次不等式组,第二章 不等式与不等式组 / 4 一元一次不等式组,0.6546,auto_match_rule,char=0.46;path:parent_only;path:parent_self;path:self;path_contains_parent_node;seq=0.67;substring;title:self
+81197,一元二次不等式,8_math_volume2_bnu_2026_c2-4,8_math_volume2_bnu_2026,8,下册,4 一元一次不等式组,第二章 不等式与不等式组 / 4 一元一次不等式组,0.7419,auto_match_rule,char=0.54;char=0.67;path:parent_self;path:self;path_contains_parent_node;seq=0.75;title:self
+81197,一元二次不等式,8_math_volume2_bnu_2026_c2-3,8_math_volume2_bnu_2026,8,下册,3 一元一次不等式与一次函数,第二章 不等式与不等式组 / 3 一元一次不等式与一次函数,0.6501,auto_match_rule,char=0.47;char=0.55;path:parent_only;path:parent_self;path:self;path_contains_parent_node;seq=0.60;substring;title:self
+81198,应用类问题,8_math_volume2_bnu_2026_c2,8_math_volume2_bnu_2026,8,下册,第二章 不等式与不等式组,第二章 不等式与不等式组,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+81198,应用类问题,8_math_volume2_bnu_2026_c2-1,8_math_volume2_bnu_2026,8,下册,1 不等式及其基本性质,第二章 不等式与不等式组 / 1 不等式及其基本性质,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+81198,应用类问题,8_math_volume2_bnu_2026_c2-2,8_math_volume2_bnu_2026,8,下册,2 一元一次不等式,第二章 不等式与不等式组 / 2 一元一次不等式,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+81200,"y=|ax+b|,y=|ax2+bx+c|及 y=ax2+bx+c的图像和性质",8_math_volume1_bnu_new_c4-1,8_math_volume1_bnu_new,8,上册,1 函数,第四章 一次函数 / 1 函数,0.6526,auto_match_rule,char=0.67;path:parent_only;path_contains_parent_node;seq=0.80;substring;title:parent_only
+81200,"y=|ax+b|,y=|ax2+bx+c|及 y=ax2+bx+c的图像和性质",8_math_volume1_bnu_new_c4,8_math_volume1_bnu_new,8,上册,第四章 一次函数,第四章 一次函数,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+81200,"y=|ax+b|,y=|ax2+bx+c|及 y=ax2+bx+c的图像和性质",8_math_volume1_bnu_new_c4-2,8_math_volume1_bnu_new,8,上册,2 认识一次函数,第四章 一次函数 / 2 认识一次函数,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+81201,含字母系数的二次函数,8_math_volume1_bnu_new_c4-1,8_math_volume1_bnu_new,8,上册,1 函数,第四章 一次函数 / 1 函数,0.6526,auto_match_rule,char=0.67;path:parent_only;path_contains_parent_node;seq=0.80;substring;title:parent_only
+81201,含字母系数的二次函数,8_math_volume1_bnu_new_c4,8_math_volume1_bnu_new,8,上册,第四章 一次函数,第四章 一次函数,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+81203,整式函数的最值,8_math_volume1_bnu_new_c4-1,8_math_volume1_bnu_new,8,上册,1 函数,第四章 一次函数 / 1 函数,0.6526,auto_match_rule,char=0.67;path:parent_only;path_contains_parent_node;seq=0.80;substring;title:parent_only
+81203,整式函数的最值,8_math_volume1_bnu_new_c4,8_math_volume1_bnu_new,8,上册,第四章 一次函数,第四章 一次函数,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+81203,整式函数的最值,8_math_volume1_bnu_new_c4-2,8_math_volume1_bnu_new,8,上册,2 认识一次函数,第四章 一次函数 / 2 认识一次函数,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+81204,分式函数的最值,8_math_volume1_bnu_new_c4-1,8_math_volume1_bnu_new,8,上册,1 函数,第四章 一次函数 / 1 函数,0.6526,auto_match_rule,char=0.67;path:parent_only;path_contains_parent_node;seq=0.80;substring;title:parent_only
+81204,分式函数的最值,8_math_volume1_bnu_new_c4,8_math_volume1_bnu_new,8,上册,第四章 一次函数,第四章 一次函数,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+81204,分式函数的最值,8_math_volume1_bnu_new_c4-2,8_math_volume1_bnu_new,8,上册,2 认识一次函数,第四章 一次函数 / 2 认识一次函数,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+81205,绝对值函数的最值和无理函数的最值,8_math_volume1_bnu_new_c4-1,8_math_volume1_bnu_new,8,上册,1 函数,第四章 一次函数 / 1 函数,0.6526,auto_match_rule,char=0.67;path:parent_only;path_contains_parent_node;seq=0.80;substring;title:parent_only
+81205,绝对值函数的最值和无理函数的最值,8_math_volume1_bnu_new_c4,8_math_volume1_bnu_new,8,上册,第四章 一次函数,第四章 一次函数,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+81205,绝对值函数的最值和无理函数的最值,8_math_volume1_bnu_new_c4-2,8_math_volume1_bnu_new,8,上册,2 认识一次函数,第四章 一次函数 / 2 认识一次函数,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+81206,函数实际问题中的最值,8_math_volume1_bnu_new_c4-1,8_math_volume1_bnu_new,8,上册,1 函数,第四章 一次函数 / 1 函数,0.6526,auto_match_rule,char=0.67;path:parent_only;path_contains_parent_node;seq=0.80;substring;title:parent_only
+81206,函数实际问题中的最值,8_math_volume1_bnu_new_c4,8_math_volume1_bnu_new,8,上册,第四章 一次函数,第四章 一次函数,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+81206,函数实际问题中的最值,8_math_volume1_bnu_new_c4-2,8_math_volume1_bnu_new,8,上册,2 认识一次函数,第四章 一次函数 / 2 认识一次函数,0.6416,auto_match_rule,path:parent_only;path_contains_parent_node;substring;title:parent_only
+81208,四种命题及其关系,,,,,,,0.0,unmapped,no_candidate_after_rule_and_qwen
+81209,三角形的不等关系,9_math_volume2_bnu_c1,9_math_volume2_bnu,9,下册,第一章 直角三角形的边角关系,第一章 直角三角形的边角关系,0.5297,auto_match_rule,char=0.46;path:self;title:self
+81209,三角形的不等关系,9_math_volume2_bnu_c1-4,9_math_volume2_bnu,9,下册,4 解直角三角形,第一章 直角三角形的边角关系 / 4 解直角三角形,0.381,auto_match_rule,path:self;title:self
+81209,三角形的不等关系,7_math_volume2_bnu_c4-2,7_math_volume2_bnu,7,下册,2 全等三角形,第四章 三角形 / 2 全等三角形,0.3798,auto_match_rule,path:self;title:self
+81210,面积及等积变换,,,,,,,0.0,unmapped,no_candidate_after_rule_and_qwen
+81211,三角形的五心及其性质,9_math_volume1_bnu_c4-7,9_math_volume1_bnu,9,上册,7 相似三角形的性质,第四章 图形的相似 / 7 相似三角形的性质,0.4762,auto_match_rule,char=0.46;path:self;seq=0.63;title:self
+81211,三角形的五心及其性质,8_math_volume2_bnu_2026_c1,8_math_volume2_bnu_2026,8,下册,第一章 三角形的证明及其应用,第一章 三角形的证明及其应用,0.4576,auto_match_rule,path:self;title:self
+81211,三角形的五心及其性质,7_math_volume2_bnu_c5-1,7_math_volume2_bnu,7,下册,1 轴对称及其性质,第五章 图形的轴对称 / 1 轴对称及其性质,0.4023,auto_match_rule,path:self;title:self
+81216,圆幂定理,9_math_volume2_bnu_c3-3,9_math_volume2_bnu,9,下册,*3 垂径定理,第三章 圆 / *3 垂径定理,0.343,auto_match_rule,path:self;title:self
+81216,圆幂定理,9_math_volume2_bnu_c3-7,9_math_volume2_bnu,9,下册,*7 切线长定理,第三章 圆 / *7 切线长定理,0.3163,auto_match_rule,path:self;title:self
+81217,圆的综合问题,8_math_volume1_bnu_new_c8,8_math_volume1_bnu_new,8,上册,综合与实践,综合与实践,0.3099,auto_match_rule,path:self;title:self
+81217,圆的综合问题,8_math_volume2_bnu_2026_c7,8_math_volume2_bnu_2026,8,下册,综合与实践,综合与实践,0.3099,auto_match_rule,path:self;title:self
+81217,圆的综合问题,7_math_volume1_bnu_c7,7_math_volume1_bnu,7,上册,综合与实践,综合与实践,0.3099,auto_match_rule,path:self;title:self
+81218,正余弦定理,8_math_volume1_bnu_new_c1,8_math_volume1_bnu_new,8,上册,第一章 勾股定理,第一章 勾股定理,0.2827,auto_match_rule,path:self;title:self
+81220,抽屉原则,,,,,,,0.0,unmapped,no_candidate_after_rule_and_qwen
+81221,加法原理和乘法原理,,,,,,,0.0,unmapped,no_candidate_after_rule_and_qwen
+81222,组合排列问题,,,,,,,0.0,unmapped,no_candidate_after_rule_and_qwen
+81223,容斥原理,,,,,,,0.0,unmapped,no_candidate_after_rule_and_qwen
+81225,简单的极端原理,,,,,,,0.0,unmapped,no_candidate_after_rule_and_qwen
+81226,简单的枚举法,,,,,,,0.0,unmapped,no_candidate_after_rule_and_qwen

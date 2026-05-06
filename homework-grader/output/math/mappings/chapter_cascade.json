@@ -1,0 +1,2024 @@
+{
+  "generated_at": 1774490278,
+  "mode": "tree",
+  "cascade_labels": {
+    "level0": "知识领域",
+    "level1": "主题模块",
+    "level2": "知识点组"
+  },
+  "books": [
+    {
+      "book_id": "math_node_3269",
+      "book_name": "数与式",
+      "grade": null,
+      "volume": null,
+      "chapters": [
+        {
+          "chapter_id": "math_node_3270",
+          "title": "有理数",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "math_node_86101",
+              "title": "数学常识",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3272",
+              "title": "正数和负数",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3276",
+              "title": "有理数的初步认识",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3281",
+              "title": "数轴",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3288",
+              "title": "相反数",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3294",
+              "title": "绝对值",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3301",
+              "title": "有理数比较大小",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "math_node_13956",
+          "title": "有理数的运算",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "math_node_3304",
+              "title": "有理数的加减",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3318",
+              "title": "有理数的乘除",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "math_node_3362",
+          "title": "实数",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "math_node_3364",
+              "title": "算术平方根",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3371",
+              "title": "平方根",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3379",
+              "title": "立方根",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3385",
+              "title": "计算器——平方根和立方根",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3388",
+              "title": "无理数与实数",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "math_node_3410",
+          "title": "代数式",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "math_node_3411",
+              "title": "代数式及其应用",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3425",
+              "title": "整式",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3442",
+              "title": "整式的加减",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3458",
+              "title": "整式的乘除",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3497",
+              "title": "乘法公式",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "math_node_3513",
+          "title": "因式分解",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "math_node_3515",
+              "title": "因式分解的定义",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3518",
+              "title": "公因式",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3521",
+              "title": "提公因式法分解因式",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3524",
+              "title": "公式法分解因式",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3530",
+              "title": "综合提公因式和公式法分解因式",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_105626",
+              "title": "实数范围内分解因式",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3531",
+              "title": "因式分解在有理数简算中的应用",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3532",
+              "title": "十字相乘法",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3533",
+              "title": "分组分解法",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3534",
+              "title": "因式分解的应用",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "math_node_3539",
+          "title": "分式",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "math_node_3540",
+              "title": "分式的概念及性质",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3569",
+              "title": "分式的运算",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "math_node_3600",
+          "title": "二次根式",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "math_node_3601",
+              "title": "二次根式的概念及性质",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3612",
+              "title": "二次根式的乘除",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3622",
+              "title": "二次根式的加减",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3634",
+              "title": "二次根式的应用",
+              "level": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_id": "math_node_3640",
+      "book_name": "方程与不等式",
+      "grade": null,
+      "volume": null,
+      "chapters": [
+        {
+          "chapter_id": "math_node_3641",
+          "title": "一元一次方程",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "math_node_3642",
+              "title": "从算式到方程",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3652",
+              "title": "等式的性质",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3656",
+              "title": "解一元一次方程",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3665",
+              "title": "实际问题与一元一次方程",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "math_node_3681",
+          "title": "二元一次方程组",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "math_node_3682",
+              "title": "二元一次方程（组）的相关概念",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3694",
+              "title": "解二元一次方程组",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3705",
+              "title": "实际问题与二元一次方程组",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3723",
+              "title": "三元一次方程组",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "math_node_3726",
+          "title": "一元二次方程",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "math_node_3727",
+              "title": "一元二次方程的相关概念",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3736",
+              "title": "解一元二次方程",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3753",
+              "title": "实际问题与一元二次方程",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "math_node_3766",
+          "title": "分式方程",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "math_node_3768",
+              "title": "分式方程的定义",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3769",
+              "title": "解分式方程（化为一元一次）",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_107002",
+              "title": "解分式方程（化为一元二次）",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3772",
+              "title": "分式方程的解",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3777",
+              "title": "分式方程的应用",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "math_node_86104",
+          "title": "二项方程",
+          "level": 1,
+          "children": []
+        },
+        {
+          "chapter_id": "math_node_53753",
+          "title": "无理方程",
+          "level": 1,
+          "children": []
+        },
+        {
+          "chapter_id": "math_node_53755",
+          "title": "二元二次方程组及其解法",
+          "level": 1,
+          "children": []
+        },
+        {
+          "chapter_id": "math_node_3780",
+          "title": "不等式与不等式组",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "math_node_3781",
+              "title": "不等式",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3788",
+              "title": "一元一次不等式",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3802",
+              "title": "一元一次不等式组",
+              "level": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_id": "math_node_3821",
+      "book_name": "函数",
+      "grade": null,
+      "volume": null,
+      "chapters": [
+        {
+          "chapter_id": "math_node_3823",
+          "title": "平面直角坐标系",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "math_node_3824",
+              "title": "有序数对",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3827",
+              "title": "点的坐标",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3830",
+              "title": "点所在的象限",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3833",
+              "title": "坐标系中描点",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3834",
+              "title": "坐标与图形",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3839",
+              "title": "点坐标规律探索",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "math_node_3842",
+          "title": "坐标方法的简单应用",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "math_node_3844",
+              "title": "实际问题中用坐标表示位置",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3845",
+              "title": "用方向角和距离确定物体的位置",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3846",
+              "title": "根据方位描述确定物体的位置",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "math_node_3847",
+          "title": "函数基础知识",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "math_node_3849",
+              "title": "常量与变量",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3850",
+              "title": "函数的概念",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3851",
+              "title": "函数解析式",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3853",
+              "title": "自变量和函数值",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3856",
+              "title": "函数的图象",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3861",
+              "title": "函数的三种表示方法",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "math_node_3863",
+          "title": "一次函数",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "math_node_3865",
+              "title": "正比例函数的定义",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3869",
+              "title": "正比例函数图象和性质",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3872",
+              "title": "一次函数的定义",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3877",
+              "title": "一次函数的图象",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3884",
+              "title": "一次函数的性质",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3890",
+              "title": "求一次函数解析式",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3896",
+              "title": "一次函数与一元一次方程",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3901",
+              "title": "一次函数与一元一次不等式",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3904",
+              "title": "一次函数与二元一次方程（组）",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3909",
+              "title": "一次函数的实际应用",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3915",
+              "title": "一次函数与几何综合",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "math_node_3917",
+          "title": "二次函数",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "math_node_3919",
+              "title": "二次函数的定义",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3923",
+              "title": "二次函数的图象和性质",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3935",
+              "title": "二次函数y=ax²+bx+c的图象和性质",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3941",
+              "title": "二次函数的图象与系数的关系",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3947",
+              "title": "二次函数的对称",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3952",
+              "title": "二次函数的最值",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3955",
+              "title": "待定系数法求二次函数解析式",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3956",
+              "title": "二次函数图象的平移",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3963",
+              "title": "二次函数与一元二次方程",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3971",
+              "title": "图象法确定一元二次方程的近似根",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3976",
+              "title": "二次函数与不等式",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3980",
+              "title": "实际问题与二次函数",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_3990",
+              "title": "二次函数综合",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "math_node_3998",
+          "title": "反比例函数",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "math_node_4000",
+              "title": "反比例函数的定义",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4007",
+              "title": "反比例函数的图象",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4011",
+              "title": "反比例函数的性质",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4017",
+              "title": "反比例函数系数k的几何意义",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4020",
+              "title": "求反比例函数解析式",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4021",
+              "title": "反比例函数与一次函数的综合",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4026",
+              "title": "实际问题与反比例函数",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4028",
+              "title": "反比例函数与几何综合",
+              "level": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_id": "math_node_4030",
+      "book_name": "图形的性质",
+      "grade": null,
+      "volume": null,
+      "chapters": [
+        {
+          "chapter_id": "math_node_4031",
+          "title": "几何图形初步",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "math_node_4033",
+              "title": "立体图形",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4040",
+              "title": "几何体的展开图",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4049",
+              "title": "点、线、面、体",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4053",
+              "title": "截一个几何体",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4055",
+              "title": "平面图形的认识",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4058",
+              "title": "直线、射线、线段",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4088",
+              "title": "角",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "math_node_4121",
+          "title": "相交线与平行线",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "math_node_4122",
+              "title": "相交线及其所成的角",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4145",
+              "title": "平行线及其判定",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4159",
+              "title": "平行线的性质",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "math_node_65850",
+          "title": "三角形",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "math_node_4175",
+              "title": "与三角形有关的线段",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4203",
+              "title": "与三角形有关的角",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4216",
+              "title": "全等三角形",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4283",
+              "title": "等腰三角形",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_86694",
+              "title": "直角三角形",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4322",
+              "title": "勾股定理及逆定理",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "math_node_4361",
+          "title": "四边形",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "math_node_4362",
+              "title": "多边形及其内角和",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4385",
+              "title": "平行四边形",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4408",
+              "title": "特殊的平行四边形",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4465",
+              "title": "梯形",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "math_node_4474",
+          "title": "圆",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "math_node_4476",
+              "title": "圆的基本认识",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4487",
+              "title": "垂径定理",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4492",
+              "title": "垂径定理的推论",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4494",
+              "title": "垂径定理的实际应用",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4498",
+              "title": "圆心角",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4501",
+              "title": "圆周角",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4507",
+              "title": "点、直线、圆的位置关系",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4568",
+              "title": "正多边形和圆",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4581",
+              "title": "弧长和扇形面积",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "math_node_4601",
+          "title": "命题与证明",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "math_node_4602",
+              "title": "命题",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4607",
+              "title": "证明",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4612",
+              "title": "逆命题",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4615",
+              "title": "定理与逆定理",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4618",
+              "title": "举反例",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4620",
+              "title": "反证法",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4623",
+              "title": "推理与论证",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "math_node_86115",
+          "title": "限定工具作图",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "math_node_4069",
+              "title": "作线段(尺规作图)",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4235",
+              "title": "尺规作图——作角",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4239",
+              "title": "尺规作图——作三角形",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4270",
+              "title": "作角平分线(尺规作图)",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4279",
+              "title": "作垂线(尺规作图)",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4297",
+              "title": "作等腰三角形(尺规作图)",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4522",
+              "title": "画圆(尺规作图)",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_86114",
+              "title": "过圆外一点作圆的切线(尺规作图)",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4579",
+              "title": "尺规作图——正多边形",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_86116",
+              "title": "格点作图题",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_86117",
+              "title": "无刻度直尺作图",
+              "level": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_id": "math_node_4627",
+      "book_name": "图形的变化",
+      "grade": null,
+      "volume": null,
+      "chapters": [
+        {
+          "chapter_id": "math_node_4628",
+          "title": "平移",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "math_node_4629",
+              "title": "生活中的平移现象",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4631",
+              "title": "图形的平移",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4637",
+              "title": "平移的性质",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4640",
+              "title": "平移(作图)",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4642",
+              "title": "坐标与图形变化——平移",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4648",
+              "title": "平移综合题(几何变换)",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "math_node_4650",
+          "title": "轴对称",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "math_node_4651",
+              "title": "轴对称图形的识别",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4654",
+              "title": "成轴对称的两个图形的识别",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4653",
+              "title": "轴对称的性质",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4660",
+              "title": "对称轴",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4663",
+              "title": "镜面对称",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4667",
+              "title": "画轴对称图形",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4669",
+              "title": "设计轴对称图案",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4671",
+              "title": "坐标与图形变化——轴对称",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4676",
+              "title": "轴对称综合题(几何变换)",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "math_node_4678",
+          "title": "旋转",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "math_node_4679",
+              "title": "生活中的旋转现象",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4682",
+              "title": "旋转三要素",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4685",
+              "title": "旋转中的规律性问题",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4687",
+              "title": "旋转的性质",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4691",
+              "title": "画旋转图形",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4693",
+              "title": "利用旋转设计图案",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4695",
+              "title": "旋转对称图形",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4698",
+              "title": "坐标与图形变换——旋转",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4703",
+              "title": "旋转综合题(几何变换)",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "math_node_4705",
+          "title": "中心对称",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "math_node_4706",
+              "title": "成中心对称",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4708",
+              "title": "中心对称的性质",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4712",
+              "title": "中心对称图形",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4717",
+              "title": "关于原点对称的点的坐标",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4721",
+              "title": "图形的变换",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "math_node_4724",
+          "title": "图案设计",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "math_node_4726",
+              "title": "分析图案的形成过程",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4727",
+              "title": "利用平移、轴对称、旋转、中心对称设计图案",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "math_node_4728",
+          "title": "图形的相似",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "math_node_4729",
+              "title": "相似图形的相关概念及性质",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4752",
+              "title": "相似三角形",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4764",
+              "title": "位似",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "math_node_4777",
+          "title": "锐角三角函数",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "math_node_4779",
+              "title": "正弦",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4783",
+              "title": "余弦",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4787",
+              "title": "正切",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4791",
+              "title": "特殊角的三角函数",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4795",
+              "title": "用计算器求锐角三角函数值",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4799",
+              "title": "由三角函数值求锐角",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4802",
+              "title": "锐角三角函数的增减性",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4805",
+              "title": "同角三角函数关系",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4808",
+              "title": "互余两角三角函数的关系",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4809",
+              "title": "三角函数综合",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4810",
+              "title": "解直角三角形及其应用",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "math_node_4816",
+          "title": "投影与视图",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "math_node_4817",
+              "title": "投影",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4838",
+              "title": "三视图",
+              "level": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_id": "math_node_4859",
+      "book_name": "统计与概率",
+      "grade": null,
+      "volume": null,
+      "chapters": [
+        {
+          "chapter_id": "math_node_4860",
+          "title": "数据的收集与整理",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "math_node_4861",
+              "title": "统计调查",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4911",
+              "title": "直方图",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "math_node_4932",
+          "title": "数据分析",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "math_node_4933",
+              "title": "数据的集中趋势",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4956",
+              "title": "数据的波动程度",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "math_node_4971",
+          "title": "概率",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "math_node_4972",
+              "title": "随机事件与概率",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4989",
+              "title": "用列举法求概率",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_4996",
+              "title": "用频率估计概率",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_5002",
+              "title": "概率的应用",
+              "level": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_id": "math_node_5009",
+      "book_name": "观察、猜想与证明",
+      "grade": null,
+      "volume": null,
+      "chapters": [
+        {
+          "chapter_id": "math_node_5010",
+          "title": "观察与实验",
+          "level": 1,
+          "children": []
+        },
+        {
+          "chapter_id": "math_node_5013",
+          "title": "归纳与类比",
+          "level": 1,
+          "children": []
+        },
+        {
+          "chapter_id": "math_node_5016",
+          "title": "猜想与证明",
+          "level": 1,
+          "children": []
+        }
+      ]
+    },
+    {
+      "book_id": "math_node_42523",
+      "book_name": "实践与应用",
+      "grade": null,
+      "volume": null,
+      "chapters": []
+    },
+    {
+      "book_id": "math_node_53759",
+      "book_name": "向量的运算",
+      "grade": null,
+      "volume": null,
+      "chapters": [
+        {
+          "chapter_id": "math_node_86129",
+          "title": "向量的相关概念",
+          "level": 1,
+          "children": []
+        },
+        {
+          "chapter_id": "math_node_53760",
+          "title": "实数与向量相乘",
+          "level": 1,
+          "children": []
+        },
+        {
+          "chapter_id": "math_node_53761",
+          "title": "向量的线性运算",
+          "level": 1,
+          "children": []
+        }
+      ]
+    },
+    {
+      "book_id": "math_node_74362",
+      "book_name": "五四制小学衔接",
+      "grade": null,
+      "volume": null,
+      "chapters": [
+        {
+          "chapter_id": "math_node_77855",
+          "title": "数的认识",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "math_node_74363",
+              "title": "数的整除",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_77860",
+              "title": "因数与倍数",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_107003",
+              "title": "整数、小数的认识",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_77861",
+              "title": "分数的认识",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_77862",
+              "title": "百分数的认识",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "math_node_77856",
+          "title": "数的运算",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "math_node_107004",
+              "title": "整数、小数的四则运算",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_107005",
+              "title": "运算定律与简便运算",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_107006",
+              "title": "和与差的变化规律",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_107007",
+              "title": "积的变化规律",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_107008",
+              "title": "商的变化规律",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_74364",
+              "title": "分数的四则运算",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_74367",
+              "title": "百分数的运算",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_107009",
+              "title": "计算工具的认识与使用",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "math_node_74368",
+          "title": "比和比例",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "math_node_77930",
+              "title": "比",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_77931",
+              "title": "比例",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "math_node_107010",
+          "title": "常见的数学问题",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "math_node_107011",
+              "title": "和差倍问题",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_107012",
+              "title": "分段计费问题",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_107013",
+              "title": "年龄问题",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_107014",
+              "title": "经济问题",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_107015",
+              "title": "盈亏问题",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_107016",
+              "title": "行程问题",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_107017",
+              "title": "工程问题",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_107018",
+              "title": "数字编码问题",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_107019",
+              "title": "排列组合问题",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_107020",
+              "title": "比赛问题",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_107021",
+              "title": "推理问题",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_107022",
+              "title": "集合问题",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_107023",
+              "title": "优化问题",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_107024",
+              "title": "找次品",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_107025",
+              "title": "鸡兔同笼",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_107026",
+              "title": "牛吃草问题",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_107027",
+              "title": "植树问题",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_107028",
+              "title": "鸽巢问题",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_107029",
+              "title": "浓度问题",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "math_node_77858",
+          "title": "图形与几何",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "math_node_107030",
+              "title": "观察物体",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_107031",
+              "title": "线与角",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_107032",
+              "title": "三角形与四边形",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_74369",
+              "title": "圆",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_74370",
+              "title": "正方体和长方体",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_74371",
+              "title": "圆柱和圆锥",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_107037",
+              "title": "图形与变换",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_107038",
+              "title": "位置与方向",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "math_node_77859",
+          "title": "统计与概率",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "math_node_77989",
+              "title": "统计",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_77995",
+              "title": "可能性",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "math_node_107039",
+          "title": "单位的认识和换算",
+          "level": 1,
+          "children": []
+        },
+        {
+          "chapter_id": "math_node_107040",
+          "title": "探索规律",
+          "level": 1,
+          "children": []
+        }
+      ]
+    },
+    {
+      "book_id": "math_node_81163",
+      "book_name": "数学竞赛",
+      "grade": null,
+      "volume": null,
+      "chapters": [
+        {
+          "chapter_id": "math_node_81164",
+          "title": "实数",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "math_node_81165",
+              "title": "十进制整数及表示方法",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_81166",
+              "title": "整除性",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_81167",
+              "title": "素数和合数，最大公约数与最小公倍数",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_81168",
+              "title": "奇数和偶数，奇偶性分析",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_81169",
+              "title": "带余除法和利用余数分类",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_81170",
+              "title": "完全平方数",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_81171",
+              "title": "因数分解的表示法，约数个数的计算",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_81172",
+              "title": "有理数的表示法，有理数四则运算的封闭性",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_81173",
+              "title": "整数问题的综合应用",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "math_node_81174",
+          "title": "代数式",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "math_node_81175",
+              "title": "因式分解",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_81176",
+              "title": "综合除法",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_81177",
+              "title": "余式定理",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_81178",
+              "title": "拆项、添项、配方、待定系数法",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_81179",
+              "title": "部分分式",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_81180",
+              "title": "对称式和轮换对称式",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "math_node_81181",
+          "title": "恒等变换",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "math_node_81182",
+              "title": "恒等式，恒等变形",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_81183",
+              "title": "整式、分式、根式的恒等变形",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_81184",
+              "title": "恒等式的证明",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "math_node_81185",
+          "title": "方程",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "math_node_81186",
+              "title": "含字母系数的一元一次、二次方程的解法",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_81187",
+              "title": "一元二次方程根的分布",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_81188",
+              "title": "含绝对值的一元一次、二次方程的解法",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_81189",
+              "title": "一次不定方程",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_81190",
+              "title": "非一次不定方程（组）",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_81191",
+              "title": "高次方程和无理方程",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_81192",
+              "title": "二元二次方程组",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_81193",
+              "title": "列方程（组）解应用题",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "math_node_81194",
+          "title": "不等式",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "math_node_81195",
+              "title": "含字母系数的一元一次不等式的解法",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_81196",
+              "title": "含绝对值的一元一次不等式",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_81197",
+              "title": "一元二次不等式",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_81198",
+              "title": "应用类问题",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "math_node_81199",
+          "title": "函数",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "math_node_81200",
+              "title": "y=|ax+b|,y=|ax2+bx+c|及 y=ax2+bx+c的图像和性质",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_81201",
+              "title": "含字母系数的二次函数",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_81202",
+              "title": "三角函数",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_81203",
+              "title": "整式函数的最值",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_81204",
+              "title": "分式函数的最值",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_81205",
+              "title": "绝对值函数的最值和无理函数的最值",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_81206",
+              "title": "函数实际问题中的最值",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "math_node_81207",
+          "title": "几何",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "math_node_81208",
+              "title": "四种命题及其关系",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_81209",
+              "title": "三角形的不等关系",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_81210",
+              "title": "面积及等积变换",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_81211",
+              "title": "三角形的五心及其性质",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_81212",
+              "title": "四边形",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_81213",
+              "title": "比例与相似",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_81214",
+              "title": "圆的性质",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_81215",
+              "title": "四点共圆",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_81216",
+              "title": "圆幂定理",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_81217",
+              "title": "圆的综合问题",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_81218",
+              "title": "正余弦定理",
+              "level": 2
+            }
+          ]
+        },
+        {
+          "chapter_id": "math_node_81219",
+          "title": "逻辑推理",
+          "level": 1,
+          "children": [
+            {
+              "chapter_id": "math_node_81220",
+              "title": "抽屉原则",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_81221",
+              "title": "加法原理和乘法原理",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_81222",
+              "title": "组合排列问题",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_81223",
+              "title": "容斥原理",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_81224",
+              "title": "逻辑推理问题，反证法",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_81225",
+              "title": "简单的极端原理",
+              "level": 2
+            },
+            {
+              "chapter_id": "math_node_81226",
+              "title": "简单的枚举法",
+              "level": 2
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

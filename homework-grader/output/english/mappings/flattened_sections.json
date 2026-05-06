@@ -1,0 +1,1836 @@
+[
+  {
+    "chapter_id": "english_node_30111",
+    "book_id": "english_node_30108",
+    "section_title": "名词的数",
+    "full_path_title": "名词 / 名词的数",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30113",
+    "book_id": "english_node_30108",
+    "section_title": "名词所有格",
+    "full_path_title": "名词 / 名词所有格",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30114",
+    "book_id": "english_node_30108",
+    "section_title": "集合名词",
+    "full_path_title": "名词 / 集合名词",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_69941",
+    "book_id": "english_node_30108",
+    "section_title": "专有名词",
+    "full_path_title": "名词 / 专有名词",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30112",
+    "book_id": "english_node_30108",
+    "section_title": "名词作主宾表补定",
+    "full_path_title": "名词 / 名词作主宾表补定",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30110",
+    "book_id": "english_node_30108",
+    "section_title": "名词",
+    "full_path_title": "名词",
+    "level": 1
+  },
+  {
+    "chapter_id": "english_node_30119",
+    "book_id": "english_node_30108",
+    "section_title": "及物动词和不及物动词",
+    "full_path_title": "动词 / 及物动词和不及物动词",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30116",
+    "book_id": "english_node_30108",
+    "section_title": "系动词",
+    "full_path_title": "动词 / 系动词",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30118",
+    "book_id": "english_node_30108",
+    "section_title": "助动词",
+    "full_path_title": "动词 / 助动词",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30117",
+    "book_id": "english_node_30108",
+    "section_title": "情态动词",
+    "full_path_title": "动词 / 情态动词",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70026",
+    "book_id": "english_node_30108",
+    "section_title": "使役动词",
+    "full_path_title": "动词 / 使役动词",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30115",
+    "book_id": "english_node_30108",
+    "section_title": "动词",
+    "full_path_title": "动词",
+    "level": 1
+  },
+  {
+    "chapter_id": "english_node_30189",
+    "book_id": "english_node_30108",
+    "section_title": "形容词的用法",
+    "full_path_title": "形容词 / 形容词的用法",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_86496",
+    "book_id": "english_node_30108",
+    "section_title": "形容词的位置",
+    "full_path_title": "形容词 / 形容词的位置",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30176",
+    "book_id": "english_node_30108",
+    "section_title": "形容词原级",
+    "full_path_title": "形容词 / 形容词原级",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30175",
+    "book_id": "english_node_30108",
+    "section_title": "形容词比较级",
+    "full_path_title": "形容词 / 形容词比较级",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70116",
+    "book_id": "english_node_30108",
+    "section_title": "形容词的最高级",
+    "full_path_title": "形容词 / 形容词的最高级",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30188",
+    "book_id": "english_node_30108",
+    "section_title": "多个形容词的排序",
+    "full_path_title": "形容词 / 多个形容词的排序",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30183",
+    "book_id": "english_node_30108",
+    "section_title": "形容词",
+    "full_path_title": "形容词",
+    "level": 1
+  },
+  {
+    "chapter_id": "english_node_70121",
+    "book_id": "english_node_30108",
+    "section_title": "副词的分类",
+    "full_path_title": "副词 / 副词的分类",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70123",
+    "book_id": "english_node_30108",
+    "section_title": "副词的位置",
+    "full_path_title": "副词 / 副词的位置",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70126",
+    "book_id": "english_node_30108",
+    "section_title": "副词的用法",
+    "full_path_title": "副词 / 副词的用法",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30180",
+    "book_id": "english_node_30108",
+    "section_title": "副词原级",
+    "full_path_title": "副词 / 副词原级",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30181",
+    "book_id": "english_node_30108",
+    "section_title": "副词的比较级",
+    "full_path_title": "副词 / 副词的比较级",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30182",
+    "book_id": "english_node_30108",
+    "section_title": "副词的最高级",
+    "full_path_title": "副词 / 副词的最高级",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30169",
+    "book_id": "english_node_30108",
+    "section_title": "副词",
+    "full_path_title": "副词",
+    "level": 1
+  },
+  {
+    "chapter_id": "english_node_30150",
+    "book_id": "english_node_30108",
+    "section_title": "人称代词",
+    "full_path_title": "代词 / 人称代词",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30154",
+    "book_id": "english_node_30108",
+    "section_title": "物主代词",
+    "full_path_title": "代词 / 物主代词",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30157",
+    "book_id": "english_node_30108",
+    "section_title": "反身代词",
+    "full_path_title": "代词 / 反身代词",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30158",
+    "book_id": "english_node_30108",
+    "section_title": "指示代词",
+    "full_path_title": "代词 / 指示代词",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_86512",
+    "book_id": "english_node_30108",
+    "section_title": "不定代词",
+    "full_path_title": "代词 / 不定代词",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_86513",
+    "book_id": "english_node_30108",
+    "section_title": "疑问代词",
+    "full_path_title": "代词 / 疑问代词",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30162",
+    "book_id": "english_node_30108",
+    "section_title": "相互代词",
+    "full_path_title": "代词 / 相互代词",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30163",
+    "book_id": "english_node_30108",
+    "section_title": "it的特殊用法",
+    "full_path_title": "代词 / it的特殊用法",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30149",
+    "book_id": "english_node_30108",
+    "section_title": "代词",
+    "full_path_title": "代词",
+    "level": 1
+  },
+  {
+    "chapter_id": "english_node_30199",
+    "book_id": "english_node_30108",
+    "section_title": "基数词",
+    "full_path_title": "数词 / 基数词",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30200",
+    "book_id": "english_node_30108",
+    "section_title": "序数词",
+    "full_path_title": "数词 / 序数词",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30204",
+    "book_id": "english_node_30108",
+    "section_title": "数字运算",
+    "full_path_title": "数词 / 数字运算",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30198",
+    "book_id": "english_node_30108",
+    "section_title": "数词",
+    "full_path_title": "数词",
+    "level": 1
+  },
+  {
+    "chapter_id": "english_node_53917",
+    "book_id": "english_node_30108",
+    "section_title": "介词用法",
+    "full_path_title": "介词 / 介词用法",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30191",
+    "book_id": "english_node_30108",
+    "section_title": "时间介词",
+    "full_path_title": "介词 / 时间介词",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30192",
+    "book_id": "english_node_30108",
+    "section_title": "地点方位介词",
+    "full_path_title": "介词 / 地点方位介词",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30193",
+    "book_id": "english_node_30108",
+    "section_title": "表示工具，手段或材料的介词",
+    "full_path_title": "介词 / 表示工具，手段或材料的介词",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30194",
+    "book_id": "english_node_30108",
+    "section_title": "表示伴随的介词",
+    "full_path_title": "介词 / 表示伴随的介词",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30195",
+    "book_id": "english_node_30108",
+    "section_title": "表示原因、目的、让步或替代的介词",
+    "full_path_title": "介词 / 表示原因、目的、让步或替代的介词",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30196",
+    "book_id": "english_node_30108",
+    "section_title": "表示“除……以外”",
+    "full_path_title": "介词 / 表示“除……以外”",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30197",
+    "book_id": "english_node_30108",
+    "section_title": "with复合宾语结构",
+    "full_path_title": "介词 / with复合宾语结构",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_53918",
+    "book_id": "english_node_30108",
+    "section_title": "其他介词",
+    "full_path_title": "介词 / 其他介词",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30190",
+    "book_id": "english_node_30108",
+    "section_title": "介词",
+    "full_path_title": "介词",
+    "level": 1
+  },
+  {
+    "chapter_id": "english_node_65957",
+    "book_id": "english_node_30108",
+    "section_title": "并列连词",
+    "full_path_title": "连词 / 并列连词",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_86518",
+    "book_id": "english_node_30108",
+    "section_title": "从属连词",
+    "full_path_title": "连词 / 从属连词",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_86517",
+    "book_id": "english_node_30108",
+    "section_title": "连词",
+    "full_path_title": "连词",
+    "level": 1
+  },
+  {
+    "chapter_id": "english_node_30208",
+    "book_id": "english_node_30108",
+    "section_title": "不定冠词",
+    "full_path_title": "冠词 / 不定冠词",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30209",
+    "book_id": "english_node_30108",
+    "section_title": "定冠词",
+    "full_path_title": "冠词 / 定冠词",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30210",
+    "book_id": "english_node_30108",
+    "section_title": "零冠词",
+    "full_path_title": "冠词 / 零冠词",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30207",
+    "book_id": "english_node_30108",
+    "section_title": "冠词",
+    "full_path_title": "冠词",
+    "level": 1
+  },
+  {
+    "chapter_id": "english_node_86521",
+    "book_id": "english_node_30108",
+    "section_title": "表示惊奇",
+    "full_path_title": "感叹词 / 表示惊奇",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_86522",
+    "book_id": "english_node_30108",
+    "section_title": "表示赞赏",
+    "full_path_title": "感叹词 / 表示赞赏",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_86523",
+    "book_id": "english_node_30108",
+    "section_title": "表示劝告",
+    "full_path_title": "感叹词 / 表示劝告",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_86524",
+    "book_id": "english_node_30108",
+    "section_title": "表示惊醒",
+    "full_path_title": "感叹词 / 表示惊醒",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_86525",
+    "book_id": "english_node_30108",
+    "section_title": "表示欢呼",
+    "full_path_title": "感叹词 / 表示欢呼",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_86526",
+    "book_id": "english_node_30108",
+    "section_title": "表示痛苦",
+    "full_path_title": "感叹词 / 表示痛苦",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_86527",
+    "book_id": "english_node_30108",
+    "section_title": "表示打招呼",
+    "full_path_title": "感叹词 / 表示打招呼",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_86476",
+    "book_id": "english_node_30108",
+    "section_title": "感叹词",
+    "full_path_title": "感叹词",
+    "level": 1
+  },
+  {
+    "chapter_id": "english_node_70083",
+    "book_id": "english_node_30108",
+    "section_title": "主语",
+    "full_path_title": "句子成分 / 主语",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70084",
+    "book_id": "english_node_30108",
+    "section_title": "谓语",
+    "full_path_title": "句子成分 / 谓语",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70085",
+    "book_id": "english_node_30108",
+    "section_title": "表语",
+    "full_path_title": "句子成分 / 表语",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70086",
+    "book_id": "english_node_30108",
+    "section_title": "宾语",
+    "full_path_title": "句子成分 / 宾语",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30261",
+    "book_id": "english_node_30108",
+    "section_title": "宾补",
+    "full_path_title": "句子成分 / 宾补",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70087",
+    "book_id": "english_node_30108",
+    "section_title": "定语",
+    "full_path_title": "句子成分 / 定语",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70088",
+    "book_id": "english_node_30108",
+    "section_title": "状语",
+    "full_path_title": "句子成分 / 状语",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70082",
+    "book_id": "english_node_30108",
+    "section_title": "句子成分",
+    "full_path_title": "句子成分",
+    "level": 1
+  },
+  {
+    "chapter_id": "english_node_30243",
+    "book_id": "english_node_30108",
+    "section_title": "陈述句",
+    "full_path_title": "句子的种类 / 陈述句",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30238",
+    "book_id": "english_node_30108",
+    "section_title": "疑问句",
+    "full_path_title": "句子的种类 / 疑问句",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30244",
+    "book_id": "english_node_30108",
+    "section_title": "祈使句",
+    "full_path_title": "句子的种类 / 祈使句",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30247",
+    "book_id": "english_node_30108",
+    "section_title": "感叹句",
+    "full_path_title": "句子的种类 / 感叹句",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30301",
+    "book_id": "english_node_30108",
+    "section_title": "特殊句式",
+    "full_path_title": "句子的种类 / 特殊句式",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_86477",
+    "book_id": "english_node_30108",
+    "section_title": "句子的种类",
+    "full_path_title": "句子的种类",
+    "level": 1
+  },
+  {
+    "chapter_id": "english_node_30260",
+    "book_id": "english_node_30108",
+    "section_title": "主 + 谓",
+    "full_path_title": "基本句型 / 主 + 谓",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30256",
+    "book_id": "english_node_30108",
+    "section_title": "主 + 系 + 表",
+    "full_path_title": "基本句型 / 主 + 系 + 表",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30259",
+    "book_id": "english_node_30108",
+    "section_title": "主 + 谓 + 宾",
+    "full_path_title": "基本句型 / 主 + 谓 + 宾",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30258",
+    "book_id": "english_node_30108",
+    "section_title": "主 + 谓 + 宾 + 宾",
+    "full_path_title": "基本句型 / 主 + 谓 + 宾 + 宾",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30257",
+    "book_id": "english_node_30108",
+    "section_title": "主 + 谓 + 宾 + 宾补",
+    "full_path_title": "基本句型 / 主 + 谓 + 宾 + 宾补",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_86528",
+    "book_id": "english_node_30108",
+    "section_title": "存现句/There be 句型",
+    "full_path_title": "基本句型 / 存现句/There be 句型",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30255",
+    "book_id": "english_node_30108",
+    "section_title": "基本句型",
+    "full_path_title": "基本句型",
+    "level": 1
+  },
+  {
+    "chapter_id": "english_node_30226",
+    "book_id": "english_node_30108",
+    "section_title": "一般现在时",
+    "full_path_title": "谓语动词的时态 / 一般现在时",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30228",
+    "book_id": "english_node_30108",
+    "section_title": "一般过去时",
+    "full_path_title": "谓语动词的时态 / 一般过去时",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30230",
+    "book_id": "english_node_30108",
+    "section_title": "一般将来时",
+    "full_path_title": "谓语动词的时态 / 一般将来时",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30227",
+    "book_id": "english_node_30108",
+    "section_title": "现在进行时",
+    "full_path_title": "谓语动词的时态 / 现在进行时",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30229",
+    "book_id": "english_node_30108",
+    "section_title": "过去进行时",
+    "full_path_title": "谓语动词的时态 / 过去进行时",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30232",
+    "book_id": "english_node_30108",
+    "section_title": "现在完成时",
+    "full_path_title": "谓语动词的时态 / 现在完成时",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30233",
+    "book_id": "english_node_30108",
+    "section_title": "过去完成时",
+    "full_path_title": "谓语动词的时态 / 过去完成时",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30231",
+    "book_id": "english_node_30108",
+    "section_title": "过去将来时",
+    "full_path_title": "谓语动词的时态 / 过去将来时",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_69919",
+    "book_id": "english_node_30108",
+    "section_title": "将来进行时",
+    "full_path_title": "谓语动词的时态 / 将来进行时",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_69920",
+    "book_id": "english_node_30108",
+    "section_title": "将来完成时",
+    "full_path_title": "谓语动词的时态 / 将来完成时",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30234",
+    "book_id": "english_node_30108",
+    "section_title": "现在完成进行时",
+    "full_path_title": "谓语动词的时态 / 现在完成进行时",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30235",
+    "book_id": "english_node_30108",
+    "section_title": "动词过去分词的变化规则",
+    "full_path_title": "谓语动词的时态 / 动词过去分词的变化规则",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_69921",
+    "book_id": "english_node_30108",
+    "section_title": "主将从现",
+    "full_path_title": "谓语动词的时态 / 主将从现",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_86529",
+    "book_id": "english_node_30108",
+    "section_title": "时态辨析",
+    "full_path_title": "谓语动词的时态 / 时态辨析",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_69874",
+    "book_id": "english_node_30108",
+    "section_title": "谓语动词的时态",
+    "full_path_title": "谓语动词的时态",
+    "level": 1
+  },
+  {
+    "chapter_id": "english_node_30215",
+    "book_id": "english_node_30108",
+    "section_title": "一般现在时的被动语态",
+    "full_path_title": "被动语态 / 一般现在时的被动语态",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30216",
+    "book_id": "english_node_30108",
+    "section_title": "一般过去时的被动语态",
+    "full_path_title": "被动语态 / 一般过去时的被动语态",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30217",
+    "book_id": "english_node_30108",
+    "section_title": "一般将来时的被动语态",
+    "full_path_title": "被动语态 / 一般将来时的被动语态",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30218",
+    "book_id": "english_node_30108",
+    "section_title": "过去将来时的被动语态",
+    "full_path_title": "被动语态 / 过去将来时的被动语态",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30219",
+    "book_id": "english_node_30108",
+    "section_title": "现在进行时的被动语态",
+    "full_path_title": "被动语态 / 现在进行时的被动语态",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30220",
+    "book_id": "english_node_30108",
+    "section_title": "过去进行时的被动语态",
+    "full_path_title": "被动语态 / 过去进行时的被动语态",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30221",
+    "book_id": "english_node_30108",
+    "section_title": "现在完成时的被动语态",
+    "full_path_title": "被动语态 / 现在完成时的被动语态",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30222",
+    "book_id": "english_node_30108",
+    "section_title": "含情态动词的被动语态",
+    "full_path_title": "被动语态 / 含情态动词的被动语态",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_69924",
+    "book_id": "english_node_30108",
+    "section_title": "主动表被动",
+    "full_path_title": "被动语态 / 主动表被动",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_69925",
+    "book_id": "english_node_30108",
+    "section_title": "无被动语态情况",
+    "full_path_title": "被动语态 / 无被动语态情况",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_86534",
+    "book_id": "english_node_30108",
+    "section_title": "主动语态变被动语态",
+    "full_path_title": "被动语态 / 主动语态变被动语态",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30214",
+    "book_id": "english_node_30108",
+    "section_title": "被动语态",
+    "full_path_title": "被动语态",
+    "level": 1
+  },
+  {
+    "chapter_id": "english_node_30121",
+    "book_id": "english_node_30108",
+    "section_title": "动词不定式",
+    "full_path_title": "动词的非谓语形式 / 动词不定式",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30129",
+    "book_id": "english_node_30108",
+    "section_title": "动名词",
+    "full_path_title": "动词的非谓语形式 / 动名词",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30134",
+    "book_id": "english_node_30108",
+    "section_title": "现在分词",
+    "full_path_title": "动词的非谓语形式 / 现在分词",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70196",
+    "book_id": "english_node_30108",
+    "section_title": "过去分词",
+    "full_path_title": "动词的非谓语形式 / 过去分词",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_86537",
+    "book_id": "english_node_30108",
+    "section_title": "非谓语动词独立主格结构",
+    "full_path_title": "动词的非谓语形式 / 非谓语动词独立主格结构",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30120",
+    "book_id": "english_node_30108",
+    "section_title": "动词的非谓语形式",
+    "full_path_title": "动词的非谓语形式",
+    "level": 1
+  },
+  {
+    "chapter_id": "english_node_30293",
+    "book_id": "english_node_30108",
+    "section_title": "含and并列复合句",
+    "full_path_title": "并列复合句 / 含and并列复合句",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30294",
+    "book_id": "english_node_30108",
+    "section_title": "含but并列复合句",
+    "full_path_title": "并列复合句 / 含but并列复合句",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30295",
+    "book_id": "english_node_30108",
+    "section_title": "含so并列复合句",
+    "full_path_title": "并列复合句 / 含so并列复合句",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30296",
+    "book_id": "english_node_30108",
+    "section_title": "含or并列复合句",
+    "full_path_title": "并列复合句 / 含or并列复合句",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30292",
+    "book_id": "english_node_30108",
+    "section_title": "并列复合句",
+    "full_path_title": "并列复合句",
+    "level": 1
+  },
+  {
+    "chapter_id": "english_node_30272",
+    "book_id": "english_node_30108",
+    "section_title": "宾语从句",
+    "full_path_title": "主从复合句 / 宾语从句",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30282",
+    "book_id": "english_node_30108",
+    "section_title": "状语从句",
+    "full_path_title": "主从复合句 / 状语从句",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30276",
+    "book_id": "english_node_30108",
+    "section_title": "定语从句",
+    "full_path_title": "主从复合句 / 定语从句",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70107",
+    "book_id": "english_node_30108",
+    "section_title": "主语从句",
+    "full_path_title": "主从复合句 / 主语从句",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70108",
+    "book_id": "english_node_30108",
+    "section_title": "表语从句",
+    "full_path_title": "主从复合句 / 表语从句",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70109",
+    "book_id": "english_node_30108",
+    "section_title": "同位语从句",
+    "full_path_title": "主从复合句 / 同位语从句",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_86478",
+    "book_id": "english_node_30108",
+    "section_title": "主从复合句",
+    "full_path_title": "主从复合句",
+    "level": 1
+  },
+  {
+    "chapter_id": "english_node_30310",
+    "book_id": "english_node_30108",
+    "section_title": "就近原则",
+    "full_path_title": "主谓一致 / 就近原则",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30311",
+    "book_id": "english_node_30108",
+    "section_title": "就远原则",
+    "full_path_title": "主谓一致 / 就远原则",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30312",
+    "book_id": "english_node_30108",
+    "section_title": "意义一致",
+    "full_path_title": "主谓一致 / 意义一致",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30313",
+    "book_id": "english_node_30108",
+    "section_title": "语法一致",
+    "full_path_title": "主谓一致 / 语法一致",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30309",
+    "book_id": "english_node_30108",
+    "section_title": "主谓一致",
+    "full_path_title": "主谓一致",
+    "level": 1
+  },
+  {
+    "chapter_id": "english_node_70437",
+    "book_id": "english_node_30108",
+    "section_title": "在非真实条件句中的应用",
+    "full_path_title": "虚拟语气 / 在非真实条件句中的应用",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70438",
+    "book_id": "english_node_30108",
+    "section_title": "虚拟语气在宾语从句中的应用",
+    "full_path_title": "虚拟语气 / 虚拟语气在宾语从句中的应用",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70439",
+    "book_id": "english_node_30108",
+    "section_title": "虚拟语气在表语从句中的应用",
+    "full_path_title": "虚拟语气 / 虚拟语气在表语从句中的应用",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70440",
+    "book_id": "english_node_30108",
+    "section_title": "虚拟语气在定语从句中的应用",
+    "full_path_title": "虚拟语气 / 虚拟语气在定语从句中的应用",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70441",
+    "book_id": "english_node_30108",
+    "section_title": "虚拟语气在状语从句中的应用",
+    "full_path_title": "虚拟语气 / 虚拟语气在状语从句中的应用",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70442",
+    "book_id": "english_node_30108",
+    "section_title": "虚拟语气的其他用法",
+    "full_path_title": "虚拟语气 / 虚拟语气的其他用法",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_53667",
+    "book_id": "english_node_30108",
+    "section_title": "虚拟语气",
+    "full_path_title": "虚拟语气",
+    "level": 1
+  },
+  {
+    "chapter_id": "english_node_30108",
+    "book_id": "english_node_30108",
+    "section_title": "语法",
+    "full_path_title": "语法",
+    "level": 0
+  },
+  {
+    "chapter_id": "english_node_53908",
+    "book_id": "english_node_30109",
+    "section_title": "名词辨析",
+    "full_path_title": "词汇辨析 / 名词辨析",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70068",
+    "book_id": "english_node_30109",
+    "section_title": "代词辨析",
+    "full_path_title": "词汇辨析 / 代词辨析",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70069",
+    "book_id": "english_node_30109",
+    "section_title": "介词辨析",
+    "full_path_title": "词汇辨析 / 介词辨析",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_53911",
+    "book_id": "english_node_30109",
+    "section_title": "形容词辨析",
+    "full_path_title": "词汇辨析 / 形容词辨析",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70070",
+    "book_id": "english_node_30109",
+    "section_title": "副词辨析",
+    "full_path_title": "词汇辨析 / 副词辨析",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_53909",
+    "book_id": "english_node_30109",
+    "section_title": "动词辨析",
+    "full_path_title": "词汇辨析 / 动词辨析",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70072",
+    "book_id": "english_node_30109",
+    "section_title": "并列连词辨析",
+    "full_path_title": "词汇辨析 / 并列连词辨析",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70073",
+    "book_id": "english_node_30109",
+    "section_title": "从属连词辨析",
+    "full_path_title": "词汇辨析 / 从属连词辨析",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30148",
+    "book_id": "english_node_30109",
+    "section_title": "现在分词和过去分词辨析",
+    "full_path_title": "词汇辨析 / 现在分词和过去分词辨析",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70067",
+    "book_id": "english_node_30109",
+    "section_title": "词汇辨析",
+    "full_path_title": "词汇辨析",
+    "level": 1
+  },
+  {
+    "chapter_id": "english_node_53913",
+    "book_id": "english_node_30109",
+    "section_title": "动词短语",
+    "full_path_title": "短语 / 动词短语",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_53914",
+    "book_id": "english_node_30109",
+    "section_title": "介词短语",
+    "full_path_title": "短语 / 介词短语",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_53915",
+    "book_id": "english_node_30109",
+    "section_title": "形容词短语",
+    "full_path_title": "短语 / 形容词短语",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_53916",
+    "book_id": "english_node_30109",
+    "section_title": "副词短语",
+    "full_path_title": "短语 / 副词短语",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_104955",
+    "book_id": "english_node_30109",
+    "section_title": "名词短语",
+    "full_path_title": "短语 / 名词短语",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_53912",
+    "book_id": "english_node_30109",
+    "section_title": "短语",
+    "full_path_title": "短语",
+    "level": 1
+  },
+  {
+    "chapter_id": "english_node_30307",
+    "book_id": "english_node_30109",
+    "section_title": "固定搭配/句型",
+    "full_path_title": "固定搭配/句型",
+    "level": 1
+  },
+  {
+    "chapter_id": "english_node_70074",
+    "book_id": "english_node_30109",
+    "section_title": "派生",
+    "full_path_title": "构词法 / 派生",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70075",
+    "book_id": "english_node_30109",
+    "section_title": "转化",
+    "full_path_title": "构词法 / 转化",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70076",
+    "book_id": "english_node_30109",
+    "section_title": "合成",
+    "full_path_title": "构词法 / 合成",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70077",
+    "book_id": "english_node_30109",
+    "section_title": "缩写/简写",
+    "full_path_title": "构词法 / 缩写/简写",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30212",
+    "book_id": "english_node_30109",
+    "section_title": "构词法",
+    "full_path_title": "构词法",
+    "level": 1
+  },
+  {
+    "chapter_id": "english_node_30109",
+    "book_id": "english_node_30109",
+    "section_title": "词汇",
+    "full_path_title": "词汇",
+    "level": 0
+  },
+  {
+    "chapter_id": "english_node_65951",
+    "book_id": "english_node_47728",
+    "section_title": "字母",
+    "full_path_title": "基本读音 / 字母",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_69186",
+    "book_id": "english_node_47728",
+    "section_title": "元音字母的发音",
+    "full_path_title": "基本读音 / 元音字母的发音",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_69187",
+    "book_id": "english_node_47728",
+    "section_title": "辅音字母的发音",
+    "full_path_title": "基本读音 / 辅音字母的发音",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_69188",
+    "book_id": "english_node_47728",
+    "section_title": "元音字母组合的发音",
+    "full_path_title": "基本读音 / 元音字母组合的发音",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_69189",
+    "book_id": "english_node_47728",
+    "section_title": "辅音字母组合的发音",
+    "full_path_title": "基本读音 / 辅音字母组合的发音",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_69190",
+    "book_id": "english_node_47728",
+    "section_title": "其他字母组合发音",
+    "full_path_title": "基本读音 / 其他字母组合发音",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70061",
+    "book_id": "english_node_47728",
+    "section_title": "失去爆破",
+    "full_path_title": "基本读音 / 失去爆破",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_86471",
+    "book_id": "english_node_47728",
+    "section_title": "基本读音",
+    "full_path_title": "基本读音",
+    "level": 1
+  },
+  {
+    "chapter_id": "english_node_86473",
+    "book_id": "english_node_47728",
+    "section_title": "单词重音",
+    "full_path_title": "重音 / 单词重音",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70059",
+    "book_id": "english_node_47728",
+    "section_title": "句子重读",
+    "full_path_title": "重音 / 句子重读",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_86472",
+    "book_id": "english_node_47728",
+    "section_title": "重音",
+    "full_path_title": "重音",
+    "level": 1
+  },
+  {
+    "chapter_id": "english_node_70060",
+    "book_id": "english_node_47728",
+    "section_title": "连读",
+    "full_path_title": "意群 / 连读",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70062",
+    "book_id": "english_node_47728",
+    "section_title": "强读和弱读",
+    "full_path_title": "意群 / 强读和弱读",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_86474",
+    "book_id": "english_node_47728",
+    "section_title": "意群",
+    "full_path_title": "意群",
+    "level": 1
+  },
+  {
+    "chapter_id": "english_node_70064",
+    "book_id": "english_node_47728",
+    "section_title": "升调",
+    "full_path_title": "语音与节奏 / 升调",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70065",
+    "book_id": "english_node_47728",
+    "section_title": "降调",
+    "full_path_title": "语音与节奏 / 降调",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_86475",
+    "book_id": "english_node_47728",
+    "section_title": "节奏",
+    "full_path_title": "语音与节奏 / 节奏",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70063",
+    "book_id": "english_node_47728",
+    "section_title": "同化",
+    "full_path_title": "语音与节奏 / 同化",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_69191",
+    "book_id": "english_node_47728",
+    "section_title": "语音与节奏",
+    "full_path_title": "语音与节奏",
+    "level": 1
+  },
+  {
+    "chapter_id": "english_node_69873",
+    "book_id": "english_node_47728",
+    "section_title": "单词的读音",
+    "full_path_title": "单词的读音",
+    "level": 1
+  },
+  {
+    "chapter_id": "english_node_47728",
+    "book_id": "english_node_47728",
+    "section_title": "语音",
+    "full_path_title": "语音",
+    "level": 0
+  },
+  {
+    "chapter_id": "english_node_30315",
+    "book_id": "english_node_70339",
+    "section_title": "个人情况",
+    "full_path_title": "人与自我 / 个人情况",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30347",
+    "book_id": "english_node_70339",
+    "section_title": "个人兴趣",
+    "full_path_title": "人与自我 / 个人兴趣",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30321",
+    "book_id": "english_node_70339",
+    "section_title": "家庭、朋友与周围的人",
+    "full_path_title": "人与自我 / 家庭、朋友与周围的人",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30325",
+    "book_id": "english_node_70339",
+    "section_title": "居住环境",
+    "full_path_title": "人与自我 / 居住环境",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30329",
+    "book_id": "english_node_70339",
+    "section_title": "日常活动",
+    "full_path_title": "人与自我 / 日常活动",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30366",
+    "book_id": "english_node_70339",
+    "section_title": "节假日活动",
+    "full_path_title": "人与自我 / 节假日活动",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30339",
+    "book_id": "english_node_70339",
+    "section_title": "学校",
+    "full_path_title": "人与自我 / 学校",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_80942",
+    "book_id": "english_node_70339",
+    "section_title": "学校活动",
+    "full_path_title": "人与自我 / 学校活动",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30370",
+    "book_id": "english_node_70339",
+    "section_title": "购物",
+    "full_path_title": "人与自我 / 购物",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30374",
+    "book_id": "english_node_70339",
+    "section_title": "饮食",
+    "full_path_title": "人与自我 / 饮食",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30380",
+    "book_id": "english_node_70339",
+    "section_title": "健康",
+    "full_path_title": "人与自我 / 健康",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70322",
+    "book_id": "english_node_70339",
+    "section_title": "安全与救护",
+    "full_path_title": "人与自我 / 安全与救护",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30363",
+    "book_id": "english_node_70339",
+    "section_title": "计划与愿望",
+    "full_path_title": "人与自我 / 计划与愿望",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30355",
+    "book_id": "english_node_70339",
+    "section_title": "感情与情绪",
+    "full_path_title": "人与自我 / 感情与情绪",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70326",
+    "book_id": "english_node_70339",
+    "section_title": "守则与制度",
+    "full_path_title": "人与自我 / 守则与制度",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30412",
+    "book_id": "english_node_70339",
+    "section_title": "学习/语言",
+    "full_path_title": "人与自我 / 学习/语言",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70338",
+    "book_id": "english_node_70339",
+    "section_title": "方法与哲理",
+    "full_path_title": "人与自我 / 方法与哲理",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30314",
+    "book_id": "english_node_70339",
+    "section_title": "人与自我",
+    "full_path_title": "人与自我",
+    "level": 1
+  },
+  {
+    "chapter_id": "english_node_30359",
+    "book_id": "english_node_70339",
+    "section_title": "人际交往",
+    "full_path_title": "人与社会 / 人际交往",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70335",
+    "book_id": "english_node_70339",
+    "section_title": "社会服务",
+    "full_path_title": "人与社会 / 社会服务",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30457",
+    "book_id": "english_node_70339",
+    "section_title": "文学",
+    "full_path_title": "人与社会 / 文学",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_80932",
+    "book_id": "english_node_70339",
+    "section_title": "艺术",
+    "full_path_title": "人与社会 / 艺术",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30395",
+    "book_id": "english_node_70339",
+    "section_title": "体育",
+    "full_path_title": "人与社会 / 体育",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30444",
+    "book_id": "english_node_70339",
+    "section_title": "历史",
+    "full_path_title": "人与社会 / 历史",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30449",
+    "book_id": "english_node_70339",
+    "section_title": "社会",
+    "full_path_title": "人与社会 / 社会",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_80937",
+    "book_id": "english_node_70339",
+    "section_title": "文化",
+    "full_path_title": "人与社会 / 文化",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_80938",
+    "book_id": "english_node_70339",
+    "section_title": "节日",
+    "full_path_title": "人与社会 / 节日",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70418",
+    "book_id": "english_node_70339",
+    "section_title": "著名人物",
+    "full_path_title": "人与社会 / 著名人物",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_80939",
+    "book_id": "english_node_70339",
+    "section_title": "通讯与媒体",
+    "full_path_title": "人与社会 / 通讯与媒体",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30403",
+    "book_id": "english_node_70339",
+    "section_title": "旅游",
+    "full_path_title": "人与社会 / 旅游",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_80940",
+    "book_id": "english_node_70339",
+    "section_title": "交通",
+    "full_path_title": "人与社会 / 交通",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30431",
+    "book_id": "english_node_70339",
+    "section_title": "科普知识与现代技术",
+    "full_path_title": "人与社会 / 科普知识与现代技术",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70336",
+    "book_id": "english_node_70339",
+    "section_title": "时代变迁",
+    "full_path_title": "人与社会 / 时代变迁",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30427",
+    "book_id": "english_node_70339",
+    "section_title": "世界",
+    "full_path_title": "人与社会 / 世界",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_80928",
+    "book_id": "english_node_70339",
+    "section_title": "人与社会",
+    "full_path_title": "人与社会",
+    "level": 1
+  },
+  {
+    "chapter_id": "english_node_30418",
+    "book_id": "english_node_70339",
+    "section_title": "自然",
+    "full_path_title": "人与自然 / 自然",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_80948",
+    "book_id": "english_node_70339",
+    "section_title": "环境",
+    "full_path_title": "人与自然 / 环境",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_30390",
+    "book_id": "english_node_70339",
+    "section_title": "天气",
+    "full_path_title": "人与自然 / 天气",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_86469",
+    "book_id": "english_node_70339",
+    "section_title": "宇宙",
+    "full_path_title": "人与自然 / 宇宙",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_80943",
+    "book_id": "english_node_70339",
+    "section_title": "动物与植物",
+    "full_path_title": "人与自然 / 动物与植物",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_80941",
+    "book_id": "english_node_70339",
+    "section_title": "人与自然",
+    "full_path_title": "人与自然",
+    "level": 1
+  },
+  {
+    "chapter_id": "english_node_70339",
+    "book_id": "english_node_70339",
+    "section_title": "主题",
+    "full_path_title": "主题",
+    "level": 0
+  },
+  {
+    "chapter_id": "english_node_70341",
+    "book_id": "english_node_86455",
+    "section_title": "记叙文",
+    "full_path_title": "语篇类型 / 记叙文",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70342",
+    "book_id": "english_node_86455",
+    "section_title": "说明文",
+    "full_path_title": "语篇类型 / 说明文",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70343",
+    "book_id": "english_node_86455",
+    "section_title": "议论文",
+    "full_path_title": "语篇类型 / 议论文",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70344",
+    "book_id": "english_node_86455",
+    "section_title": "应用文",
+    "full_path_title": "语篇类型 / 应用文",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70345",
+    "book_id": "english_node_86455",
+    "section_title": "诗歌/小说",
+    "full_path_title": "语篇类型 / 诗歌/小说",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70346",
+    "book_id": "english_node_86455",
+    "section_title": "新闻报道",
+    "full_path_title": "语篇类型 / 新闻报道",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70347",
+    "book_id": "english_node_86455",
+    "section_title": "其他语篇",
+    "full_path_title": "语篇类型 / 其他语篇",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_86595",
+    "book_id": "english_node_86455",
+    "section_title": "新媒体语篇",
+    "full_path_title": "语篇类型 / 新媒体语篇",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70340",
+    "book_id": "english_node_86455",
+    "section_title": "语篇类型",
+    "full_path_title": "语篇类型",
+    "level": 1
+  },
+  {
+    "chapter_id": "english_node_70349",
+    "book_id": "english_node_86455",
+    "section_title": "细节理解",
+    "full_path_title": "阅读技能 / 细节理解",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70350",
+    "book_id": "english_node_86455",
+    "section_title": "主旨大意",
+    "full_path_title": "阅读技能 / 主旨大意",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70351",
+    "book_id": "english_node_86455",
+    "section_title": "推理判断",
+    "full_path_title": "阅读技能 / 推理判断",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70352",
+    "book_id": "english_node_86455",
+    "section_title": "词句猜测",
+    "full_path_title": "阅读技能 / 词句猜测",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70353",
+    "book_id": "english_node_86455",
+    "section_title": "观点态度",
+    "full_path_title": "阅读技能 / 观点态度",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70354",
+    "book_id": "english_node_86455",
+    "section_title": "最佳标题",
+    "full_path_title": "阅读技能 / 最佳标题",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70355",
+    "book_id": "english_node_86455",
+    "section_title": "篇章结构",
+    "full_path_title": "阅读技能 / 篇章结构",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70348",
+    "book_id": "english_node_86455",
+    "section_title": "阅读技能",
+    "full_path_title": "阅读技能",
+    "level": 1
+  },
+  {
+    "chapter_id": "english_node_86455",
+    "book_id": "english_node_86455",
+    "section_title": "语篇",
+    "full_path_title": "语篇",
+    "level": 0
+  },
+  {
+    "chapter_id": "english_node_53919",
+    "book_id": "english_node_53919",
+    "section_title": "其他",
+    "full_path_title": "其他",
+    "level": 0
+  },
+  {
+    "chapter_id": "english_node_70110",
+    "book_id": "english_node_86456",
+    "section_title": "常识和习语",
+    "full_path_title": "常识和习语",
+    "level": 1
+  },
+  {
+    "chapter_id": "english_node_86457",
+    "book_id": "english_node_86456",
+    "section_title": "谚语/习语",
+    "full_path_title": "谚语/习语",
+    "level": 1
+  },
+  {
+    "chapter_id": "english_node_70356",
+    "book_id": "english_node_86456",
+    "section_title": "社会交往",
+    "full_path_title": "情景交际 / 社会交往",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70377",
+    "book_id": "english_node_86456",
+    "section_title": "态度",
+    "full_path_title": "情景交际 / 态度",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70386",
+    "book_id": "english_node_86456",
+    "section_title": "感受",
+    "full_path_title": "情景交际 / 感受",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70393",
+    "book_id": "english_node_86456",
+    "section_title": "时间",
+    "full_path_title": "情景交际 / 时间",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70398",
+    "book_id": "english_node_86456",
+    "section_title": "空间",
+    "full_path_title": "情景交际 / 空间",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70402",
+    "book_id": "english_node_86456",
+    "section_title": "存在与不存在",
+    "full_path_title": "情景交际 / 存在与不存在",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70405",
+    "book_id": "english_node_86456",
+    "section_title": "特征",
+    "full_path_title": "情景交际 / 特征",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_81002",
+    "book_id": "english_node_86456",
+    "section_title": "比较",
+    "full_path_title": "情景交际 / 比较",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_70412",
+    "book_id": "english_node_86456",
+    "section_title": "计量",
+    "full_path_title": "情景交际 / 计量",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_81005",
+    "book_id": "english_node_86456",
+    "section_title": "逻辑关系",
+    "full_path_title": "情景交际 / 逻辑关系",
+    "level": 2
+  },
+  {
+    "chapter_id": "english_node_53653",
+    "book_id": "english_node_86456",
+    "section_title": "情景交际",
+    "full_path_title": "情景交际",
+    "level": 1
+  },
+  {
+    "chapter_id": "english_node_86456",
+    "book_id": "english_node_86456",
+    "section_title": "语用",
+    "full_path_title": "语用",
+    "level": 0
+  }
+]

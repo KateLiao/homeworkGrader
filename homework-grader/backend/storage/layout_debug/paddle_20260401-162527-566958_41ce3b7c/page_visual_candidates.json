@@ -1,0 +1,58 @@
+{
+  "visual_candidates": [
+    {
+      "candidate_id": "visual_1",
+      "page_index": 0,
+      "label": "image",
+      "bbox": [
+        398,
+        569,
+        146,
+        139
+      ],
+      "block_order": null,
+      "reading_index": null,
+      "figure_title_question_no": null,
+      "caption_text": "一、长度的单位",
+      "context_before_texts": [
+        "第 1 节 长度与时间的测量"
+      ],
+      "context_after_texts": [
+        "题型分组基础练",
+        "一、长度的单位",
+        "1. 在下面的测量数据后面填上恰当的单位:"
+      ],
+      "nearby_text_markdown": "第 1 节 长度与时间的测量\n\n一、长度的单位\n\n题型分组基础练\n\n一、长度的单位\n\n1. 在下面的测量数据后面填上恰当的单位:",
+      "question_no_hint": 1,
+      "image_base64_length": 13972
+    },
+    {
+      "candidate_id": "visual_2",
+      "page_index": 0,
+      "label": "image",
+      "bbox": [
+        862,
+        1746,
+        614,
+        393
+      ],
+      "block_order": null,
+      "reading_index": null,
+      "figure_title_question_no": null,
+      "caption_text": "4. 如图所示，2022年4月16日，神舟十三号载人飞船返回舱成功着陆。根据图片提供的信息，下列对返回舱的高度估计更接近实际的是（B）",
+      "context_before_texts": [
+        "2. 一张纸的厚度约 70μm =  $ \\underline{7 \\times 10^{-5}} $ m；学生常用直尺长为 20cm =  $ \\underline{2 \\times 10^{7}} $ nm。",
+        "3. 小娟走路的步长约为 40 $ \\underline{cm} $（填适当单位），她从篮球场的一端走到另一端共 70 步，由此可估算篮球场的长度为 $ \\underline{28} $ $ \\underline{m} $。",
+        "4. 如图所示，2022年4月16日，神舟十三号载人飞船返回舱成功着陆。根据图片提供的信息，下列对返回舱的高度估计更接近实际的是（B）"
+      ],
+      "context_after_texts": [
+        "A. 1.5m B. 2.5m C. 5.5m D. 6.5m",
+        "5. 下列单位换算的写法中正确的是（D）\nA.  $ 15.16\\mathrm{cm}=15.16\\times10^{-2}\\mathrm{cm}=0.1516\\mathrm{m} $\nB.  $ 15.16\\mathrm{cm}=15.16\\mathrm{cm}\\times10^{-2}\\mathrm{m}=0.1516\\mathrm{m} $\nC.  $ 15.16\\mathrm{cm}=15.16\\div10^{-2}\\mathrm{m}=0.1516\\mathrm{m} $\nD.  $ 15.16\\mathrm{cm}=15.16\\times10^{-2}\\mathrm{m}=0.1516\\mathrm{m} $",
+        "二、长度的测量"
+      ],
+      "nearby_text_markdown": "2. 一张纸的厚度约 70μm =  $ \\underline{7 \\times 10^{-5}} $ m；学生常用直尺长为 20cm =  $ \\underline{2 \\times 10^{7}} $ nm。\n\n3. 小娟走路的步长约为 40 $ \\underline{cm} $（填适当单位），她从篮球场的一端走到另一端共 70 步，由此可估算篮球场的长度为 $ \\underline{28} $ $ \\underline{m} $。\n\n4. 如图所示，2022年4月16日，神舟十三号载人飞船返回舱成功着陆。根据图片提供的信息，下列对返回舱的高度估计更接近实际的是（B）\n\n4. 如图所示，2022年4月16日，神舟十三号载人飞船返回舱成功着陆。根据图片提供的信息，下列对返回舱的高度估计更接近实际的是（B）\n\nA. 1.5m B. 2.5m C. 5.5m D. 6.5m\n\n5. 下列单位换算的写法中正确的是（D）\nA.  $ 15.16\\mathrm{cm}=15.16\\times10^{-2}\\mathrm{cm}=0.1516\\mathrm{m} $\nB.  $ 15.16\\mathrm{cm}=15.16\\mathrm{cm}\\times10^{-2}\\mathrm{m}=0.1516\\mathrm{m} $\nC.  $ 15.16\\mathrm{cm}=15.16\\div10^{-2}\\mathrm{m}=0.1516\\mathrm{m} $\nD.  $ 15.16\\mathrm{cm}=15.16\\times10^{-2}\\mathrm{m}=0.1516\\mathrm{m} $\n\n二、长度的测量",
+      "question_no_hint": 4,
+      "image_base64_length": 141172
+    }
+  ]
+}

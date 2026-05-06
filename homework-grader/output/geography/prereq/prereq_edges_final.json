@@ -1,0 +1,64 @@
+[
+  {
+    "from_kp_id": "52785",
+    "from_kp_name": "世界气候类型的分布与特征",
+    "to_kp_id": "52792",
+    "to_kp_name": "影响气候的主要因素",
+    "confidence": 0.8929,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "53148",
+    "from_kp_name": "我国的气温分布",
+    "to_kp_id": "53162",
+    "to_kp_name": "影响我国气候的主要因素",
+    "confidence": 0.9,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "53158",
+    "from_kp_name": "我国气候的主要特征及分布",
+    "to_kp_id": "53162",
+    "to_kp_name": "影响我国气候的主要因素",
+    "confidence": 0.9413,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.61"
+    ],
+    "status": "accepted"
+  },
+  {
+    "from_kp_id": "53355",
+    "from_kp_name": "黄土高原的位置范围",
+    "to_kp_id": "53362",
+    "to_kp_name": "黄土高原的成因",
+    "confidence": 0.9437,
+    "source": "rule",
+    "evidence": [
+      "concept_to_operation_or_advanced",
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.62"
+    ],
+    "status": "accepted"
+  }
+]

@@ -1,0 +1,2981 @@
+[
+  {
+    "from_kp_id": "92353",
+    "from_kp_name": "2023年8月",
+    "to_kp_id": "90334",
+    "to_kp_name": "2023年7月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "92353",
+    "from_kp_name": "2023年8月",
+    "to_kp_id": "90208",
+    "to_kp_name": "2023年6月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "92353",
+    "from_kp_name": "2023年8月",
+    "to_kp_id": "89265",
+    "to_kp_name": "2023年5月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "92353",
+    "from_kp_name": "2023年8月",
+    "to_kp_id": "87249",
+    "to_kp_name": "2023年4月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "92353",
+    "from_kp_name": "2023年8月",
+    "to_kp_id": "87243",
+    "to_kp_name": "2023年3月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "90334",
+    "from_kp_name": "2023年7月",
+    "to_kp_id": "90208",
+    "to_kp_name": "2023年6月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "90334",
+    "from_kp_name": "2023年7月",
+    "to_kp_id": "89265",
+    "to_kp_name": "2023年5月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "90334",
+    "from_kp_name": "2023年7月",
+    "to_kp_id": "87249",
+    "to_kp_name": "2023年4月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "90334",
+    "from_kp_name": "2023年7月",
+    "to_kp_id": "87243",
+    "to_kp_name": "2023年3月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "90334",
+    "from_kp_name": "2023年7月",
+    "to_kp_id": "87239",
+    "to_kp_name": "2023年2月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "90208",
+    "from_kp_name": "2023年6月",
+    "to_kp_id": "89265",
+    "to_kp_name": "2023年5月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "90208",
+    "from_kp_name": "2023年6月",
+    "to_kp_id": "87249",
+    "to_kp_name": "2023年4月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "90208",
+    "from_kp_name": "2023年6月",
+    "to_kp_id": "87243",
+    "to_kp_name": "2023年3月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "90208",
+    "from_kp_name": "2023年6月",
+    "to_kp_id": "87239",
+    "to_kp_name": "2023年2月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "90208",
+    "from_kp_name": "2023年6月",
+    "to_kp_id": "87168",
+    "to_kp_name": "2023年1月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "89265",
+    "from_kp_name": "2023年5月",
+    "to_kp_id": "87249",
+    "to_kp_name": "2023年4月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "89265",
+    "from_kp_name": "2023年5月",
+    "to_kp_id": "87243",
+    "to_kp_name": "2023年3月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "89265",
+    "from_kp_name": "2023年5月",
+    "to_kp_id": "87239",
+    "to_kp_name": "2023年2月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "89265",
+    "from_kp_name": "2023年5月",
+    "to_kp_id": "87168",
+    "to_kp_name": "2023年1月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "89265",
+    "from_kp_name": "2023年5月",
+    "to_kp_id": "86818",
+    "to_kp_name": "2022年12月",
+    "confidence": 0.5,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "87249",
+    "from_kp_name": "2023年4月",
+    "to_kp_id": "87243",
+    "to_kp_name": "2023年3月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "87249",
+    "from_kp_name": "2023年4月",
+    "to_kp_id": "87239",
+    "to_kp_name": "2023年2月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "87249",
+    "from_kp_name": "2023年4月",
+    "to_kp_id": "87168",
+    "to_kp_name": "2023年1月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "87249",
+    "from_kp_name": "2023年4月",
+    "to_kp_id": "86818",
+    "to_kp_name": "2022年12月",
+    "confidence": 0.5,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "87249",
+    "from_kp_name": "2023年4月",
+    "to_kp_id": "86699",
+    "to_kp_name": "2022年11月",
+    "confidence": 0.5,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "87243",
+    "from_kp_name": "2023年3月",
+    "to_kp_id": "87239",
+    "to_kp_name": "2023年2月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "87243",
+    "from_kp_name": "2023年3月",
+    "to_kp_id": "87168",
+    "to_kp_name": "2023年1月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "87243",
+    "from_kp_name": "2023年3月",
+    "to_kp_id": "86818",
+    "to_kp_name": "2022年12月",
+    "confidence": 0.5,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "87243",
+    "from_kp_name": "2023年3月",
+    "to_kp_id": "86699",
+    "to_kp_name": "2022年11月",
+    "confidence": 0.5,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "87243",
+    "from_kp_name": "2023年3月",
+    "to_kp_id": "86604",
+    "to_kp_name": "2022年10月",
+    "confidence": 0.5,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "87239",
+    "from_kp_name": "2023年2月",
+    "to_kp_id": "87168",
+    "to_kp_name": "2023年1月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "87239",
+    "from_kp_name": "2023年2月",
+    "to_kp_id": "86818",
+    "to_kp_name": "2022年12月",
+    "confidence": 0.52,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "87239",
+    "from_kp_name": "2023年2月",
+    "to_kp_id": "86699",
+    "to_kp_name": "2022年11月",
+    "confidence": 0.5,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "87239",
+    "from_kp_name": "2023年2月",
+    "to_kp_id": "86604",
+    "to_kp_name": "2022年10月",
+    "confidence": 0.5,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "87239",
+    "from_kp_name": "2023年2月",
+    "to_kp_id": "86167",
+    "to_kp_name": "2022年9月",
+    "confidence": 0.5071,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.71"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "87168",
+    "from_kp_name": "2023年1月",
+    "to_kp_id": "86818",
+    "to_kp_name": "2022年12月",
+    "confidence": 0.52,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "87168",
+    "from_kp_name": "2023年1月",
+    "to_kp_id": "86699",
+    "to_kp_name": "2022年11月",
+    "confidence": 0.52,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "87168",
+    "from_kp_name": "2023年1月",
+    "to_kp_id": "86604",
+    "to_kp_name": "2022年10月",
+    "confidence": 0.52,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "87168",
+    "from_kp_name": "2023年1月",
+    "to_kp_id": "86167",
+    "to_kp_name": "2022年9月",
+    "confidence": 0.5071,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.71"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "87168",
+    "from_kp_name": "2023年1月",
+    "to_kp_id": "86100",
+    "to_kp_name": "2022年8月",
+    "confidence": 0.5071,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.71"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "86818",
+    "from_kp_name": "2022年12月",
+    "to_kp_id": "86699",
+    "to_kp_name": "2022年11月",
+    "confidence": 0.5312,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.88"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "86818",
+    "from_kp_name": "2022年12月",
+    "to_kp_id": "86604",
+    "to_kp_name": "2022年10月",
+    "confidence": 0.5312,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.88"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "86818",
+    "from_kp_name": "2022年12月",
+    "to_kp_id": "86167",
+    "to_kp_name": "2022年9月",
+    "confidence": 0.52,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "86818",
+    "from_kp_name": "2022年12月",
+    "to_kp_id": "86100",
+    "to_kp_name": "2022年8月",
+    "confidence": 0.52,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "86818",
+    "from_kp_name": "2022年12月",
+    "to_kp_id": "85942",
+    "to_kp_name": "2022年7月",
+    "confidence": 0.52,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "86699",
+    "from_kp_name": "2022年11月",
+    "to_kp_id": "86604",
+    "to_kp_name": "2022年10月",
+    "confidence": 0.5312,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.88"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "86699",
+    "from_kp_name": "2022年11月",
+    "to_kp_id": "86167",
+    "to_kp_name": "2022年9月",
+    "confidence": 0.52,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "86699",
+    "from_kp_name": "2022年11月",
+    "to_kp_id": "86100",
+    "to_kp_name": "2022年8月",
+    "confidence": 0.52,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "86699",
+    "from_kp_name": "2022年11月",
+    "to_kp_id": "85942",
+    "to_kp_name": "2022年7月",
+    "confidence": 0.52,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "86699",
+    "from_kp_name": "2022年11月",
+    "to_kp_id": "85084",
+    "to_kp_name": "2022年6月",
+    "confidence": 0.52,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "86604",
+    "from_kp_name": "2022年10月",
+    "to_kp_id": "86167",
+    "to_kp_name": "2022年9月",
+    "confidence": 0.52,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "86604",
+    "from_kp_name": "2022年10月",
+    "to_kp_id": "86100",
+    "to_kp_name": "2022年8月",
+    "confidence": 0.52,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "86604",
+    "from_kp_name": "2022年10月",
+    "to_kp_id": "85942",
+    "to_kp_name": "2022年7月",
+    "confidence": 0.52,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "86604",
+    "from_kp_name": "2022年10月",
+    "to_kp_id": "85084",
+    "to_kp_name": "2022年6月",
+    "confidence": 0.52,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "86604",
+    "from_kp_name": "2022年10月",
+    "to_kp_id": "85076",
+    "to_kp_name": "2022年5月",
+    "confidence": 0.52,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "86167",
+    "from_kp_name": "2022年9月",
+    "to_kp_id": "86100",
+    "to_kp_name": "2022年8月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "86167",
+    "from_kp_name": "2022年9月",
+    "to_kp_id": "85942",
+    "to_kp_name": "2022年7月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "86167",
+    "from_kp_name": "2022年9月",
+    "to_kp_id": "85084",
+    "to_kp_name": "2022年6月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "86167",
+    "from_kp_name": "2022年9月",
+    "to_kp_id": "85076",
+    "to_kp_name": "2022年5月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "86167",
+    "from_kp_name": "2022年9月",
+    "to_kp_id": "85069",
+    "to_kp_name": "2022年4月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "86100",
+    "from_kp_name": "2022年8月",
+    "to_kp_id": "85942",
+    "to_kp_name": "2022年7月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "86100",
+    "from_kp_name": "2022年8月",
+    "to_kp_id": "85084",
+    "to_kp_name": "2022年6月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "86100",
+    "from_kp_name": "2022年8月",
+    "to_kp_id": "85076",
+    "to_kp_name": "2022年5月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "86100",
+    "from_kp_name": "2022年8月",
+    "to_kp_id": "85069",
+    "to_kp_name": "2022年4月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "86100",
+    "from_kp_name": "2022年8月",
+    "to_kp_id": "82703",
+    "to_kp_name": "2022年3月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "85942",
+    "from_kp_name": "2022年7月",
+    "to_kp_id": "85084",
+    "to_kp_name": "2022年6月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "85942",
+    "from_kp_name": "2022年7月",
+    "to_kp_id": "85076",
+    "to_kp_name": "2022年5月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "85942",
+    "from_kp_name": "2022年7月",
+    "to_kp_id": "85069",
+    "to_kp_name": "2022年4月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "85942",
+    "from_kp_name": "2022年7月",
+    "to_kp_id": "82703",
+    "to_kp_name": "2022年3月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "85942",
+    "from_kp_name": "2022年7月",
+    "to_kp_id": "82331",
+    "to_kp_name": "2022年2月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "85084",
+    "from_kp_name": "2022年6月",
+    "to_kp_id": "85076",
+    "to_kp_name": "2022年5月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "85084",
+    "from_kp_name": "2022年6月",
+    "to_kp_id": "85069",
+    "to_kp_name": "2022年4月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "85084",
+    "from_kp_name": "2022年6月",
+    "to_kp_id": "82703",
+    "to_kp_name": "2022年3月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "85084",
+    "from_kp_name": "2022年6月",
+    "to_kp_id": "82331",
+    "to_kp_name": "2022年2月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "85084",
+    "from_kp_name": "2022年6月",
+    "to_kp_id": "82309",
+    "to_kp_name": "2022年1月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "85076",
+    "from_kp_name": "2022年5月",
+    "to_kp_id": "85069",
+    "to_kp_name": "2022年4月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "85076",
+    "from_kp_name": "2022年5月",
+    "to_kp_id": "82703",
+    "to_kp_name": "2022年3月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "85076",
+    "from_kp_name": "2022年5月",
+    "to_kp_id": "82331",
+    "to_kp_name": "2022年2月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "85076",
+    "from_kp_name": "2022年5月",
+    "to_kp_id": "82309",
+    "to_kp_name": "2022年1月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "85076",
+    "from_kp_name": "2022年5月",
+    "to_kp_id": "82310",
+    "to_kp_name": "2021年12月",
+    "confidence": 0.5,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "85069",
+    "from_kp_name": "2022年4月",
+    "to_kp_id": "82703",
+    "to_kp_name": "2022年3月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "85069",
+    "from_kp_name": "2022年4月",
+    "to_kp_id": "82331",
+    "to_kp_name": "2022年2月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "85069",
+    "from_kp_name": "2022年4月",
+    "to_kp_id": "82309",
+    "to_kp_name": "2022年1月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "85069",
+    "from_kp_name": "2022年4月",
+    "to_kp_id": "82310",
+    "to_kp_name": "2021年12月",
+    "confidence": 0.5,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "85069",
+    "from_kp_name": "2022年4月",
+    "to_kp_id": "82266",
+    "to_kp_name": "2021年11月",
+    "confidence": 0.5,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82703",
+    "from_kp_name": "2022年3月",
+    "to_kp_id": "82331",
+    "to_kp_name": "2022年2月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82703",
+    "from_kp_name": "2022年3月",
+    "to_kp_id": "82309",
+    "to_kp_name": "2022年1月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82703",
+    "from_kp_name": "2022年3月",
+    "to_kp_id": "82310",
+    "to_kp_name": "2021年12月",
+    "confidence": 0.5,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82703",
+    "from_kp_name": "2022年3月",
+    "to_kp_id": "82266",
+    "to_kp_name": "2021年11月",
+    "confidence": 0.5,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82703",
+    "from_kp_name": "2022年3月",
+    "to_kp_id": "82249",
+    "to_kp_name": "2021年10月",
+    "confidence": 0.5,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82331",
+    "from_kp_name": "2022年2月",
+    "to_kp_id": "82309",
+    "to_kp_name": "2022年1月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82331",
+    "from_kp_name": "2022年2月",
+    "to_kp_id": "82310",
+    "to_kp_name": "2021年12月",
+    "confidence": 0.52,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82331",
+    "from_kp_name": "2022年2月",
+    "to_kp_id": "82266",
+    "to_kp_name": "2021年11月",
+    "confidence": 0.5,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82331",
+    "from_kp_name": "2022年2月",
+    "to_kp_id": "82249",
+    "to_kp_name": "2021年10月",
+    "confidence": 0.5,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82331",
+    "from_kp_name": "2022年2月",
+    "to_kp_id": "82219",
+    "to_kp_name": "2021年9月",
+    "confidence": 0.5071,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.71"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82309",
+    "from_kp_name": "2022年1月",
+    "to_kp_id": "82310",
+    "to_kp_name": "2021年12月",
+    "confidence": 0.52,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82309",
+    "from_kp_name": "2022年1月",
+    "to_kp_id": "82266",
+    "to_kp_name": "2021年11月",
+    "confidence": 0.52,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82309",
+    "from_kp_name": "2022年1月",
+    "to_kp_id": "82249",
+    "to_kp_name": "2021年10月",
+    "confidence": 0.52,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82309",
+    "from_kp_name": "2022年1月",
+    "to_kp_id": "82219",
+    "to_kp_name": "2021年9月",
+    "confidence": 0.5071,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.71"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82309",
+    "from_kp_name": "2022年1月",
+    "to_kp_id": "82221",
+    "to_kp_name": "2021年8月",
+    "confidence": 0.5071,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.71"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82310",
+    "from_kp_name": "2021年12月",
+    "to_kp_id": "82266",
+    "to_kp_name": "2021年11月",
+    "confidence": 0.5312,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.88"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82310",
+    "from_kp_name": "2021年12月",
+    "to_kp_id": "82249",
+    "to_kp_name": "2021年10月",
+    "confidence": 0.5312,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.88"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82310",
+    "from_kp_name": "2021年12月",
+    "to_kp_id": "82219",
+    "to_kp_name": "2021年9月",
+    "confidence": 0.52,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82310",
+    "from_kp_name": "2021年12月",
+    "to_kp_id": "82221",
+    "to_kp_name": "2021年8月",
+    "confidence": 0.52,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82310",
+    "from_kp_name": "2021年12月",
+    "to_kp_id": "81478",
+    "to_kp_name": "2021年7月",
+    "confidence": 0.52,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82266",
+    "from_kp_name": "2021年11月",
+    "to_kp_id": "82249",
+    "to_kp_name": "2021年10月",
+    "confidence": 0.5312,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.88"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82266",
+    "from_kp_name": "2021年11月",
+    "to_kp_id": "82219",
+    "to_kp_name": "2021年9月",
+    "confidence": 0.52,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82266",
+    "from_kp_name": "2021年11月",
+    "to_kp_id": "82221",
+    "to_kp_name": "2021年8月",
+    "confidence": 0.52,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82266",
+    "from_kp_name": "2021年11月",
+    "to_kp_id": "81478",
+    "to_kp_name": "2021年7月",
+    "confidence": 0.52,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82266",
+    "from_kp_name": "2021年11月",
+    "to_kp_id": "81482",
+    "to_kp_name": "2021年6月",
+    "confidence": 0.52,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82249",
+    "from_kp_name": "2021年10月",
+    "to_kp_id": "82219",
+    "to_kp_name": "2021年9月",
+    "confidence": 0.52,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82249",
+    "from_kp_name": "2021年10月",
+    "to_kp_id": "82221",
+    "to_kp_name": "2021年8月",
+    "confidence": 0.52,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82249",
+    "from_kp_name": "2021年10月",
+    "to_kp_id": "81478",
+    "to_kp_name": "2021年7月",
+    "confidence": 0.52,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82249",
+    "from_kp_name": "2021年10月",
+    "to_kp_id": "81482",
+    "to_kp_name": "2021年6月",
+    "confidence": 0.52,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82249",
+    "from_kp_name": "2021年10月",
+    "to_kp_id": "81485",
+    "to_kp_name": "2021年5月",
+    "confidence": 0.52,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82219",
+    "from_kp_name": "2021年9月",
+    "to_kp_id": "82221",
+    "to_kp_name": "2021年8月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82219",
+    "from_kp_name": "2021年9月",
+    "to_kp_id": "81478",
+    "to_kp_name": "2021年7月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82219",
+    "from_kp_name": "2021年9月",
+    "to_kp_id": "81482",
+    "to_kp_name": "2021年6月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82219",
+    "from_kp_name": "2021年9月",
+    "to_kp_id": "81485",
+    "to_kp_name": "2021年5月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82219",
+    "from_kp_name": "2021年9月",
+    "to_kp_id": "81489",
+    "to_kp_name": "2021年4月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82221",
+    "from_kp_name": "2021年8月",
+    "to_kp_id": "81478",
+    "to_kp_name": "2021年7月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82221",
+    "from_kp_name": "2021年8月",
+    "to_kp_id": "81482",
+    "to_kp_name": "2021年6月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82221",
+    "from_kp_name": "2021年8月",
+    "to_kp_id": "81485",
+    "to_kp_name": "2021年5月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82221",
+    "from_kp_name": "2021年8月",
+    "to_kp_id": "81489",
+    "to_kp_name": "2021年4月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82221",
+    "from_kp_name": "2021年8月",
+    "to_kp_id": "81495",
+    "to_kp_name": "2021年3月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "81478",
+    "from_kp_name": "2021年7月",
+    "to_kp_id": "81482",
+    "to_kp_name": "2021年6月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "81478",
+    "from_kp_name": "2021年7月",
+    "to_kp_id": "81485",
+    "to_kp_name": "2021年5月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "81478",
+    "from_kp_name": "2021年7月",
+    "to_kp_id": "81489",
+    "to_kp_name": "2021年4月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "81478",
+    "from_kp_name": "2021年7月",
+    "to_kp_id": "81495",
+    "to_kp_name": "2021年3月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "81478",
+    "from_kp_name": "2021年7月",
+    "to_kp_id": "81501",
+    "to_kp_name": "2021年2月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "81482",
+    "from_kp_name": "2021年6月",
+    "to_kp_id": "81485",
+    "to_kp_name": "2021年5月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "81482",
+    "from_kp_name": "2021年6月",
+    "to_kp_id": "81489",
+    "to_kp_name": "2021年4月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "81482",
+    "from_kp_name": "2021年6月",
+    "to_kp_id": "81495",
+    "to_kp_name": "2021年3月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "81482",
+    "from_kp_name": "2021年6月",
+    "to_kp_id": "81501",
+    "to_kp_name": "2021年2月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "81482",
+    "from_kp_name": "2021年6月",
+    "to_kp_id": "81508",
+    "to_kp_name": "2021年1月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "81485",
+    "from_kp_name": "2021年5月",
+    "to_kp_id": "81489",
+    "to_kp_name": "2021年4月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "81485",
+    "from_kp_name": "2021年5月",
+    "to_kp_id": "81495",
+    "to_kp_name": "2021年3月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "81485",
+    "from_kp_name": "2021年5月",
+    "to_kp_id": "81501",
+    "to_kp_name": "2021年2月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "81485",
+    "from_kp_name": "2021年5月",
+    "to_kp_id": "81508",
+    "to_kp_name": "2021年1月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "81489",
+    "from_kp_name": "2021年4月",
+    "to_kp_id": "81495",
+    "to_kp_name": "2021年3月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "81489",
+    "from_kp_name": "2021年4月",
+    "to_kp_id": "81501",
+    "to_kp_name": "2021年2月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "81489",
+    "from_kp_name": "2021年4月",
+    "to_kp_id": "81508",
+    "to_kp_name": "2021年1月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "81495",
+    "from_kp_name": "2021年3月",
+    "to_kp_id": "81501",
+    "to_kp_name": "2021年2月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "81495",
+    "from_kp_name": "2021年3月",
+    "to_kp_id": "81508",
+    "to_kp_name": "2021年1月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "81501",
+    "from_kp_name": "2021年2月",
+    "to_kp_id": "81508",
+    "to_kp_name": "2021年1月",
+    "confidence": 0.5286,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "80240",
+    "from_kp_name": "集体生活邀请我",
+    "to_kp_id": "80244",
+    "to_kp_name": "集体生活成就我",
+    "confidence": 0.5071,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.71"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "80488",
+    "from_kp_name": "自由平等的真谛",
+    "to_kp_id": "80492",
+    "to_kp_name": "自由平等的追求",
+    "confidence": 0.5071,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.71"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "80496",
+    "from_kp_name": "公平正义的价值",
+    "to_kp_id": "80501",
+    "to_kp_name": "公平正义的守护",
+    "confidence": 0.5071,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.71"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "80453",
+    "from_kp_name": "根本政治制度",
+    "to_kp_id": "80458",
+    "to_kp_name": "基本政治制度",
+    "confidence": 0.525,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.83"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "80458",
+    "from_kp_name": "基本政治制度",
+    "to_kp_id": "80447",
+    "to_kp_name": "基本经济制度",
+    "confidence": 0.5,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "80465",
+    "from_kp_name": "国家权力机关",
+    "to_kp_id": "80472",
+    "to_kp_name": "国家行政机关",
+    "confidence": 0.5,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "80465",
+    "from_kp_name": "国家权力机关",
+    "to_kp_id": "80477",
+    "to_kp_name": "国家监察机关",
+    "confidence": 0.5,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "80465",
+    "from_kp_name": "国家权力机关",
+    "to_kp_id": "80482",
+    "to_kp_name": "国家司法机关",
+    "confidence": 0.5,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "80472",
+    "from_kp_name": "国家行政机关",
+    "to_kp_id": "80477",
+    "to_kp_name": "国家监察机关",
+    "confidence": 0.5,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "80472",
+    "from_kp_name": "国家行政机关",
+    "to_kp_id": "80482",
+    "to_kp_name": "国家司法机关",
+    "confidence": 0.5,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "80477",
+    "from_kp_name": "国家监察机关",
+    "to_kp_id": "80482",
+    "to_kp_name": "国家司法机关",
+    "confidence": 0.5,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "107184",
+    "from_kp_name": "认识国家安全",
+    "to_kp_id": "107189",
+    "to_kp_name": "维护国家安全",
+    "confidence": 0.5,
+    "source": "rule",
+    "evidence": [
+      "same_parent",
+      "order_forward",
+      "depth_ok",
+      "name_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "92353",
+    "from_kp_name": "2023年8月",
+    "to_kp_id": "87239",
+    "to_kp_name": "2023年2月",
+    "confidence": 0.8929,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "92353",
+    "from_kp_name": "2023年8月",
+    "to_kp_id": "87168",
+    "to_kp_name": "2023年1月",
+    "confidence": 0.8929,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "90334",
+    "from_kp_name": "2023年7月",
+    "to_kp_id": "87168",
+    "to_kp_name": "2023年1月",
+    "confidence": 0.8929,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "90334",
+    "from_kp_name": "2023年7月",
+    "to_kp_id": "86818",
+    "to_kp_name": "2022年12月",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "90208",
+    "from_kp_name": "2023年6月",
+    "to_kp_id": "86818",
+    "to_kp_name": "2022年12月",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "90208",
+    "from_kp_name": "2023年6月",
+    "to_kp_id": "86699",
+    "to_kp_name": "2022年11月",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "89265",
+    "from_kp_name": "2023年5月",
+    "to_kp_id": "86699",
+    "to_kp_name": "2022年11月",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "89265",
+    "from_kp_name": "2023年5月",
+    "to_kp_id": "86604",
+    "to_kp_name": "2022年10月",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "87249",
+    "from_kp_name": "2023年4月",
+    "to_kp_id": "86604",
+    "to_kp_name": "2022年10月",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "87249",
+    "from_kp_name": "2023年4月",
+    "to_kp_id": "86167",
+    "to_kp_name": "2022年9月",
+    "confidence": 0.8357,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.71"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "87243",
+    "from_kp_name": "2023年3月",
+    "to_kp_id": "86167",
+    "to_kp_name": "2022年9月",
+    "confidence": 0.8357,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.71"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "87243",
+    "from_kp_name": "2023年3月",
+    "to_kp_id": "86100",
+    "to_kp_name": "2022年8月",
+    "confidence": 0.8357,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.71"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "87239",
+    "from_kp_name": "2023年2月",
+    "to_kp_id": "86100",
+    "to_kp_name": "2022年8月",
+    "confidence": 0.8357,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.71"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "87239",
+    "from_kp_name": "2023年2月",
+    "to_kp_id": "85942",
+    "to_kp_name": "2022年7月",
+    "confidence": 0.8357,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.71"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "87168",
+    "from_kp_name": "2023年1月",
+    "to_kp_id": "85942",
+    "to_kp_name": "2022年7月",
+    "confidence": 0.8357,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.71"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "87168",
+    "from_kp_name": "2023年1月",
+    "to_kp_id": "85084",
+    "to_kp_name": "2022年6月",
+    "confidence": 0.8357,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.71"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "86818",
+    "from_kp_name": "2022年12月",
+    "to_kp_id": "85084",
+    "to_kp_name": "2022年6月",
+    "confidence": 0.87,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "86818",
+    "from_kp_name": "2022年12月",
+    "to_kp_id": "85076",
+    "to_kp_name": "2022年5月",
+    "confidence": 0.87,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "86699",
+    "from_kp_name": "2022年11月",
+    "to_kp_id": "85076",
+    "to_kp_name": "2022年5月",
+    "confidence": 0.87,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "86699",
+    "from_kp_name": "2022年11月",
+    "to_kp_id": "85069",
+    "to_kp_name": "2022年4月",
+    "confidence": 0.87,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "86604",
+    "from_kp_name": "2022年10月",
+    "to_kp_id": "85069",
+    "to_kp_name": "2022年4月",
+    "confidence": 0.87,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "86604",
+    "from_kp_name": "2022年10月",
+    "to_kp_id": "82703",
+    "to_kp_name": "2022年3月",
+    "confidence": 0.87,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "86167",
+    "from_kp_name": "2022年9月",
+    "to_kp_id": "82703",
+    "to_kp_name": "2022年3月",
+    "confidence": 0.8929,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "86167",
+    "from_kp_name": "2022年9月",
+    "to_kp_id": "82331",
+    "to_kp_name": "2022年2月",
+    "confidence": 0.8929,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "86100",
+    "from_kp_name": "2022年8月",
+    "to_kp_id": "82331",
+    "to_kp_name": "2022年2月",
+    "confidence": 0.8929,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "86100",
+    "from_kp_name": "2022年8月",
+    "to_kp_id": "82309",
+    "to_kp_name": "2022年1月",
+    "confidence": 0.8929,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "85942",
+    "from_kp_name": "2022年7月",
+    "to_kp_id": "82309",
+    "to_kp_name": "2022年1月",
+    "confidence": 0.8929,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "85942",
+    "from_kp_name": "2022年7月",
+    "to_kp_id": "82310",
+    "to_kp_name": "2021年12月",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "85084",
+    "from_kp_name": "2022年6月",
+    "to_kp_id": "82310",
+    "to_kp_name": "2021年12月",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "85084",
+    "from_kp_name": "2022年6月",
+    "to_kp_id": "82266",
+    "to_kp_name": "2021年11月",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "85076",
+    "from_kp_name": "2022年5月",
+    "to_kp_id": "82266",
+    "to_kp_name": "2021年11月",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "85076",
+    "from_kp_name": "2022年5月",
+    "to_kp_id": "82249",
+    "to_kp_name": "2021年10月",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "85069",
+    "from_kp_name": "2022年4月",
+    "to_kp_id": "82249",
+    "to_kp_name": "2021年10月",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "85069",
+    "from_kp_name": "2022年4月",
+    "to_kp_id": "82219",
+    "to_kp_name": "2021年9月",
+    "confidence": 0.8357,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.71"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82703",
+    "from_kp_name": "2022年3月",
+    "to_kp_id": "82219",
+    "to_kp_name": "2021年9月",
+    "confidence": 0.8357,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.71"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82703",
+    "from_kp_name": "2022年3月",
+    "to_kp_id": "82221",
+    "to_kp_name": "2021年8月",
+    "confidence": 0.8357,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.71"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82331",
+    "from_kp_name": "2022年2月",
+    "to_kp_id": "82221",
+    "to_kp_name": "2021年8月",
+    "confidence": 0.8357,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.71"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82331",
+    "from_kp_name": "2022年2月",
+    "to_kp_id": "81478",
+    "to_kp_name": "2021年7月",
+    "confidence": 0.8357,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.71"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82309",
+    "from_kp_name": "2022年1月",
+    "to_kp_id": "81478",
+    "to_kp_name": "2021年7月",
+    "confidence": 0.8357,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.71"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82309",
+    "from_kp_name": "2022年1月",
+    "to_kp_id": "81482",
+    "to_kp_name": "2021年6月",
+    "confidence": 0.8357,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.71"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82310",
+    "from_kp_name": "2021年12月",
+    "to_kp_id": "81482",
+    "to_kp_name": "2021年6月",
+    "confidence": 0.87,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82310",
+    "from_kp_name": "2021年12月",
+    "to_kp_id": "81485",
+    "to_kp_name": "2021年5月",
+    "confidence": 0.87,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82266",
+    "from_kp_name": "2021年11月",
+    "to_kp_id": "81485",
+    "to_kp_name": "2021年5月",
+    "confidence": 0.87,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82266",
+    "from_kp_name": "2021年11月",
+    "to_kp_id": "81489",
+    "to_kp_name": "2021年4月",
+    "confidence": 0.87,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82249",
+    "from_kp_name": "2021年10月",
+    "to_kp_id": "81489",
+    "to_kp_name": "2021年4月",
+    "confidence": 0.87,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82249",
+    "from_kp_name": "2021年10月",
+    "to_kp_id": "81495",
+    "to_kp_name": "2021年3月",
+    "confidence": 0.87,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.80"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82219",
+    "from_kp_name": "2021年9月",
+    "to_kp_id": "81495",
+    "to_kp_name": "2021年3月",
+    "confidence": 0.8929,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82219",
+    "from_kp_name": "2021年9月",
+    "to_kp_id": "81501",
+    "to_kp_name": "2021年2月",
+    "confidence": 0.8929,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82221",
+    "from_kp_name": "2021年8月",
+    "to_kp_id": "81501",
+    "to_kp_name": "2021年2月",
+    "confidence": 0.8929,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "82221",
+    "from_kp_name": "2021年8月",
+    "to_kp_id": "81508",
+    "to_kp_name": "2021年1月",
+    "confidence": 0.8929,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "81478",
+    "from_kp_name": "2021年7月",
+    "to_kp_id": "81508",
+    "to_kp_name": "2021年1月",
+    "confidence": 0.8929,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.86"
+    ],
+    "status": "review_needed"
+  },
+  {
+    "from_kp_id": "80415",
+    "from_kp_name": "公民基本权利",
+    "to_kp_id": "80436",
+    "to_kp_name": "公民基本义务",
+    "confidence": 0.8167,
+    "source": "model",
+    "evidence": [
+      "semantic_sim=0.67"
+    ],
+    "status": "review_needed"
+  }
+]
